@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conseils de méthode tirés d'un ouvrage, confrontés aux rapports du jury",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "titre",
+      "moment",
+      "intro",
+      "points",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^m-"
+      },
+      "titre": {
+        "type": "string",
+        "minLength": 1
+      },
+      "moment": {
+        "type": "string",
+        "enum": [
+          "ecrit",
+          "oral"
+        ]
+      },
+      "intro": {
+        "type": "string",
+        "minLength": 1
+      },
+      "points": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "titre",
+            "texte",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "titre": {
+              "type": "string",
+              "minLength": 1
+            },
+            "texte": {
+              "type": "string",
+              "minLength": 1
+            },
+            "exemple": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "page"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "page": {
+                    "type": "integer"
+                  }
+                }
+              }
+            },
+            "jury": {
+              "type": "object",
+              "required": [
+                "avis",
+                "texte",
+                "sources"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "avis": {
+                  "type": "string",
+                  "enum": [
+                    "confirme",
+                    "nuance"
+                  ]
+                },
+                "texte": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "page"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "page": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  }
+}

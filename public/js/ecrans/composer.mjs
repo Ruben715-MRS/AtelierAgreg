@@ -46,6 +46,9 @@ export function composer() {
     h('section', {}, h('h2', {}, 'Épreuve sur dossier'),
       h('p', { class: 'aide' }, "Trois dossiers réellement tombés en 2024, avec les attendus du jury. L'application ajoute à chacun une question graphique, au format annoncé pour 2027."),
       h('ul', { class: 'liste' }, contenu.dossiers.map(d => ligne(`#/dossier/${d.id}`, d.intitule, `Option ${d.option}, ${d.documents.length} documents`)))),
+    h('section', {}, h('h2', {}, 'Méthode'),
+      h('p', { class: 'aide' }, "Conseils tirés du livre de Thomas Merle, confrontés aux rapports du jury."),
+      h('ul', { class: 'liste' }, contenu.methode.map(m => ligne(`#/methode/${m.id}`, m.titre, m.moment === 'oral' ? 'Pour les oraux, après les écrits' : `Pour les écrits, ${m.points.length} points`)))),
     h('section', {}, h('h2', {}, 'Mon propre sujet'),
       champ({ label: 'Intitulé', unLigne: true, surSaisie: v => { libre = v; go.disabled = !v.trim(); } }),
       h('label', { class: 'champ' }, h('span', { class: 'etiquette' }, 'Question au programme'), h('select', { onchange: e => { questionLibre = e.target.value; } }, [...contenu.questions.map(q => [q.id, q.titre]), ['', 'Autre question']].map(([v, x]) => h('option', { value: v, selected: v === questionLibre }, x)))), go));

@@ -44,6 +44,8 @@ test('le validateur refuse les entorses à la fiabilité', () => {
     [c => { c.exemples[1].id = c.exemples[0].id; }, /en double/],
     [c => { c.exemples.find(e => e.id === 'e-chlordecone').explications[0].sources = ['inconnue']; }, /source d'explication inconnue/],
     [c => { c.exemples.find(e => e.id === 'e-chlordecone').explications[0].sources = ['notes-anki']; }, /non consultée ou de niveau 4/],
+    [c => { c.methode[0].points[0].jury.sources = [{ id: 'merle', page: 324 }]; }, /doit citer un rapport du jury/],
+    [c => { c.methode[0].points[1].sources = [{ id: 'inconnue', page: 1 }]; }, /source non consultée/],
     [c => { c.notions[0].invente = 1; }, /n'est pas prévu/],
   ];
   for (const [abimer, attendu] of cas) { const c = copie(); abimer(c); assert.match(valider(c).join('\n'), attendu); }

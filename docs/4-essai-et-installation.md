@@ -69,6 +69,11 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 2. Ouvrir le sujet « Les littoraux français, des territoires convoités » : il porte « vérifié », ses sources, et une phrase qui rappelle ce que ce mot couvre.
 3. Ouvrir le duel « La capitale exprime-t-elle la nation ou le pouvoir ? », le terminer : il reste « à vérifier ».
 
+### Version 0.4.6, deux minutes
+
+1. Dans « Composer », ouvrir « Méthode », puis « Lire le libellé mot à mot ».
+2. Commencer un sujet : à l'étape « Analyse », la même aide s'ouvre sous le champ des termes.
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.

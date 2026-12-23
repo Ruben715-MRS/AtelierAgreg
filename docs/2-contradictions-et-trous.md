@@ -205,6 +205,19 @@ Formulations sans source, retirées ou ramenées à ce que dit la source :
 
 Reste « à vérifier » : le duel sur les capitales, qui oppose deux fois un auteur à Raffestin (1993), dont seul le titre est connu.
 
+## Livre de Thomas Merle, comparé aux rapports du jury (0.4.6)
+
+Pages lues sur photographies : 215 à 219, 222, 223, 320 à 331. Les pages 220, 221 et 332 manquent. L'édition est à préciser.
+
+Points où le jury corrige ou précise le livre :
+
+- **Unité et diversité** : problématique proposée pour une région (p. 323). Le jury 2026 la juge sans grande originalité (R26 p. 16).
+- **Plan par échelles** : conseillé pour une région ou une capitale (p. 323-324). Le jury 2024 le déconseille en composition (R24 p. 27).
+- **Oral hors programme** : le livre décrit six heures de préparation et 30 minutes d'exposé. Le jury ajoute 25 minutes d'entretien, l'accès au web depuis 2024 et quatre références depuis 2026.
+
+Écarté : l'agrégation interne, le CAPES, les sujets d'histoire générale, les pronostics sur les questions futures, et les chiffres que l'auteur donne lui-même avec un point d'interrogation.
+Les statistiques sur 2003-2021 sont celles de l'auteur. Elles portent sur l'oral et n'ont pas été recomptées.
+
 ## Liens
 
 - Lettre de cadrage Amériques (agrégation d'histoire, p. 5-9) : https://www.devenirenseignant.gouv.fr/media/20305/download

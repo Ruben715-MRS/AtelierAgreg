@@ -43,6 +43,10 @@
 - **Correction 0.4.5 (23 décembre 2026)** : positions de Kwajalein, Rapa Nui, Jamestown et Plymouth contrôlées, puis passées à « vérifié ».
   - Les positions saisies à la main étaient bonnes, à moins de 10 km près. Elles sont affinées d'après la NOAA, le National Park Service et le musée Te Papa.
   - Repères corrigés : Jamestown n'est pas « au fond » de la baie de Chesapeake, mais sur la rivière James ; Rapa Nui n'est plus dite « la plus isolée », superlatif sans source.
+- **Version 0.4.6 (23 décembre 2026)** : conseils tirés du livre de Thomas Merle, reformulés, avec la page, et confrontés aux rapports du jury.
+  - « Lire le libellé mot à mot » : 9 conseils, à l'étape « Analyse » de chaque composition et dans « Composer », rubrique « Méthode ».
+  - « La leçon hors programme » : 7 conseils pour l'oral, à lire après les écrits.
+  - Un conseil d'auteur n'est jamais présenté comme une attente du jury : le validateur le contrôle.
 - **Tests** : `npm test` (22 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
@@ -75,4 +79,5 @@
 - Pages Géoconfluences, bloquées à la lecture automatique : à enregistrer à la main dans `sources/`
 - Chiffre DREES, maternité de Guéret (voir `docs/2-contradictions-et-trous.md`)
 - Session 2021 : rapport non trouvé
+- Livre de T. Merle : édition à préciser, pages 220, 221 et 332 non lues
 - Intitulé exact du sujet de territoires 2024

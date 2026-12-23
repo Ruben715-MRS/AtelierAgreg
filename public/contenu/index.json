@@ -48,7 +48,8 @@
   "jury",
   "dossiers",
   "lieux",
-  "cartes"
+  "cartes",
+  "methode"
  ],
  "parQuestion": [
   "notions",

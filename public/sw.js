@@ -1,5 +1,5 @@
 // Fichier produit par outils/generer-sw.mjs : ne pas modifier public/sw.js à la main.
-const VERSION = 'b64d62f3b50f';
+const VERSION = 'a89b9b72740e';
 const FICHIERS = [
   "./",
   "contenu/ameriques/auteurs.json",
@@ -33,6 +33,7 @@ const FICHIERS = [
   "contenu/index.json",
   "contenu/jury.json",
   "contenu/lieux.json",
+  "contenu/methode.json",
   "contenu/pacifique/auteurs.json",
   "contenu/pacifique/dates.json",
   "contenu/pacifique/duels.json",
@@ -71,6 +72,7 @@ const FICHIERS = [
   "js/ecrans/fiches.mjs",
   "js/ecrans/localisation.mjs",
   "js/ecrans/memoire.mjs",
+  "js/ecrans/methode.mjs",
   "js/ecrans/reglages.mjs",
   "js/ecrans/travail.mjs",
   "js/histoire.mjs",

@@ -1,0 +1,352 @@
+[
+ {
+  "id": "m-libelle",
+  "titre": "Lire le libellé mot à mot",
+  "moment": "ecrit",
+  "intro": "Dix minutes au brouillon, avant toute idée de plan. Ces règles aident à décider, aucune n'est absolue.",
+  "points": [
+   {
+    "titre": "Chaque mot compte",
+    "texte": "Les noms et les adjectifs donnent ce qu'il faut traiter. Les petits mots disent comment ces éléments sont liés.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 324
+     }
+    ],
+    "jury": {
+     "avis": "confirme",
+     "texte": "« Se déplacer », en 2024, visait les personnes et non les marchandises. « Travailler », en 2026, visait l'acte concret et non « le travail ».",
+     "sources": [
+      {
+       "id": "r24",
+       "page": 26
+      },
+      {
+       "id": "r26",
+       "page": 44
+      }
+     ]
+    }
+   },
+   {
+    "titre": "« En », « dans »",
+    "texte": "La préposition indique l'ensemble le plus vaste, le point de départ et l'échelle dominante. Inversez les deux termes : si le sens change, dites en quoi.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 324
+     },
+     {
+      "id": "merle",
+      "page": 325
+     }
+    ],
+    "exemple": "« L'État dans le Pacifique » part des îles. « Les outre-mer dans l'État » part de l'État et de son organisation."
+   },
+   {
+    "titre": "Le « et » qui additionne",
+    "texte": "Il réunit des éléments de même rang, deux pays par exemple. Avec deux espaces, une comparaison par thèmes est souvent possible. Plus la liste est longue, plus il faut une vue d'ensemble.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 325
+     }
+    ]
+   },
+   {
+    "titre": "Le « et » qui relie",
+    "texte": "Il demande d'étudier le lien, dans les deux sens. Traiter un terme, puis l'autre, fait manquer le sujet. En cas de doute, cherchez d'abord ce lien.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 325
+     },
+     {
+      "id": "merle",
+      "page": 326
+     }
+    ],
+    "jury": {
+     "avis": "confirme",
+     "texte": "En 2024, il fallait mettre en tension « l'État et la guerre ». En 2025, le jury a reproché de traiter « la ville anthropocène » comme si le libellé contenait un « et ».",
+     "sources": [
+      {
+       "id": "r24",
+       "page": 57
+      },
+      {
+       "id": "r25",
+       "page": 13
+      },
+      {
+       "id": "r25",
+       "page": 14
+      }
+     ]
+    }
+   },
+   {
+    "titre": "Éprouver le lien",
+    "texte": "Posez des questions très simples. L'un va-t-il toujours avec l'autre ? Peut-on avoir l'un sans l'autre ? Sont-ils aux mêmes endroits ? Leur lien a-t-il changé ? Les exceptions font naître les notions et la problématique.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 326
+     },
+     {
+      "id": "merle",
+      "page": 327
+     }
+    ],
+    "exemple": "Un médecin proche suffit-il pour être soigné ? Peut-on être soigné sans médecin proche ?"
+   },
+   {
+    "titre": "Lever les ambiguïtés",
+    "texte": "Si le libellé admet deux lectures, dites-le dès l'introduction, choisissez et justifiez. Une phrase suffit pour une ambiguïté secondaire.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 328
+     }
+    ],
+    "jury": {
+     "avis": "confirme",
+     "texte": "Le jury demande de questionner la polysémie des termes importants et d'en proposer une approche personnelle.",
+     "sources": [
+      {
+       "id": "r26",
+       "page": 10
+      }
+     ]
+    }
+   },
+   {
+    "titre": "Rattacher à la question",
+    "texte": "Un sujet se traite dans une discipline et, à l'écrit de composition, dans une question au programme. Un pays ne s'y présente pas pour lui-même.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 328
+     }
+    ]
+   },
+   {
+    "titre": "Large ou étroit",
+    "texte": "Sujet large : on oublie des pans entiers, vérifiez à la fin du brouillon ce qui manque. Sujet étroit : on l'élargit trop, vérifiez que chaque idée lui appartient. Un sujet qui semble facile appelle la même méfiance.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 330
+     },
+     {
+      "id": "merle",
+      "page": 331
+     }
+    ]
+   },
+   {
+    "titre": "Se méfier des plans tout prêts",
+    "texte": "Pour une région, l'auteur propose l'unité et la diversité comme problématique et un plan par échelles, surtout à l'oral.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 323
+     }
+    ],
+    "jury": {
+     "avis": "nuance",
+     "texte": "À l'écrit, le jury juge « unité/diversité » peu original et déconseille le plan par échelles, qui mène aux redites et au catalogue. Suivez le jury.",
+     "sources": [
+      {
+       "id": "r26",
+       "page": 16
+      },
+      {
+       "id": "r24",
+       "page": 27
+      }
+     ]
+    }
+   }
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "merle"
+   }
+  ]
+ },
+ {
+  "id": "m-hors-programme",
+  "titre": "La leçon hors programme",
+  "moment": "oral",
+  "intro": "Une épreuve orale, à préparer surtout après les écrits. Avant février, une habitude suffit : noter une lecture ou une idée de temps en temps.",
+  "points": [
+   {
+    "titre": "Ce que l'épreuve mesure",
+    "texte": "Le sujet est souvent mal connu. On évalue la capacité à problématiser, à trouver vite des références et à en tirer une synthèse nuancée. La méthode et la culture se compensent en partie.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 215
+     },
+     {
+      "id": "merle",
+      "page": 216
+     }
+    ],
+    "jury": {
+     "avis": "confirme",
+     "texte": "Le jury trouve normal qu'on connaisse peu le sujet tiré. Un sujet peu connu peut être une occasion de briller.",
+     "sources": [
+      {
+       "id": "r26",
+       "page": 57
+      }
+     ]
+    }
+   },
+   {
+    "titre": "Le déroulement",
+    "texte": "Six heures de préparation, puis une leçon de 30 minutes, à la bibliothèque de l'Institut de géographie.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 216
+     }
+    ],
+    "jury": {
+     "avis": "nuance",
+     "texte": "L'exposé dure 30 minutes au maximum et l'entretien 25. Le web est ouvert depuis 2024, sauf messageries, réseaux sociaux, outils collaboratifs et IA. Le jury fournit quatre références depuis 2026, contre six auparavant.",
+     "sources": [
+      {
+       "id": "r26",
+       "page": 4
+      },
+      {
+       "id": "r26",
+       "page": 6
+      },
+      {
+       "id": "r26",
+       "page": 55
+      },
+      {
+       "id": "r24",
+       "page": 94
+      }
+     ]
+    }
+   },
+   {
+    "titre": "Les sujets tombés de 2003 à 2021",
+    "texte": "L'auteur en a classé plus de 425. Environ un quart sont régionaux, surtout des pays. Près de 60 % portent sur un thème classique, souvent lié à l'environnement. Près de 15 % sont épistémologiques : géographes, courants, outils, notions.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 222
+     },
+     {
+      "id": "merle",
+      "page": 223
+     }
+    ],
+    "jury": {
+     "avis": "confirme",
+     "texte": "Les trois orientations existent toujours. La liste de 2026 contient « Les inégalités de santé dans le monde », « Dakar », « La neige » et « Thérèse Saint-Julien ».",
+     "sources": [
+      {
+       "id": "r25",
+       "page": 52
+      },
+      {
+       "id": "r26",
+       "page": 102
+      }
+     ]
+    }
+   },
+   {
+    "titre": "Suivre l'actualité utile",
+    "texte": "Regardez le Festival international de géographie, les numéros récents de revues, les atlas et les questions annoncées pour les concours suivants. Les cafés géographiques sont un bon entraînement.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 217
+     },
+     {
+      "id": "merle",
+      "page": 218
+     },
+     {
+      "id": "merle",
+      "page": 219
+     }
+    ]
+   },
+   {
+    "titre": "Combler ses manques",
+    "texte": "La géographie physique et l'épistémologie sont les lacunes les plus fréquentes. Feuilletez les grands manuels, au moins leur table des matières, pour savoir où chercher le jour venu.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 219
+     }
+    ]
+   },
+   {
+    "titre": "Un sujet régional",
+    "texte": "Donnez une présentation d'ensemble problématisée, à plusieurs échelles. Évitez le catalogue relief, population, économie. Pour une métropole, un plan dialectique marche souvent.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 323
+     },
+     {
+      "id": "merle",
+      "page": 324
+     },
+     {
+      "id": "merle",
+      "page": 330
+     }
+    ],
+    "jury": {
+     "avis": "nuance",
+     "texte": "Le jury attend des cartes à toutes les échelles et des lieux précis. Il refuse la problématique passe-partout, valable pour n'importe quel pays, et rappelle que trois parties de trois sous-parties ne sont pas obligatoires.",
+     "sources": [
+      {
+       "id": "r26",
+       "page": 57
+      },
+      {
+       "id": "r26",
+       "page": 59
+      },
+      {
+       "id": "r25",
+       "page": 53
+      }
+     ]
+    }
+   },
+   {
+    "titre": "Les notes pour parler",
+    "texte": "Ne rédigez pas tout : le temps manque et on finit par lire. Quelques mots-clés suffisent si les définitions et les exemples sont sûrs.",
+    "sources": [
+     {
+      "id": "merle",
+      "page": 320
+     }
+    ]
+   }
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "merle"
+   }
+  ]
+ }
+]

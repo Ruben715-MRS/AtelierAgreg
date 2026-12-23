@@ -21,6 +21,11 @@ export function controlerFiabilite(contenu) {
     if (x.statut === 'verifie' && !citees.some(s => s && s.niveau < 4 && s.consulte)) {
       erreurs.push(`${ici} : « vérifié » sans source consultée de niveau 1 à 3`);
     }
+    if (type === 'methode') for (const p of x.points) {
+      for (const r of [...p.sources, ...(p.jury?.sources ?? [])]) if (!sources.get(r.id)?.consulte) erreurs.push(`${ici} : source non consultée « ${r.id} »`);
+      if (p.jury?.sources.some(r => sources.get(r.id)?.niveau !== 2)) erreurs.push(`${ici} : l'avis du jury doit citer un rapport du jury`);
+      if (p.sources.some(r => sources.get(r.id)?.niveau === 2)) erreurs.push(`${ici} : un conseil d'auteur ne se présente pas comme une attente du jury`);
+    }
     for (const y of [x, ...(x.questions ?? []), x.graphique ?? {}]) {
       if (Array.isArray(y.attendus) && y.explications?.length !== y.attendus.length) erreurs.push(`${ici} : chaque point attendu doit avoir son explication`);
       for (const id of (y.explications ?? []).flatMap(e => e.sources ?? [])) {

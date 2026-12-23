@@ -8,6 +8,7 @@ import { chrono } from '../chrono.mjs';
 import { statut, barreEchelles, sources, textes } from '../morceaux.mjs';
 import { long, criteres, rappel as rappeler, comparer as comparaison, navEtapes, evaluer, copierTexte } from './etapes.mjs';
 import { outilCroquis } from './croquis.mjs';
+import { rappelLibelle } from './methode.mjs';
 import { saisirPeriode, corrigePeriodisation } from './exercices.mjs';
 
 const ROMAINS = ['I', 'II', 'III', 'IV'], LETTRES = 'ABCDE';
@@ -47,6 +48,7 @@ function analyse(ctx) {
   const cmp = comparer(ctx, 'Comparer avec un contexte possible', () => long(ctx.w.termes), guide && h('ul', {}, guide.contexte.map(c => h('li', {}, c))));
   return h('section', {},
     champ({ label: 'Analyse des termes', aide: "Définissez, puis confrontez les mots entre eux. Qu'est-ce que l'ordre, le pluriel ou le « et » changent ?", lignes: 7, valeur: w.termes, surSaisie: v => { maj({ termes: v }); cmp?.actualiser(); } }),
+    rappelLibelle(),
     sujet?.termes.length > 0 && h('details', { class: 'guide' }, h('summary', {}, 'Un coup de pouce : les questions à se poser'), h('ul', {}, sujet.termes.map(t => h('li', {}, t))), h('p', {}, h('strong', {}, 'Piège : '), sujet.piege), h('p', { class: 'aide' }, "Questions proposées par l'application, à partir du programme.")),
     champ({ label: 'Contexte et accroche', aide: estHistoire(w) ? 'Une accroche datée et située, tirée d\'une source si possible, à réemployer ensuite.' : 'Dans quel temps, quel espace, quel débat de la discipline, quelle actualité ? Une accroche courte, à réemployer ensuite.', lignes: 4, valeur: w.contexte, surSaisie: v => maj({ contexte: v }) }),
     cmp, rappel(ctx, ['analyse']));
