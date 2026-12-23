@@ -4,7 +4,7 @@
 
 1. Sur vercel.com, choisir « Add New », puis « Project », et importer `atelieragreg`.
 2. Ne rien changer aux réglages de construction : `vercel.json` les fixe.
-3. Le code est sur la branche `claude/vibrant-babbage-gp8fcy`. Dans les réglages du projet, choisir cette branche comme branche de production.
+3. La branche de production est `claude/vibrant-babbage-gp8fcy`, branche par défaut du dépôt. Vercel devrait la choisir seul : à contrôler dans les réglages du projet.
 4. Ouvrir l'adresse de production dans Safari.
 
 L'adresse est publique pour qui la connaît, même si le dépôt est privé. Votre progression n'y figure pas : elle reste sur l'appareil. Les rapports et vos notes d'origine (`sources/`) ne sont ni dans Git, ni en ligne.
