@@ -337,8 +337,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "La base teste des missiles et accueille des lancements spatiaux. Le monde entier passe par cet atoll.",
-    "statut": "a-verifier"
+    "texte": "L'atoll abrite un centre d'essais militaires américain, consacré aux missiles et à la surveillance de l'espace. Un lieu isolé devient ainsi un centre stratégique.",
+    "statut": "verifie",
+    "sources": [
+     "mit-kwajalein"
+    ]
    }
   ],
   "faits": "À cinq kilomètres de la base américaine de Kwajalein, Ebeye concentre selon une estimation de 2010 plus de 10 000 habitants sur 31 hectares, dont un millier travaillent à la base. L'atoll sert aussi aux essais spatiaux, avec SpaceX à partir de 2006.",
@@ -379,8 +382,8 @@
   ],
   "explications": [
    {
-    "texte": "Douze ans d'explosions, pendant la guerre froide.",
-    "statut": "a-verifier"
+    "texte": "Douze ans d'essais américains, au début de la guerre froide.",
+    "statut": "verifie"
    },
    {
     "texte": "Bikini et Enewetak sont deux atolls des îles Marshall. Bikini est le plus connu, pas le plus touché en nombre.",
@@ -478,8 +481,8 @@
   ],
   "explications": [
    {
-    "texte": "Il inquiète l'Australie, qui craint une présence militaire chinoise près de ses côtes.",
-    "statut": "a-verifier"
+    "texte": "Il inquiète les Occidentaux, dont l'Australie : ils craignent une présence militaire chinoise dans la région.",
+    "statut": "verifie"
    },
    {
     "texte": "Le changement de politique suit le changement de dirigeant.",
@@ -636,8 +639,8 @@
   ],
   "explications": [
    {
-    "texte": "Elles éclatent à propos du corps électoral, c'est-à-dire de qui a le droit de voter.",
-    "statut": "a-verifier"
+    "texte": "Elles éclatent à propos de la réforme du corps électoral, c'est-à-dire de qui a le droit de voter aux élections provinciales.",
+    "statut": "verifie"
    },
    {
     "texte": "Il prévoit un « État de la Nouvelle-Calédonie » dans la France. Il porte le nom d'une commune des Yvelines.",
@@ -747,8 +750,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Le tourisme augmentait vite et pesait sur les récifs.",
-    "statut": "a-verifier"
+    "texte": "Le nombre de visiteurs avait explosé, surtout depuis la Chine. Il pesait sur les équipements et sur le milieu.",
+    "statut": "verifie",
+    "sources": [
+     "afp-palaos"
+    ]
    },
    {
     "texte": "On promet aux enfants du pays, et non à l'État. Le ton touche davantage.",
@@ -840,16 +846,22 @@
   ],
   "explications": [
    {
-    "texte": "Royaume polynésien d'environ cent mille habitants.",
-    "statut": "a-verifier"
+    "texte": "Royaume polynésien d'environ 106 000 habitants en 2021.",
+    "statut": "verifie",
+    "sources": [
+     "anu-tonga"
+    ]
    },
    {
     "texte": "Ce que les émigrés envoient équivaut à plus du tiers de la richesse produite dans le pays.",
     "statut": "verifie"
    },
    {
-    "texte": "Diaspora : population dispersée hors de son pays. Les familles vivent entre Tonga, la Nouvelle-Zélande et l'Australie.",
-    "statut": "a-verifier"
+    "texte": "Diaspora : population dispersée hors de son pays. Les Tongiens de Nouvelle-Zélande, d'Australie et des États-Unis envoient de l'argent aux familles restées au pays.",
+    "statut": "verifie",
+    "sources": [
+     "anu-tonga"
+    ]
    }
   ],
   "faits": "En 2023, les envois de fonds représentent 41 % du produit intérieur brut de Tonga, la part la plus élevée du monde selon la Banque mondiale.",
@@ -936,8 +948,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Petit État de Mélanésie. Il a mené la campagne pour que la question soit posée.",
-    "statut": "a-verifier"
+    "texte": "Petit État de Mélanésie, touché par les cyclones. C'est lui qui a présenté à l'ONU la résolution demandant l'avis de la Cour.",
+    "statut": "verifie",
+    "sources": [
+     "onu-vanuatu"
+    ]
    },
    {
     "texte": "Les États ont des devoirs face au climat. D'autres juges peuvent s'appuyer sur cet avis.",

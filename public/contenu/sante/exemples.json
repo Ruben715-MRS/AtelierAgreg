@@ -206,8 +206,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Le département attire des habitants qui travaillent en Suisse, mais les médecins ne suivent pas. La croissance peut créer le manque.",
-    "statut": "a-verifier"
+    "texte": "Le Pays de Gex, à la frontière suisse, manque de généralistes et de spécialistes. La proximité d'un pays riche ne garantit pas l'accès aux soins.",
+    "statut": "verifie",
+    "sources": [
+     "localtis-gex"
+    ]
    }
   ],
   "faits": "En 2022, un habitant a accès en moyenne à 3,7 consultations par an ; 15 % vivent dans une commune sous-dotée. Dans le rural, un habitant sur trois a un accès difficile. L'Ain, pourtant dynamique, est au plus bas (2,7).",
@@ -334,8 +337,11 @@
   ],
   "explications": [
    {
-    "texte": "Il a servi contre un insecte des bananeraies. Il reste dans les sols, d'où il passe dans l'eau et l'alimentation.",
-    "statut": "a-verifier"
+    "texte": "Il a servi contre le charançon, un insecte des bananeraies, de 1972 à 1993. Il reste dans les sols et l'eau, et contamine des aliments.",
+    "statut": "verifie",
+    "sources": [
+     "opecst-chlordecone"
+    ]
    },
    {
     "texte": "Détectable : on en trouve dans le sang. Cela prouve l'exposition, et non la maladie.",
@@ -611,8 +617,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les canards mangent dans les rizières et peuvent y croiser des oiseaux sauvages. L'eau et le riz mettent les animaux en contact.",
-    "statut": "a-verifier"
+    "texte": "Les canards domestiques peuvent porter le virus avec peu de signes visibles. Le milieu réunit l'eau, le riz et les animaux : c'est lui qui aide à comprendre la maladie.",
+    "statut": "verifie"
    },
    {
     "texte": "Le virus survit et circule dans les milieux humides. C'est le système agricole entier qui crée le risque.",
@@ -667,8 +673,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Certaines laissent leur propre famille au pays : le soin donné ici manque là-bas.",
-    "statut": "a-verifier"
+    "texte": "Certaines laissent leurs enfants au pays et s'en occupent à distance. Le soin donné ici crée donc une absence là-bas.",
+    "statut": "verifie",
+    "sources": [
+     "springer-meres"
+    ]
    }
   ],
   "faits": "En Italie, l'offre publique de soins de longue durée est limitée et les aides passent par des versements en argent. Les familles emploient des travailleuses migrantes, souvent des femmes d'âge moyen venues d'Europe de l'Est. Gallo et Scrinzi montrent, à Rome et à Milan, comment genre et classe organisent cette délégation.",

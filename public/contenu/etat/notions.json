@@ -225,8 +225,11 @@
   ],
   "explications": [
    {
-    "texte": "Ils mettent fin à la guerre de Trente Ans en Europe. On en fait, par convention, le début du monde des États.",
-    "statut": "a-verifier"
+    "texte": "Ils mettent fin à la guerre de Trente Ans. On en fait, par convention, le début du monde des États ; c'est un repère commode, pas une rupture nette.",
+    "statut": "verifie",
+    "sources": [
+     "universalis-westphalie"
+    ]
    },
    {
     "texte": "Chez lui, l'État décide seul : nul pouvoir extérieur ne s'impose à lui.",
@@ -237,8 +240,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "La Hanse était une ligue de villes marchandes d'Europe du Nord. Elle exerçait un pouvoir en réseau, sans être un État.",
-    "statut": "a-verifier"
+    "texte": "La Hanse unissait des villes marchandes d'Europe du Nord. Chaque ville restait indépendante : c'était une puissance, pas un État.",
+    "statut": "verifie",
+    "sources": [
+     "clio-hanse"
+    ]
    }
   ],
   "reponse": "Les traités de Westphalie servent de repère à un ordre fondé sur la souveraineté interne et la reconnaissance réciproque. Le programme rappelle qu'il n'est ni naturel ni éternel : les villes de la Hanse formaient une autorité économique en réseau capable de dominer des États.",
@@ -266,12 +272,18 @@
     "statut": "verifie"
    },
    {
-    "texte": "La plupart des pays refusent de le considérer comme un État. Il n'a pas de siège à l'ONU.",
-    "statut": "a-verifier"
+    "texte": "La plupart des pays refusent de le considérer comme un État. La Transnistrie a un gouvernement, une armée et une monnaie, mais l'ONU ne la reconnaît pas.",
+    "statut": "verifie",
+    "sources": [
+     "laval-transnistrie"
+    ]
    },
    {
-    "texte": "État-parent : celui dont il s'est séparé. État-protecteur : celui qui le soutient. Pour la Transnistrie, la Moldavie et la Russie.",
-    "statut": "a-verifier"
+    "texte": "État-parent : celui dont il s'est séparé. État-protecteur : celui qui le soutient. Pour la Transnistrie, la Moldavie et la Russie. Même la Russie ne la reconnaît pas officiellement.",
+    "statut": "verifie",
+    "sources": [
+     "laval-transnistrie"
+    ]
    }
   ],
   "reponse": "Un quasi-État exerce des fonctions étatiques sans en posséder tous les attributs, notamment la reconnaissance internationale. Le programme demande de l'étudier avec son État-parent, dont il se sépare, et son État-protecteur. Le rapport 2026 cite le Sahara occidental, Chypre Nord et la Transnistrie.",
@@ -308,8 +320,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Des situations très différentes : un territoire disputé, un paradis fiscal prospère, de petites îles.",
-    "statut": "a-verifier"
+    "texte": "Des situations très différentes : le Sahara occidental est revendiqué par le Maroc, d'autres sont de petites îles administrées de loin.",
+    "statut": "verifie",
+    "sources": [
+     "hrw-sahara"
+    ]
    }
   ],
   "reponse": "L'ONU inscrit sur sa liste 17 territoires qui ne s'administrent pas encore complètement eux-mêmes, soit près de deux millions d'habitants. Le programme parle de « puissances administrantes ». La liste est politique : y figurer ne dit pas que la population veut l'indépendance.",

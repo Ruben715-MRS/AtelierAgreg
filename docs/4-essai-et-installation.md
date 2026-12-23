@@ -53,6 +53,11 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 1. Mémoire : comparer une réponse. Chaque point attendu doit porter son explication.
 2. Toucher une explication ne doit pas cocher la case ; toucher le titre du point doit la cocher.
 
+### Correction 0.4.2, une minute
+
+1. Ouvrir la fiche « Chlordécone » : la source s'affiche sous la première explication, et le lien s'ouvre.
+2. Revenir à l'application : la séance en cours est toujours là.
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.

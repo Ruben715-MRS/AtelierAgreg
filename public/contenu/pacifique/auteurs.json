@@ -185,8 +185,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Plages, surf, colliers de fleurs : ces images ont servi de modèle au tourisme balnéaire mondial.",
-    "statut": "a-verifier"
+    "texte": "Après 1959, le tourisme de masse vend Hawaï comme un paradis : plages, hôtels, spectacles. Cette image est fabriquée, et elle marque les esprits.",
+    "statut": "verifie",
+    "sources": [
+     "hawai-tourisme"
+    ]
    }
   ],
   "these": "Le Pacifique insulaire pèse peu dans les flux touristiques mais beaucoup dans l'imaginaire et les pratiques du tourisme. Ses statuts politiques sont d'une grande diversité.",

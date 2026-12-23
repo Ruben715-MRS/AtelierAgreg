@@ -3,11 +3,13 @@ import { source, STATUTS, ECHELLES, corps } from './contenu.mjs';
 
 export const statut = s => h('span', { class: `statut ${s}` }, STATUTS[s]);
 
+const lien = s => s.url ? h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.ref) : s.ref;
+
 export function sources(refs) {
   return h('ul', { class: 'sources' }, refs.map(r => {
     const s = source(r.id);
     return h('li', {},
-      s.url ? h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.ref) : s.ref,
+      lien(s),
       r.page && `, p. ${r.page}`, s.detail && h('span', { class: 'discret' }, `. ${s.detail}`),
       s.niveau === 4 && h('span', { class: 'discret' }, '. Notes personnelles, sans source'));
   }));
@@ -21,7 +23,8 @@ export const textes = x => corps(x).map(([titre, texte]) => [titre && h('h3', {}
 // Un point attendu s'explique toujours. Sous une fiche vérifiée, l'étiquette signale l'explication qui ne l'est pas.
 export const explication = (x, n, attributs = {}) => {
   const e = x.explications[n];
-  return h('p', { class: 'explication', ...attributs }, e.texte, e.statut !== x.statut && [' ', statut(e.statut)]);
+  return h('p', { class: 'explication', ...attributs }, e.texte, e.statut !== x.statut && [' ', statut(e.statut)],
+    e.sources && h('span', { class: 'appui' }, 'Source : ', e.sources.map((id, i) => [i > 0 && ' ; ', lien(source(id))])));
 };
 const seulesAVerifier = x => x.explications.some(e => e.statut !== x.statut);
 export const avertirExplications = x => seulesAVerifier(x) && h('p', { class: 'aide' }, "« À vérifier » : ce complément n'a pas été contrôlé dans une source. Les autres explications reformulent la fiche ou définissent un mot.");

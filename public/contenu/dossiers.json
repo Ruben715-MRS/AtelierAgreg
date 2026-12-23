@@ -490,8 +490,8 @@
       "statut": "verifie"
      },
      {
-      "texte": "Deux atolls du même pays ne réagissent pas pareil : l'un est très peuplé, l'autre non. Le climat n'explique pas tout.",
-      "statut": "a-verifier"
+      "texte": "Deux atolls du même pays ne réagissent pas pareil. À Beru, le système résiste bien ; à Tarawa, l'urbanisation et d'autres problèmes l'affaiblissent. Le climat n'explique pas tout.",
+      "statut": "verifie"
      },
      {
       "texte": "Du pays riche au pays pauvre, du grand au petit agriculteur, et jusque dans la maison : qui va chercher l'eau ?",
@@ -826,8 +826,8 @@
       "statut": "verifie"
      },
      {
-      "texte": "Secteur sauvegardé : quartier ancien protégé en entier. Le patrimoine entre dans les règles de construction de la ville.",
-      "statut": "a-verifier"
+      "texte": "Secteur sauvegardé : quartier protégé pour son caractère historique ou esthétique. Tout projet y demande l'accord de l'architecte des Bâtiments de France.",
+      "statut": "verifie"
      },
      {
       "texte": "Patrimonialiser : décider qu'une chose ancienne mérite d'être gardée. Rien n'est patrimoine tout seul : quelqu'un l'a voulu.",

@@ -428,8 +428,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Qui s'occupe des autres, et qui peut se l'offrir ? Ce travail revient souvent à des femmes, à des proches ou à des travailleuses migrantes.",
-    "statut": "a-verifier"
+    "texte": "Qui s'occupe des autres, et dans quelles conditions ? Les femmes assurent environ les trois quarts du soin non payé. Les métiers du soin emploient surtout des femmes, souvent migrantes.",
+    "statut": "verifie",
+    "sources": [
+     "oit-soin"
+    ]
    },
    {
     "texte": "Vieillir dans un village sans voiture ou dans un centre-ville équipé n'est pas la même expérience, ni pour un homme et une femme.",
@@ -1164,8 +1167,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les logements bon marché sont souvent près des axes routiers ou des usines : les plus modestes y sont plus exposés.",
-    "statut": "a-verifier"
+    "texte": "Les ménages les plus modestes vivent plus souvent près des routes très fréquentées. Ils respirent donc un air plus chargé en dioxyde d'azote.",
+    "statut": "verifie",
+    "sources": [
+     "insee-no2"
+    ]
    },
    {
     "texte": "Linéaire : une cause, un effet. Il faut au contraire croiser exposition, revenu, accès aux soins.",

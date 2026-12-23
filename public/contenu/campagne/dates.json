@@ -12,8 +12,11 @@
   ],
   "explications": [
    {
-    "texte": "Le volcan est en Indonésie. Ses cendres voilent le soleil pendant des mois.",
-    "statut": "a-verifier"
+    "texte": "Le volcan est en Indonésie. Il projette du soufre très haut dans l'atmosphère, ce qui voile le soleil pendant environ trois ans et refroidit le climat.",
+    "statut": "verifie",
+    "sources": [
+     "tambora-pmc"
+    ]
    },
    {
     "texte": "Il fait froid et il pleut. Le grain pourrit ou ne mûrit pas.",
@@ -54,8 +57,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "La loi de 1827 interdit ce que la coutume permettait. Les gardes la font appliquer.",
-    "statut": "a-verifier"
+    "texte": "Le nouveau Code néglige les usages locaux de la forêt, dont ces habitants vivent. Les gardes le font appliquer.",
+    "statut": "verifie"
    },
    {
     "texte": "On cache son visage, mais on rappelle aussi une tradition. La fête sert la révolte.",
@@ -84,16 +87,25 @@
   ],
   "explications": [
    {
-    "texte": "Elle oblige les communes à entretenir une école de garçons.",
-    "statut": "a-verifier"
+    "texte": "Elle oblige les communes à entretenir une école et un instituteur. Elle n'oblige pas les parents, et ne dit rien des filles.",
+    "statut": "verifie",
+    "sources": [
+     "herodote-guizot"
+    ]
    },
    {
-    "texte": "Elles rendent l'école gratuite, obligatoire et laïque. On ne part pas de zéro : beaucoup savent déjà lire.",
-    "statut": "a-verifier"
+    "texte": "Elles rendent l'école primaire gratuite, obligatoire et laïque. On ne part pas de zéro : l'école du peuple existait déjà.",
+    "statut": "verifie",
+    "sources": [
+     "herodote-ecole"
+    ]
    },
    {
-    "texte": "Il est souvent aussi secrétaire de mairie. Il représente l'État au village.",
-    "statut": "a-verifier"
+    "texte": "Il est souvent aussi secrétaire de mairie. Sa maîtrise de l'écrit lui donne de l'autorité au village.",
+    "statut": "verifie",
+    "sources": [
+     "inspe-instituteur"
+    ]
    }
   ],
   "portee": "L'école prépare une acculturation nationale, mais elle s'installe sur un demi-siècle.",
@@ -156,12 +168,18 @@
   ],
   "explications": [
    {
-    "texte": "Louis-Napoléon Bonaparte prend le pouvoir par la force le 2 décembre.",
-    "statut": "a-verifier"
+    "texte": "Louis-Napoléon Bonaparte prend le pouvoir par la force, dans la nuit du 1er au 2 décembre.",
+    "statut": "verifie",
+    "sources": [
+     "regis-1851"
+    ]
    },
    {
-    "texte": "Ils risquent la prison ou la déportation. Ce ne sont pas des paysans indifférents.",
-    "statut": "a-verifier"
+    "texte": "Des insurgés sont condamnés à la prison, à la surveillance ou à la déportation en Algérie ou à Cayenne. Ce ne sont pas des paysans indifférents.",
+    "statut": "verifie",
+    "sources": [
+     "regis-1851"
+    ]
    },
    {
     "texte": "S'ils se battent en 1851, c'est qu'ils étaient politisés avant l'école de Jules Ferry.",
@@ -228,8 +246,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Le blé d'Amérique et de Russie arrive et fait baisser les prix.",
-    "statut": "a-verifier"
+    "texte": "Les transports progressent et des produits agricoles étrangers arrivent en masse. Les prix baissent longtemps, de 1880 à 1900 environ.",
+    "statut": "verifie",
+    "sources": [
+     "lhomme-1970"
+    ]
    },
    {
     "texte": "Ensemble, on achète des engrais moins cher et on se fait entendre de l'État.",
@@ -259,8 +280,8 @@
   ],
   "explications": [
    {
-    "texte": "C'est un petit viticulteur de l'Aude, devenu en quelques semaines un chef de foule.",
-    "statut": "a-verifier"
+    "texte": "Cafetier et petit propriétaire à Argeliers, dans l'Aude. Il devient en quelques semaines un chef de foule.",
+    "statut": "verifie"
    },
    {
     "texte": "Un chiffre énorme pour l'époque : c'est toute une région qui descend dans la rue.",
@@ -440,16 +461,19 @@
   ],
   "explications": [
    {
-    "texte": "Michel Debré est Premier ministre, Edgard Pisani ministre de l'agriculture.",
-    "statut": "a-verifier"
+    "texte": "Michel Debré est Premier ministre, Edgard Pisani ministre de l'agriculture à partir de 1961.",
+    "statut": "verifie",
+    "sources": [
+     "france-agricole-1960"
+    ]
    },
    {
     "texte": "SAFER : pour répartir les terres. GAEC : pour travailler à plusieurs.",
     "statut": "verifie"
    },
    {
-    "texte": "La loi vise une ferme pour deux travailleurs, équipée et rentable. Les plus petites n'y ont pas leur place.",
-    "statut": "a-verifier"
+    "texte": "Les grandes exploitations deviennent la norme souhaitée. Leur taille double presque entre le milieu des années 1950 et la fin des années 1970.",
+    "statut": "verifie"
    }
   ],
   "portee": "La loi choisit un modèle d'exploitation. Au même moment, en 1962, les agriculteurs deviennent minoritaires dans les campagnes.",
@@ -516,12 +540,15 @@
     "statut": "verifie"
    },
    {
-    "texte": "Marches, occupations, achats de terres : les méthodes sont non violentes.",
-    "statut": "a-verifier"
+    "texte": "Marches, défilés de tracteurs, moutons amenés à Paris, refus de vendre : les méthodes sont non violentes.",
+    "statut": "verifie"
    },
    {
-    "texte": "François Mitterrand, élu président, renonce au projet.",
-    "statut": "a-verifier"
+    "texte": "François Mitterrand, élu en mai, annule le projet le 3 juin. Les terres achetées par l'armée reviennent aux paysans.",
+    "statut": "verifie",
+    "sources": [
+     "herodote-larzac"
+    ]
    }
   ],
   "portee": "Des paysans deviennent les acteurs d'une cause nationale. La lutte dépasse la borne : dites pourquoi vous l'arrêtez là.",

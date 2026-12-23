@@ -10,8 +10,11 @@
   ],
   "explications": [
    {
-    "texte": "Traité entre la Couronne britannique et des chefs maoris. Il ouvre la colonisation de la Nouvelle-Zélande.",
-    "statut": "a-verifier"
+    "texte": "Traité entre la Couronne britannique et des chefs maoris. Les Britanniques y voient une cession de souveraineté ; des Maoris pensaient garder le contrôle de leurs affaires. Le désaccord dure encore.",
+    "statut": "verifie",
+    "sources": [
+     "ebsco-waitangi"
+    ]
    },
    {
     "texte": "Entre ces deux moments, presque toutes les îles passent sous le contrôle d'une puissance.",
@@ -39,8 +42,11 @@
   ],
   "explications": [
    {
-    "texte": "Ils les prennent à l'Espagne, après une courte guerre.",
-    "statut": "a-verifier"
+    "texte": "Les États-Unis les prennent à l'Espagne après une courte guerre, avec Guam et Porto Rico. Ils annexent aussi Hawaï la même année.",
+    "statut": "verifie",
+    "sources": [
+     "state-1898"
+    ]
    },
    {
     "texte": "L'île devient une base entre Hawaï et l'Asie, et elle l'est toujours.",
@@ -108,8 +114,11 @@
   ],
   "explications": [
    {
-    "texte": "Le pays était administré par la Nouvelle-Zélande. Il ouvre la voie aux autres.",
-    "statut": "a-verifier"
+    "texte": "La Nouvelle-Zélande administrait le pays depuis la Première Guerre mondiale. C'est la première indépendance du Pacifique insulaire après 1945.",
+    "statut": "verifie",
+    "sources": [
+     "ebsco-samoa"
+    ]
    },
    {
     "texte": "De plein droit : avec les mêmes droits que les puissances fondatrices. Le rapport de force commence à changer.",
@@ -242,8 +251,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Presque tous les votants veulent l'indépendance. Mais le référendum était consultatif.",
-    "statut": "a-verifier"
+    "texte": "Presque tous les votants veulent l'indépendance. Mais le référendum n'était pas contraignant : il n'oblige pas la Papouasie-Nouvelle-Guinée.",
+    "statut": "verifie",
+    "sources": [
+     "aj-bougainville-2019"
+    ]
    },
    {
     "texte": "Ratifier : approuver officiellement. L'État-parent garde ainsi le dernier mot.",

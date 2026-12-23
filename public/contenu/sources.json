@@ -1728,5 +1728,508 @@
   "detail": "Fonds de carte simplifiés et position des villes",
   "url": "https://www.naturalearthdata.com/",
   "consulte": "2026-12-23"
+ },
+ {
+  "id": "oit-soin",
+  "niveau": 3,
+  "ref": "OIT, « ILO calls for urgent action to prevent looming global care crisis », 2018",
+  "url": "https://www.ilo.org/resource/news/ilo-calls-urgent-action-prevent-looming-global-care-crisis",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-no2",
+  "niveau": 3,
+  "ref": "Insee Analyses Centre-Val de Loire n° 125, sur l'exposition au dioxyde d'azote, 2025",
+  "url": "https://www.insee.fr/fr/statistiques/8572347",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "localtis-gex",
+  "niveau": 3,
+  "ref": "Localtis, « Des urgences de proximité au cœur du Pays de Gex », 2023",
+  "url": "https://www.banquedesterritoires.fr/des-urgences-de-proximite-au-coeur-du-pays-de-gex-01",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "opecst-chlordecone",
+  "niveau": 3,
+  "ref": "OPECST, synthèse sur la chlordécone aux Antilles, mars 2023",
+  "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/595162/file/Synthese_chlordecone4.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "springer-meres",
+  "niveau": 3,
+  "ref": "C. Monini, « Parenting from a Distance: The Shifting Topology of Care in the Net Era », Springer",
+  "detail": "Résumé du chapitre",
+  "url": "https://link.springer.com/chapter/10.1007/978-3-319-90942-4_8",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "universalis-westphalie",
+  "niveau": 3,
+  "ref": "Encyclopædia Universalis, « Traités de Westphalie »",
+  "detail": "Partie en accès libre",
+  "url": "https://www.universalis.fr/encyclopedie/traites-de-westphalie/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "clio-hanse",
+  "niveau": 3,
+  "ref": "V. Sobotka, « La Hanse, une union d'intérêts », Clio",
+  "url": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_la_hanse_une_union_d_interets.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "laval-transnistrie",
+  "niveau": 3,
+  "ref": "Université Laval, « Transnistrie (Moldavie) », L'aménagement linguistique dans le monde",
+  "url": "https://axl.cefan.ulaval.ca/EtatsNsouverains/Transnistrie.htm",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "hrw-sahara",
+  "niveau": 3,
+  "ref": "Human Rights Watch, sur le Sahara occidental, 25 mars 2026",
+  "url": "https://www.hrw.org/fr/news/2026/03/25/onu-le-droit-a-lautodetermination-des-habitants-du-sahara-occidental-est-menace",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "factcheck-porto-rico",
+  "niveau": 3,
+  "ref": "FactCheck.org, « Puerto Rico and the General Election », 2008",
+  "url": "https://www.factcheck.org/2008/05/puerto-rico-and-the-general-election/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "tlopo-moana",
+  "niveau": 3,
+  "ref": "The Lexicon of Proto Oceanic, entrée « moana »",
+  "url": "https://tlopo.clld.org/units/ppn-moana-1",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "maori-moana",
+  "niveau": 3,
+  "ref": "Te Aka Māori Dictionary, entrée « moana »",
+  "url": "https://maoridictionary.co.nz/word/4120",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "devpolicy-taiwan",
+  "niveau": 3,
+  "ref": "J. Marinaccio, « The risks of Taiwan's \"Austronesian\" diplomacy », Devpolicy Blog, 2024",
+  "url": "https://devpolicy.org/austronesian-diplomacy-and-indigenous-rights-in-taiwan-visit-to-the-pacific-20241217/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "inde-fidji",
+  "niveau": 3,
+  "ref": "Haut-commissariat de l'Inde à Suva, « Indian Community in Suva »",
+  "url": "https://www.indiainfiji.gov.in/page/indian-community-in-suva/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "memoria-chilena",
+  "niveau": 3,
+  "ref": "Bibliothèque nationale du Chili, Memoria Chilena, « Geografía »",
+  "url": "https://www.memoriachilena.gob.cl/602/w3-article-94271.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pe-refugies-climat",
+  "niveau": 3,
+  "ref": "Parlement européen, service de recherche, « The concept of climate refugee », 2019",
+  "detail": "Copie diffusée par la Croix-Rouge internationale",
+  "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2021-02/Briefing%20of%20the%20EU%20parliament%20on%20climate%20refugees%202019.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "csis-pacifique",
+  "niveau": 3,
+  "ref": "M. Green, « August 1945: A Snapshot of American Maritime Strategy in the Pacific », CSIS, 2015",
+  "url": "https://amti.csis.org/august-1945-a-snapshot-of-american-maritime-strategy-in-the-pacific/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "anmm-blackbirding",
+  "niveau": 3,
+  "ref": "Musée national maritime d'Australie, « Blackbirding: Australia's slave trade? », 2017",
+  "url": "https://www.sea.museum/2017/08/25/australias-slave-trade",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "hawai-tourisme",
+  "niveau": 3,
+  "ref": "S. Miller-Davenport, « A Montage of Minorities: Hawai'i Tourism », Historical Journal, 2017",
+  "url": "https://eprints.whiterose.ac.uk/90885/9/Hawaii.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-waitangi",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Treaty of Waitangi »",
+  "url": "https://www.ebsco.com/research-starters/history/treaty-waitangi",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "state-1898",
+  "niveau": 3,
+  "ref": "Département d'État des États-Unis, « The Spanish-American War, 1898 »",
+  "url": "https://history.state.gov/milestones/1866-1898/spanish-american-war",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-samoa",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Western Samoa Gains Independence from New Zealand »",
+  "url": "https://www.ebsco.com/research-starters/history/western-samoa-gains-independence-new-zealand",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "aj-bougainville-2019",
+  "niveau": 3,
+  "ref": "Al Jazeera, « Bougainville backs independence from Papua New Guinea », 11 décembre 2019",
+  "url": "https://www.aljazeera.com/news/2019/12/11/bougainville-backs-independence-from-papua-new-guinea",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mit-kwajalein",
+  "niveau": 3,
+  "ref": "MIT Lincoln Laboratory, « Ronald Reagan Space and Missile Test Range »",
+  "url": "https://www.ll.mit.edu/about/facilities/reagan-test-site",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "afp-palaos",
+  "niveau": 3,
+  "ref": "AFP, sur l'engagement écologique des Palaos, 8 décembre 2017",
+  "url": "https://phys.org/news/2017-12-pacific-palau-tourists-eco-pledge.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "anu-tonga",
+  "niveau": 3,
+  "ref": "Université nationale australienne, « Diaspora Humanitarians: Tonga Briefing », 2024",
+  "url": "https://migration.anu.edu.au/sites/default/files/2024-10/DH%20Tonga_FF.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "onu-vanuatu",
+  "niveau": 3,
+  "ref": "ONU Info, sur la demande d'avis à la Cour internationale de justice, 29 mars 2023",
+  "url": "https://news.un.org/en/story/2023/03/1135142",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "connexion-communes",
+  "niveau": 3,
+  "ref": "The Connexion, « Why France's numerous communes pose a financial challenge »",
+  "url": "https://www.connexionfrance.com/magazine/why-france-endures-a-costly-commune-problem/743874",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "an-zee-polynesie",
+  "niveau": 3,
+  "ref": "Assemblée nationale, question écrite n° 18332, sur la ZEE polynésienne",
+  "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE18332.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-remplacement",
+  "niveau": 3,
+  "ref": "Insee, définition « Replacement fertility rate »",
+  "url": "https://insee.fr/en/metadonnees/definition/c2320",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "kqed-gentrification",
+  "niveau": 3,
+  "ref": "KQED, « When and Where Did the Word Gentrification Originate? »",
+  "url": "https://www.kqed.org/news/136343/gentrification-a-word-from-another-place-and-time",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "senat-acces-services",
+  "niveau": 3,
+  "ref": "Sénat, rapport d'information n° 895 sur l'accès aux services publics, 2024-2025",
+  "url": "https://www.senat.fr/rap/r24-895/r24-895_mono.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-marseille-161",
+  "niveau": 3,
+  "ref": "Insee Analyses Provence-Alpes-Côte d'Azur n° 161, sur le niveau de vie à Marseille",
+  "url": "https://insee.fr/fr/statistiques/9060625",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-qpv-paca",
+  "niveau": 3,
+  "ref": "Insee Flash Provence-Alpes-Côte d'Azur, sur les 135 quartiers prioritaires de 2024",
+  "url": "https://www.insee.fr/fr/statistiques/8265672",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "universalis-mulhouse",
+  "niveau": 3,
+  "ref": "Encyclopædia Universalis, « Mulhouse »",
+  "detail": "Partie en accès libre",
+  "url": "https://www.universalis.fr/encyclopedie/mulhouse/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ina-dmc",
+  "niveau": 3,
+  "ref": "INA, Panorama Grand Est, « La requalification de l'ancienne friche DMC de Mulhouse »",
+  "url": "https://fresques.ina.fr/panorama-grand-est/fiche-media/GRDEST00046/la-requalification-de-l-ancienne-friche-dmc-de-mulhouse.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-reims",
+  "niveau": 3,
+  "ref": "Insee, dossier complet, commune de Reims, recensement de 2023",
+  "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-51454",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "senat-metropoles",
+  "niveau": 3,
+  "ref": "Sénat, rapport général sur le projet de loi de finances pour 1967, tome III, aménagement du territoire",
+  "url": "https://www.senat.fr/rap/1966-1967/i1966_1967_0025_03_26.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ce-nddl",
+  "niveau": 3,
+  "ref": "Conseil d'État, décision du 20 juin 2016 sur la consultation de Notre-Dame-des-Landes",
+  "url": "https://conseil-etat.fr/actualites/consultation-des-electeurs-sur-l-aeroport-de-notre-dame-des-landes-decision-au-fond",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "justice-caa",
+  "niveau": 3,
+  "ref": "Ministère de la Justice, « La cour administrative d'appel »",
+  "url": "https://www.justice.gouv.fr/justice-france/lorganisation-cours-tribunaux/lordre-administratif/cour-administrative-dappel",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-dunkerque",
+  "niveau": 3,
+  "ref": "Insee Flash Hauts-de-France n° 95, sur l'arrondissement de Dunkerque",
+  "url": "https://www.insee.fr/fr/statistiques/4469191",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "esa-kourou",
+  "niveau": 3,
+  "ref": "Agence spatiale européenne, « Europe's Spaceport »",
+  "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Europe_s_Spaceport/Europe_s_Spaceport2",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cnes-kourou",
+  "niveau": 3,
+  "ref": "CNES, « Le Centre Spatial Guyanais, une porte vers l'espace »",
+  "url": "https://cnes.fr/dossiers/centre-spatial-guyanais-une-porte-vers-lespace",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "anil-residences",
+  "niveau": 3,
+  "ref": "ANIL, « Résidences-services en location »",
+  "url": "https://www.anil.org/aj-residences-services-location",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pag-abattis",
+  "niveau": 3,
+  "ref": "Parc amazonien de Guyane, « L'agriculture vivrière, au cœur du développement de la Guyane »",
+  "url": "https://parc-amazonien-guyane.fr/sites/parc-amazonien-guyane.fr/files/atoms/files/labattis-au-coeur-du-developpement-de-la-guyane.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "irsh-garcia-monton",
+  "niveau": 3,
+  "ref": "Compte rendu de A. García-Montón, Genoese Entrepreneurship and the Asiento Slave Trade, International Review of Social History, 2022",
+  "url": "https://www.cambridge.org/core/product/2FF180896027500AB3A206C0B2465091/core-reader",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-obraje",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Obraje »",
+  "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/obraje",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "bri-echange",
+  "niveau": 3,
+  "ref": "Bill of Rights Institute, « The Columbian Exchange »",
+  "url": "https://billofrightsinstitute.org/essays/columbian-exchange/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-gasca",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Pedro de la Gasca »",
+  "url": "https://encyclopedia.com/people/history/peru-history-biographies/pedro-de-la-gasca",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "irpp-alliances",
+  "niveau": 3,
+  "ref": "Options politiques, « De Kebec à Québec : les alliances oubliées », 2008",
+  "url": "https://policyoptions.irpp.org/fr/2008/07/de-kebec-a-quebec-les-alliances-oubliees/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-mexico",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Mexico City »",
+  "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mexico-city",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "parcs-red-bay",
+  "niveau": 3,
+  "ref": "Parcs Canada, lieu historique national de Red Bay, « Histoire »",
+  "url": "https://parcs.canada.ca/lhn-nhs/nl/redbay/culture/histo",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "parcs-red-bay-unesco",
+  "niveau": 3,
+  "ref": "Parcs Canada, « La Station baleinière basque de Red Bay »",
+  "url": "https://parcs.canada.ca/culture/spm-whs/sites-canada/sec02q",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "odt-urbain",
+  "niveau": 3,
+  "ref": "Observatoire des territoires, « D'une France rurale à une France urbaine »",
+  "url": "https://www.observatoire-des-territoires.gouv.fr/kiosque/2021-2022-rapport-cahier-1-demo-chap-01-03-dune-france-rurale-une-france-urbaine-les",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "universalis-ville",
+  "niveau": 3,
+  "ref": "Encyclopædia Universalis, « Ville », partie sur l'industrialisation",
+  "detail": "Partie en accès libre",
+  "url": "https://www.universalis.fr/encyclopedie/ville-mythe-et-representation/3-l-industrialisation/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "gds-veillee",
+  "niveau": 3,
+  "ref": "Guichet du savoir, Bibliothèque municipale de Lyon, sur les veillées",
+  "url": "https://www.guichetdusavoir.org/question/voir/140285",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "an-safer",
+  "niveau": 3,
+  "ref": "Assemblée nationale, question écrite n° 39343 et réponse, sur les SAFER",
+  "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE39343.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "legros-phylloxera",
+  "niveau": 3,
+  "ref": "J.-P. Legros, « Les Américanistes du Languedoc », Étude et Gestion des Sols, 2005",
+  "url": "https://afes.fr/wp-content/uploads/2023/04/EGS_12_2_legros.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "agulhon-chambrees",
+  "niveau": 3,
+  "ref": "M. Agulhon, « Les chambrées en Basse-Provence », Revue historique, 1971",
+  "url": "https://1851.fr/wp-content/uploads/2017/10/agulhon-chambr%C3%A9es.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pop-nans",
+  "niveau": 3,
+  "ref": "Ministère de la Culture, base Mérimée, taillanderie de Nans-sous-Sainte-Anne",
+  "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00101695",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "macommune-nans",
+  "niveau": 3,
+  "ref": "macommune.info, sur la taillanderie de Nans-sous-Sainte-Anne, 2023",
+  "url": "https://www.macommune.info/retour-au-19e-siecle-avec-la-taillanderie-de-nans-sous-sainte-anne",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "tambora-pmc",
+  "niveau": 3,
+  "ref": "« Tambora 1815 as a test case for high impact volcanic eruptions », WIREs Climate Change",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686350",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "herodote-guizot",
+  "niveau": 3,
+  "ref": "Herodote.net, sur la loi Guizot du 28 juin 1833",
+  "url": "https://www.herodote.net/28_juin_1833-evenement-18330628.php",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "herodote-ecole",
+  "niveau": 3,
+  "ref": "Herodote.net, « XIXe-XXe siècles : l'école pour tous »",
+  "url": "https://www.herodote.net/XIXe_XXe_siecles_l_ecole_pour_tous-synthese-2683-499.php",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "inspe-instituteur",
+  "niveau": 3,
+  "ref": "INSPÉ de l'académie de Créteil, exposition sur le métier d'enseignant",
+  "url": "https://inspe.u-pec.fr/medias/fichier/affiches-metier-enseignant_1410346290189-pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "regis-1851",
+  "niveau": 3,
+  "ref": "M. Régis, « Le coup d'État du 2 décembre 1851. Son vécu à Puget-sur-Argens », 2016",
+  "url": "https://1851.fr/wp-content/uploads/2023/01/puget-sur-argens.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "lhomme-1970",
+  "niveau": 3,
+  "ref": "J. Lhomme, « La crise agricole à la fin du XIXe siècle en France », Revue économique, 1970",
+  "detail": "Résumé de l'article",
+  "url": "https://ideas.repec.org/a/prs/reveco/reco_0035-2764_1970_num_21_4_407929.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "france-agricole-1960",
+  "niveau": 3,
+  "ref": "La France agricole, « Les lois d'orientation de 1960 et 1962 »",
+  "url": "https://www.lafranceagricole.fr/loi-dorientation/article/881436/les-lois-d-orientation-de-1960-et-1962",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "herodote-larzac",
+  "niveau": 3,
+  "ref": "Herodote.net, « Désobéissance civile sur le Larzac »",
+  "url": "https://www.herodote.net/10_juin_1973-evenement-19730610.php",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "jura-morez",
+  "niveau": 3,
+  "ref": "Jura Tourisme, « En 1796, d'un clou naquit la lunette à Morez »",
+  "url": "https://www.jura-tourism.com/magazine-jura/en-1796-dun-clou-naquit-la-lunette-a-morez/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "monographie-macon",
+  "niveau": 3,
+  "ref": "Monographie n° 59 bis, « Paysan et maçon émigrant de la Marche (Creuse) », Les Ouvriers des deux mondes",
+  "url": "https://ouvriersdeuxmondes.huma-num.fr/monographie/paysan-macon-emigrant-marche-59b/download/pdf",
+  "consulte": "2026-12-23"
  }
 ]

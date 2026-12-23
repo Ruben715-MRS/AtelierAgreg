@@ -24,8 +24,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Le chiffre date du décret. Les départs ont continué, il ne donne donc pas le total.",
-    "statut": "a-verifier"
+    "texte": "Le chiffre s'arrête au jour du décret. Il ne donne donc pas le total des départs.",
+    "statut": "verifie"
    }
   ],
   "faits": "Après une opération militaire de l'Azerbaïdjan en septembre 2023, le président séparatiste signe un décret qui dissout toutes les institutions au 1er janvier 2024. À cette date du décret, plus de la moitié des 120 000 habitants arméniens ont déjà fui vers l'Arménie.",
@@ -62,12 +62,12 @@
   ],
   "explications": [
    {
-    "texte": "Au nord de la Somalie, dans la Corne de l'Afrique, face au golfe d'Aden.",
-    "statut": "a-verifier"
+    "texte": "Au nord-ouest de la Somalie, dans la Corne de l'Afrique. Une partie correspond à l'ancien protectorat britannique.",
+    "statut": "verifie"
    },
    {
-    "texte": "La Somalie s'effondre alors dans la guerre civile ; le nord se déclare séparé.",
-    "statut": "a-verifier"
+    "texte": "La région se sépare pendant la guerre civile somalienne. Elle retrouve ensuite une certaine stabilité, tandis que le reste du pays s'enfonce dans le chaos.",
+    "statut": "verifie"
    },
    {
     "texte": "Reconnaître est un choix politique, lié à des intérêts. Ce n'est pas une récompense pour bonne gestion.",
@@ -110,12 +110,12 @@
   ],
   "explications": [
    {
-    "texte": "Île d'Asie orientale : gouvernement, armée, monnaie, élections. La Chine la considère comme sienne.",
-    "statut": "a-verifier"
+    "texte": "Île d'Asie orientale, au régime démocratique. La grande majorité des pays ne reconnaissent pas sa souveraineté.",
+    "statut": "verifie"
    },
    {
-    "texte": "Ce nombre baisse, car des pays préfèrent les relations avec Pékin.",
-    "statut": "a-verifier"
+    "texte": "Ils étaient environ trente à la fin de la guerre froide, plus de vingt il y a dix ans. Des pays ont rompu pour se rapprocher de Pékin.",
+    "statut": "verifie"
    },
    {
     "texte": "De petits États, dont chacun a une voix à l'Assemblée générale de l'ONU. C'est un lien avec la question Pacifique.",
@@ -209,8 +209,8 @@
   ],
   "explications": [
    {
-    "texte": "Exécutif : le président et ses ministres. Leurs bâtiments sont prêts, sur l'île de Bornéo.",
-    "statut": "a-verifier"
+    "texte": "Exécutif : le pouvoir qui gouverne. Ses bâtiments sont prêts ; ceux du parlement et de la justice sont encore en chantier. La ville est sur l'île de Bornéo.",
+    "statut": "verifie"
    },
    {
     "texte": "C'est un objectif annoncé, pas un fait. Écrivez « visé ».",
@@ -271,8 +271,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Singapour manque de sol : l'État en fabrique pour garder sa place dans le commerce mondial.",
-    "statut": "a-verifier"
+    "texte": "La première phase a gagné 294 hectares sur la mer. L'État fabrique ainsi le sol dont son port a besoin.",
+    "statut": "verifie"
    }
   ],
   "faits": "L'autorité maritime de Singapour regroupe à Tuas les terminaux de la cité-État. Le port, ouvert en 2022, doit atteindre 65 millions de conteneurs EVP par an dans les années 2040, contre 37,5 millions traités en 2021, sur 1 337 hectares en partie gagnés sur la mer.",

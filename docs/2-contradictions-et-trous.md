@@ -135,6 +135,26 @@ Pacifique 43, Amériques 51, Campagne 43, Santé 36, État 35, France 24, plus u
 - **Date exacte des écrits de géographie** : non trouvée. La fenêtre du concours externe, 17 février - 5 mars 2027, est lue sur digiSchool ; la page officielle ne s'est pas ouverte. En 2024 et 2025, les quatre écrits se sont suivis sur quatre jours. La convocation tranchera.
 - **Manuels** : aucun consulté. *Géographies de la santé* (R. Woessner, Atlande) est annoncé pour octobre 2026.
 
+## Contrôle des explications (0.4.2)
+
+Erreurs ou imprécisions de l'application, corrigées après lecture d'une source :
+
+- **Tambora** : ce sont des aérosols de soufre qui voilent le soleil, pendant environ trois ans ; pas des cendres « pendant des mois ».
+- **Renouvellement des générations** : 2,05 enfants par femme selon l'Insee, et non « environ 2,1 ».
+- **Guyane** : PIB par habitant à environ 40 % du niveau national (17 700 € contre 42 600 €), et non « environ la moitié ».
+- **Marcelin Albert** : cafetier et petit propriétaire, et non seulement petit viticulteur.
+- **Traités de Westphalie** : tournant, mais le « début du monde des États » reste une convention.
+- **Maladies importées** : l'explication par l'absence d'immunité ne suffit pas (D. S. Jones).
+- **Signal** : le fonds Barnier ne couvre pas l'érosion des dunes ; l'accord est une exception votée.
+
+Affirmations retirées, faute de source lue :
+
+- « La terre ne ment pas », attribué à la propagande de Vichy : page illisible. La phrase n'est plus citée.
+- La ferme « pour deux travailleurs » des lois de 1960-1962 : textes officiels inaccessibles.
+- Les trains entiers vers Montpellier en 1907 ; le blé « d'Amérique et de Russie » ; l'Espagne sans comptoir en Afrique ; les savoirs du sucre passés de Recife à la Caraïbe ; les déchets parmi les compétences données aux régions par la loi NOTRe.
+
+Limites : quelques sources n'ont été lues qu'en résumé ou en accès libre partiel (Springer, Universalis, Lhomme 1970). C'est indiqué dans leur notice. Herodote.net, EBSCO, Encyclopedia.com, macommune.info ou Jura Tourisme conviennent pour un fait simple, pas pour une référence à citer dans une copie.
+
 ## Liens
 
 - Lettre de cadrage Amériques (agrégation d'histoire, p. 5-9) : https://www.devenirenseignant.gouv.fr/media/20305/download

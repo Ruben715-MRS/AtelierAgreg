@@ -23,6 +23,11 @@ export function controlerFiabilite(contenu) {
     }
     for (const y of [x, ...(x.questions ?? []), x.graphique ?? {}]) {
       if (Array.isArray(y.attendus) && y.explications?.length !== y.attendus.length) erreurs.push(`${ici} : chaque point attendu doit avoir son explication`);
+      for (const id of (y.explications ?? []).flatMap(e => e.sources ?? [])) {
+        const s = sources.get(id);
+        if (!s) erreurs.push(`${ici} : source d'explication inconnue « ${id} »`);
+        else if (!(s.niveau < 4 && s.consulte)) erreurs.push(`${ici} : l'explication s'appuie sur « ${id} », non consultée ou de niveau 4`);
+      }
     }
     if (x.statut !== 'verifie' && x.explications?.some(e => e.statut === 'verifie')) erreurs.push(`${ici} : une fiche à vérifier ne peut pas porter d'explication « vérifiée »`);
     if (type === 'sujets') {

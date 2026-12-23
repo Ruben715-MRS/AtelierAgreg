@@ -14,8 +14,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Chambrée : cercle d'hommes qui louent une salle pour se retrouver. On y lit le journal à voix haute.",
-    "statut": "a-verifier"
+    "texte": "Chambrée : cercle d'hommes du village, souvent installé dans l'arrière-salle d'un café. On y boit, on joue, on parle ; elle peut devenir un lieu politique.",
+    "statut": "verifie",
+    "sources": [
+     "agulhon-chambrees"
+    ]
    },
    {
     "texte": "Le même département change de camp en une génération, et se bat pour ses idées.",
@@ -270,8 +273,12 @@
   ],
   "explications": [
    {
-    "texte": "Un même bâtiment, dans le Doubs, où l'on vit, cultive et fabrique.",
-    "statut": "a-verifier"
+    "texte": "Un même ensemble, dans le Doubs, où l'on vit, cultive et fabrique des outils. On travaille à la ferme l'été, à l'atelier l'hiver.",
+    "statut": "verifie",
+    "sources": [
+     "pop-nans",
+     "macommune-nans"
+    ]
    },
    {
     "texte": "Taillanderie : atelier qui forge des outils tranchants, comme les faux.",

@@ -71,12 +71,18 @@
   ],
   "explications": [
    {
-    "texte": "Un habitant sur quatre vit sous le seuil de pauvreté, c'est-à-dire avec moins de 60 % du niveau de vie médian.",
-    "statut": "a-verifier"
+    "texte": "Un habitant sur quatre est pauvre au sens de l'Insee : il vit avec moins de 60 % du niveau de vie médian.",
+    "statut": "verifie",
+    "sources": [
+     "insee-marseille-161"
+    ]
    },
    {
-    "texte": "Grands ensembles et anciens quartiers ouvriers, près du port.",
-    "statut": "a-verifier"
+    "texte": "Au nord de la ville, l'activité portuaire est aussi un facteur de pollution. Les difficultés sociales et environnementales se cumulent.",
+    "statut": "verifie",
+    "sources": [
+     "insee-qpv-paca"
+    ]
    },
    {
     "texte": "Les collines et le bord de mer attirent les plus riches.",
@@ -128,8 +134,12 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les usines textiles et mécaniques ont fermé, et les ménages aisés sont partis en périphérie.",
-    "statut": "a-verifier"
+    "texte": "Mulhouse, le « Manchester français », vivait du textile, de la chimie et de la mécanique. Ses manufactures déclinent à partir des années 1950.",
+    "statut": "verifie",
+    "sources": [
+     "universalis-mulhouse",
+     "ina-dmc"
+    ]
    },
    {
     "texte": "Des habitants de la couronne touchent un salaire suisse, plus élevé. Cela grossit l'écart.",
@@ -173,8 +183,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "La ville de Reims pèse la majorité de la population, les villages la majorité des communes.",
-    "statut": "a-verifier"
+    "texte": "La ville de Reims compte près de 178 000 habitants : elle réunit la majorité de la population, mais ce n'est qu'une commune sur 143.",
+    "statut": "verifie",
+    "sources": [
+     "insee-reims"
+    ]
    },
    {
     "texte": "C'est une catégorie d'intercommunalité, juste au-dessous de la métropole.",
@@ -265,8 +278,8 @@
   ],
   "explications": [
    {
-    "texte": "Le Genevois français borde Genève, en Haute-Savoie et dans l'Ain. Il dépend d'une ville étrangère.",
-    "statut": "a-verifier"
+    "texte": "La plupart travaillent dans le canton de Genève. Ce territoire français dépend donc d'une ville étrangère.",
+    "statut": "verifie"
    },
    {
     "texte": "Transfrontalier : qui habite d'un côté et travaille de l'autre.",
@@ -363,16 +376,22 @@
   ],
   "explications": [
    {
-    "texte": "On imagine alors un grand trafic, avec des avions comme le Concorde.",
-    "statut": "a-verifier"
+    "texte": "Dans l'élan du Concorde, on imagine un grand aéroport capable de soulager ceux de Paris.",
+    "statut": "verifie"
    },
    {
-    "texte": "Métropoles d'équilibre : huit grandes villes que l'État veut renforcer face à Paris. Nantes en fait partie avec Saint-Nazaire.",
-    "statut": "a-verifier"
+    "texte": "Métropoles d'équilibre : huit ensembles urbains que l'État veut renforcer face à Paris. Nantes-Saint-Nazaire en fait partie.",
+    "statut": "verifie",
+    "sources": [
+     "senat-metropoles"
+    ]
    },
    {
-    "texte": "Le oui l'emporte, mais seuls les électeurs du département votent. Le périmètre est contesté.",
-    "statut": "a-verifier"
+    "texte": "Le oui l'emporte avec 55 %, mais seuls les électeurs de Loire-Atlantique votent. Le choix du périmètre peut donc se discuter.",
+    "statut": "verifie",
+    "sources": [
+     "ce-nddl"
+    ]
    },
    {
     "texte": "L'État juge le pays trop divisé pour continuer.",
@@ -412,8 +431,11 @@
   ],
   "explications": [
    {
-    "texte": "Un tribunal de second degré : il rejuge l'affaire.",
-    "statut": "a-verifier"
+    "texte": "Une cour administrative d'appel réexamine une affaire déjà jugée une première fois par un tribunal administratif.",
+    "statut": "verifie",
+    "sources": [
+     "justice-caa"
+    ]
    },
    {
     "texte": "Dérogation : autorisation exceptionnelle. Sans elle, on ne peut pas détruire l'habitat d'une espèce protégée.",
@@ -465,8 +487,8 @@
   ],
   "explications": [
    {
-    "texte": "Il est à Soulac-sur-Mer, en Gironde. La mer paraissait loin.",
-    "statut": "a-verifier"
+    "texte": "Il est à Soulac-sur-Mer, en Gironde. La mer paraissait loin ; en 2023, elle n'était plus qu'à une vingtaine de mètres.",
+    "statut": "verifie"
    },
    {
     "texte": "Quarante-sept ans plus tard, la dune a tant reculé que l'immeuble est menacé.",
@@ -477,8 +499,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Qui doit payer ? La loi protégeait contre les risques soudains, moins contre une érosion lente.",
-    "statut": "a-verifier"
+    "texte": "Qui doit payer ? Le fonds Barnier couvre des risques naturels majeurs, pas l'érosion des dunes. L'accord trouvé est une exception, votée au Parlement.",
+    "statut": "verifie"
    }
   ],
   "faits": "Le Signal devait ouvrir une grande station. En 2014, la dune recule tant qu'il faut l'évacuer. Les copropriétaires obtiennent fin 2020 une indemnisation à 70 % de la valeur d'origine ; la démolition commence le 3 février 2023.",
@@ -564,12 +586,12 @@
   ],
   "explications": [
    {
-    "texte": "C'est la crue de référence. On parle de crue centennale : une chance sur cent chaque année.",
-    "statut": "a-verifier"
+    "texte": "C'est la crue de référence. On parle de crue centennale : elle a une chance sur cent de se produire chaque année.",
+    "statut": "verifie"
    },
    {
-    "texte": "On a construit près de l'eau et enterré des équipements.",
-    "statut": "a-verifier"
+    "texte": "La ville dépend aujourd'hui de réseaux : électricité, eau, chauffage, transports. S'ils sont touchés, les effets dépassent la zone inondée.",
+    "statut": "verifie"
    },
    {
     "texte": "Ces réseaux passent en sous-sol ou près du fleuve. Une coupure touche toute la ville.",
@@ -664,8 +686,11 @@
   ],
   "explications": [
    {
-    "texte": "Dunkerque est un port industriel du Nord, marqué par la sidérurgie.",
-    "statut": "a-verifier"
+    "texte": "Le port et l'industrie marquent la région, avec la sidérurgie d'ArcelorMittal et la centrale nucléaire de Gravelines.",
+    "statut": "verifie",
+    "sources": [
+     "insee-dunkerque"
+    ]
    },
    {
     "texte": "Annoncés ne veut pas dire créés. Vérifiez avant de parler de réussite.",
@@ -718,8 +743,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les mines deviennent un patrimoine, vingt ans après leur fermeture.",
-    "statut": "a-verifier"
+    "texte": "L'exploitation s'arrête peu à peu entre les années 1960 et 1990. Le paysage minier devient ensuite un patrimoine.",
+    "statut": "verifie"
    },
    {
     "texte": "Terril : colline faite des déchets de la mine. Cité : quartier bâti pour les mineurs.",
@@ -762,12 +787,12 @@
   ],
   "explications": [
    {
-    "texte": "Elle passe au sud de Paris. Les retards montrent la difficulté du chantier.",
-    "statut": "a-verifier"
+    "texte": "Elle forme un arc de 33 kilomètres au sud et à l'est de Paris. Les retards tiennent à l'ampleur du projet.",
+    "statut": "verifie"
    },
    {
-    "texte": "Saclay réunit universités et laboratoires. Le métro sert ici une politique de recherche.",
-    "statut": "a-verifier"
+    "texte": "Le plateau de Saclay accueille une université, des chercheurs et des entreprises. Le métro sert ici une politique de recherche.",
+    "statut": "verifie"
    },
    {
     "texte": "On passe aujourd'hui par le centre pour aller d'une banlieue à l'autre. Le réseau évite ce détour.",
@@ -906,8 +931,8 @@
   ],
   "explications": [
    {
-    "texte": "Presque deux fois plus vite, sur une île dont le centre montagneux est peu constructible.",
-    "statut": "a-verifier"
+    "texte": "Presque deux fois plus vite que dans l'Hexagone, sur une île où le relief rend une partie du sol difficile à aménager.",
+    "statut": "verifie"
    },
    {
     "texte": "Soit 2,4 km² chaque année, sur une île où l'espace manque.",
@@ -957,20 +982,24 @@
   ],
   "explications": [
    {
-    "texte": "Près de l'équateur, la rotation de la Terre aide la fusée. Le lieu a donc été choisi pour sa position.",
-    "statut": "a-verifier"
+    "texte": "Kourou est à environ 500 kilomètres au nord de l'équateur. La rotation de la Terre y aide davantage les fusées. Le lieu a donc un avantage de position.",
+    "statut": "verifie",
+    "sources": [
+     "esa-kourou",
+     "cnes-kourou"
+    ]
    },
    {
     "texte": "Le nouveau lanceur européen y décolle pour la première fois.",
     "statut": "verifie"
    },
    {
-    "texte": "Sans lui, l'Europe devait payer d'autres pays pour lancer ses satellites.",
-    "statut": "a-verifier"
+    "texte": "Autonomie : pouvoir lancer ses satellites soi-même. En 2024, Ariane 6 et Vega-C rendent cette capacité à l'Europe.",
+    "statut": "verifie"
    },
    {
-    "texte": "C'est environ la moitié du niveau national. La haute technologie n'a pas enrichi toute la Guyane.",
-    "statut": "a-verifier"
+    "texte": "C'est environ 40 % du niveau national (42 600 €). La haute technologie n'a pas enrichi toute la Guyane.",
+    "statut": "verifie"
    }
   ],
   "faits": "Depuis 1979, les fusées européennes partent de Guyane. En 2024, Ariane 6 et Vega-C y rétablissent l'autonomie d'accès de l'Europe à l'espace. L'activité pèse dans l'économie, mais le PIB par habitant reste faible, à 17 700 euros.",
@@ -1099,8 +1128,11 @@
   ],
   "explications": [
    {
-    "texte": "Résidence services : logement privé avec restauration, ménage, animations. C'est payant.",
-    "statut": "a-verifier"
+    "texte": "Résidence services : des logements privés, avec des espaces communs et des prestations comme la restauration, le gardiennage ou le nettoyage.",
+    "statut": "verifie",
+    "sources": [
+     "anil-residences"
+    ]
    },
    {
     "texte": "Les plus âgés se retrouvent entre eux, à part du reste de la ville.",
@@ -1195,8 +1227,8 @@
   ],
   "explications": [
    {
-    "texte": "Les bêtes pâturent sur de grands plateaux calcaires et dans des vallées.",
-    "statut": "a-verifier"
+    "texte": "L'élevage façonne le paysage : villages, grandes fermes en pierre, et drailles, les chemins par lesquels on mène les troupeaux.",
+    "statut": "verifie"
    },
    {
     "texte": "C'est une surface immense : on protège une région vivante, pas un monument.",
@@ -1248,8 +1280,11 @@
   ],
   "explications": [
    {
-    "texte": "On coupe et brûle une parcelle, on cultive quelques années, puis on laisse la forêt revenir.",
-    "statut": "a-verifier"
+    "texte": "On coupe et brûle une parcelle. On la cultive un à trois ans, puis on laisse la forêt revenir.",
+    "statut": "verifie",
+    "sources": [
+     "pag-abattis"
+    ]
    },
    {
     "texte": "Peu de gens, beaucoup d'espace : le sol avait le temps de se refaire.",

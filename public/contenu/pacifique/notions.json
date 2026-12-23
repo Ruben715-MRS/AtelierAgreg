@@ -408,8 +408,12 @@
   ],
   "explications": [
    {
-    "texte": "Moana désigne l'océan dans les langues polynésiennes.",
-    "statut": "a-verifier"
+    "texte": "Dans les langues polynésiennes, moana désigne la mer au-delà du récif, l'océan.",
+    "statut": "verifie",
+    "sources": [
+     "tlopo-moana",
+     "maori-moana"
+    ]
    },
    {
     "texte": "Se réapproprier : reprendre pour soi. Rendre au lieu un nom local conteste le regard européen.",
@@ -446,16 +450,25 @@
     "statut": "verifie"
    },
    {
-    "texte": "Austronésien : famille de langues et de peuples, de Taïwan à la Polynésie. Taïwan s'en sert pour se dire parent des îles.",
-    "statut": "a-verifier"
+    "texte": "Austronésien : famille de langues. Les peuples autochtones de Taïwan et ceux de la plupart des pays du Pacifique en font partie. Taïwan utilise ce lien pour se rapprocher d'eux.",
+    "statut": "verifie",
+    "sources": [
+     "devpolicy-taiwan"
+    ]
    },
    {
-    "texte": "L'Inde s'appuie sur ses émigrés et leurs descendants, nombreux à Fidji.",
-    "statut": "a-verifier"
+    "texte": "L'Inde peut s'appuyer sur les descendants de ses émigrés. À Fidji, environ un tiers de la population est d'origine indienne ; ses ancêtres venaient travailler dans la canne à sucre.",
+    "statut": "verifie",
+    "sources": [
+     "inde-fidji"
+    ]
    },
    {
-    "texte": "Le Chili se dit présent sur trois continents : Amérique, Océanie avec l'île de Pâques, Antarctique.",
-    "statut": "a-verifier"
+    "texte": "Le Chili se dit présent sur trois continents : l'Amérique, l'Océanie avec l'île de Pâques, et l'Antarctique, où il revendique un territoire.",
+    "statut": "verifie",
+    "sources": [
+     "memoria-chilena"
+    ]
    }
   ],
   "reponse": "Des États construisent leur propre Pacifique : récit régional de Pékin, parenté austronésienne pour Taïwan, diaspora indienne, triple dimension continentale du Chili. L'Europe n'est pas la seule à inventer des régions.",
@@ -761,8 +774,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Le droit des réfugiés protège contre la persécution, pas contre le climat. L'expression suggère aussi des victimes passives.",
-    "statut": "a-verifier"
+    "texte": "La Convention de 1951 protège les personnes persécutées. Elle ne couvre pas celles que le climat déplace : l'expression n'a donc pas de valeur juridique précise.",
+    "statut": "verifie",
+    "sources": [
+     "pe-refugies-climat"
+    ]
    }
   ],
   "reponse": "Déplacer un village de deux kilomètres n'est pas organiser l'exode d'un pays. Le programme met « réfugiés climatiques » entre guillemets. Beaucoup d'habitants refusent l'expression, qui les réduit à des victimes.",
@@ -849,8 +865,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "ASEAN : association des nations d'Asie du Sud-Est. Le RCEP l'associe à ses grands voisins, dont la Chine et le Japon.",
-    "statut": "a-verifier"
+    "texte": "ASEAN : association des nations d'Asie du Sud-Est. Le RCEP l'associe à des voisins, dont la Chine, le Japon, l'Australie et la Nouvelle-Zélande.",
+    "statut": "verifie"
    },
    {
     "texte": "Leur marché est trop petit pour peser. Le libre-échange ne concerne donc pas tout le Pacifique de la même façon.",
@@ -886,8 +902,11 @@
   ],
   "explications": [
    {
-    "texte": "Après la victoire sur le Japon, la marine des États-Unis n'a plus de rivale. L'océan semble leur appartenir.",
-    "statut": "a-verifier"
+    "texte": "En août 1945, le Japon capitule et les États-Unis dominent le Pacifique. L'expression « lac américain » résume cette suprématie.",
+    "statut": "verifie",
+    "sources": [
+     "csis-pacifique"
+    ]
    },
    {
     "texte": "Pivot : changement de priorité. Washington tourne vers l'Asie des moyens jusque-là placés ailleurs.",
@@ -962,12 +981,18 @@
   ],
   "explications": [
    {
-    "texte": "Des hommes sont emmenés par la ruse ou la force pour travailler au loin.",
-    "statut": "a-verifier"
+    "texte": "Des hommes sont trompés ou enlevés, puis emmenés travailler loin de leur île. D'autres signent un contrat, d'où un débat sur le mot « esclavage ».",
+    "statut": "verifie",
+    "sources": [
+     "anmm-blackbirding"
+    ]
    },
    {
-    "texte": "Elles demandaient beaucoup de main-d'œuvre, notamment pour le sucre.",
-    "statut": "a-verifier"
+    "texte": "Dans les années 1860, le sucre du Queensland, en Australie, demande beaucoup de main-d'œuvre. Des navires vont la chercher dans les îles.",
+    "statut": "verifie",
+    "sources": [
+     "anmm-blackbirding"
+    ]
    },
    {
     "texte": "Au village de Naviavia vivent environ 500 descendants de Salomonais. L'histoire se lit encore dans le peuplement.",
@@ -998,8 +1023,11 @@
   ],
   "explications": [
    {
-    "texte": "Les îliens n'avaient jamais rencontré ces maladies et n'étaient pas protégés contre elles.",
-    "statut": "a-verifier"
+    "texte": "Les îliens n'avaient jamais rencontré ces maladies. L'explication est classique, mais elle ne suffit pas : la colonisation elle-même fragilise les populations.",
+    "statut": "verifie",
+    "sources": [
+     "jones-2003"
+    ]
    },
    {
     "texte": "Une partie de la population meurt. Des sociétés entières sont désorganisées.",
@@ -1040,8 +1068,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Nodule : boule de métaux posée sur le fond, utile aux batteries. La profondeur rend l'extraction difficile.",
-    "statut": "a-verifier"
+    "texte": "Nodule : boule riche en métaux posée sur le fond. On y trouve du cobalt, du nickel, du manganèse et du cuivre, utiles aux batteries. La profondeur complique l'extraction.",
+    "statut": "verifie",
+    "sources": [
+     "rnz-nauru-2025"
+    ]
    },
    {
     "texte": "C'est une plaine sous-marine immense entre Hawaï et le Mexique, riche en nodules.",
@@ -1089,8 +1120,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Tahiti et Nauru montrent que statut, rente et histoire comptent aussi. Le relief n'explique pas tout.",
-    "statut": "a-verifier"
+    "texte": "Le relief compte, mais aussi le statut, les ressources et l'histoire. Une même forme d'île peut donner des situations très différentes.",
+    "statut": "verifie"
    }
   ],
   "reponse": "L'île haute, souvent volcanique, offre relief, eau et sols. L'île basse, corallienne, manque d'eau et de terres. Le jury suggère aussi des contrastes plus fins : côte au vent et sous le vent, littoral et intérieur, îlot principal et secondaires.",

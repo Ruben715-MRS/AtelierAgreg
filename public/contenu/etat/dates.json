@@ -48,8 +48,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "En habitant l'île, ils ne votent pas à l'élection présidentielle. Le même citoyen n'a donc pas les mêmes droits selon son lieu de vie.",
-    "statut": "a-verifier"
+    "texte": "En habitant l'île, ils ne votent pas à l'élection présidentielle. Installés dans un État américain, ils le peuvent. Le droit dépend donc du lieu de vie.",
+    "statut": "verifie",
+    "sources": [
+     "factcheck-porto-rico"
+    ]
    }
   ],
   "portee": "Le mot « État » peut désigner une entité qui n'en a pas tous les caractères, et la citoyenneté être incomplète selon le lieu de résidence.",

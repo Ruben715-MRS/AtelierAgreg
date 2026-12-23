@@ -26,7 +26,11 @@
   - Programme du jour : la question de la semaine passe devant ; la localisation entre dans l'alternance des exercices.
 - **Correction 0.4.1 (23 décembre 2026)**, après le premier essai sur iPhone : chaque point attendu est expliqué en une ou deux phrases simples, sous la case à cocher, dans les fiches et dans les attendus des trois dossiers.
   - 1339 explications pour les 426 cartes, 76 pour les dossiers. Le validateur refuse un point sans explication.
-  - 134 explications portent leur propre étiquette « à vérifier » : elles ajoutent un fait non contrôlé dans une source. Les autres reformulent la fiche ou définissent un mot ; elles n'ont pas été sourcées une à une.
+  - 134 explications portaient leur propre étiquette « à vérifier » (contrôlées en 0.4.2). Les autres reformulent la fiche ou définissent un mot ; elles n'ont pas été sourcées une à une.
+- **Correction 0.4.2 (23 décembre 2026)** : les 134 explications « à vérifier » ont été contrôlées une à une. Elles sont toutes réécrites ou confirmées, puis passées à « vérifié ».
+  - 74 affichent leur propre source, avec un lien, sous le texte. 60 s'appuient sur la source déjà citée par leur fiche ou par le dossier officiel.
+  - 71 sources ajoutées, toutes ouvertes le 23 décembre 2026. Le validateur refuse une explication rattachée à une source inconnue, non consultée ou de niveau 4.
+  - Affirmations fausses ou sans preuve corrigées ou retirées : liste dans `docs/2-contradictions-et-trous.md`.
 - **Tests** : `npm test` (22 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
@@ -40,7 +44,7 @@
 
 ## À vérifier
 
-- 134 explications marquées « à vérifier » sous des points attendus vérifiés
+- 85 explications, dans 30 fiches qui sont elles-mêmes « à vérifier »
 - 104 contenus marqués « à vérifier » dans l'application, dont 17 ajoutés au lot 4
 - France : notion « Justice spatiale » ; Estèbe et Vanier, non lus ; date d'inscription des Causses et Cévennes ; six sujets proposés et trois duels (raisonnements de l'application)
 - France : suites à actualiser avant l'écrit : Corse, Sainte-Soline, artificialisation, ligne 18 du Grand Paris Express

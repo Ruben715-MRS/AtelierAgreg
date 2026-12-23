@@ -42,6 +42,8 @@ test('le validateur refuse les entorses à la fiabilité', () => {
     [c => { c.lieux.find(l => l.id === 'l-lyon').lat = 12; }, /l-lyon : hors de sa carte/],
     [c => { c.lieux[0].exemples = ['e-fantome']; }, /renvoi inconnu/],
     [c => { c.exemples[1].id = c.exemples[0].id; }, /en double/],
+    [c => { c.exemples.find(e => e.id === 'e-chlordecone').explications[0].sources = ['inconnue']; }, /source d'explication inconnue/],
+    [c => { c.exemples.find(e => e.id === 'e-chlordecone').explications[0].sources = ['notes-anki']; }, /non consultée ou de niveau 4/],
     [c => { c.notions[0].invente = 1; }, /n'est pas prévu/],
   ];
   for (const [abimer, attendu] of cas) { const c = copie(); abimer(c); assert.match(valider(c).join('\n'), attendu); }

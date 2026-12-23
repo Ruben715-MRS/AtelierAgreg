@@ -16,8 +16,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les colons perdent des revenus. Leur opposition est telle que le roi recule en partie.",
-    "statut": "a-verifier"
+    "texte": "Au Pérou, les colons se soulèvent et le vice-roi est tué. Le roi recule en partie : il lève l'interdiction de posséder des encomiendas.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-gasca"
+    ]
    },
    {
     "texte": "La formule reconnaît l'autorité du roi et refuse d'appliquer son ordre. Elle résume l'écart entre loi et terrain.",
@@ -46,12 +49,12 @@
   ],
   "explications": [
    {
-    "texte": "Dans les Andes, à distance raisonnable de Potosí.",
-    "statut": "a-verifier"
+    "texte": "Dans les Andes. On y extrait le mercure à partir de 1564.",
+    "statut": "verifie"
    },
    {
-    "texte": "Auparavant, il fallait le faire venir d'Espagne.",
-    "statut": "a-verifier"
+    "texte": "Ce mercure local permet à Potosí d'adopter l'amalgame, qui sépare l'argent du minerai, au début des années 1570.",
+    "statut": "verifie"
    },
    {
     "texte": "Deux mines, un seul système : l'une nourrit l'autre.",
@@ -80,8 +83,8 @@
   ],
   "explications": [
    {
-    "texte": "Navigateur et religieux. Il trouve les vents qui permettent de revenir vers l'est.",
-    "statut": "a-verifier"
+    "texte": "Navigateur espagnol. Il trouve la route de retour, en s'appuyant sur les courants qui ramènent vers l'Amérique.",
+    "statut": "verifie"
    },
    {
     "texte": "Manille est aux Philippines, Acapulco au Mexique. L'aller était connu, le retour manquait.",
@@ -194,12 +197,12 @@
     "statut": "verifie"
    },
    {
-    "texte": "Du Brésil à Goa et à Manille : jamais un roi n'avait eu des terres si dispersées.",
-    "statut": "a-verifier"
+    "texte": "Europe, Afrique, Asie et Amérique. Un seul roi règne à la fois sur les empires espagnol et portugais.",
+    "statut": "verifie"
    },
    {
-    "texte": "Les Hollandais font la guerre à l'Espagne. Le Brésil, portugais, devient donc une terre ennemie.",
-    "statut": "a-verifier"
+    "texte": "Les Hollandais sont en guerre contre l'Espagne. Son roi est aussi celui du Portugal : le Brésil devient donc une cible.",
+    "statut": "verifie"
    }
   ],
   "portee": "Gruzinski y voit le cadre politique d'une première globalisation. L'union expose aussi le Brésil portugais aux ennemis de l'Espagne.",
@@ -303,8 +306,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Montagnais : aujourd'hui Innus. Ils livrent les fourrures et attendent en retour une aide contre leurs ennemis.",
-    "statut": "a-verifier"
+    "texte": "Montagnais : aujourd'hui Innus. Les Français participent à leurs expéditions contre les Iroquois en 1609 et 1610 : l'alliance est commerciale et militaire.",
+    "statut": "verifie",
+    "sources": [
+     "irpp-alliances"
+    ]
    }
   ],
   "portee": "Québec tient par le commerce et par les alliances. Dès 1609, Champlain combat les Iroquois aux côtés de ses alliés.",
@@ -336,8 +342,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les Hollandais combattent l'Espagne : la guerre se poursuit en Amérique.",
-    "statut": "a-verifier"
+    "texte": "Les Hollandais combattent l'Espagne pour leur indépendance. La guerre se poursuit en Amérique.",
+    "statut": "verifie"
    },
    {
     "texte": "Quatre terrains, une même entreprise. Son échelle est tout l'Atlantique.",
@@ -438,8 +444,8 @@
   ],
   "explications": [
    {
-    "texte": "Les Iroquois sont une ligue de cinq nations, au sud des Grands Lacs.",
-    "statut": "a-verifier"
+    "texte": "Les Iroquois sont une ligue de cinq nations. Ils veulent reprendre le contrôle du commerce des fourrures.",
+    "statut": "verifie"
    },
    {
     "texte": "Adopter des captifs permet de remplacer les morts. La guerre n'a pas le même sens qu'en Europe.",
@@ -475,8 +481,8 @@
   ],
   "explications": [
    {
-    "texte": "L'Angleterre est alors une république : c'est le Parlement qui décide, pas un roi.",
-    "statut": "a-verifier"
+    "texte": "L'Angleterre est alors une république, le Commonwealth : l'acte est pris par le Parlement, sans roi.",
+    "statut": "verifie"
    },
    {
     "texte": "Une marchandise des colonies doit voyager sous pavillon anglais. C'est du protectionnisme.",

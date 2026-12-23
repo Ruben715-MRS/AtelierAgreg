@@ -155,7 +155,10 @@
    },
    {
     "texte": "Le maïs part vers l'Europe ; le cheval et la variole arrivent en Amérique.",
-    "statut": "a-verifier"
+    "statut": "verifie",
+    "sources": [
+     "bri-echange"
+    ]
    },
    {
     "texte": "Écologique : qui concerne les relations entre les êtres vivants. La conquête se gagne aussi par eux.",

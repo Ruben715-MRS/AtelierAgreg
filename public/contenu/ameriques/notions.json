@@ -197,8 +197,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Mita vient des Incas, qui pratiquaient déjà un travail dû à l'État. Toledo la détourne au profit des mines.",
-    "statut": "a-verifier"
+    "texte": "La mita vient des Incas : un travail dû à tour de rôle. Toledo la transforme au profit des mines.",
+    "statut": "verifie"
    },
    {
     "texte": "Nouvelle-Espagne : le Mexique d'alors. Le principe est le même, le nom change.",
@@ -386,8 +386,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Le Portugal tient des comptoirs en Afrique, l'Espagne non. Elle doit passer par d'autres.",
-    "statut": "a-verifier"
+    "texte": "La Couronne espagnole confie ce commerce à d'autres, par contrat. Les Génois Grillo et Lomellino l'obtiennent de 1663 à 1674.",
+    "statut": "verifie",
+    "sources": [
+     "irsh-garcia-monton"
+    ]
    }
   ],
   "reponse": "L'asiento est un contrat par lequel la Couronne espagnole confie à des particuliers la livraison d'esclaves africains en Amérique. Il est d'abord passé avec des Portugais et des Génois. Il montre un commerce structuré par la volonté de l'État.",
@@ -490,8 +493,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les ouvriers y tissent, souvent sous la contrainte.",
-    "statut": "a-verifier"
+    "texte": "Atelier de tissage et de filature de la laine, qui peut réunir de 40 à 250 personnes. Sa force est de contrôler la main-d'œuvre.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-obraje"
+    ]
    },
    {
     "texte": "Villes et mines ont besoin de pain, de viande et de tissu. Les Amériques se vendent donc aussi entre elles.",
@@ -520,8 +526,8 @@
   ],
   "explications": [
    {
-    "texte": "Le passage : la traversée en bateau. Trop pauvre pour la payer, l'engagé la rembourse en travaillant.",
-    "statut": "a-verifier"
+    "texte": "Le passage : la traversée en bateau. L'engagé la rembourse en travaillant, le plus souvent de quatre à sept ans pour un adulte.",
+    "statut": "verifie"
    },
    {
     "texte": "En Nouvelle-France, trois ans font trente-six mois, d'où leur surnom.",
@@ -705,7 +711,10 @@
   "explications": [
    {
     "texte": "Afro-Eurasie : l'Ancien Monde. Variole et rougeole y circulent depuis longtemps, pas en Amérique.",
-    "statut": "a-verifier"
+    "statut": "verifie",
+    "sources": [
+     "bri-echange"
+    ]
    },
    {
     "texte": "Un malade affamé et déplacé de force meurt plus facilement. La colonisation aggrave donc l'épidémie.",

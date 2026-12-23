@@ -391,8 +391,12 @@
     "statut": "verifie"
    },
    {
-    "texte": "La campagne reste majoritaire très longtemps. La France devient urbaine plus tard que l'Angleterre.",
-    "statut": "a-verifier"
+    "texte": "La bascule est lente : en 1936, 52,9 % des Français vivent en ville. En Grande-Bretagne, la moitié est dépassée dès 1851.",
+    "statut": "verifie",
+    "sources": [
+     "odt-urbain",
+     "universalis-ville"
+    ]
    },
    {
     "texte": "Le journalier, sans terre, part d'abord. Le propriétaire reste. Dites toujours qui part.",
@@ -496,8 +500,11 @@
   ],
   "explications": [
    {
-    "texte": "On se réunit le soir chez l'un ou l'autre, pour s'éclairer et se chauffer à moindre coût.",
-    "statut": "a-verifier"
+    "texte": "On se réunit le soir pour économiser le bois et la chandelle. On travaille, on parle, on transmet des récits.",
+    "statut": "verifie",
+    "sources": [
+     "gds-veillee"
+    ]
    },
    {
     "texte": "Le recul est lent. Il ne tient pas à un seul événement.",
@@ -574,8 +581,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Vichy présente le paysan comme le vrai Français. « La terre ne ment pas » dit cette propagande.",
-    "statut": "a-verifier"
+    "texte": "La propagande de Vichy présente le travail de la terre comme un moyen de régénérer la nation. La Corporation paysanne promeut pourtant aussi la modernisation.",
+    "statut": "verifie"
    },
    {
     "texte": "Des réformes d'après-guerre avaient commencé sous Vichy. L'histoire ne repart pas de zéro en 1945.",
@@ -642,8 +649,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "SAFER : société d'aménagement foncier et d'établissement rural. Elle peut acheter une terre pour l'attribuer à un agriculteur.",
-    "statut": "a-verifier"
+    "texte": "SAFER : société d'aménagement foncier et d'établissement rural. Elle peut acheter des terres, puis les revendre à un agriculteur.",
+    "statut": "verifie",
+    "sources": [
+     "an-safer"
+    ]
    },
    {
     "texte": "GAEC : groupement agricole d'exploitation en commun. Plusieurs agriculteurs partagent une ferme.",
@@ -744,8 +754,11 @@
   ],
   "explications": [
    {
-    "texte": "C'est un minuscule puceron venu d'Amérique, qui tue la vigne par la racine.",
-    "statut": "a-verifier"
+    "texte": "C'est un minuscule puceron venu d'Amérique, qui attaque les racines de la vigne.",
+    "statut": "verifie",
+    "sources": [
+     "legros-phylloxera"
+    ]
    },
    {
     "texte": "Porte-greffe : le pied sur lequel on fixe la vigne. Le pied américain résiste à l'insecte.",

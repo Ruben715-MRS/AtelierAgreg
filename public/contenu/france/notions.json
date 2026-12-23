@@ -285,8 +285,11 @@
   ],
   "explications": [
    {
-    "texte": "C'est un nombre très élevé pour l'Europe. Beaucoup ont peu d'habitants et peu de moyens.",
-    "statut": "a-verifier"
+    "texte": "C'est environ 41 % des communes de l'Union européenne. Beaucoup sont très petites.",
+    "statut": "verifie",
+    "sources": [
+     "connexion-communes"
+    ]
    },
    {
     "texte": "Fiscalité propre : le groupement lève lui-même des impôts. Il a donc un vrai pouvoir.",
@@ -405,8 +408,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Cinq départements ou régions d'outre-mer, plus une exception : Saint-Martin.",
-    "statut": "a-verifier"
+    "texte": "RUP : région ultrapériphérique, c'est-à-dire un territoire de l'Union européenne éloigné du continent. Le droit européen s'y applique, avec des adaptations.",
+    "statut": "verifie"
    },
    {
     "texte": "Pays et territoire d'outre-mer. Exemple : la Polynésie française, liée à l'Union sans en faire partie.",
@@ -438,8 +441,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Sans l'outre-mer, la France maritime serait modeste. La Polynésie en apporte la plus grande part.",
-    "statut": "a-verifier"
+    "texte": "Sans l'outre-mer, la France maritime serait modeste. La Polynésie française apporte à elle seule 47 % de la surface.",
+    "statut": "verifie",
+    "sources": [
+     "an-zee-polynesie"
+    ]
    },
    {
     "texte": "La longueur dépend de la façon de mesurer : donnez-la comme un ordre de grandeur.",
@@ -529,8 +535,11 @@
     "statut": "verifie"
    },
    {
-    "texte": "Il en faudrait environ 2,1 pour remplacer les générations sans migration.",
-    "statut": "a-verifier"
+    "texte": "Selon l'Insee, il en faudrait 2,05 pour que les générations se remplacent, sans compter les migrations.",
+    "statut": "verifie",
+    "sources": [
+     "insee-remplacement"
+    ]
    }
   ],
   "reponse": "En 2025, les décès dépassent les naissances pour la première fois depuis la fin de la Seconde Guerre mondiale. La population atteint 69,1 millions, portée par le solde migratoire (+176 000). Les 65 ans ou plus forment 22 % des habitants, presque autant que les moins de 20 ans.",
@@ -625,8 +634,11 @@
   ],
   "explications": [
    {
-    "texte": "Le mot vient de « gentry », la petite noblesse anglaise. Les prix montent, les plus modestes partent.",
-    "statut": "a-verifier"
+    "texte": "Le mot vient de l'anglais « gentry », la classe de propriétaires aisés située juste sous la noblesse. L'arrivée de ménages plus aisés transforme le quartier.",
+    "statut": "verifie",
+    "sources": [
+     "kqed-gentrification"
+    ]
    },
    {
     "texte": "On rachète et on rénove des logements anciens bien placés. Le quartier change de commerces aussi.",
@@ -696,8 +708,8 @@
   ],
   "explications": [
    {
-    "texte": "On regarde les revenus des habitants par petits carreaux. Ni l'origine, ni la délinquance n'entrent dans le calcul.",
-    "statut": "a-verifier"
+    "texte": "On compare le revenu médian des habitants à celui de l'agglomération. C'est le revenu qui définit le quartier, pas l'origine ni la délinquance.",
+    "statut": "verifie"
    },
    {
     "texte": "Ils reçoivent des aides ciblées : c'est une façon de donner plus à ceux qui ont moins.",
@@ -730,12 +742,15 @@
   ],
   "explications": [
    {
-    "texte": "Grand débat : consultation nationale après le mouvement des Gilets jaunes. L'accès aux services y est un reproche fréquent.",
-    "statut": "a-verifier"
+    "texte": "Grand débat : consultation nationale organisée pendant la crise des Gilets jaunes. L'éloignement des services publics est un reproche fréquent dans les cahiers de doléances.",
+    "statut": "verifie",
+    "sources": [
+     "senat-acces-services"
+    ]
    },
    {
-    "texte": "Une structure labellisée peut être une mairie ou une poste. On y aide pour l'emploi, la santé, les impôts.",
-    "statut": "a-verifier"
+    "texte": "Un même guichet aide pour l'emploi, la santé, la retraite ou les impôts. Le réseau réunit notamment France Travail, l'Assurance maladie, la CAF et La Poste.",
+    "statut": "verifie"
    },
    {
     "texte": "La mesure est un temps de trajet, souvent en voiture. Qui n'a pas de voiture n'est pas à vingt minutes.",
@@ -776,8 +791,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Consommer : passer d'un usage agricole ou naturel à un usage urbain. Artificialiser : abîmer le sol lui-même. Un jardin compte différemment.",
-    "statut": "a-verifier"
+    "texte": "Consommer : passer d'un espace naturel, agricole ou forestier à un espace urbanisé. Artificialiser : abîmer durablement les fonctions du sol.",
+    "statut": "verifie"
    },
    {
     "texte": "Des maires ruraux craignent de ne plus pouvoir accueillir d'habitants. La loi a donc été adaptée.",

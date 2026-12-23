@@ -26,8 +26,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Potosí est alors un des grands centres d'argent du monde. Ensuite, la production décline peu à peu.",
-    "statut": "a-verifier"
+    "texte": "La hausse s'explique par deux nouveautés : la mita, qui fournit les travailleurs, et le mercure, qui sert à extraire l'argent.",
+    "statut": "verifie"
    }
   ],
   "faits": "Gisement connu en 1545. Après une baisse, la production repart en 1572 avec la mita organisée par Toledo et l'amalgame au mercure ; elle culmine en 1592.",
@@ -153,8 +153,8 @@
   ],
   "explications": [
    {
-    "texte": "Le voyage est long et dangereux, mais il a lieu presque chaque année.",
-    "statut": "a-verifier"
+    "texte": "Le voyage est dangereux : faim, maladies, pirates. La liaison dure pourtant jusqu'en 1815.",
+    "statut": "verifie"
    },
    {
     "texte": "Acheter de la soie de Chine à Mexico est possible. C'est une preuve concrète de liens mondiaux.",
@@ -250,8 +250,11 @@
   ],
   "explications": [
    {
-    "texte": "Espagnols, Indiens, Africains et métis y vivent ensemble, dans l'ancienne capitale aztèque.",
-    "statut": "a-verifier"
+    "texte": "Espagnols, Indiens, Africains et Asiatiques y vivent. La ville est bâtie sur l'ancienne capitale aztèque.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-mexico"
+    ]
    },
    {
     "texte": "On y vend des produits d'Europe, d'Asie et d'Amérique.",
@@ -357,8 +360,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Les Hollandais partent. Certains savoirs du sucre circulent ensuite vers la Caraïbe.",
-    "statut": "a-verifier"
+    "texte": "Les Hollandais perdent leur appui au Brésil. Ils tournent alors davantage leurs efforts vers l'Asie.",
+    "statut": "verifie"
    }
   ],
   "faits": "La Compagnie des Indes occidentales prend Olinda et Recife en 1630. Jean-Maurice de Nassau gouverne de 1637 à 1644. Recife tombe en 1654.",
@@ -580,8 +583,8 @@
   ],
   "explications": [
    {
-    "texte": "Le castor sert à faire des chapeaux en Europe. Toute la colonie en dépend.",
-    "statut": "a-verifier"
+    "texte": "Le castor donne le meilleur feutre pour les chapeaux à la mode en Europe.",
+    "statut": "verifie"
    },
    {
     "texte": "Ces peuples chassent, transportent et guident. Les Français doivent en échange se battre avec eux.",
@@ -683,8 +686,12 @@
     "statut": "verifie"
    },
    {
-    "texte": "La morue salée se conserve et nourrit l'Europe. L'huile de baleine sert à s'éclairer.",
-    "statut": "a-verifier"
+    "texte": "Les Basques font sécher la morue à terre et fondent la graisse de baleine. L'huile sert aux lampes, au cuir et au savon.",
+    "statut": "verifie",
+    "sources": [
+     "parcs-red-bay",
+     "parcs-red-bay-unesco"
+    ]
    },
    {
     "texte": "On pêche pendant la saison et on rentre. Exploiter un lieu ne demande pas toujours d'y vivre.",
@@ -723,8 +730,8 @@
   ],
   "explications": [
    {
-    "texte": "Ils ne savent guère cultiver ce sol et comptent sur les habitants pour manger.",
-    "statut": "a-verifier"
+    "texte": "Ils dépendent du maïs des Powhatans, obtenu par l'échange ou par la force. Durant l'hiver 1609-1610, la colonie manque de mourir de faim.",
+    "statut": "verifie"
    },
    {
     "texte": "Siège : on empêche les colons de sortir. Ils meurent de faim derrière leurs murs.",
@@ -910,8 +917,8 @@
   ],
   "explications": [
    {
-    "texte": "Pasteur du Massachusetts, il apprend la langue des habitants pour les convertir.",
-    "statut": "a-verifier"
+    "texte": "Pasteur à Roxbury, dans le Massachusetts. Il apprend la langue des habitants et traduit la Bible.",
+    "statut": "verifie"
    },
    {
     "texte": "On organise le village comme le peuple de la Bible. Se convertir, c'est changer toute sa vie.",
@@ -958,8 +965,8 @@
     "statut": "verifie"
    },
    {
-    "texte": "Québec est alors aux mains des Anglais : ce sont les frères Kirke qui l'amènent.",
-    "statut": "a-verifier"
+    "texte": "Les frères Kirke prennent Québec pour les Anglais. L'enfant arrive avec eux et il est vendu avant leur départ.",
+    "statut": "verifie"
    },
    {
     "texte": "Pas de sucre ni de champ immense, et pourtant un esclave. Le système circule jusqu'au nord.",
