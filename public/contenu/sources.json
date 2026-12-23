@@ -2570,5 +2570,45 @@
   "ref": "DREAL Occitanie, plan de gestion du bien Causses et Cévennes",
   "url": "https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/Plan-de-gestion_cle2af1f6.pdf",
   "consulte": "2026-12-23"
+ },
+ {
+  "id": "noaa-kwajalein",
+  "niveau": 3,
+  "ref": "NOAA, Global Monitoring Laboratory, station de Kwajalein, îles Marshall",
+  "detail": "Coordonnées : 8,715° N, 167,723° E",
+  "url": "https://gml.noaa.gov/dv/site/site.php?code=KWJ",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "tepapa-hangaroa",
+  "niveau": 3,
+  "ref": "Musée Te Papa, fiche de lieu « Hanga Roa », Chili",
+  "detail": "Coordonnées tirées du Thesaurus of Geographic Names : 27,15° S, 109,433° O",
+  "url": "https://collections.tepapa.govt.nz/place/2161302",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "nps-jamestown",
+  "niveau": 3,
+  "ref": "National Park Service, Historic Jamestowne, informations pratiques",
+  "detail": "Coordonnées : 37°12'40\" N, 76°46'38\" O",
+  "url": "https://www.nps.gov/jame/planyourvisit/basicinfo.htm",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "nps-jamestown-acces",
+  "niveau": 3,
+  "ref": "National Park Service, Historic Jamestowne, accès",
+  "detail": "Situe Jamestown sur la rivière James",
+  "url": "https://www.nps.gov/jame/planyourvisit/directions.htm",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "noaa-plymouth",
+  "niveau": 3,
+  "ref": "NOAA, station marégraphique 8446493, port de Plymouth, Massachusetts",
+  "detail": "Coordonnées : 41,96° N, 70,662° O",
+  "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8446493.json",
+  "consulte": "2026-12-23"
  }
 ]

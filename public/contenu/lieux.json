@@ -537,13 +537,13 @@
   "id": "l-kwajalein",
   "carte": "pacifique",
   "nom": "Kwajalein",
-  "lon": 167.7,
-  "lat": 8.7,
+  "lon": 167.72,
+  "lat": 8.72,
   "repere": "Dans les îles Marshall, au nord de l'équateur.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "natural-earth"
+    "id": "noaa-kwajalein"
    }
   ],
   "exemples": [
@@ -620,13 +620,16 @@
   "id": "l-rapa-nui",
   "carte": "pacifique",
   "nom": "Rapa Nui",
-  "lon": -109.4,
-  "lat": -27.1,
-  "repere": "L'île la plus isolée, à l'ouest du Chili.",
-  "statut": "a-verifier",
+  "lon": -109.43,
+  "lat": -27.15,
+  "repere": "À 3 500 kilomètres à l'ouest du Chili continental.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "natural-earth"
+    "id": "tepapa-hangaroa"
+   },
+   {
+    "id": "afp-rapanui-2018"
    }
   ],
   "exemples": [
@@ -912,13 +915,19 @@
   "id": "l-am-jamestown",
   "carte": "ameriques",
   "nom": "Jamestown",
-  "lon": -76.8,
-  "lat": 37.2,
-  "repere": "En Virginie, au fond de la baie de Chesapeake.",
-  "statut": "a-verifier",
+  "lon": -76.78,
+  "lat": 37.21,
+  "repere": "En Virginie, sur la rivière James, près de la baie de Chesapeake.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "natural-earth"
+    "id": "nps-jamestown"
+   },
+   {
+    "id": "nps-jamestown-acces"
+   },
+   {
+    "id": "ev-jamestown"
    }
   ],
   "exemples": [
@@ -930,13 +939,13 @@
   "id": "l-am-plymouth",
   "carte": "ameriques",
   "nom": "Plymouth",
-  "lon": -70.7,
-  "lat": 42.0,
+  "lon": -70.66,
+  "lat": 41.96,
   "repere": "En Nouvelle-Angleterre, au sud de Boston.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "natural-earth"
+    "id": "noaa-plymouth"
    }
   ],
   "exemples": [
