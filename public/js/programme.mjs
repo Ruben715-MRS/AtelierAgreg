@@ -50,7 +50,8 @@ export const estFiniDossier = w => { const a = avancementDossier(w); return a.qu
 export const dossierId = w => w.id.slice('dossier-'.length);
 
 // Le travail commencé d'abord. Sinon, un dossier pour deux compositions, et la question la moins travaillée.
-export function choisirSujet(sujets, travaux, dossiers = [], travauxDossier = []) {
+// La question de la semaine passe devant tant qu'elle n'a pas eu sa composition.
+export function choisirSujet(sujets, travaux, dossiers = [], travauxDossier = [], prioritaires = []) {
   const enCours = [...travaux.filter(w => !estFini(w)).map(w => ({ travail: w })), ...travauxDossier.filter(w => !estFiniDossier(w) && dossiers.some(d => d.id === dossierId(w))).map(w => ({ dossierEnCours: w }))]
     .sort((a, b) => (b.travail ?? b.dossierEnCours).maj - (a.travail ?? a.dossierEnCours).maj)[0];
   if (enCours) return enCours;
@@ -59,16 +60,17 @@ export function choisirSujet(sujets, travaux, dossiers = [], travauxDossier = []
   const question = id => sujets.find(s => s.id === id)?.questionId;
   const fois = id => travaux.filter(w => w.sujetId === id).length;
   const foisQuestion = q => travaux.filter(w => (w.questionId ?? question(w.sujetId)) === q).length;
-  const sujet = sujets.map((s, i) => ({ s, i })).sort((a, b) => foisQuestion(a.s.questionId) - foisQuestion(b.s.questionId) || fois(a.s.id) - fois(b.s.id) || a.i - b.i)[0]?.s;
+  const sujet = sujets.map((s, i) => ({ s, i })).sort((a, b) => prioritaires.includes(b.s.questionId) - prioritaires.includes(a.s.questionId) || foisQuestion(a.s.questionId) - foisQuestion(b.s.questionId) || fois(a.s.id) - fois(b.s.id) || a.i - b.i)[0]?.s;
   return { sujet };
 }
 
 // Les exercices courts alternent : le type le moins fait, puis la question, puis l'exercice le moins fait.
-export function choisirExercice({ duels, duelsFaits, periodisations = [], periodisationsFaites = [], chronologies = [], chronologiesFaites = [] }) {
+export function choisirExercice({ duels, duelsFaits, periodisations = [], periodisationsFaites = [], chronologies = [], chronologiesFaites = [], localisations = [], localisationsFaites = [] }) {
   const genres = [
     { titre: "Duel d'auteurs", faits: duelsFaits.map(f => f.duelId), liste: duels.map(d => ({ id: d.id, questionId: d.questionId, detail: d.sujet, lien: `#/duels/${d.id}` })) },
     { titre: 'Chronologie', faits: chronologiesFaites.map(f => f.questionId), liste: chronologies.map(q => ({ id: q.id, questionId: q.id, detail: q.titre, but: 'Dater six faits de mémoire', lien: `#/chronologie/${q.id}` })) },
     { titre: 'Périodisation', faits: periodisationsFaites.map(f => f.exerciceId), liste: periodisations.map(p => ({ id: p.id, questionId: p.questionId, detail: p.sujet, but: 'Bornes et césures, à justifier', lien: `#/periodisation/${p.id}` })) },
+    { titre: 'Localisation', faits: localisationsFaites.map(f => f.carteId), liste: localisations.map(c => ({ id: c.id, questionId: c.id, detail: c.titre, but: 'Placer huit lieux sur une carte muette', lien: `#/localisation/${c.id}` })) },
   ].filter(g => g.liste.length);
   const genre = genres.map((g, i) => ({ g, i })).sort((a, b) => a.g.faits.length - b.g.faits.length || a.i - b.i)[0]?.g;
   if (!genre) return null;
@@ -80,7 +82,7 @@ export function choisirExercice({ duels, duelsFaits, periodisations = [], period
 
 const SECONDES_PAR_CARTE = 75;
 
-export function programme({ minutes, dues, nouvelles, sujets, travaux, duels, duelsFaits, dossiers = [], travauxDossier = [], ...exercices }) {
+export function programme({ minutes, dues, nouvelles, sujets, travaux, duels, duelsFaits, dossiers = [], travauxDossier = [], prioritaires = [], ...exercices }) {
   const min = { 20: { cartes: 10, sujet: 10 }, 45: { cartes: 15, exercice: 10, sujet: 20 }, 90: { cartes: 20, sujet: 70 } }[minutes];
   const blocs = [];
   const nombre = Math.min(dues + nouvelles, Math.floor(min.cartes * 60 / SECONDES_PAR_CARTE));
@@ -91,7 +93,7 @@ export function programme({ minutes, dues, nouvelles, sujets, travaux, duels, du
   }
   const exercice = min.exercice && choisirExercice({ duels, duelsFaits, ...exercices });
   if (exercice) blocs.push({ id: 'exercice', minutes: min.exercice, ...exercice });
-  const { travail, sujet, dossier, dossierEnCours } = choisirSujet(sujets, travaux, dossiers, travauxDossier);
+  const { travail, sujet, dossier, dossierEnCours } = choisirSujet(sujets, travaux, dossiers, travauxDossier, prioritaires);
   const nomEtape = (etapes, id) => `Étape suivante : ${etapes.find(e => e.id === id).titre.toLowerCase()}`;
   const bloc = x => blocs.push({ id: 'sujet', minutes: min.sujet, ...x });
   if (dossierEnCours || dossier) {

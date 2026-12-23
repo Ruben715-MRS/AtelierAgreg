@@ -1,28 +1,32 @@
 import { h, segments, remplacer, lien } from '../dom.mjs';
-import { contenu, cartes } from '../contenu.mjs';
+import { contenu, cartes, question } from '../contenu.mjs';
 import { lister, reglages, regler, lire, garder } from '../magasin.mjs';
 import { programme } from '../programme.mjs';
 import { file } from '../repetition.mjs';
 import { joursEntre, depuisCle, ECRIT, cleJour, enClair } from '../dates.mjs';
 import { progression } from '../morceaux.mjs';
+import { semaineEnCours } from './bord.mjs';
 
 export const jour = () => { const id = `jour:${cleJour(Date.now())}`; return { id, type: 'jour', cartes: 0, nouvelles: 0, faits: [], ...lire(id) }; };
 
 export function etatMemoire() {
-  const r = reglages();
+  const r = reglages(), questions = semaineEnCours().questions;
   const toutes = cartes(lister('anki'), r);
   const etats = new Map(lister('carte').map(c => [c.id.slice(6), { ...c, id: c.id.slice(6) }]));
-  return { toutes, etats, ...file(toutes, etats, { maintenant: Date.now(), nouvellesMax: r.nouvellesParJour, dejaNouvelles: jour().nouvelles }) };
+  return { toutes, etats, ...file(toutes, etats, { maintenant: Date.now(), nouvellesMax: r.nouvellesParJour, dejaNouvelles: jour().nouvelles, devant: c => questions.includes(c.fiche?.questionId) }) };
 }
 
 export function aujourdhui() {
+  const semaine = semaineEnCours();
   const reste = joursEntre(Date.now(), depuisCle(ECRIT));
   const m = etatMemoire(), travaux = lister('travail'), dossiers = lister('dossier');
+  const vues = m.toutes.filter(c => m.etats.has(c.id)).length;
   const liste = h('ol', { class: 'programme' });
   const dessiner = () => {
     const j = jour();
     const blocs = programme({ minutes: reglages().duree, dues: m.dues.length, nouvelles: m.nouvelles.length, sujets: contenu.sujets, travaux, duels: contenu.duels, duelsFaits: lister('duel'), dossiers: contenu.dossiers, travauxDossier: dossiers,
-      periodisations: contenu.periodisations, periodisationsFaites: lister('periodisation'), chronologies: contenu.questions.filter(q => q.matiere === 'histoire'), chronologiesFaites: lister('chronologie') });
+      periodisations: contenu.periodisations, periodisationsFaites: lister('periodisation'), chronologies: contenu.questions.filter(q => q.matiere === 'histoire'), chronologiesFaites: lister('chronologie'),
+      localisations: contenu.cartes.map(c => ({ id: c.id.slice(2), titre: c.titre })), localisationsFaites: lister('localisation'), prioritaires: semaine.questions.filter(q => !semaine.composees.includes(q)) });
     remplacer(liste, blocs.map(b => {
       const fait = j.faits.includes(b.id);
       return h('li', { class: fait ? 'fait' : '' },
@@ -32,11 +36,6 @@ export function aujourdhui() {
   };
   dessiner();
 
-  const bilan = q => {
-    const c = m.toutes.filter(x => x.fiche?.questionId === q.id), sujets = contenu.sujets.filter(s => s.questionId === q.id);
-    return { q, total: c.length, vues: c.filter(x => m.etats.has(x.id)).length, solides: c.filter(x => (m.etats.get(x.id)?.boite ?? 0) >= 4).length,
-      sujets: sujets.length, travailles: new Set(travaux.map(w => w.sujetId).filter(s => sujets.some(x => x.id === s))).size };
-  };
   const r = reglages(), aDesDonnees = m.etats.size + travaux.length + dossiers.length > 0;
   const depuis = r.dernierExport ? joursEntre(r.dernierExport, Date.now()) : null;
 
@@ -49,7 +48,8 @@ export function aujourdhui() {
     liste,
     aDesDonnees && (depuis === null || depuis >= 7) && h('p', { class: 'note' },
       depuis === null ? "Votre travail n'existe que sur cet appareil. " : `Dernière sauvegarde il y a ${depuis} jours. `, lien('Exporter une sauvegarde', '#/reglages')),
-    h('section', {}, h('h2', {}, 'Où j\'en suis'), contenu.questions.map(bilan).map(b => h('div', { class: 'avance' }, h('h3', {}, b.q.titre),
-      progression(b.vues, b.total, `${b.vues} cartes vues sur ${b.total}, dont ${b.solides} bien ancrées`),
-      h('p', { class: 'discret' }, `${b.travailles} sujet${b.travailles > 1 ? 's' : ''} travaillé${b.travailles > 1 ? 's' : ''} sur ${b.sujets}`)))));
+    h('section', {}, h('h2', {}, 'Cette semaine'),
+      h('p', {}, semaine.revision ? 'Révision de toutes les questions.' : h('strong', {}, semaine.questions.map(q => question(q).titre).join(' ; '))),
+      progression(vues, m.toutes.length, `${vues} carte${vues > 1 ? 's' : ''} vue${vues > 1 ? 's' : ''} sur ${m.toutes.length}, toutes questions réunies`),
+      h('a', { class: 'bouton clair', href: '#/bord' }, 'Ouvrir le tableau de bord')));
 }

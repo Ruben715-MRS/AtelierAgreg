@@ -82,6 +82,23 @@ Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelle
 | Alliés de Taïwan | 12 États en avril 2026. Liste des trois États du Pacifique non confirmée par une source ouverte | Partiel |
 | Raffestin (1993), Laporte (2016) | Textes non lus | À vérifier |
 
+### France, contrôlée au lot 4
+
+| Contenu | Constat | Statut |
+|---|---|---|
+| « 22 métropoles » | **21** au 1er janvier 2026 (DGCL). Lyon est une collectivité territoriale à part | Vérifié |
+| Grand Reims, 143 communes | Exact ; c'est une **communauté urbaine** (303 136 habitants) | Vérifié |
+| « Loi ZAN » | Un **objectif** de la loi Climat et résilience de 2021, modifié par une loi du 20 juillet 2023. De nouveaux assouplissements sont discutés | Vérifié |
+| Toutes les collectivités d'outre-mer rangées parmi les PTOM | **Saint-Martin** est une région ultrapériphérique | Vérifié |
+| Mayotte, « 500 000 habitants » | 323 153 au 1er janvier 2026, d'après un recensement exhaustif. Le chiffre reste contesté par des élus | Vérifié |
+| « Exception démographique » française | Dépassée : solde naturel négatif en 2025 (−6 000) | Vérifié |
+| Verkor et ProLogium présentés au même stade | Verkor est inaugurée (décembre 2025). Rien de comparable n'a été établi pour ProLogium | Verkor vérifié |
+| Causses et Cévennes à l'Unesco « depuis 2020 » (rapport 2020 du jury) | Inscription en **2011** selon l'Unesco. Page de l'Unesco non ouverte | À vérifier |
+| « Premier parc éolien en mer », 80 éoliennes, 480 MW | Aucune page ouverte ne le confirme | Écarté des fiches |
+| Autonomie de la Corse | Votée par l'Assemblée le 23 juin 2026, **rejetée par le Sénat le 26 octobre 2026** | Vérifié, à suivre |
+| Guilluy, « France périphérique » | Très discuté (Charmes, Cordobes) : à citer pour le débat, jamais comme preuve | Vérifié par ses critiques |
+| Estèbe (2013), Vanier (2008) | Textes non ouverts | À vérifier |
+
 ## 4. Les deux dépôts
 
 ### ThesAgreg (45 auteurs, 122 mots, 7 duels)
@@ -105,7 +122,7 @@ Pacifique 43, Amériques 51, Campagne 43, Santé 36, État 35, France 24, plus u
 
 ## 5. Trous
 
-1. **France** : la question la plus pauvre partout. C'est une question nouvelle, donc un risque.
+1. **France** : la question la plus pauvre partout. C'est une question nouvelle, donc un risque. Au lot 4, elle passe à 79 cartes, dont 75 vérifiées, et deux sujets tombés (2020 et 2023). **Aucun manuel de concours n'a été lu.**
 2. **Amériques** : aucune lettre de cadrage dans le programme officiel, qui ne donne que l'intitulé. Repli : lettre de cadrage de l'agrégation d'histoire (lue, bornes 1560-1660) et bibliographie d'été de Paris 1 (lue).
 3. **Santé hors de France** : exemples rares et sans source.
 4. **Croquis** : aucun modèle dans les notes, alors que c'est décisif.
@@ -122,6 +139,7 @@ Pacifique 43, Amériques 51, Campagne 43, Santé 36, État 35, France 24, plus u
 
 - Lettre de cadrage Amériques (agrégation d'histoire, p. 5-9) : https://www.devenirenseignant.gouv.fr/media/20305/download
 - Autres liens Amériques et Campagne : dans chaque fiche de l'application
+- Liens France : dans chaque fiche de l'application (`public/contenu/sources.json`)
 - Bougainville : https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote
 - Salomon : https://www.abc.net.au/news/2026-11-24/china-solomon-islands-security-pact-australia/107421976
 - Nouvelle-Calédonie : https://lcp.fr/actualites/nouvelle-caledonie-l-assemblee-nationale-rejette-le-projet-de-loi-constitutionnelle

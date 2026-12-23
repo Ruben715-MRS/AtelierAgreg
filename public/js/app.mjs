@@ -8,6 +8,8 @@ import { travail } from './ecrans/travail.mjs';
 import { memoire, seance } from './ecrans/memoire.mjs';
 import { duel } from './ecrans/duels.mjs';
 import { exercices, chronologie, periodisation } from './ecrans/exercices.mjs';
+import { localisation } from './ecrans/localisation.mjs';
+import { bord } from './ecrans/bord.mjs';
 import { listeFiches, fiche } from './ecrans/fiches.mjs';
 import { ecranReglages } from './ecrans/reglages.mjs';
 
@@ -18,10 +20,10 @@ const ONGLETS = [
   ['exercices', 'Exercices', ['M12 4v16', 'M5 8h14', 'M5 8l-2 6h5z', 'M19 8l-3 6h5z']],
   ['fiches', 'Fiches', ['M5 4h11l3 3v13H5z', 'M8 10h8', 'M8 14h8']],
 ];
-const PARENTS = { sujet: 'composer', travail: 'composer', dossier: 'composer', fiche: 'fiches', duels: 'exercices', chronologie: 'exercices', periodisation: 'exercices' };
+const PARENTS = { sujet: 'composer', travail: 'composer', dossier: 'composer', fiche: 'fiches', duels: 'exercices', chronologie: 'exercices', periodisation: 'exercices', localisation: 'exercices', bord: 'aujourdhui' };
 const ROUTES = {
   aujourdhui, composer, sujet: presenterSujet, dossier, travail,
-  memoire: (a, ...r) => a === 'seance' ? seance(...r) : memoire(), exercices, duels: id => id ? duel(id) : exercices('duels'), chronologie, periodisation,
+  memoire: (a, ...r) => a === 'seance' ? seance(...r) : memoire(), exercices, duels: id => id ? duel(id) : exercices('duels'), chronologie, periodisation, localisation, bord,
   fiches: listeFiches, fiche, reglages: ecranReglages,
 };
 

@@ -1,0 +1,131 @@
+[
+ {
+  "id": "du-fr-deux-france",
+  "sujet": "Y a-t-il deux France ?",
+  "auteurs": [
+   "a-guilluy",
+   "a-charmes",
+   "a-davezies",
+   "a-gravier"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-guilluy",
+     "a-charmes"
+    ],
+    "tension": "Une coupure nette, ou des inégalités emboîtées.",
+    "arguments": [
+     "Guilluy oppose des métropoles gagnantes à une France périphérique délaissée.",
+     "Charmes montre des couronnes aisées autour de villes pauvres : l'inégalité est aussi locale."
+    ],
+    "depassement": "La question n'est pas « combien de France ? », mais à quelle échelle l'écart devient visible."
+   },
+   {
+    "auteurs": [
+     "a-gravier",
+     "a-davezies"
+    ],
+    "tension": "Une capitale qui prend, ou des richesses qui circulent.",
+    "arguments": [
+     "Gravier voit Paris vider le reste du pays.",
+     "Davezies montre que retraites, salaires publics et prestations redistribuent la richesse produite."
+    ],
+    "depassement": "Le centre peut concentrer la production sans concentrer tous les revenus."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-fr-metropoles",
+  "sujet": "Faut-il tout miser sur les métropoles ?",
+  "auteurs": [
+   "a-bouba-olga",
+   "a-davezies",
+   "a-estebe",
+   "a-guilluy"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-bouba-olga",
+     "a-davezies"
+    ],
+    "tension": "Critiquer la concentration, ou suivre la redistribution.",
+    "arguments": [
+     "Bouba-Olga et Grossetti réfutent l'idée que seules les métropoles créent la richesse.",
+     "Davezies admet leur poids productif, mais montre ce qu'elles redistribuent."
+    ],
+    "depassement": "Distinguer où l'on produit, où l'on vit et où l'on dépense."
+   },
+   {
+    "auteurs": [
+     "a-estebe",
+     "a-guilluy"
+    ],
+    "tension": "Aider des personnes, ou défendre des lieux.",
+    "arguments": [
+     "Estèbe demande de viser les personnes, où qu'elles vivent.",
+     "Guilluy défend des territoires qu'il juge sacrifiés."
+    ],
+    "depassement": "Une politique peut viser les deux : encore faut-il dire pour quel droit."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-fr-rural",
+  "sujet": "Les campagnes françaises renaissent-elles ?",
+  "auteurs": [
+   "a-kayser",
+   "a-rieutort",
+   "a-charmes",
+   "a-depraz"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-kayser",
+     "a-depraz"
+    ],
+    "tension": "Une renaissance, ou des marges.",
+    "arguments": [
+     "Kayser décrit dès 1990 un espace rural qui trouve d'autres fonctions.",
+     "Depraz rappelle que des marges subsistent, subies ou choisies."
+    ],
+    "depassement": "La renaissance existe, mais elle trie les lieux."
+   },
+   {
+    "auteurs": [
+     "a-rieutort",
+     "a-charmes"
+    ],
+    "tension": "Par l'agriculture, ou par la ville proche.",
+    "arguments": [
+     "Rieutort voit l'agriculture se rattacher aux lieux par la qualité.",
+     "Charmes explique le retour d'habitants par la périurbanisation."
+    ],
+    "depassement": "Deux moteurs différents : ils ne concernent pas les mêmes campagnes."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]

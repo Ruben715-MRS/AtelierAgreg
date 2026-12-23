@@ -6,13 +6,15 @@ import { controler } from '../outils/schema.mjs';
 import { charger, valider } from '../outils/valider.mjs';
 import { produire } from '../outils/generer-sw.mjs';
 import { noter, echeance, estDue, file, proposer } from '../public/js/repetition.mjs';
-import { depuisCle, ajouterJours, joursEntre } from '../public/js/dates.mjs';
+import { depuisCle, ajouterJours, joursEntre, cleJour, enClair } from '../public/js/dates.mjs';
 import { lireAnki, enTexte } from '../public/js/anki.mjs';
 import { exporter, lireExport, fusionner } from '../public/js/sauvegarde.mjs';
 import { programme, choisirSujet, choisirExercice, etapeSuivante, avancement, avancementDossier, estFiniDossier } from '../public/js/programme.mjs';
 import { nouveauCroquis, legendeTexte, remarques, croquisPret } from '../public/js/croquis.mjs';
 import { texteCorrection, texteDossier } from '../public/js/correction.mjs';
 import { etendue, ecart, lireAnnee, tirerDates, corrigerChronologie } from '../public/js/histoire.mjs';
+import { projeter, situer, distance, tirerLieux, corrigerLieux, arrondir } from '../public/js/localisation.mjs';
+import { lundi, retroplanning, rythme, estFaible, criteresFaibles, manques } from '../public/js/bord.mjs';
 import { typo } from '../public/js/dom.mjs';
 
 const j = cle => depuisCle(cle) + 10 * 3600000;
@@ -37,6 +39,8 @@ test('le validateur refuse les entorses à la fiabilité', () => {
     [c => { delete c.sujets.find(s => s.epreuve === 'histoire' && s.guide).guide.periodisation; }, /pas de periodisation/],
     [c => { delete c.sujets.find(s => s.epreuve === 'composition' && s.guide).guide.croquis; }, /pas de croquis/],
     [c => { delete c.exemples.find(e => e.id === 'e-am-potosi').periode; }, /e-am-potosi n'est pas daté/],
+    [c => { c.lieux.find(l => l.id === 'l-lyon').lat = 12; }, /l-lyon : hors de sa carte/],
+    [c => { c.lieux[0].exemples = ['e-fantome']; }, /renvoi inconnu/],
     [c => { c.exemples[1].id = c.exemples[0].id; }, /en double/],
     [c => { c.notions[0].invente = 1; }, /n'est pas prévu/],
   ];
@@ -45,7 +49,7 @@ test('le validateur refuse les entorses à la fiabilité', () => {
 });
 
 test('chaque question a le contenu promis', () => {
-  assert.deepEqual(index.questions.map(q => q.id), ['sante', 'etat', 'pacifique', 'ameriques', 'campagne']);
+  assert.deepEqual(index.questions.map(q => q.id), ['sante', 'etat', 'pacifique', 'france', 'ameriques', 'campagne']);
   for (const { id, matiere } of index.questions) {
     const ex = parQuestion(id, 'exemples').filter(e => e.statut === 'verifie'), sujets = parQuestion(id, 'sujets');
     assert.ok(ex.length >= 15, `${id} : ${ex.length} exemples vérifiés`);
@@ -54,7 +58,7 @@ test('chaque question a le contenu promis', () => {
       assert.ok(parQuestion(id, 'exemples').every(e => e.periode), `${id} : exemples datés`);
       assert.ok(parQuestion(id, 'periodisations').length >= 4 && sujets.every(s => s.epreuve === 'histoire'), id);
     } else {
-      assert.ok(ex.filter(e => e.horsFrance).length * 2 >= ex.length, id);
+      assert.ok(id === 'france' || ex.filter(e => e.horsFrance).length * 2 >= ex.length, id);
       assert.equal(new Set(ex.flatMap(e => e.echelles)).size, 5, `${id} : cinq échelles`);
     }
     assert.ok(parQuestion(id, 'duels').length >= 3 && sujets.length >= 8, id);
@@ -166,6 +170,56 @@ test('chronologie : écarts, ordre, choix des dates', () => {
   assert.deepEqual(tirerDates(D, [{ vues: ['a', 'b', 'e'], reponses: { a: 1590, b: 1700 } }], 3).map(d => d.id).sort(), ['b', 'c', 'e'], 'les dates manquées reviennent avant les dates sues');
 });
 
+test('localisation : projection, tirage, correction', () => {
+  const { cartes, lieux } = charger(), carte = id => cartes.find(c => c.id === `c-${id}`), lieu = id => lieux.find(l => l.id === id);
+  for (const l of lieux) { const p = situer(carte(l.carte), projeter(carte(l.carte), l)); assert.ok(distance(p, l) < 1, l.id); }
+  for (const c of cartes) assert.ok(lieux.filter(l => `c-${l.carte}` === c.id).length >= 16, c.id);
+  assert.ok(Math.abs(distance(lieu('l-marseille'), lieu('l-lyon')) - 277) < 10);
+  assert.ok(projeter(carte('pacifique'), lieu('l-papeete')).x > projeter(carte('pacifique'), lieu('l-suva')).x, 'la carte franchit la ligne de changement de date');
+  assert.ok(situer(carte('france'), projeter(carte('france'), lieu('l-reims'))).lon > 4);
+  const L = ['a', 'b', 'c'].map(id => ({ id }));
+  assert.deepEqual(tirerLieux(L, [{ vues: ['a', 'b'], justes: ['a'] }], 2).map(l => l.id), ['c', 'b'], 'un lieu manqué revient avant un lieu su');
+  const f = carte('france'), r = corrigerLieux(f, [lieu('l-lyon'), lieu('l-reims'), lieu('l-dijon')], { 'l-lyon': projeter(f, lieu('l-lyon')), 'l-reims': projeter(f, lieu('l-marseille')) });
+  assert.deepEqual(r.map(x => x.juste), [true, false, false]); assert.equal(r[2].km, null); assert.ok(r[1].km > 600);
+  assert.equal(arrondir(4), 10); assert.equal(arrondir(337), 350); assert.equal(arrondir(4321), 4300);
+});
+
+test('rétroplanning : toutes les questions avant la révision, sans changer en cours de semaine', () => {
+  const questions = ['a', 'b', 'c', 'd', 'e', 'f'].map((id, i) => ({ id, couverture: i === 5 ? 0 : .1 * (i + 1) }));
+  const plan = (date, autres = {}) => retroplanning({ maintenant: j(date), questions, ...autres });
+  assert.equal(cleJour(lundi(j('2026-12-27'))), '2026-12-21'); assert.equal(cleJour(lundi(j('2026-12-28'))), '2026-12-28');
+  const p = plan('2026-12-23');
+  assert.deepEqual(p[0].questions, ['f'], 'la moins couverte d\'abord');
+  assert.deepEqual(p.flatMap(s => s.questions).sort(), ['a', 'b', 'c', 'd', 'e', 'f']);
+  assert.deepEqual(p.filter(s => s.revision).map(s => cleJour(s.lundi)), ['2027-02-01', '2027-02-08', '2027-02-15']);
+  assert.deepEqual(plan('2026-12-23', { fixee: ['c'] })[0].questions, ['c']);
+  assert.deepEqual(plan('2026-12-23', { fixee: ['c'] }).flatMap(s => s.questions).sort(), ['a', 'b', 'c', 'd', 'e', 'f']);
+  const tard = plan('2027-01-20', { passees: { f: 1 } });
+  assert.deepEqual(tard.map(s => s.questions.length), [3, 2, 0, 0, 0], 'plusieurs questions par semaine si le temps manque');
+  assert.ok(plan('2027-02-10').every(s => s.revision)); assert.deepEqual(plan('2027-02-22'), []);
+  const toutes = plan('2026-12-23', { passees: { a: 1, b: 1, c: 1, d: 1, e: 1, f: 1 } });
+  assert.ok(toutes.filter(s => !s.revision).every(s => s.questions.length === 1));
+});
+
+test('tableau de bord : rythme et points faibles', () => {
+  assert.deepEqual(rythme({ restantes: 355, maintenant: j('2026-12-23'), recentes: { jours: 0, nouvelles: 0 } }), { jours: 46, necessaire: 8, constate: null });
+  assert.equal(rythme({ restantes: 10, maintenant: j('2027-02-12'), recentes: { jours: 7, nouvelles: 30 } }).necessaire, 10);
+  assert.ok(estFaible({ dernier: 'rate', echecs: 1, boite: 1 })); assert.ok(!estFaible({ dernier: 'su', echecs: 1, boite: 2 })); assert.ok(estFaible({ dernier: 'su', echecs: 3, boite: 2 })); assert.ok(!estFaible(undefined));
+  const C = [{ id: 'x' }, { id: 'y' }, { id: 'z' }];
+  assert.deepEqual(criteresFaibles([{ maj: 1, evaluation: { x: 0, y: 2 } }, { maj: 2, evaluation: { x: 1, y: 2, z: 1 } }, { maj: 3 }], C).map(x => x.c.id), ['x', 'z']);
+  assert.deepEqual(manques([{ maj: 2, vues: ['a', 'b'], justes: ['a'] }, { maj: 1, vues: ['a', 'c'], justes: ['c'] }], (p, id) => p.justes.includes(id)), ['b'], 'seul le dernier passage compte');
+  assert.equal(enClair(depuisCle('2027-02-01')), '1er février'); assert.equal(enClair(depuisCle('2027-02-11')), '11 février');
+});
+
+test('programme : la question de la semaine passe devant', () => {
+  const sujets = index.questions.flatMap(q => parQuestion(q.id, 'sujets'));
+  assert.equal(choisirSujet(sujets, [], [], [], ['france']).sujet.questionId, 'france');
+  assert.equal(choisirSujet(sujets, [], [], [], []).sujet.questionId, 'sante');
+  const cartes = ['a', 'b', 'c'].map((id, i) => ({ id, priorite: i === 2 ? 2 : 1 }));
+  assert.equal(file(cartes, new Map(), { maintenant: j('2026-12-23'), nouvellesMax: 1, devant: c => c.id === 'c' }).nouvelles[0].id, 'c');
+  assert.equal(choisirExercice({ duels: [], duelsFaits: [], localisations: [{ id: 'france', titre: 'France' }] }).lien, '#/localisation/france');
+});
+
 test('croquis : légende composée, anciens croquis lisibles, constats utiles', () => {
   const ancien = { titre: 'T', echelle: '', legende: '1. Foyers', place: '' };
   assert.ok(croquisPret(ancien)); assert.equal(legendeTexte(ancien), '1. Foyers');
@@ -205,7 +259,7 @@ test('composition d\'histoire : étapes et texte de correction', () => {
     periode: { debut: 'POURQUOI 1815', fin: '', cesures: [{ date: '1945', raison: 'Pénurie' }, { date: '', raison: '' }] },
     parties: [{ titre: '', sousParties: [{ titre: '', exemples: [{ libre: 'Exemple sans titre' }] }] }, { titre: 'Travailler ensemble', dates: '1815-1880', sousParties: [{ titre: 'A', exemples: [{ ref: 'e-ca-nans' }] }] }] };
   assert.equal(etapeSuivante({ ...w, periode: undefined }), 'periode'); assert.equal(etapeSuivante(w), 'problematique');
-  const t = texteCorrection({ travail: w, sujet, question: index.questions[4], criteres: c.jury.filter(x => x.epreuve === 'histoire'), trouver: id => tous.find(x => x.id === id), source: id => c.sources.find(s => s.id === id), nommer: x => x.titre ?? x.nom, echelles: { local: 'Local', regional: 'Régional' } });
+  const t = texteCorrection({ travail: w, sujet, question: index.questions.find(q => q.id === 'campagne'), criteres: c.jury.filter(x => x.epreuve === 'histoire'), trouver: id => tous.find(x => x.id === id), source: id => c.sources.find(s => s.id === id), nommer: x => x.titre ?? x.nom, echelles: { local: 'Local', regional: 'Régional' } });
   for (const m of [/la composition d'histoire/, /tombé au concours, session 2026/, /POURQUOI 1815/, /Césure, 1945 : Pénurie/, /MON DÉBAT/, /II\. Travailler ensemble \(1815-1880\)/, /Exemple sans titre/, /\(Doubs, XIXe siècle\)/, /Mon avis : absent/, /historiographie/]) assert.match(t, m);
   assert.doesNotMatch(t, /undefined|null|\[object|CROQUIS|croquis/);
 });

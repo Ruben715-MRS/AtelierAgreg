@@ -1,0 +1,577 @@
+[
+ {
+  "id": "n-fr-cadrage",
+  "terme": "Cadrer la question « La France »",
+  "question": "Quelles sont les trois exigences de cadrage du programme sur la France ?",
+  "attendus": [
+   "Territoires continentaux, insulaires et maritimes, outre-mer compris",
+   "Union européenne et mondialisation",
+   "Des acteurs qui ne se réduisent pas aux institutions"
+  ],
+  "reponse": "Le programme veut la France « dans toutes ses dimensions, thématiques et régionales », outre-mer compris. Il demande d'inscrire chaque réflexion dans l'Union européenne et la mondialisation. Il refuse de réduire les acteurs aux seules institutions : habitants, associations, collectifs et entreprises comptent.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 8
+   },
+   {
+    "id": "prog-2027",
+    "page": 9
+   }
+  ],
+  "priorite": 1,
+  "piege": "Traiter l'outre-mer dans un seul paragraphe, en fin de copie."
+ },
+ {
+  "id": "n-fr-territorialisation",
+  "terme": "Territorialisation, déterritorialisation, reterritorialisation",
+  "question": "Que désignent les trois mots en « -territorialisation », et avec quel exemple agricole ?",
+  "attendus": [
+   "Appropriation d'un espace par des acteurs",
+   "Dé- : l'activité se détache du lieu",
+   "Re- : elle s'y rattache, par la qualité ou la proximité",
+   "Exemple : filières exportatrices contre produits de terroir"
+  ],
+  "reponse": "Le programme en fait le fil de la question. L'agriculture en donne l'exemple le plus sûr : le rapport 2020 oppose des filières productivistes déterritorialisées à une reterritorialisation par les filières de qualité et de proximité, d'après Rieutort.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 9
+   },
+   {
+    "id": "r20",
+    "page": 18
+   },
+   {
+    "id": "r20",
+    "page": 19
+   },
+   {
+    "id": "r20",
+    "page": 20
+   }
+  ],
+  "priorite": 1,
+  "piege": "Aligner les trois mots sans montrer qui agit."
+ },
+ {
+  "id": "n-fr-metropolisation",
+  "terme": "Métropolisation et statut de métropole",
+  "question": "Pourquoi ne pas confondre la métropolisation et les métropoles au sens de la loi ?",
+  "attendus": [
+   "Un processus : concentration des fonctions de commandement",
+   "Un statut : une intercommunalité créée par la loi",
+   "21 métropoles au 1er janvier 2026",
+   "Lyon : collectivité à part"
+  ],
+  "reponse": "La métropolisation est un processus économique et spatial. La métropole est aussi un statut d'intercommunalité : la liste officielle en compte 21 au 1er janvier 2026, de Paris (7,19 millions d'habitants) à Brest (219 395). Lyon n'y figure pas, car c'est une collectivité territoriale.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "dgcl-metropoles"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Écrire « 22 métropoles », comme le font vos notes, sans expliquer le cas de Lyon."
+ },
+ {
+  "id": "n-fr-aav",
+  "terme": "Aire d'attraction d'une ville",
+  "question": "Comment l'Insee définit-il l'aire d'attraction d'une ville ?",
+  "attendus": [
+   "Un pôle de population et d'emploi",
+   "Une couronne : au moins 15 % des actifs travaillent dans le pôle",
+   "699 aires, 93 % de la population",
+   "A remplacé l'aire urbaine"
+  ],
+  "reponse": "Une aire réunit un pôle et une couronne, formée des communes dont au moins 15 % des actifs occupés travaillent dans le pôle. 93 % des habitants vivent dans l'une des 699 aires ; celle de Paris en concentre près d'un sur cinq.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-aav"
+   },
+   {
+    "id": "insee-def-aav"
+   }
+  ],
+  "priorite": 1,
+  "piege": "En conclure que 93 % des Français sont des urbains : l'aire mesure une influence, pas un paysage."
+ },
+ {
+  "id": "n-fr-unite-urbaine",
+  "terme": "Unité urbaine",
+  "question": "Quels deux critères définissent l'unité urbaine ?",
+  "attendus": [
+   "Continuité du bâti : pas de coupure de plus de 200 mètres",
+   "Au moins 2 000 habitants",
+   "Un critère de forme, et non de fonction"
+  ],
+  "reponse": "L'unité urbaine repose sur le bâti continu (pas de coupure de plus de 200 mètres) et sur un seuil de 2 000 habitants. Elle décrit une forme, l'aire d'attraction décrit une influence.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-def-uu"
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'employer comme synonyme de ville."
+ },
+ {
+  "id": "n-fr-rural",
+  "terme": "Définir le rural",
+  "question": "Quelle définition du rural l'Insee emploie-t-il depuis 2020, et que change-t-elle ?",
+  "attendus": [
+   "Avant : ce qui n'est pas urbain",
+   "Depuis : communes peu denses et très peu denses",
+   "88 % des communes, un tiers de la population",
+   "Croisée avec l'influence des pôles"
+  ],
+  "reponse": "Jusqu'en 2020, le rural était défini en creux, comme ce qui n'appartenait pas à une unité urbaine. Il réunit désormais les communes peu ou très peu denses : 88 % des communes et 33 % de la population. L'influence des pôles d'emploi distingue ensuite rural autonome et rural sous influence.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-rural"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Dire « la France est urbaine à 80 % » sans préciser la définition."
+ },
+ {
+  "id": "n-fr-bassins",
+  "terme": "Bassin de vie et zone d'emploi",
+  "question": "Bassin de vie ou zone d'emploi : que mesure chacun ?",
+  "attendus": [
+   "Bassin de vie : accès aux équipements et services courants",
+   "Zone d'emploi : lieux où l'on vit et travaille",
+   "L'emploi ne définit plus le bassin de vie depuis 2012"
+  ],
+  "reponse": "Le bassin de vie est le plus petit territoire où les habitants accèdent aux équipements et services les plus courants. Avant 2012, sa définition comptait aussi l'emploi. La zone d'emploi repose sur les déplacements entre domicile et travail.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-def-bv"
+   },
+   {
+    "id": "insee-def-ze"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Définir le bassin de vie par l'emploi."
+ },
+ {
+  "id": "n-fr-epci",
+  "terme": "L'intercommunalité en chiffres",
+  "question": "Combien de communes et d'intercommunalités à fiscalité propre au 1er janvier 2026 ?",
+  "attendus": [
+   "34 875 communes",
+   "1 252 intercommunalités à fiscalité propre",
+   "Un tiers de la population par grande catégorie"
+  ],
+  "reponse": "La France compte 34 875 communes et 1 252 intercommunalités à fiscalité propre au 1er janvier 2026. Un tiers des habitants vit dans une métropole ou une communauté urbaine, un tiers dans une communauté d'agglomération, un tiers dans une communauté de communes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "dgcl-bis-206"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Confondre la commune, collectivité territoriale, et l'intercommunalité, établissement public."
+ },
+ {
+  "id": "n-fr-decentralisation",
+  "terme": "Déconcentration, décentralisation, différenciation",
+  "question": "Quelle différence entre déconcentrer, décentraliser et différencier ?",
+  "attendus": [
+   "Déconcentrer : l'État agit par ses services locaux",
+   "Décentraliser : des collectivités élues reçoivent des compétences",
+   "Différencier : des règles ou des compétences qui varient selon les lieux",
+   "La loi 3DS réunit les trois mots"
+  ],
+  "reponse": "Déconcentrer, c'est rapprocher les services de l'État sans perdre la décision. Décentraliser, c'est la confier à des élus locaux. Différencier, c'est admettre que la règle varie. La loi du 21 février 2022 porte les trois mots dans son titre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 10
+   },
+   {
+    "id": "ecologie-3ds"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Employer déconcentration pour décentralisation : l'erreur se voit tout de suite."
+ },
+ {
+  "id": "n-fr-reforme-regions",
+  "terme": "La réforme territoriale de 2014-2015",
+  "question": "Quels textes ont redessiné la carte territoriale en 2014 et 2015 ?",
+  "attendus": [
+   "MAPTAM, 27 janvier 2014 : les métropoles",
+   "16 janvier 2015 : de 22 à 13 régions en métropole",
+   "NOTRe, 7 août 2015 : compétences et seuil de 15 000 habitants",
+   "Fin de la clause de compétence générale des régions et départements"
+  ],
+  "reponse": "Trois lois se suivent. La première affirme les métropoles, la deuxième ramène les régions métropolitaines de 22 à 13, la troisième renforce les régions et relève le seuil des intercommunalités de 5 000 à 15 000 habitants, avec des dérogations.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "an-reforme"
+   },
+   {
+    "id": "ecologie-notre"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Attribuer la nouvelle carte des régions à la loi NOTRe : c'est la loi du 16 janvier 2015."
+ },
+ {
+  "id": "n-fr-outremer-statuts",
+  "terme": "Statuts ultramarins et Union européenne",
+  "question": "RUP ou PTOM : quels territoires français, et quelle différence ?",
+  "attendus": [
+   "RUP : dans l'Union, droit européen adapté (article 349)",
+   "Six RUP françaises : Guadeloupe, Guyane, Martinique, Mayotte, La Réunion, Saint-Martin",
+   "PTOM : associés, hors de l'Union"
+  ],
+  "reponse": "Les régions ultrapériphériques font partie de l'Union : la France en compte six sur neuf. Les pays et territoires d'outre-mer lui sont seulement associés. Saint-Martin est une collectivité d'outre-mer et pourtant une région ultrapériphérique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "touteleurope-rup"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Superposer les statuts français et européens : vos notes rangent toutes les collectivités parmi les PTOM."
+ },
+ {
+  "id": "n-fr-zee",
+  "terme": "La France maritime",
+  "question": "Quel poids l'outre-mer a-t-il dans l'espace maritime français ?",
+  "attendus": [
+   "Environ 11 millions de km² avec le plateau continental",
+   "97 % outre-mer",
+   "20 000 km de côtes"
+  ],
+  "reponse": "La France exerce des droits sur un espace maritime proche de 11 millions de km², dont 97 % outre-mer. Ce n'est pas un territoire comme un autre : dans la zone économique exclusive, l'État a des droits sur les ressources, pas une pleine souveraineté.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sdes-mer"
+   },
+   {
+    "id": "zee-shom"
+   },
+   {
+    "id": "onu-cnudm"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Écrire « deuxième territoire du monde » : c'est une zone de droits, peu exploitée."
+ },
+ {
+  "id": "n-fr-littoral",
+  "terme": "Littoral",
+  "question": "Comment définir le littoral en géographie ?",
+  "attendus": [
+   "Une interface d'épaisseur variable, et non un trait",
+   "Entre avant-pays maritime et arrière-pays terrestre",
+   "Au sens de la loi : les communes littorales",
+   "Loi Littoral, sans e, avec majuscule"
+  ],
+  "reponse": "Le rapport 2019 définit le littoral comme une zone de contact d'épaisseur variable entre terre et mer. Il est convoité, fragile et limité, donc conflictuel. Le Conservatoire du littoral (1975) y achète des terrains pour les préserver et les ouvrir au public.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r19",
+    "page": 33
+   },
+   {
+    "id": "r19",
+    "page": 35
+   }
+  ],
+  "priorite": 1,
+  "piege": "Réduire le littoral au trait de côte, ou écrire « loi Littorale »."
+ },
+ {
+  "id": "n-fr-solde-naturel",
+  "terme": "Un solde naturel devenu négatif",
+  "question": "Que s'est-il passé en 2025 dans la démographie française ?",
+  "attendus": [
+   "Solde naturel de −6 000, premier négatif depuis la fin de la guerre",
+   "69,1 millions d'habitants au 1er janvier 2026",
+   "Croissance due au solde migratoire",
+   "1,56 enfant par femme"
+  ],
+  "reponse": "En 2025, les décès dépassent les naissances pour la première fois depuis la fin de la Seconde Guerre mondiale. La population atteint 69,1 millions, portée par le solde migratoire (+176 000). Les 65 ans ou plus forment 22 % des habitants, presque autant que les moins de 20 ans.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-bilan-2025"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Reprendre « la France, exception démographique européenne » : cela ne tient plus."
+ },
+ {
+  "id": "n-fr-vieillissement",
+  "terme": "Vieillissement et gérontocroissance",
+  "question": "Quelle différence entre vieillissement et gérontocroissance ?",
+  "attendus": [
+   "Vieillissement : la part des personnes âgées augmente",
+   "Gérontocroissance : leur nombre augmente",
+   "Creuse vieillie, Nord nombreux : plus de 30 % contre 400 000 personnes"
+  ],
+  "reponse": "Le vieillissement est une part, la gérontocroissance un nombre. La Creuse dépasse 30 % de personnes de 65 ans ou plus, mais n'en compte que 35 000 ; le Nord, jeune en proportion, en compte plus de 400 000. Les besoins ne se lisent donc pas sur la seule carte des parts.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 26
+   },
+   {
+    "id": "r23",
+    "page": 27
+   }
+  ],
+  "priorite": 1,
+  "piege": "Ne parler que des campagnes : le jury l'a reproché en 2023."
+ },
+ {
+  "id": "n-fr-periurbanisation",
+  "terme": "Périurbanisation",
+  "question": "Quel mécanisme politique explique en partie l'étalement urbain, selon Charmes ?",
+  "attendus": [
+   "Des milliers de petites communes compétentes en urbanisme",
+   "Les propriétaires fonciers poussent à ouvrir les terrains",
+   "Les nouveaux habitants veulent ensuite fermer la porte"
+  ],
+  "reponse": "Charmes explique l'étalement par l'addition de décisions communales. Les propriétaires demandent d'abord des terrains à bâtir ; puis les nouveaux venus, devenus majoritaires, freinent la construction pour garder leur cadre de vie. La croissance se reporte plus loin.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "charmes-revanche"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Tout expliquer par le « rêve pavillonnaire »."
+ },
+ {
+  "id": "n-fr-gentrification",
+  "terme": "Gentrification, en ville et à la campagne",
+  "question": "Pourquoi la gentrification ne concerne-t-elle pas seulement les centres des métropoles ?",
+  "attendus": [
+   "Remplacement d'une population populaire par une plus aisée",
+   "En ville : logement ancien rénové",
+   "Gentrification rurale : néoruraux et néoagriculteurs"
+  ],
+  "reponse": "Le mot désigne l'arrivée de ménages plus aisés dans un lieu populaire, qui en change le bâti, les prix et les usages. Le rapport 2020 cite la gentrification rurale, étudiée par Pistre, Tommasi et Richard : elle peut accroître les inégalités entre anciens et nouveaux habitants.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r20",
+    "page": 21
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'employer pour toute hausse des prix."
+ },
+ {
+  "id": "n-fr-justice-spatiale",
+  "terme": "Justice spatiale et égalité des territoires",
+  "question": "Faut-il viser l'égalité des territoires ou celle des personnes ?",
+  "attendus": [
+   "Égalité des lieux : mêmes équipements partout",
+   "Équité : donner plus à ceux qui ont moins",
+   "Soutenir un lieu ne suffit pas à soutenir ses habitants"
+  ],
+  "reponse": "Le programme demande de penser inégalités territoriales et justice spatiale. Le débat oppose deux cibles : équiper chaque territoire, ou garantir à chaque personne l'accès aux droits, où qu'elle vive. Les deux ne se recouvrent pas.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 9
+   },
+   {
+    "id": "estebe-2013"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Traiter « égalité » et « équité » comme des synonymes."
+ },
+ {
+  "id": "n-fr-politique-ville",
+  "terme": "Politique de la ville",
+  "question": "Sur quel critère un quartier devient-il prioritaire, et combien y en a-t-il ?",
+  "attendus": [
+   "Un critère de pauvreté monétaire",
+   "1 362 quartiers en métropole en 2024",
+   "5,3 millions d'habitants, 8 % de la population"
+  ],
+  "reponse": "La géographie prioritaire repose sur la concentration de ménages à bas revenus. En 2024, elle compte 1 362 quartiers en métropole, où vivent 5,3 millions de personnes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-qpv"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Confondre politique de la ville et politique urbaine."
+ },
+ {
+  "id": "n-fr-services",
+  "terme": "Accès aux services publics",
+  "question": "Que montre le réseau France services ?",
+  "attendus": [
+   "Lancé après le grand débat de 2019",
+   "2 865 structures labellisées",
+   "Objectif : moins de vingt minutes",
+   "Un guichet n'est pas le retour du service"
+  ],
+  "reponse": "Le Sénat compte 2 865 maisons France services, pour un objectif d'accès en moins de vingt minutes. Le réseau répond au sentiment d'abandon né des fermetures. Il accompagne les démarches, mais ne remplace pas les services disparus.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "senat-france-services"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Conclure à l'égalité d'accès à partir du seul temps de trajet."
+ },
+ {
+  "id": "n-fr-artificialisation",
+  "terme": "Zéro artificialisation nette",
+  "question": "Que prévoit la loi Climat et résilience de 2021 sur les sols ?",
+  "attendus": [
+   "Zéro artificialisation nette en 2050",
+   "Moitié moins d'espaces consommés sur 2021-2031",
+   "Artificialisation et consommation d'espaces : deux mesures",
+   "Objectif contesté, assoupli dès 2023"
+  ],
+  "reponse": "La loi d'août 2021 vise le zéro artificialisation nette en 2050, avec une étape : diviser par deux la consommation d'espaces entre 2021 et 2031. Des élus dénoncent un objectif vertical ; la loi du 20 juillet 2023 a facilité son application, et d'autres assouplissements sont discutés.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ecologie-zan"
+   },
+   {
+    "id": "maireinfo-zan"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Croire que l'objectif interdit de construire."
+ },
+ {
+  "id": "n-fr-vulnerabilite",
+  "terme": "Vulnérabilité et résilience",
+  "question": "Pourquoi un territoire peut-il être vulnérable sans être inondé ?",
+  "attendus": [
+   "Vulnérabilité : potentiel de dommage et capacité à faire face",
+   "Les réseaux propagent la perturbation",
+   "Résilience : absorber et se réorganiser, non revenir à l'identique"
+  ],
+  "reponse": "Reghezza montre qu'il n'est pas nécessaire d'avoir les pieds dans l'eau pour être victime d'une crue : électricité, transports et eau portent la crise au-delà de la zone inondée. La vulnérabilité est donc une propriété du territoire et de ses réseaux.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 9
+   },
+   {
+    "id": "reghezza-crue"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Confondre l'aléa, l'enjeu et la vulnérabilité."
+ },
+ {
+  "id": "n-fr-conflits",
+  "terme": "Conflits d'usage et d'aménagement",
+  "question": "Quels types de conflits le programme invite-t-il à distinguer ?",
+  "attendus": [
+   "Environnementaux",
+   "D'accès aux ressources",
+   "D'usages",
+   "De représentations"
+  ],
+  "reponse": "Le programme cite les conflits environnementaux, d'accès aux ressources, d'usages et de représentations. Un même lieu peut les cumuler. Le conflit révèle les rapports de pouvoir : il participe à la fabrique du territoire et ne se réduit pas à un blocage.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 9
+   }
+  ],
+  "priorite": 1,
+  "piege": "Opposer « élus » et « écologistes » comme deux blocs."
+ },
+ {
+  "id": "n-fr-diagonale",
+  "terme": "Diagonale des faibles densités",
+  "question": "Pourquoi éviter l'expression « diagonale du vide » ?",
+  "attendus": [
+   "Des densités faibles, et non un vide",
+   "Un discontinu, avec des villes et des arrivées",
+   "Une image héritée du « désert français »"
+  ],
+  "reponse": "L'expression décrit une bande de faibles densités, du nord-est au sud-ouest. Elle efface des villes, des arrivées et des contrastes. Le Bras rappelle que les prédictions de désertification se sont révélées fausses : la tendance longue est à l'étalement de l'habitat.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "lebras-desert"
+   }
+  ],
+  "priorite": 2,
+  "piege": "L'employer sans guillemets ni critique."
+ },
+ {
+  "id": "n-fr-habiter",
+  "terme": "Modes d'habiter",
+  "question": "Que recouvre l'expression « modes d'habiter » dans le programme ?",
+  "attendus": [
+   "Pratiques",
+   "Représentations",
+   "Attachements",
+   "Différences de genre, de classe, d'âge et d'origine"
+  ],
+  "reponse": "Le programme demande de partir des pratiques, des représentations et des attachements, et d'observer comment genre, classe, âge et origine changent l'expérience d'un lieu. « Vieillir en France » (2023) appliquait cette entrée.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 9
+   },
+   {
+    "id": "r23",
+    "page": 26
+   }
+  ],
+  "priorite": 1,
+  "piege": "Réduire habiter à se loger."
+ },
+ {
+  "id": "n-fr-presence",
+  "terme": "La France hors de France",
+  "question": "Comment la France est-elle présente hors de son territoire ?",
+  "attendus": [
+   "1 784 975 inscrits au registre consulaire en janvier 2026",
+   "Inscription volontaire : le nombre réel est plus élevé",
+   "Réseaux : consulats, lycées, bases, entreprises"
+  ],
+  "reponse": "Le programme inclut la présence française hors de France. Au 1er janvier 2026, 1 784 975 personnes étaient inscrites au registre consulaire. L'inscription est volontaire : le registre ne mesure qu'une partie de la population.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "asfe-registre"
+   }
+  ],
+  "priorite": 2,
+  "piege": "Donner le chiffre du registre comme le nombre des Français de l'étranger."
+ }
+]

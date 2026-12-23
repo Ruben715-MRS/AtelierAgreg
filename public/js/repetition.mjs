@@ -31,13 +31,13 @@ export function noter(etat, id, resultat, maintenant, ecrit) {
   return { ...suite, boite: Math.min(5, avant.boite ? avant.boite + 1 : 2), reussites: avant.reussites + 1 };
 }
 
-export function file(cartes, etats, { maintenant, nouvellesMax, dejaNouvelles = 0, ecrit = ECRIT }) {
+export function file(cartes, etats, { maintenant, nouvellesMax, dejaNouvelles = 0, ecrit = ECRIT, devant = () => false }) {
   const dues = cartes
     .filter(c => etats.has(c.id) && estDue(etats.get(c.id), maintenant, ecrit))
     .sort((a, b) => echeance(etats.get(a.id), ecrit) - echeance(etats.get(b.id), ecrit) || etats.get(a.id).boite - etats.get(b.id).boite);
   const nouvelles = cartes
     .filter(c => !etats.has(c.id))
-    .sort((a, b) => a.priorite - b.priorite || hacher(a.id) - hacher(b.id))
+    .sort((a, b) => devant(b) - devant(a) || a.priorite - b.priorite || hacher(a.id) - hacher(b.id))
     .slice(0, Math.max(0, nouvellesMax - dejaNouvelles));
   return { dues, nouvelles };
 }

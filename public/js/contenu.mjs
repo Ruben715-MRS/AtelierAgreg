@@ -25,7 +25,7 @@ export async function chargerContenu() {
     contenu[t] = (await Promise.all(histoire.map(async q => (await lireFichier(`${q.dossier}/${t}`)).map(x => ({ ...x, questionId: q.id }))))).flat();
   }));
   for (const s of contenu.sources) sources.set(s.id, s);
-  for (const t of [...index.parQuestion, ...index.histoire, 'jury', 'dossiers']) for (const x of contenu[t]) parId.set(x.id, { ...x, famille: t });
+  for (const t of [...index.parQuestion, ...index.histoire, 'jury', 'dossiers', 'lieux', 'cartes']) for (const x of contenu[t]) parId.set(x.id, { ...x, famille: t });
 }
 
 export const trouver = id => parId.get(id);

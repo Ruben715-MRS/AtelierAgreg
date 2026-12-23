@@ -4,6 +4,7 @@ import { lister, garder } from '../magasin.mjs';
 import { enClair } from '../dates.mjs';
 import { provenance } from '../morceaux.mjs';
 import { tirerDates, corrigerChronologie, lireAnnee } from '../histoire.mjs';
+import { passesDe, lieuxDe } from './localisation.mjs';
 import { long, comparer, rappel } from './etapes.mjs';
 
 const memo = { genre: 'duels' };
@@ -17,8 +18,10 @@ const GENRES = {
     liste: () => contenu.questions.map(q => h('section', {}, h('h2', {}, q.titre), h('ul', { class: 'liste' }, contenu.duels.filter(d => d.questionId === q.id).map(d => ligne(`#/duels/${d.id}`, d.sujet, fois(lister('duel').filter(f => f.duelId === d.id).length, 'Travaillé')))))) },
   periodisations: { titre: 'Périodisation', texte: 'Choisissez des bornes et des césures pour un sujet d\'histoire, puis justifiez-les par écrit. Le jury attend des césures significatives, et non des tranches égales.',
     liste: () => histoire().map(q => h('section', {}, h('h2', {}, q.titre), h('ul', { class: 'liste' }, contenu.periodisations.filter(p => p.questionId === q.id).map(p => ligne(`#/periodisation/${p.id}`, p.sujet, fois(lister('periodisation').filter(x => x.exerciceId === p.id).length, 'Travaillée')))))) },
-  chronologies: { titre: 'Chronologie', texte: 'Datez six faits de mémoire. Ceux que vous manquez reviennent en premier.',
+  chronologies: { titre: 'Chronologie', texte: 'Datez six faits de mémoire. Ceux que vous manquez reviennent avant ceux que vous savez.',
     liste: () => h('ul', { class: 'liste' }, histoire().map(q => ligne(`#/chronologie/${q.id}`, q.titre, `${fois(deQuestion('chronologie', q.id).length, 'Travaillée')}, ${contenu.dates.filter(d => d.questionId === q.id).length} dates`))) },
+  localisations: { titre: 'Localisation', texte: 'Placez huit lieux sur une carte muette. Ceux que vous manquez reviennent avant ceux que vous savez.',
+    liste: () => h('ul', { class: 'liste' }, contenu.cartes.map(c => { const id = c.id.slice(2), p = passesDe(id), sus = new Set(p.flatMap(x => x.justes)).size, n = lieuxDe(id).length; return ligne(`#/localisation/${id}`, c.titre, p.length ? `${sus} lieu${sus > 1 ? 'x' : ''} déjà bien placé${sus > 1 ? 's' : ''} sur ${n}` : `${n} lieux, pas encore travaillés`); })) },
 };
 
 export function exercices(genre) {

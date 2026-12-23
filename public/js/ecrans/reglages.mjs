@@ -27,7 +27,7 @@ async function sauver() {
   return true;
 }
 
-const couvert = p => /sant[ée]|[ée]tat|pacifique|am[ée]rique|campagne/i.test(p);
+const couvert = p => /sant[ée]|[ée]tat|pacifique|am[ée]rique|campagne|france/i.test(p);
 
 export function ecranReglages() {
   const r = reglages(), zoneAnki = h('div', {}), derniere = h('p', { class: 'aide' });

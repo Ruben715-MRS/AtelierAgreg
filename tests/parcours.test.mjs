@@ -199,6 +199,48 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
     const texteHistoire = await page.getByLabel('Texte à coller dans Claude').inputValue();
     for (const m of ['composition d\'histoire', 'Césure, Années 1880 : La crise', '(1815-1880)', 'Mayaud']) assert.ok(texteHistoire.includes(m), m);
 
+    // Localisation : placer au doigt et au clavier, corriger à la fin
+    await page.locator('#onglets a', { hasText: 'Exercices' }).click();
+    await page.getByLabel('Localisation', { exact: true }).check(); await sansDebordement(page);
+    await page.locator('.liste a', { hasText: 'France' }).click();
+    const lieux = await page.evaluate(async () => { const l = async f => (await fetch(`contenu/${f}.json`)).json(), c = (await l('cartes')).find(x => x.id === 'c-france'); return Object.fromEntries((await l('lieux')).filter(x => x.carte === 'france').map(x => [x.nom, [(x.lon - c.ouest) * c.kx / c.largeur, (c.nord - x.lat) * c.ky / c.hauteur]])); });
+    const lieuCourant = async () => (await page.locator('#vue h1').innerText()).replace(/’/g, "'").replace(/\u00a0/g, ' ');
+    const manque = await lieuCourant();
+    for (let i = 0; i < 8; i++) {
+      const suite = page.getByRole('button', { name: i === 7 ? 'Voir la correction' : 'Lieu suivant' });
+      assert.ok(await suite.isDisabled());
+      if (i === 0) { await page.getByRole('button', { name: 'Je ne sais pas' }).click(); continue; }
+      if (i === 2) await page.getByRole('button', { name: 'Agrandir la carte' }).click();
+      if (i === 4) await page.getByRole('button', { name: 'Voir toute la carte' }).click();
+      const [x, y] = lieux[await lieuCourant()];
+      if (i === 1) { await page.locator('.carte').focus(); await page.keyboard.press('ArrowLeft'); }
+      const taille = await page.locator('.carte').evaluate((c, [x, y]) => { const f = c.parentElement; f.scrollTo(x * c.clientWidth - f.clientWidth / 2, y * c.clientHeight - f.clientHeight / 2); const r = c.getBoundingClientRect(); return [r.width, r.height]; }, [x, y]);
+      await page.locator('.carte').click({ position: { x: x * taille[0], y: y * taille[1] } });
+      await suite.click();
+    }
+    await page.getByRole('heading', { name: '7 lieux bien placés sur 8' }).waitFor();
+    await sansDebordement(page);
+    await page.getByLabel('Lieu choisi').selectOption({ label: manque });
+    await page.getByLabel(/Pourquoi là/).fill('À la limite de deux États, donc de deux marchés du travail.');
+    await page.getByRole('link', { name: 'Terminer' }).click();
+    await page.getByText('7 lieux déjà bien placés sur 22').waitFor();
+
+    // Tableau de bord : tout ce qui précède s'y retrouve
+    await page.locator('#onglets a', { hasText: 'Aujourd' }).click();
+    await page.getByRole('link', { name: 'Ouvrir le tableau de bord' }).click();
+    await page.getByRole('heading', { name: '1 carte fragile' }).waitFor(); await page.getByRole('heading', { name: '1 lieu manqué' }).waitFor();
+    await page.getByRole('heading', { name: 'Critères du jury à travailler' }).waitFor(); await page.getByText(/dates? manquée/).waitFor();
+    await page.getByText('2 cartes vues sur 80').waitFor(); await page.getByText(/Il en faut \d+ par jour/).waitFor();
+    await sansDebordement(page);
+    await page.getByLabel('Question de la semaine').selectOption({ label: 'La France' });
+    await page.getByText('79 cartes à découvrir').first().waitFor();
+    await page.reload(); await page.waitForSelector('html[data-pret]');
+    assert.equal(await page.getByLabel('Question de la semaine').inputValue(), 'france');
+    await page.locator('#onglets a', { hasText: 'Aujourd' }).click();
+    await page.locator('.page > section strong', { hasText: 'La France' }).waitFor();
+    await page.evaluate(() => { location.hash = '#/memoire/seance/10/faibles'; });
+    await page.getByText('Carte 1 sur 1').waitFor();
+
     // Toutes les fiches et pages s'ouvrent, sans débordement
     const routes = await page.evaluate(async () => {
       const lire = async f => (await fetch(`contenu/${f}.json`)).json(), r = [];
@@ -209,7 +251,7 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
         for (const x of await lire(`${dossier}/duels`)) r.push(`#/duels/${x.id}`);
       }
       for (const x of await lire('dossiers')) r.push(...['corpus', 'presentation', 'questions/1', 'questions/2', 'questions/3', 'questions/4', 'graphique', 'evaluation', 'correction'].map(e => `#/dossier/${x.id}/${e}`));
-      return [...r, '#/', '#/composer', '#/memoire', '#/duels', '#/exercices/chronologies', '#/exercices/periodisations', '#/fiches', '#/reglages', '#/inconnue'];
+      return [...r, '#/', '#/composer', '#/memoire', '#/duels', '#/exercices/chronologies', '#/exercices/periodisations', '#/exercices/localisations', '#/localisation/france', '#/localisation/pacifique', '#/localisation/ameriques', '#/localisation/monde', '#/bord', '#/fiches', '#/reglages', '#/inconnue'];
     });
     for (const r of routes) {
       await page.evaluate(h => { location.hash = h; }, r);
@@ -229,7 +271,7 @@ test('export, import sur un autre appareil, cartes Anki', async () => {
   await a.page.getByRole('button', { name: /répondu de tête/ }).click();
   await a.page.getByRole('button', { name: 'Partiel' }).click();
   await a.page.evaluate(() => { location.hash = '#/reglages'; });
-  await a.page.locator('input[accept^=".txt"]').setInputFiles({ name: 'anki.txt', mimeType: 'text/plain', buffer: Buffer.from('#separator:tab\n#html:true\n#deck column:1\n#tags column:4\nAgreg::1-Santé\tQ1\tR1\t\nAgreg::5-France\tQ2\t<img src=x onerror="window.pirate=1"><b>R2</b>\t\n') });
+  await a.page.locator('input[accept^=".txt"]').setInputFiles({ name: 'anki.txt', mimeType: 'text/plain', buffer: Buffer.from('#separator:tab\n#html:true\n#deck column:1\n#tags column:4\nAgreg::1-Santé\tQ1\tR1\t\nAgreg::9-Divers\tQ2\t<img src=x onerror="window.pirate=1"><b>R2</b>\t\n') });
   assert.equal(await a.page.getByLabel(/1-Santé/).isChecked(), false);
   await a.page.getByRole('button', { name: 'Importer ces paquets' }).click();
   await a.page.getByText('1 carte importée.').waitFor();
@@ -245,7 +287,7 @@ test('export, import sur un autre appareil, cartes Anki', async () => {
   await b.page.getByText(/repris/).waitFor();
   const types = (await lireDonnees(b.page)).map(e => e.type);
   assert.ok(types.includes('carte') && types.includes('anki'));
-  await b.page.evaluate(() => { location.hash = '#/memoire/seance/10/Anki%205-France'; });
+  await b.page.evaluate(() => { location.hash = '#/memoire/seance/10/Anki%209-Divers'; });
   await b.page.getByRole('button', { name: /répondu de tête/ }).click();
   assert.equal(await b.page.locator('.reponse-anki p').innerText(), 'R2');
   assert.equal(await b.page.evaluate(() => window.pirate), undefined);

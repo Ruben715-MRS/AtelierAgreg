@@ -1,0 +1,831 @@
+[
+ {
+  "id": "s-fr-vieillir-2023",
+  "epreuve": "composition",
+  "nature": "tombe",
+  "intitule": "Vieillir en France",
+  "pourquoi": "Composition de géographie des territoires, session 2023. Moyenne : 8,01 sur 20.",
+  "termes": [
+   "Vieillir : un verbe, donc des pratiques et des personnes",
+   "Vieillir n'est pas « le vieillissement »",
+   "En France : outre-mer compris, du logement au pays"
+  ],
+  "piege": "Traiter la démographie au lieu des personnes. Survaloriser le rural. Énumérer des exemples sans les justifier.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 24
+   },
+   {
+    "id": "r23",
+    "page": 26
+   },
+   {
+    "id": "r23",
+    "page": 30
+   }
+  ],
+  "session": 2023,
+  "lien": "https://devenirenseignant.gouv.fr/media/11232/download",
+  "guide": {
+   "avertissement": "Construit à partir des pistes du corrigé 2023 (p. 25 à 31). Chiffres de 2023 : actualisez-les.",
+   "contexte": [
+    "En 2025, 22 % des habitants ont 65 ans ou plus (Insee).",
+    "Le jury voulait partir des pratiques, avec un raisonnement du national au domestique.",
+    "Débats : grand âge, établissements, retraites. À évoquer sans s'y perdre."
+   ],
+   "problematiques": [
+    {
+     "texte": "Dans quelle mesure vieillir, est-ce adapter ses espaces de vie, et s'adapter à des territoires que l'action publique tente d'aménager ?",
+     "force": "Reprise du corrigé 2023 (p. 30).",
+     "risque": "La recopier sans l'avoir tirée de votre analyse des termes."
+    },
+    {
+     "texte": "En quoi vieillir réduit-il les espaces de vie, tout en ouvrant des façons d'habiter plus ou moins choisies ?",
+     "force": "Tient ensemble contrainte et choix.",
+     "risque": "Oublier les politiques publiques."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Habiter, aménager, différencier",
+     "parties": [
+      {
+       "titre": "Vieillir, c'est habiter autrement",
+       "idee": "Pratiques, mobilités, logement.",
+       "sousParties": [
+        {
+         "titre": "Un espace de vie qui se resserre",
+         "exemples": [
+          "e-fr-amies-aines"
+         ]
+        },
+        {
+         "titre": "Un pavillon devenu trop grand",
+         "exemples": [
+          "e-fr-couronnes"
+         ]
+        },
+        {
+         "titre": "Partir, revenir, rester",
+         "exemples": [
+          "e-fr-antilles"
+         ]
+        }
+       ],
+       "transition": "Ces choix dépendent de ce que les territoires offrent."
+      },
+      {
+       "titre": "Des territoires plus ou moins aménagés",
+       "idee": "Le « bien vieillir » et ses acteurs.",
+       "sousParties": [
+        {
+         "titre": "Des résidences dédiées",
+         "exemples": [
+          "e-fr-cannes"
+         ]
+        },
+        {
+         "titre": "Des villes qui s'adaptent",
+         "exemples": [
+          "e-fr-amies-aines",
+          "e-fr-acv"
+         ]
+        }
+       ],
+       "transition": "L'offre ne suit pas toujours les besoins : d'où des écarts."
+      },
+      {
+       "titre": "Des vieillesses différenciées",
+       "idee": "Au-delà de l'opposition entre ville et campagne.",
+       "sousParties": [
+        {
+         "titre": "La part ou le nombre",
+         "exemples": [
+          "e-fr-nord-creuse"
+         ]
+        },
+        {
+         "titre": "Plusieurs outre-mer",
+         "exemples": [
+          "e-fr-antilles",
+          "e-fr-mayotte"
+         ]
+        },
+        {
+         "titre": "Pauvreté et âge en ville",
+         "exemples": [
+          "e-fr-marseille"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Vieillir en France : des besoins inégalement répartis",
+     "echelle": "France, avec cartons d'outre-mer",
+     "legende": [
+      {
+       "partie": "1. Une part élevée",
+       "items": [
+        "Sud-Ouest et Centre : parts fortes",
+        "Littoraux qui attirent des retraités"
+       ]
+      },
+      {
+       "partie": "2. Un nombre élevé",
+       "items": [
+        "Grandes agglomérations et leurs couronnes",
+        "Département du Nord"
+       ]
+      },
+      {
+       "partie": "3. Des outre-mer opposés",
+       "items": [
+        "Antilles : vieillissement rapide",
+        "Guyane et Mayotte : population jeune"
+       ]
+      }
+     ],
+     "conseil": "Superposer part et nombre avec deux figurés différents : c'est toute l'idée du croquis."
+    },
+    {
+     "titre": "Le rétrécissement d'un espace de vie",
+     "echelle": "Du logement à la commune",
+     "legende": [
+      {
+       "partie": "1. À 65 ans",
+       "items": [
+        "Voiture, loisirs, famille"
+       ]
+      },
+      {
+       "partie": "2. À 85 ans",
+       "items": [
+        "Le quartier, les commerces à pied",
+        "L'aide à domicile vient à la personne"
+       ]
+      }
+     ],
+     "conseil": "Schéma simple : des cercles qui se resserrent et des flèches qui changent de sens."
+    }
+   ],
+   "auteurs": [
+    "a-aragau",
+    "a-davezies"
+   ]
+  }
+ },
+ {
+  "id": "s-fr-agriculture-2020",
+  "epreuve": "composition",
+  "nature": "tombe",
+  "intitule": "Mutations de l'agriculture et dynamiques des espaces ruraux en France",
+  "pourquoi": "Composition de géographie des territoires, session 2020. Moyenne : 7,94 sur 20.",
+  "termes": [
+   "Mutations : rapides ou profondes, au pluriel",
+   "Et : chercher les liens dans les deux sens",
+   "Espaces ruraux : à définir, outre-mer compris"
+  ],
+  "piege": "Raconter l'histoire agricole. Traiter l'agriculture, puis les campagnes. Plaquer une typologie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r20",
+    "page": 16
+   },
+   {
+    "id": "r20",
+    "page": 18
+   },
+   {
+    "id": "r20",
+    "page": 19
+   }
+  ],
+  "session": 2020,
+  "lien": "https://devenirenseignant.gouv.fr/media/6926/download",
+  "guide": {
+   "avertissement": "Construit à partir des pistes du corrigé 2020 (p. 16 à 22). Les chiffres et classements datent de 2020.",
+   "contexte": [
+    "Fil du corrigé : déterritorialisation et reterritorialisation (Rieutort, 2009).",
+    "Fin des quotas laitiers en 2015 et sucriers en 2017.",
+    "Depuis : conflits sur l'eau et nouvelles colères agricoles."
+   ],
+   "problematiques": [
+    {
+     "texte": "Les mutations agricoles renforcent-elles la spécialisation des espaces ruraux, ou leur multifonctionnalité ?",
+     "force": "Condense la problématique du corrigé (p. 19).",
+     "risque": "Répondre par deux colonnes, sans montrer les tensions."
+    },
+    {
+     "texte": "Comment des espaces ruraux de plus en plus divers transforment-ils à leur tour l'agriculture ?",
+     "force": "Prend la relation dans l'autre sens.",
+     "risque": "Perdre de vue les filières et les marchés."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Détacher, rattacher, différencier",
+     "parties": [
+      {
+       "titre": "Une agriculture détachée des lieux fragilise des campagnes",
+       "idee": "Filières, marchés, crises.",
+       "sousParties": [
+        {
+         "titre": "Dépendre d'une ressource disputée",
+         "exemples": [
+          "e-fr-soline"
+         ]
+        },
+        {
+         "titre": "Des milieux sous pression",
+         "exemples": [
+          "e-fr-abattis"
+         ]
+        }
+       ],
+       "transition": "Face à ce modèle, d'autres liens au lieu s'affirment."
+      },
+      {
+       "titre": "Une agriculture rattachée aux lieux attire",
+       "idee": "Qualité, patrimoine, nouveaux habitants.",
+       "sousParties": [
+        {
+         "titre": "Le bio se diffuse",
+         "exemples": [
+          "e-fr-drome"
+         ]
+        },
+        {
+         "titre": "Le paysage devient patrimoine",
+         "exemples": [
+          "e-fr-causses"
+         ]
+        }
+       ],
+       "transition": "Ces dynamiques ne touchent pas tous les espaces."
+      },
+      {
+       "titre": "Des campagnes différenciées",
+       "idee": "Selon la spécialisation, l'attractivité, la fragilité.",
+       "sousParties": [
+        {
+         "titre": "Campagnes sous influence urbaine",
+         "exemples": [
+          "e-fr-reims",
+          "e-fr-mulhouse"
+         ]
+        },
+        {
+         "titre": "Montagnes en reconversion",
+         "exemples": [
+          "e-fr-metabief"
+         ]
+        },
+        {
+         "titre": "Campagnes d'outre-mer",
+         "exemples": [
+          "e-fr-abattis",
+          "e-fr-reunion"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Agriculture et campagnes : trois types de relation",
+     "echelle": "France, avec cartons d'outre-mer",
+     "legende": [
+      {
+       "partie": "1. Spécialisation",
+       "items": [
+        "Grandes cultures, élevage intensif, plantations",
+        "Pollutions ou tensions sur l'eau"
+       ]
+      },
+      {
+       "partie": "2. Rattachement au lieu",
+       "items": [
+        "Appellations, bio",
+        "Paysages inscrits ou labellisés"
+       ]
+      },
+      {
+       "partie": "3. Fragilité",
+       "items": [
+        "Faibles densités en déprise",
+        "Abattis en mutation"
+       ]
+      }
+     ],
+     "conseil": "Le jury a sanctionné des fonds de carte fantaisistes : soignez les contours et les localisations."
+    }
+   ],
+   "auteurs": [
+    "a-rieutort",
+    "a-kayser",
+    "a-charmes"
+   ]
+  }
+ },
+ {
+  "id": "s-fr-inegalites",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Les inégalités territoriales en France",
+  "pourquoi": "Le programme cite inégalités territoriales et socio-spatiales, et justice spatiale.",
+  "termes": [
+   "Inégalités : de revenus, d'accès, de pouvoir",
+   "Territoriales : entre lieux, ou entre personnes selon les lieux ?",
+   "Échelles : l'inégalité change selon la maille"
+  ],
+  "piege": "Opposer métropoles et reste du pays, comme si cela suffisait.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Une opposition célèbre et contestée : la « France périphérique » (Guilluy, 2014).",
+    "Des richesses circulent entre territoires (Davezies, 2008).",
+    "Actualité : services publics, logement, recensement de Mayotte."
+   ],
+   "problematiques": [
+    {
+     "texte": "À quelle échelle les inégalités territoriales se fabriquent-elles, et qui les corrige ?",
+     "force": "Oblige à changer d'échelle et à nommer des acteurs.",
+     "risque": "Dérouler les échelles sans argument."
+    },
+    {
+     "texte": "Les inégalités passent-elles entre des territoires, ou à l'intérieur de chacun ?",
+     "force": "Permet de discuter Guilluy avec des preuves.",
+     "risque": "Conclure trop vite que tout est local."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Mesurer, expliquer, corriger",
+     "parties": [
+      {
+       "titre": "Des écarts qui changent avec l'échelle",
+       "idee": "Du pays au quartier.",
+       "sousParties": [
+        {
+         "titre": "Entre Hexagone et outre-mer",
+         "exemples": [
+          "e-fr-mayotte",
+          "e-fr-kourou"
+         ]
+        },
+        {
+         "titre": "Entre un centre et sa couronne",
+         "exemples": [
+          "e-fr-mulhouse"
+         ]
+        },
+        {
+         "titre": "À l'intérieur d'une ville",
+         "exemples": [
+          "e-fr-marseille"
+         ]
+        }
+       ],
+       "transition": "Ces écarts ont des causes, que l'opposition des « deux France » ne dit pas."
+      },
+      {
+       "titre": "Des inégalités produites",
+       "idee": "Emploi, logement, choix des communes.",
+       "sousParties": [
+        {
+         "titre": "La fin d'une industrie",
+         "exemples": [
+          "e-fr-minier"
+         ]
+        },
+        {
+         "titre": "Le logement disputé",
+         "exemples": [
+          "e-fr-basque"
+         ]
+        },
+        {
+         "titre": "Une frontière qui enrichit et sépare",
+         "exemples": [
+          "e-fr-genevois"
+         ]
+        }
+       ],
+       "transition": "Les pouvoirs publics tentent de corriger."
+      },
+      {
+       "titre": "Une justice spatiale en débat",
+       "idee": "Lieux ou personnes ?",
+       "sousParties": [
+        {
+         "titre": "Relier les banlieues",
+         "exemples": [
+          "e-fr-gpe"
+         ]
+        },
+        {
+         "titre": "Soutenir les villes moyennes",
+         "exemples": [
+          "e-fr-acv"
+         ]
+        },
+        {
+         "titre": "Adapter la règle",
+         "exemples": [
+          "e-fr-corse"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Des inégalités à toutes les échelles",
+     "echelle": "France et deux cartons : une ville, un territoire d'outre-mer",
+     "legende": [
+      {
+       "partie": "1. Des écarts régionaux",
+       "items": [
+        "Outre-mer : pauvreté élevée",
+        "Anciennes régions industrielles"
+       ]
+      },
+      {
+       "partie": "2. Des écarts dans les villes",
+       "items": [
+        "Centre pauvre, couronne aisée",
+        "Nord et sud de Marseille"
+       ]
+      },
+      {
+       "partie": "3. Des corrections",
+       "items": [
+        "Quartiers prioritaires",
+        "Transports, centres-villes"
+       ]
+      }
+     ],
+     "conseil": "Un carton à grande échelle vaut mieux qu'une carte de France surchargée."
+    }
+   ],
+   "auteurs": [
+    "a-guilluy",
+    "a-charmes",
+    "a-davezies",
+    "a-estebe"
+   ]
+  }
+ },
+ {
+  "id": "s-fr-littoraux",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Les littoraux français, des territoires convoités",
+  "pourquoi": "Le programme demande une géographie de la mer. « Aménager les littoraux en France » était un dossier en 2019, et non une composition.",
+  "termes": [
+   "Littoral : interface, et non trait de côte",
+   "Convoités : par qui, pour quoi ?",
+   "Français : outre-mer compris"
+  ],
+  "piege": "Réciter les usages. Oublier l'outre-mer. Écrire « loi Littorale ».",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Conservatoire du littoral en 1975, loi Littoral ensuite.",
+    "97 % de l'espace maritime français est outre-mer.",
+    "Actualité : recul du trait de côte, éolien, logement."
+   ],
+   "problematiques": [
+    {
+     "texte": "Comment partager un espace limité que chacun veut occuper, et que la mer reprend ?",
+     "force": "Relie conflits et risques.",
+     "risque": "Oublier les acteurs qui n'ont pas la parole."
+    },
+    {
+     "texte": "La convoitise fait-elle du littoral un bien commun, ou un bien réservé ?",
+     "force": "Ouvre sur la justice spatiale.",
+     "risque": "Rester dans le débat moral, sans lieux précis."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Occuper, disputer, reculer",
+     "parties": [
+      {
+       "titre": "Des littoraux qui concentrent",
+       "idee": "Ports, industrie, tourisme, habitat.",
+       "sousParties": [
+        {
+         "titre": "Une façade ouverte sur le monde",
+         "exemples": [
+          "e-fr-haropa",
+          "e-fr-dunkerque"
+         ]
+        },
+        {
+         "titre": "Des logements recherchés",
+         "exemples": [
+          "e-fr-basque"
+         ]
+        }
+       ],
+       "transition": "L'espace manque : il faut choisir."
+      },
+      {
+       "titre": "Des usages en conflit",
+       "idee": "Sur terre et en mer.",
+       "sousParties": [
+        {
+         "titre": "Une mer déjà partagée",
+         "exemples": [
+          "e-fr-guerande"
+         ]
+        },
+        {
+         "titre": "Habiter ou louer",
+         "exemples": [
+          "e-fr-basque"
+         ]
+        }
+       ],
+       "transition": "Le risque change les termes du partage."
+      },
+      {
+       "titre": "Des littoraux à recomposer",
+       "idee": "Se protéger, reculer, indemniser.",
+       "sousParties": [
+        {
+         "titre": "Un immeuble évacué",
+         "exemples": [
+          "e-fr-signal"
+         ]
+        },
+        {
+         "titre": "Un village qui remonte",
+         "exemples": [
+          "e-fr-precheur"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Les littoraux français, entre concentration et recul",
+     "echelle": "Façades de l'Hexagone et carton de Martinique",
+     "legende": [
+      {
+       "partie": "1. Concentration",
+       "items": [
+        "Grands ports",
+        "Littoraux à forte pression immobilière"
+       ]
+      },
+      {
+       "partie": "2. Conflits",
+       "items": [
+        "Parc éolien et pêche",
+        "Logements et tourisme"
+       ]
+      },
+      {
+       "partie": "3. Recul",
+       "items": [
+        "Érosion : Soulac",
+        "Repli organisé : Le Prêcheur"
+       ]
+      }
+     ],
+     "conseil": "Nommer les façades maritimes. Le trait de côte doit rester reconnaissable."
+    }
+   ],
+   "auteurs": [
+    "a-reghezza"
+   ]
+  }
+ },
+ {
+  "id": "s-fr-decouper",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Découper le territoire français",
+  "pourquoi": "Le programme interroge « la pertinence des découpages statistiques, institutionnels et politiques ».",
+  "termes": [
+   "Découper : qui trace, et pour quoi faire ?",
+   "Territoire : un seul, ou plusieurs mailles ?",
+   "Statistique, institutionnel, vécu : trois découpages"
+  ],
+  "piege": "Réciter les lois de 2010 à 2022. Oublier les découpages statistiques.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "34 875 communes et 1 252 intercommunalités au 1er janvier 2026.",
+    "Réformes de 2010, 2014, 2015 et 2022.",
+    "Actualité : la Corse, dont l'autonomie est rejetée par le Sénat en octobre 2026."
+   ],
+   "problematiques": [
+    {
+     "texte": "Un découpage décrit-il le territoire, ou le fabrique-t-il ?",
+     "force": "Problématique géographique, qui tient les trois types de mailles.",
+     "risque": "Tomber dans l'abstraction."
+    },
+    {
+     "texte": "Existe-t-il une bonne maille pour agir ?",
+     "force": "Permet une réponse nette : non, mais certaines conviennent à un problème.",
+     "risque": "Faire un catalogue de compétences."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Mesurer, gouverner, déborder",
+     "parties": [
+      {
+       "titre": "Découper pour connaître",
+       "idee": "Chaque maille porte une idée du territoire.",
+       "sousParties": [
+        {
+         "titre": "La part ou le nombre",
+         "exemples": [
+          "e-fr-nord-creuse"
+         ]
+        },
+        {
+         "titre": "Compter, un acte politique",
+         "exemples": [
+          "e-fr-mayotte"
+         ]
+        }
+       ],
+       "transition": "Ces mailles servent aussi à gouverner."
+      },
+      {
+       "titre": "Découper pour gouverner",
+       "idee": "Agrandir, différencier.",
+       "sousParties": [
+        {
+         "titre": "Une intercommunalité de 143 communes",
+         "exemples": [
+          "e-fr-reims"
+         ]
+        },
+        {
+         "titre": "Une région à part",
+         "exemples": [
+          "e-fr-corse"
+         ]
+        }
+       ],
+       "transition": "Mais les pratiques débordent les limites."
+      },
+      {
+       "titre": "Des vies qui débordent les mailles",
+       "idee": "Réseaux, frontières, risques.",
+       "sousParties": [
+        {
+         "titre": "Une métropole étrangère",
+         "exemples": [
+          "e-fr-genevois"
+         ]
+        },
+        {
+         "titre": "Un port sur trois villes",
+         "exemples": [
+          "e-fr-haropa"
+         ]
+        },
+        {
+         "titre": "Une crue par les réseaux",
+         "exemples": [
+          "e-fr-paris-crue"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Le Genevois français, un territoire entre deux découpages",
+     "echelle": "Région transfrontalière",
+     "legende": [
+      {
+       "partie": "1. Des limites",
+       "items": [
+        "Frontière d'État",
+        "Limites de département"
+       ]
+      },
+      {
+       "partie": "2. Des liens",
+       "items": [
+        "Flux quotidiens vers Genève",
+        "Continuité urbaine"
+       ]
+      },
+      {
+       "partie": "3. Des écarts",
+       "items": [
+        "Communes aisées",
+        "Habitants sans emploi suisse"
+       ]
+      }
+     ],
+     "conseil": "L'épaisseur des flèches porte l'argument : plus d'un actif sur deux traverse la frontière."
+    }
+   ],
+   "auteurs": [
+    "a-vanier",
+    "a-charmes"
+   ]
+  }
+ },
+ {
+  "id": "s-fr-metropoles",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Les métropoles et leurs territoires en France",
+  "pourquoi": "Le programme place la métropolisation au début des dynamiques à étudier, et demande d'aller plus loin.",
+  "termes": [
+   "Métropole : processus, forme ou statut ?",
+   "Leurs territoires : possédés, influencés, délaissés ?",
+   "Et : dépendance dans quel sens ?"
+  ],
+  "piege": "Faire l'éloge ou le procès des métropoles. Oublier Lyon ou l'outre-mer.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-fr-conflits",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Conflits et aménagement des territoires en France",
+  "pourquoi": "Le programme liste conflits environnementaux, d'accès aux ressources, d'usages et de représentations.",
+  "termes": [
+   "Conflit : échec ou moment de la décision ?",
+   "Aménagement : projets d'État, de collectivités, d'habitants",
+   "Territoires : produits par le conflit"
+  ],
+  "piege": "Raconter une lutte après l'autre.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-fr-outremer",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "La France d'outre-mer, une France à part ?",
+  "pourquoi": "Le programme veut commencer par la diversité des départements-régions et collectivités d'outre-mer.",
+  "termes": [
+   "Outre-mer : un singulier trompeur",
+   "À part : distance, statut, inégalité, regard",
+   "Le point d'interrogation appelle une réponse"
+  ],
+  "piege": "Traiter l'outre-mer comme un bloc. N'en montrer que les crises.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]

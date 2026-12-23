@@ -40,6 +40,14 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 4. Vérifier que vos travaux des lots 1 et 2 sont toujours là.
 5. Si vous aviez importé votre fichier Anki : « Retirer les cartes importées », puis importer de nouveau. Seul le paquet France reste coché.
 
+### Ajouts du lot 4, dix minutes
+
+1. Exercices, Localisation, France : le doigt vise-t-il assez juste ? Essayer aussi « Agrandir la carte » sur la carte du monde.
+2. Aujourd'hui, « Ouvrir le tableau de bord » : le rétroplanning vous paraît-il tenable ? Changer la question de la semaine, puis revenir à l'accueil : le programme suit-il ?
+3. Composer, France, « Vieillir en France » : écrire une problématique, puis la comparer à celle du corrigé.
+4. Vérifier que vos travaux des lots 1 à 3 sont toujours là.
+5. Si vous aviez importé votre fichier Anki : « Retirer les cartes importées », puis importer de nouveau. Les six questions sont désormais couvertes : seul un paquet hors programme reste coché.
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.

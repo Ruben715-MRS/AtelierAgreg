@@ -1,0 +1,945 @@
+[
+ {
+  "id": "e-fr-mayotte",
+  "titre": "Un territoire jeune, pauvre et recompté",
+  "lieu": "Mayotte",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "national"
+  ],
+  "question": "Que dit le recensement exhaustif de 2026 sur Mayotte ?",
+  "attendus": [
+   "323 153 habitants au 1er janvier 2026",
+   "+26 % depuis 2017",
+   "Près de la moitié a moins de 18 ans",
+   "Loin des 500 000 annoncés par des élus"
+  ],
+  "faits": "L'Insee dénombre 323 153 habitants, soit 26 % de plus qu'en 2017. La croissance vient surtout des naissances. Des élus parlaient d'un demi-million d'habitants : le chiffre est lui-même un enjeu. L'essentiel de la population vit avec très peu de ressources, 77 % sous le seuil de pauvreté national.",
+  "usage": "Montrer qu'un recensement est aussi un objet politique. Refuser l'idée d'une France uniformément vieillissante.",
+  "limite": "Ne pas présenter Mayotte par la seule immigration : les départs de bacheliers comptent aussi.",
+  "themes": [
+   "Population",
+   "Outre-mer",
+   "Inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-mayotte-2026"
+   },
+   {
+    "id": "bdt-mayotte"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-marseille",
+  "titre": "Une ville coupée entre nord et sud",
+  "lieu": "Marseille",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Comment les revenus se répartissent-ils à Marseille ?",
+  "attendus": [
+   "Taux de pauvreté de 25,8 %",
+   "Quartiers pauvres au centre-nord et au nord",
+   "Quartiers aisés au sud, vers la mer",
+   "Mais une hausse des prix aussi au centre"
+  ],
+  "faits": "En 2021, un quart des Marseillais vit sous le seuil de pauvreté, le taux le plus élevé des cinq plus grandes villes de métropole. Les quartiers pauvres se concentrent au nord et au centre, les plus aisés au sud. Les prix montent aussi à Noailles ou Belsunce.",
+  "usage": "Descendre au quartier dans un sujet sur les inégalités ou les mobilités.",
+  "limite": "Nord et sud résument : des quartiers modestes suivent aussi l'autoroute à l'est.",
+  "themes": [
+   "Inégalités",
+   "Ville"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-marseille"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-mulhouse",
+  "titre": "Une ville pauvre, une couronne aisée",
+  "lieu": "Mulhouse et Zimmersheim",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Quel contraste Charmes relève-t-il à Mulhouse ?",
+  "attendus": [
+   "Mulhouse : 15 400 € de revenu fiscal médian",
+   "Zimmersheim, à moins de 6 km : plus de 32 000 €",
+   "Désindustrialisation au centre",
+   "Proximité de la Suisse"
+  ],
+  "faits": "Mulhouse se remet mal de la désindustrialisation. À moins de six kilomètres, le village de Zimmersheim compte parmi les communes les plus riches du pays. L'inégalité passe entre le centre et sa couronne, pas entre la ville et la campagne.",
+  "usage": "Contredire l'image d'un périurbain relégué et d'une France coupée en deux.",
+  "limite": "Charmes parle d'un cas extrême, à cause de la frontière. Données antérieures à 2017.",
+  "themes": [
+   "Périurbain",
+   "Inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "charmes-revanche"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-reims",
+  "titre": "Une intercommunalité de 143 communes",
+  "lieu": "Grand Reims",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que montre le Grand Reims sur les découpages ?",
+  "attendus": [
+   "143 communes",
+   "303 136 habitants",
+   "Communauté urbaine",
+   "Vaste périmètre, communes rurales incluses"
+  ],
+  "faits": "La communauté urbaine du Grand Reims réunit 143 communes et 303 136 habitants. La plupart de ces communes sont des villages autour de Reims.",
+  "usage": "Interroger la distance entre l'élu et l'habitant quand le périmètre grandit.",
+  "limite": "La taille ne dit rien du fonctionnement : pas de source lue sur les conflits internes.",
+  "themes": [
+   "Découpages",
+   "Réforme territoriale"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "dgcl-cu"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-corse",
+  "titre": "L'autonomie, jusqu'où ?",
+  "lieu": "Corse",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Quel désaccord l'autonomie de la Corse révèle-t-elle ?",
+  "attendus": [
+   "Texte adopté par l'Assemblée en juin 2026",
+   "Rejeté par le Sénat en octobre 2026",
+   "Différenciation contre unité"
+  ],
+  "faits": "Les députés adoptent le 23 juin 2026 le projet « pour une Corse autonome au sein de la République » (271 voix contre 202). Le Sénat le rejette lors de sa séance du 26 octobre (134 voix contre 181). Une révision de la Constitution exige un texte identique dans les deux chambres.",
+  "usage": "Discuter la différenciation et le fait régional.",
+  "limite": "Situation mouvante : à actualiser avant février.",
+  "themes": [
+   "Institutions",
+   "Fait régional"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "lcp-corse"
+   },
+   {
+    "id": "senat-corse"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-genevois",
+  "titre": "Habiter en France, travailler en Suisse",
+  "lieu": "Genevois français",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "monde"
+  ],
+  "question": "Que montre le Genevois français d'une frontière ouverte ?",
+  "attendus": [
+   "Plus d'un actif sur deux travaille en Suisse",
+   "135 000 transfrontaliers dans la région en 2021",
+   "Trajets surtout en voiture"
+  ],
+  "faits": "Dans le Genevois français, plus d'un actif en emploi sur deux travaille en Suisse. Auvergne-Rhône-Alpes comptait 135 000 transfrontaliers en 2021, dont le trajet moyen atteint 28 km. La métropole genevoise déborde ainsi sur un autre État.",
+  "usage": "Montrer un territoire organisé par une métropole étrangère, hors des découpages nationaux.",
+  "limite": "Une part des habitants n'a pas de salaire suisse : la frontière crée aussi des inégalités locales.",
+  "themes": [
+   "Frontière",
+   "Mobilités",
+   "Mondialisation"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-genevois"
+   },
+   {
+    "id": "insee-frontaliers"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-basque",
+  "titre": "Garder des logements pour les habitants",
+  "lieu": "Pays basque",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Comment le Pays basque limite-t-il les meublés touristiques ?",
+  "attendus": [
+   "Résidences secondaires : 20,3 % des logements en 2021",
+   "Règlement de 2022 : compenser le logement retiré",
+   "Bataille devant les juges jusqu'en 2026"
+  ],
+  "faits": "Une résidence sur cinq est secondaire. En 2022, l'agglomération oblige certains propriétaires de meublés touristiques à remettre un logement sur le marché. Les loueurs attaquent ; le Conseil d'État rejette leurs pourvois le 11 juin 2026.",
+  "usage": "Exemple de conflit d'usage sur le logement, avec des acteurs privés et publics.",
+  "limite": "La part des résidences secondaires reculait déjà avant le règlement : ne pas lui en attribuer l'effet.",
+  "themes": [
+   "Logement",
+   "Tourisme",
+   "Conflits"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "audap-habitat"
+   },
+   {
+    "id": "ce-basque"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-nddl",
+  "titre": "Un aéroport abandonné",
+  "lieu": "Notre-Dame-des-Landes",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "national"
+  ],
+  "question": "Pourquoi Notre-Dame-des-Landes dépasse-t-il un conflit local ?",
+  "attendus": [
+   "Projet des années 1960, site retenu en 1972",
+   "Lié aux métropoles d'équilibre",
+   "Consultation locale en 2016",
+   "Abandon le 17 janvier 2018"
+  ],
+  "faits": "L'aéroport naît de l'idée de rééquilibrer le pays par de grandes métropoles. Agriculteurs, riverains puis occupants s'y opposent. La consultation de 2016 donne l'avantage au projet ; l'État l'abandonne pourtant en janvier 2018.",
+  "usage": "Lire l'histoire de l'aménagement dans un seul lieu : du projet d'État à la contestation.",
+  "limite": "Ne pas réduire les opposants aux occupants du site.",
+  "themes": [
+   "Aménagement",
+   "Conflits"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "publicsenat-nddl"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-soline",
+  "titre": "Stocker l'eau, pour qui ?",
+  "lieu": "Sainte-Soline",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que décide la justice pour la réserve de Sainte-Soline en 2024 ?",
+  "attendus": [
+   "Cour administrative d'appel de Bordeaux, 18 décembre 2024",
+   "Quatre réserves jugées illégales sans dérogation",
+   "Espèce protégée : l'outarde",
+   "Gestion de l'eau jugée équilibrée"
+  ],
+  "faits": "La cour exige une dérogation « espèces protégées » pour quatre réserves d'irrigation, dont Sainte-Soline, et suspend leur autorisation en attendant. Elle ne condamne pas le principe du projet. Agriculteurs, État, associations et juges s'opposent sur l'usage de l'eau.",
+  "usage": "Conflit d'accès à une ressource, où le droit de l'environnement arbitre.",
+  "limite": "Le dossier continue : vérifier la suite avant de conclure.",
+  "themes": [
+   "Agriculture",
+   "Eau",
+   "Conflits"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ecologie-soline"
+   },
+   {
+    "id": "pleinchamp-soline"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-signal",
+  "titre": "Un immeuble que la mer a rejoint",
+  "lieu": "Soulac-sur-Mer",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Que raconte l'immeuble Le Signal ?",
+  "attendus": [
+   "Construit en 1967, à 200 mètres de l'océan",
+   "Évacué en janvier 2014",
+   "Démolition engagée en février 2023",
+   "Indemnisation après six ans de procédure"
+  ],
+  "faits": "Le Signal devait ouvrir une grande station. En 2014, la dune recule tant qu'il faut l'évacuer. Les copropriétaires obtiennent fin 2020 une indemnisation à 70 % de la valeur d'origine ; la démolition commence le 3 février 2023.",
+  "usage": "Relier aménagement des années 1960, érosion et question de l'indemnisation.",
+  "limite": "L'érosion est ancienne : le changement climatique l'accentue, il ne la crée pas.",
+  "themes": [
+   "Littoral",
+   "Risques"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "afp-signal"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-precheur",
+  "titre": "Reculer sans quitter la commune",
+  "lieu": "Le Prêcheur, Martinique",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Comment Le Prêcheur prépare-t-il son repli ?",
+  "attendus": [
+   "Entre houle cyclonique et coulées de boue de la montagne Pelée",
+   "Programme lancé en 2018",
+   "Habitants associés",
+   "École refuge et logements sur les hauteurs"
+  ],
+  "faits": "La commune est prise entre la mer et le volcan. En juillet 2024, la houle de l'ouragan Beryl la touche durement. Depuis 2018, la mairie prépare avec les habitants un repli vers les hauteurs : école refuge, logements adaptés au climat et aux façons d'habiter.",
+  "usage": "Montrer une résilience construite avec les habitants, à l'échelle du quartier.",
+  "limite": "Projet en cours, peu de logements réalisés : parler d'intention.",
+  "themes": [
+   "Risques",
+   "Outre-mer",
+   "Habiter"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "bdt-precheur"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-paris-crue",
+  "titre": "Une métropole vulnérable par ses réseaux",
+  "lieu": "Paris et l'Île-de-France",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Pourquoi une crue comme celle de 1910 toucherait-elle toute la métropole ?",
+  "attendus": [
+   "8,62 m au pont d'Austerlitz en 1910",
+   "Plus de biens et d'habitants exposés",
+   "Électricité, eau, transports",
+   "Des quartiers secs seraient paralysés"
+  ],
+  "faits": "La crue de 1910 atteint 8,62 m au pont d'Austerlitz. Depuis, l'urbanisation a gagné les zones inondables. Selon Reghezza, la rupture des réseaux toucherait bien au-delà des rues inondées, et d'abord les personnes les plus fragiles.",
+  "usage": "Employer vulnérabilité et résilience avec un cas précis.",
+  "limite": "Scénario, et non événement récent de cette ampleur.",
+  "themes": [
+   "Risques",
+   "Métropole"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "reghezza-crue"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-metabief",
+  "titre": "Quitter le ski avant la neige",
+  "lieu": "Métabief, Jura",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que décide la station de Métabief en 2024 ?",
+  "attendus": [
+   "Fermeture de 30 % du domaine skiable",
+   "Cinq remontées mécaniques",
+   "20 % de la fréquentation",
+   "De vives protestations"
+  ],
+  "faits": "En septembre 2024, la plus grande station du Jura ferme environ 30 % de son domaine, secteur coûteux et peu fréquenté. La décision anticipe la fin du ski alpin en moyenne montagne et divise les habitants.",
+  "usage": "Exemple d'adaptation choisie, avec des perdants.",
+  "limite": "Ne pas l'étendre aux grandes stations d'altitude.",
+  "themes": [
+   "Montagne",
+   "Tourisme",
+   "Climat"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "afp-metabief"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-dunkerque",
+  "titre": "Des batteries sur un littoral industriel",
+  "lieu": "Bourbourg, près de Dunkerque",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "monde"
+  ],
+  "question": "Que montre l'usine Verkor sur la réindustrialisation ?",
+  "attendus": [
+   "Inaugurée le 11 décembre 2025",
+   "1,5 milliard d'euros, 1 200 emplois annoncés",
+   "Batteries pour l'automobile",
+   "Marché européen incertain"
+  ],
+  "faits": "L'usine de batteries Verkor ouvre près de Dunkerque : 1,5 milliard d'euros investis, 1 200 emplois annoncés. Son avenir dépend de la demande européenne et de la concurrence asiatique.",
+  "usage": "Relier mondialisation, transition et territoire industriel.",
+  "limite": "Emplois annoncés, non constatés. Les usines voisines n'en sont pas au même stade : ne pas parler d'une « vallée » achevée.",
+  "themes": [
+   "Industrie",
+   "Mondialisation"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "verkor-afp"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-minier",
+  "titre": "Du charbon au patrimoine",
+  "lieu": "Bassin minier du Nord et du Pas-de-Calais",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "monde"
+  ],
+  "question": "Comment le Bassin minier s'est-il reconverti ?",
+  "attendus": [
+   "120 km, 1,2 million d'habitants",
+   "Inscrit par l'Unesco en 2012",
+   "353 éléments, dont 124 cités et 51 terrils",
+   "Des difficultés sociales qui durent"
+  ],
+  "faits": "La fin du charbon, entre les années 1960 et 1990, provoque des crises démographiques, sociales et économiques. En 2012, l'Unesco inscrit 353 éléments au patrimoine mondial. Un musée du Louvre s'est installé à Lens. L'image change plus vite que la situation des habitants.",
+  "usage": "Montrer une reterritorialisation par la culture et ses limites.",
+  "limite": "Le musée ne suffit pas à mesurer la reconversion.",
+  "themes": [
+   "Industrie",
+   "Patrimoine"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "drac-minier"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-gpe",
+  "titre": "Un métro pour relier les banlieues",
+  "lieu": "Grand Paris Express",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "regional"
+  ],
+  "question": "Où en est le Grand Paris Express fin 2026 ?",
+  "attendus": [
+   "Ligne 15 Sud repoussée à l'automne 2027",
+   "Ligne 18 : premier tronçon Massy-Saclay annoncé pour décembre 2026",
+   "De banlieue à banlieue"
+  ],
+  "faits": "La ligne 15 Sud, de Pont de Sèvres à Noisy-Champs, est repoussée à l'automne 2027. Un premier tronçon de la ligne 18 doit relier Massy à l'université Paris-Saclay. Le réseau veut relier des banlieues entre elles, sans passer par Paris.",
+  "usage": "Relier transport, recherche et inégalités d'accès dans une métropole.",
+  "limite": "Ouverture annoncée, non vérifiée ici. Une gare peut aussi faire monter les loyers.",
+  "themes": [
+   "Mobilités",
+   "Métropole"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "batiweb-gpe"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-haropa",
+  "titre": "Un port de la Manche à Paris",
+  "lieu": "Le Havre, Rouen, Paris",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national",
+   "monde"
+  ],
+  "question": "Que montre Haropa Port sur la mondialisation ?",
+  "attendus": [
+   "Trois ports, un seul établissement",
+   "3,2 millions de conteneurs (EVP) en 2025",
+   "84,7 millions de tonnes",
+   "Un axe : la Seine"
+  ],
+  "faits": "Les ports du Havre, de Rouen et de Paris forment un seul établissement. En 2025, il traite 84,7 millions de tonnes et 3,2 millions d'EVP. La vallée de la Seine devient un couloir entre la façade maritime et la capitale.",
+  "usage": "Articuler port, fleuve et métropole à trois échelles.",
+  "limite": "À comparer avec les ports du nord de l'Europe, plus puissants : aucun chiffre vérifié ici.",
+  "themes": [
+   "Mondialisation",
+   "Transports"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "haropa-2025"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-guerande",
+  "titre": "La mer déjà pleine",
+  "lieu": "Au large de Saint-Nazaire",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que répondent les pêcheurs au projet éolien du banc de Guérande ?",
+  "attendus": [
+   "Débat public de 2013",
+   "Une mer « de plus en plus contrainte »",
+   "Aires protégées, granulats, éoliennes",
+   "Une concertation dès 2008"
+  ],
+  "faits": "Au débat public de 2013, le comité régional des pêches décrit une mer côtière déjà partagée entre aires protégées, extraction de granulats et énergies. Il demande à peser sur l'emplacement du parc, sans refuser toute éolienne.",
+  "usage": "Montrer que la mer est un territoire disputé.",
+  "limite": "C'est la parole d'un acteur. Le parc a été construit depuis.",
+  "themes": [
+   "Mer",
+   "Énergie",
+   "Conflits"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "cndp-guerande"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-reunion",
+  "titre": "Bâtir sur une île",
+  "lieu": "La Réunion",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Pourquoi l'espace urbanisé avance-t-il vite à La Réunion ?",
+  "attendus": [
+   "+11 % entre 2013 et 2022, contre +6 % dans l'Hexagone",
+   "240 hectares par an",
+   "De grands besoins de logements",
+   "Un rythme qui ralentit"
+  ],
+  "faits": "L'espace urbanisé de La Réunion augmente de 11 % entre 2013 et 2022, deux fois plus vite que dans l'Hexagone. Les besoins de logements l'expliquent. Construire dans les zones déjà bâties freine un peu le mouvement.",
+  "usage": "Discuter le zéro artificialisation nette à partir d'une île où l'espace manque.",
+  "limite": "Le rythme élevé vient aussi de besoins réels : ne pas en faire une faute.",
+  "themes": [
+   "Logement",
+   "Outre-mer",
+   "Sols"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-reunion-sols"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-kourou",
+  "titre": "Un site spatial européen en Amazonie",
+  "lieu": "Kourou, Guyane",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "national",
+   "monde"
+  ],
+  "question": "Que montre le Centre spatial guyanais ?",
+  "attendus": [
+   "Lancements depuis 1979",
+   "Ariane 6 en 2024",
+   "Autonomie européenne d'accès à l'espace",
+   "PIB par habitant de 17 700 € en Guyane"
+  ],
+  "faits": "Depuis 1979, les fusées européennes partent de Guyane. En 2024, Ariane 6 et Vega-C y rétablissent l'autonomie d'accès de l'Europe à l'espace. L'activité pèse dans l'économie, mais le PIB par habitant reste faible, à 17 700 euros.",
+  "usage": "Montrer un lieu mondial dans un territoire pauvre : l'enclave et ses effets limités.",
+  "limite": "Éviter le mot « enclave » sans le discuter : des emplois et des services en dépendent.",
+  "themes": [
+   "Outre-mer",
+   "Mondialisation"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-guyane"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-nord-creuse",
+  "titre": "Beaucoup d'aînés, ou une forte part ?",
+  "lieu": "Nord et Creuse",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Que montre la comparaison entre le Nord et la Creuse ?",
+  "attendus": [
+   "Creuse : plus de 30 % de 65 ans ou plus, 35 000 personnes",
+   "Nord : plus de 400 000 personnes",
+   "Part et nombre donnent deux cartes"
+  ],
+  "faits": "La Creuse est l'un des départements les plus âgés, le Nord l'un des plus jeunes. Le Nord compte pourtant plus de dix fois plus de personnes âgées. L'accès aux soins et aux services ne pose pas les mêmes problèmes.",
+  "usage": "Éviter le réflexe rural dans un sujet sur la vieillesse.",
+  "limite": "Chiffres du corrigé de 2023 : à dater dans la copie.",
+  "themes": [
+   "Population",
+   "Vieillir"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 27
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-antilles",
+  "titre": "Vieillir par le départ des jeunes",
+  "lieu": "Martinique et Guadeloupe",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Pourquoi la Martinique et la Guadeloupe vieillissent-elles vite ?",
+  "attendus": [
+   "Départ massif des jeunes",
+   "Natalité qui ne compense plus",
+   "Contraste avec la Guyane et Mayotte"
+  ],
+  "faits": "Martinique et Guadeloupe cumulent vieillissement et hausse du nombre de personnes âgées, car les jeunes partent et les naissances baissent. La Guyane et Mayotte restent très jeunes, La Réunion est entre les deux.",
+  "usage": "Montrer qu'il n'y a pas un outre-mer, mais plusieurs.",
+  "limite": "Ne pas oublier les retours et les liens familiaux avec l'Hexagone.",
+  "themes": [
+   "Population",
+   "Outre-mer"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 27
+   },
+   {
+    "id": "r23",
+    "page": 28
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-cannes",
+  "titre": "Des quartiers pour seniors",
+  "lieu": "Cannes-la-Bocca et Pornic",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Quel risque les résidences pour seniors font-elles courir ?",
+  "attendus": [
+   "Résidences services et quartiers dédiés",
+   "Fragmentation spatiale",
+   "Fragmentation sociale : qui peut payer ?"
+  ],
+  "faits": "À Cannes-la-Bocca, Pornic, Aix-les-Bains ou Carcassonne, l'offre pour seniors se concentre. Le jury y voit une double fragmentation : dans l'espace, par le regroupement ; dans la société, entre ceux qui peuvent payer et les autres.",
+  "usage": "Descendre à l'échelle du quartier et du logement.",
+  "limite": "Le corrigé cite ces lieux sans les détailler : ne pas inventer de description.",
+  "themes": [
+   "Vieillir",
+   "Logement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 29
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-drome",
+  "titre": "Le bio, d'un pionnier à une région",
+  "lieu": "Drôme, Gers, Occitanie",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que montre la carte de l'agriculture biologique ?",
+  "attendus": [
+   "Drôme : département pionnier",
+   "Gers : en tête en nombre d'exploitations",
+   "Occitanie : première région en surface",
+   "Une diffusion inégale"
+  ],
+  "faits": "La Drôme fait figure de pionnière du bio. Le Gers la dépasse en nombre d'exploitations et l'Occitanie arrive en tête pour la surface. Le bio se diffuse partout, mais surtout en Bretagne et dans le Sud.",
+  "usage": "Illustrer la reterritorialisation de l'agriculture.",
+  "limite": "Classement donné par le rapport 2020 : à actualiser.",
+  "themes": [
+   "Agriculture",
+   "Rural"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r20",
+    "page": 20
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-causses",
+  "titre": "Un paysage fait par les troupeaux",
+  "lieu": "Causses et Cévennes",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "monde"
+  ],
+  "question": "Pourquoi les Causses et les Cévennes sont-ils au patrimoine mondial ?",
+  "attendus": [
+   "Agropastoralisme méditerranéen",
+   "302 319 hectares",
+   "Un paysage entretenu par l'élevage",
+   "Une activité économiquement fragile"
+  ],
+  "faits": "Le bien couvre 302 319 hectares au sud du Massif central. Drailles, terrasses et fermes y racontent un pastoralisme très ancien. Le label protège un paysage que seule une activité fragile entretient.",
+  "usage": "Montrer que le patrimoine dépend d'une activité vivante.",
+  "limite": "La reconnaissance ne garantit pas le revenu des éleveurs. Inscription en 2011, et non en 2020 comme l'écrit le rapport 2020.",
+  "themes": [
+   "Agriculture",
+   "Patrimoine"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "culture-causses"
+   },
+   {
+    "id": "r20",
+    "page": 22
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-abattis",
+  "titre": "Des abattis qui changent",
+  "lieu": "Guyane",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que devient l'agriculture d'abattis en Guyane ?",
+  "attendus": [
+   "Cultures temporaires en forêt",
+   "Longtemps jugées durables",
+   "Jachères plus courtes, surfaces plus grandes",
+   "Vergers à la place des abattis"
+  ],
+  "faits": "Le rapport 2020 cite Tsayem-Demaze (2008) : les abattis s'accordaient au milieu forestier et à la vie des communautés. L'extension des surfaces, la jachère plus courte et les vergers les rendent moins durables.",
+  "usage": "Sortir l'agriculture du seul modèle hexagonal.",
+  "limite": "Une tradition n'est ni immobile ni durable par nature.",
+  "themes": [
+   "Agriculture",
+   "Outre-mer"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r20",
+    "page": 21
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-acv",
+  "titre": "Refaire des centres-villes",
+  "lieu": "243 villes moyennes",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Que fait le programme Action cœur de ville ?",
+  "attendus": [
+   "Lancé en 2018",
+   "243 villes",
+   "11,5 milliards d'euros mobilisés fin 2024",
+   "Logement, commerce, espaces publics"
+  ],
+  "faits": "Depuis 2018, 243 villes moyennes sont aidées à rénover leur centre. Fin 2024, 11,5 milliards d'euros ont été mobilisés, dont 1,58 milliard de l'État.",
+  "usage": "Discuter une politique qui vise les villes moyennes, et non plus seulement les métropoles.",
+  "limite": "Les sommes engagées ne mesurent pas les effets.",
+  "themes": [
+   "Villes moyennes",
+   "Politiques publiques"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "bdt-acv"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-couronnes",
+  "titre": "Vieillir en pavillon",
+  "lieu": "Couronnes de Toulouse, Lyon et Rennes",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Où le nombre de personnes âgées augmente-t-il le plus vite ?",
+  "attendus": [
+   "Couronnes des aires de plus de 700 000 habitants",
+   "Ménages installés dans les années 1970",
+   "Logements grands, peu adaptés",
+   "Dépendance à la voiture"
+  ],
+  "faits": "Entre 2008 et 2018, le nombre de personnes âgées progresse le plus dans les couronnes des grandes aires, comme Toulouse, Lyon ou Rennes. Les ménages qui ont bâti le périurbain y sont à la retraite. Ils tiennent à des maisons devenues grandes et peu adaptées.",
+  "usage": "Placer le vieillissement dans le périurbain, et pas seulement dans le rural.",
+  "limite": "Ces retraités font aussi vivre commerces et associations.",
+  "themes": [
+   "Vieillir",
+   "Périurbain"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 28
+   },
+   {
+    "id": "r23",
+    "page": 29
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-fr-amies-aines",
+  "titre": "Des villes à hauteur de piéton âgé",
+  "lieu": "Angers, Laval, Dijon",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Comment des villes s'adaptent-elles à l'âge ?",
+  "attendus": [
+   "Réseau des Villes amies des aînés, lié à l'OMS",
+   "Le quartier devient l'espace de référence",
+   "Parcours à pied, commerces proches"
+  ],
+  "faits": "Quand la mobilité baisse, le quartier devient l'espace de référence. Angers, Laval ou Dijon adhèrent au réseau des Villes et communautés amies des aînés. Le jury attend des parcours « marchables », des transports adaptés et des lieux de sociabilité.",
+  "usage": "Relier pratiques des habitants et action publique, à grande échelle.",
+  "limite": "L'adhésion à un réseau ne prouve pas l'effet des mesures.",
+  "themes": [
+   "Vieillir",
+   "Ville"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 29
+   },
+   {
+    "id": "r23",
+    "page": 30
+   }
+  ],
+  "priorite": 1
+ }
+]

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "lieux",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "carte",
+      "nom",
+      "lon",
+      "lat",
+      "repere",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^l-"
+      },
+      "carte": {
+        "type": "string",
+        "enum": [
+          "france",
+          "pacifique",
+          "ameriques",
+          "monde"
+        ]
+      },
+      "nom": {
+        "type": "string",
+        "minLength": 1
+      },
+      "lon": {
+        "type": "number"
+      },
+      "lat": {
+        "type": "number"
+      },
+      "repere": {
+        "type": "string",
+        "minLength": 1
+      },
+      "exemples": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "pattern": "^e-"
+        }
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -8,6 +8,7 @@ const estType = {
   array: Array.isArray,
   string: v => typeof v === 'string',
   integer: Number.isInteger,
+  number: Number.isFinite,
   boolean: v => typeof v === 'boolean',
 };
 

@@ -1,5 +1,5 @@
 // h('p', { class: 'x', onclick }, 'texte', enfant) : jamais de HTML injecté.
-const SVG = new Set(['svg', 'path', 'circle', 'rect', 'line']);
+const SVG = new Set(['svg', 'path', 'circle', 'rect', 'line', 'g', 'text']);
 
 // Espaces insécables et apostrophes françaises, posées à l'affichage seulement.
 export const typo = t => t.replace(/ ([:;?!»%])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\p{L})'(?=[\p{L}«])/gu, '$1’').replace(/-t-(?=\p{L})/gu, '\u2011t\u2011').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0');
@@ -38,7 +38,7 @@ export const lien = (texte, href, classe = '') => h('a', { href, class: classe }
 export function segments({ legende, options, valeur, surChoix, cache = true }) {
   const nom = `seg-${++suivant}`;
   return h('fieldset', { class: 'segments' }, h('legend', { class: cache ? 'invisible' : '' }, legende),
-    h('div', { class: options.length > 4 ? 'nombreux' : null }, options.map(([v, texte]) => h('label', {},
+    h('div', { class: options.length > 4 ? 'nombreux' : options.length === 4 && options.reduce((n, [, t]) => n + t.length, 0) > 32 ? 'nombreux quatre' : null }, options.map(([v, texte]) => h('label', {},
       h('input', { type: 'radio', name: nom, value: v, checked: v === valeur, onchange: () => surChoix(v) }), h('span', {}, texte)))));
 }
 

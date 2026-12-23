@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "cartes",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "titre",
+      "largeur",
+      "hauteur",
+      "ouest",
+      "nord",
+      "kx",
+      "ky",
+      "juste",
+      "conseil",
+      "terres",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^c-"
+      },
+      "titre": {
+        "type": "string",
+        "minLength": 1
+      },
+      "largeur": {
+        "type": "integer"
+      },
+      "hauteur": {
+        "type": "integer"
+      },
+      "ouest": {
+        "type": "number"
+      },
+      "nord": {
+        "type": "number"
+      },
+      "kx": {
+        "type": "number"
+      },
+      "ky": {
+        "type": "number"
+      },
+      "juste": {
+        "type": "integer"
+      },
+      "conseil": {
+        "type": "string",
+        "minLength": 1
+      },
+      "terres": {
+        "type": "string",
+        "pattern": "^M[0-9MLZ -]+$"
+      },
+      "fleuves": {
+        "type": "string",
+        "pattern": "^M[0-9MLZ -]+$"
+      },
+      "frontieres": {
+        "type": "string",
+        "pattern": "^M[0-9MLZ -]+$"
+      },
+      "paralleles": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "nom",
+            "y"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "nom": {
+              "type": "string",
+              "minLength": 1
+            },
+            "y": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,238 @@
+[
+ {
+  "id": "a-gravier",
+  "nom": "Jean-François Gravier",
+  "question": "Quelle idée associer à Gravier, et avec quelle distance ?",
+  "attendus": [
+   "Paris et le désert français, 1947",
+   "Paris concentre et vide le reste",
+   "Une prédiction démentie"
+  ],
+  "these": "Paris attire à lui la croissance et prive le reste du pays : un « désert français » menace.",
+  "contexte": "L'ouvrage de 1947 a servi de référence à la politique d'aménagement.",
+  "limite": "Le Bras juge la prévision démentie par les recensements : la croissance s'est étendue à partir de 1968.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "lebras-desert"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-charmes",
+  "nom": "Éric Charmes",
+  "question": "Quelle thèse Charmes défend-il sur le périurbain ?",
+  "attendus": [
+   "La revanche des villages",
+   "Des communes qui choisissent leurs habitants",
+   "L'opposition villes-campagnes masque les vraies inégalités"
+  ],
+  "these": "Les villages périurbains ont pris leur revanche sur l'exode rural. L'opposition entre villes et campagnes cache les inégalités qui séparent centres en crise et couronnes aisées.",
+  "contexte": "Article de 2017, avant le livre La Revanche des villages (2019). Il avait étudié la « clubbisation » dans La Ville émiettée (2011).",
+  "limite": "Cas fort autour des villes moyennes ; il reconnaît lui-même que le contraste varie beaucoup d'une ville à l'autre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "charmes-revanche"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-guilluy",
+  "nom": "Christophe Guilluy",
+  "question": "Que soutient Guilluy, et que lui reproche-t-on ?",
+  "attendus": [
+   "La France périphérique, 2014",
+   "Métropoles gagnantes contre reste du pays",
+   "Dualisme contredit par les enquêtes"
+  ],
+  "these": "La France se partage entre des métropoles qui profitent de la mondialisation et une « France périphérique » populaire et délaissée.",
+  "contexte": "Essai de 2014, très présent dans le débat public.",
+  "limite": "Charmes juge ces thèses très discutables au regard des enquêtes. Cordobes y voit un « populisme géographique ». À citer pour le discuter, jamais comme une preuve.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "charmes-guilluy"
+   },
+   {
+    "id": "cordobes-guilluy"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-davezies",
+  "nom": "Laurent Davezies",
+  "question": "Pourquoi, selon Davezies, un territoire peut-il être prospère sans beaucoup produire ?",
+  "attendus": [
+   "La circulation invisible des richesses",
+   "Salaires publics, retraites, tourisme, prestations",
+   "Produire et vivre bien ne coïncident pas"
+  ],
+  "these": "Les revenus publics, les retraites, le tourisme et les prestations font circuler la richesse : des régions peu productives vivent bien, d'autres produisent beaucoup et vivent moins bien.",
+  "contexte": "La République et ses territoires. La circulation invisible des richesses, 2008.",
+  "limite": "Écrit avant la crise de 2008 : ce modèle dépend de la dépense publique. Lu ici à travers un compte rendu.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "davezies-cr"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-bouba-olga",
+  "nom": "Olivier Bouba-Olga et Michel Grossetti",
+  "question": "Que signifie CAME, et que critiquent ces auteurs ?",
+  "attendus": [
+   "Compétitivité, Attractivité, Métropolisation, Excellence",
+   "Une mythologie qui ne résiste pas aux faits",
+   "Concentrer l'argent aggrave les inégalités"
+  ],
+  "these": "L'idée que seules quelques métropoles pourraient porter la croissance est une « mythologie » : elle ne résiste pas aux faits et justifie de concentrer l'argent public.",
+  "contexte": "Texte de 2018, dans le débat sur la métropolisation.",
+  "limite": "Critique économique des politiques ; elle ne nie pas la concentration de certaines fonctions.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "came-2018"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-rieutort",
+  "nom": "Laurent Rieutort",
+  "question": "Quelle notion de Rieutort éclaire l'agriculture française ?",
+  "attendus": [
+   "Reterritorialisation de l'agriculture, 2009",
+   "Qualité, environnement, patrimoine",
+   "S'oppose à la déterritorialisation productiviste"
+  ],
+  "these": "L'agriculture se reterritorialise : elle profite de l'engouement pour les terroirs, du souci de l'environnement, de la mise en patrimoine et des politiques de projet.",
+  "contexte": "Article de L'Information géographique, 2009, recommandé par le rapport 2020.",
+  "limite": "Le mouvement coexiste avec des filières exportatrices : ne pas l'étendre à toute l'agriculture.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r20",
+    "page": 20
+   },
+   {
+    "id": "rieutort-2009"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-kayser",
+  "nom": "Bernard Kayser",
+  "question": "À quelle condition employer la « renaissance rurale » de Kayser ?",
+  "attendus": [
+   "La Renaissance rurale, 1990",
+   "Nouvelles fonctions, nouveaux habitants",
+   "À dater : une thèse d'il y a plus de trente ans"
+  ],
+  "these": "L'espace rural ne meurt pas avec la paysannerie : il change de fonctions et d'habitants. Agriculteurs et ruraux non agricoles y ont des intérêts à construire ensemble.",
+  "contexte": "Géographe à Toulouse. Son article de 1991 discute les rapports entre agriculteurs et ruraux.",
+  "limite": "Le jury 2020 demande de replacer Kayser dans son temps, sans l'appliquer tel quel aux campagnes d'aujourd'hui.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "kayser-1991"
+   },
+   {
+    "id": "r20",
+    "page": 18
+   },
+   {
+    "id": "r20",
+    "page": 20
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-reghezza",
+  "nom": "Magali Reghezza-Zitt",
+  "question": "Que change l'approche de Reghezza dans l'étude du risque ?",
+  "attendus": [
+   "Vulnérabilité territoriale et urbaine",
+   "Les réseaux diffusent la crise",
+   "Paris face à la crue de 1910"
+  ],
+  "these": "La vulnérabilité ne se limite pas à la zone inondable : les réseaux propagent la perturbation à toute la métropole, et l'urbanisation a accru l'exposition.",
+  "contexte": "Géographe, thèse de 2006 sur la métropole parisienne face à la crue centennale.",
+  "limite": "Étude d'une métropole riche : la transposer à Mayotte ou aux Antilles demande de changer les facteurs.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "reghezza-crue"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-aragau",
+  "nom": "Claire Aragau",
+  "question": "Quelle formule d'Aragau le jury 2023 retient-il ?",
+  "attendus": [
+   "Papy-boom pavillonnaire",
+   "Les périurbains des années 1970 ont vieilli",
+   "Des logements grands, peu adaptés"
+  ],
+  "these": "Les ménages qui ont bâti le périurbain dans les années 1970 y vieillissent : un « papy-boom pavillonnaire » qui interroge logements, déplacements et services.",
+  "contexte": "Citée par le corrigé de « Vieillir en France ».",
+  "limite": "Ne pas en faire un déclin : ces retraités animent aussi les bourgs en journée.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r23",
+    "page": 29
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-estebe",
+  "nom": "Philippe Estèbe",
+  "question": "Quelle question Estèbe pose-t-il à l'égalité des territoires ?",
+  "attendus": [
+   "L'égalité des territoires, une passion française",
+   "Aider des personnes ou des lieux ?",
+   "De l'égalité à la compétition entre territoires"
+  ],
+  "these": "L'égalité entre territoires peut masquer le sort des personnes ; mieux vaut s'interroger sur l'accès de chacun que sur l'équipement de chaque commune.",
+  "contexte": "Entretien de 2013 à l'Observatoire des inégalités.",
+  "limite": "Texte non ouvert ici, seulement un extrait : à relire avant de le citer.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "estebe-2013"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-vanier",
+  "nom": "Martin Vanier",
+  "question": "Que propose Vanier avec l'interterritorialité ?",
+  "attendus": [
+   "Le Pouvoir des territoires, 2008",
+   "Aucun périmètre n'est le bon",
+   "Penser les relations entre territoires"
+  ],
+  "these": "Il n'existe pas de périmètre idéal : il faut organiser les relations entre des territoires qui se chevauchent.",
+  "contexte": "Essai de 2008, utile sur la pertinence des découpages.",
+  "limite": "Ouvrage non lu ici, compte rendu non ouvert : formulation à vérifier.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "vanier-cr"
+   }
+  ],
+  "priorite": 2
+ }
+]

@@ -1,3 +1,5 @@
+import { dansLaCarte } from '../public/js/localisation.mjs';
+
 // Règles de fiabilité que les schémas ne savent pas exprimer.
 export function controlerFiabilite(contenu) {
   const erreurs = [];
@@ -42,6 +44,10 @@ export function controlerFiabilite(contenu) {
       for (const n of numeros) if (!classes.has(n)) erreurs.push(`${ici} : document ${n} sans groupe`);
       if (x.questions.length !== 4 || !x.questions[x.graphique.remplace - 1]) erreurs.push(`${ici} : quatre questions, dont une remplacée par la production graphique`);
     }
+    if (type === 'lieux') {
+      const carte = contenu.cartes.find(c => c.id === `c-${x.carte}`);
+      if (!carte || !dansLaCarte(carte, x)) erreurs.push(`${ici} : hors de sa carte`);
+    }
     if (type === 'duels') {
       for (const p of x.paires) for (const a of p.auteurs) {
         if (!x.auteurs.includes(a)) erreurs.push(`${ici} : ${a} n'est pas proposé au choix`);
@@ -52,7 +58,7 @@ export function controlerFiabilite(contenu) {
 }
 
 function references(x) {
-  const trouvees = [];
+  const trouvees = Array.isArray(x.exemples) ? x.exemples.filter(e => typeof e === 'string') : [];
   if (x.auteurs) trouvees.push(...x.auteurs);
   for (const p of x.paires ?? []) trouvees.push(...p.auteurs);
   if (x.guide) {

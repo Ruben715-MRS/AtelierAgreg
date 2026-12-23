@@ -3,6 +3,7 @@ import { garder, lire } from '../magasin.mjs';
 import { noter, proposer, echeance } from '../repetition.mjs';
 import { joursEntre, ajouterJours, enClair } from '../dates.mjs';
 import { statut, provenance, textes } from '../morceaux.mjs';
+import { estFaible } from '../bord.mjs';
 import { etatMemoire, jour } from './aujourdhui.mjs';
 
 const NOTES = [['rate', 'Raté'], ['partiel', 'Partiel'], ['su', 'Su']];
@@ -35,7 +36,8 @@ export function memoire() {
 export function seance(max, paquet) {
   const m = etatMemoire();
   let queue = [...m.dues, ...m.nouvelles];
-  if (paquet) {
+  if (paquet === 'faibles') queue = m.toutes.filter(c => estFaible(m.etats.get(c.id))).sort((a, b) => m.etats.get(a.id).vu - m.etats.get(b.id).vu);
+  else if (paquet) {
     const du = c => c.paquet === paquet;
     queue = queue.filter(du);
     if (queue.length < Number(max)) {

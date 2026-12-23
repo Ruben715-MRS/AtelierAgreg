@@ -39,8 +39,8 @@ Règles appliquées automatiquement :
 | **Dossier** | Quatre questions, **dont la question graphique 2027**. Présentation du corpus, confrontation, critique des documents |
 | **Croquis** | Choisir les informations, les hiérarchiser, associer les figurés, organiser la légende, titrer. Le dessin se fait sur papier |
 | **Histoire** | Chronologies à reconstruire, périodisations à justifier, historiographie |
-| **Localisations** | Cartes muettes : France, Pacifique, Amériques, monde |
-| **Tableau de bord** | Couverture par question, points faibles, programme de 20, 45 ou 90 minutes, rétroplanning |
+| **Localisations** | Cartes muettes : France, Pacifique, Amériques, monde. Huit lieux par séance, correction en kilomètres, puis une phrase sur le choix du lieu |
+| **Tableau de bord** | Couverture par question, points faibles, programme de 20, 45 ou 90 minutes, rétroplanning. Une question par semaine, que l'on peut changer ; elle passe devant dans le programme du jour |
 | *Oraux* | Emplacement prévu dans le format, aucun écran |
 
 Le texte copié pour la correction contient le sujet, le travail, le barème tiré des rapports et la consigne de ne rien inventer.

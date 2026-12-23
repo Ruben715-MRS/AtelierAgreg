@@ -1,0 +1,1265 @@
+[
+ {
+  "id": "l-marseille",
+  "carte": "france",
+  "nom": "Marseille",
+  "lon": 5.37,
+  "lat": 43.29,
+  "repere": "Sur la Méditerranée, à l'est du delta du Rhône.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-marseille"
+  ]
+ },
+ {
+  "id": "l-lyon",
+  "carte": "france",
+  "nom": "Lyon",
+  "lon": 4.83,
+  "lat": 45.77,
+  "repere": "Au confluent du Rhône et de la Saône.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-a7-lyon",
+   "e-fr-couronnes"
+  ]
+ },
+ {
+  "id": "l-toulouse",
+  "carte": "france",
+  "nom": "Toulouse",
+  "lon": 1.45,
+  "lat": 43.62,
+  "repere": "Sur la Garonne, entre Pyrénées et Massif central.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-couronnes"
+  ]
+ },
+ {
+  "id": "l-nantes",
+  "carte": "france",
+  "nom": "Notre-Dame-des-Landes",
+  "lon": -1.72,
+  "lat": 47.38,
+  "repere": "À une vingtaine de kilomètres au nord de Nantes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-nddl"
+  ]
+ },
+ {
+  "id": "l-saint-nazaire",
+  "carte": "france",
+  "nom": "Saint-Nazaire",
+  "lon": -2.24,
+  "lat": 47.28,
+  "repere": "Sur la rive nord de l'estuaire de la Loire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-guerande"
+  ]
+ },
+ {
+  "id": "l-rennes",
+  "carte": "france",
+  "nom": "Rennes",
+  "lon": -1.67,
+  "lat": 48.1,
+  "repere": "À l'intérieur de la Bretagne, à l'est.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-couronnes"
+  ]
+ },
+ {
+  "id": "l-guingamp",
+  "carte": "france",
+  "nom": "Guingamp",
+  "lon": -3.15,
+  "lat": 48.56,
+  "repere": "Dans les Côtes-d'Armor, près de la côte nord de la Bretagne.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-guingamp"
+  ]
+ },
+ {
+  "id": "l-le-havre",
+  "carte": "france",
+  "nom": "Le Havre",
+  "lon": 0.1,
+  "lat": 49.5,
+  "repere": "À l'embouchure de la Seine, sur la Manche.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-haropa"
+  ]
+ },
+ {
+  "id": "l-dunkerque",
+  "carte": "france",
+  "nom": "Bourbourg (Dunkerque)",
+  "lon": 2.2,
+  "lat": 50.94,
+  "repere": "Près de la mer du Nord, entre Dunkerque et Calais.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-dunkerque"
+  ]
+ },
+ {
+  "id": "l-lens",
+  "carte": "france",
+  "nom": "Lens",
+  "lon": 2.82,
+  "lat": 50.44,
+  "repere": "Au sud de Lille, au cœur du Bassin minier.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-minier"
+  ]
+ },
+ {
+  "id": "l-reims",
+  "carte": "france",
+  "nom": "Reims",
+  "lon": 4.03,
+  "lat": 49.25,
+  "repere": "En Champagne, à l'est-nord-est de Paris.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-reims"
+  ]
+ },
+ {
+  "id": "l-mulhouse",
+  "carte": "france",
+  "nom": "Mulhouse",
+  "lon": 7.35,
+  "lat": 47.75,
+  "repere": "Au sud de l'Alsace, près de Bâle.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-mulhouse",
+   "e-fr-mulhouse"
+  ]
+ },
+ {
+  "id": "l-metabief",
+  "carte": "france",
+  "nom": "Métabief",
+  "lon": 6.35,
+  "lat": 46.76,
+  "repere": "Dans le Jura, tout près de la Suisse.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-metabief"
+  ]
+ },
+ {
+  "id": "l-annemasse",
+  "carte": "france",
+  "nom": "Annemasse (Genevois français)",
+  "lon": 6.25,
+  "lat": 46.19,
+  "repere": "Contre la frontière, à l'est de Genève.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-genevois"
+  ]
+ },
+ {
+  "id": "l-gueret",
+  "carte": "france",
+  "nom": "Guéret (Creuse)",
+  "lon": 1.87,
+  "lat": 46.16,
+  "repere": "Au nord-ouest du Massif central.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-nord-creuse",
+   "e-ca-creuse"
+  ]
+ },
+ {
+  "id": "l-sainte-soline",
+  "carte": "france",
+  "nom": "Sainte-Soline",
+  "lon": 0.05,
+  "lat": 46.25,
+  "repere": "Au sud-est des Deux-Sèvres, au sud-ouest de Poitiers.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-soline"
+  ]
+ },
+ {
+  "id": "l-soulac",
+  "carte": "france",
+  "nom": "Soulac-sur-Mer",
+  "lon": -1.07,
+  "lat": 45.51,
+  "repere": "À la pointe du Médoc, au sud de l'estuaire de la Gironde.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-signal"
+  ]
+ },
+ {
+  "id": "l-bayonne",
+  "carte": "france",
+  "nom": "Bayonne",
+  "lon": -1.46,
+  "lat": 43.48,
+  "repere": "Sur l'Adour, près de l'océan et de l'Espagne.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-basque"
+  ]
+ },
+ {
+  "id": "l-millau",
+  "carte": "france",
+  "nom": "Millau (Grands Causses)",
+  "lon": 3.12,
+  "lat": 44.1,
+  "repere": "Au sud du Massif central, sur le Tarn.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "communes-osm"
+   }
+  ],
+  "exemples": [
+   "e-fr-causses",
+   "e-ca-larzac"
+  ]
+ },
+ {
+  "id": "l-ajaccio",
+  "carte": "france",
+  "nom": "Ajaccio",
+  "lon": 8.73,
+  "lat": 41.93,
+  "repere": "Sur la côte ouest de la Corse.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-corse"
+  ]
+ },
+ {
+  "id": "l-dijon",
+  "carte": "france",
+  "nom": "Dijon",
+  "lon": 5.03,
+  "lat": 47.33,
+  "repere": "En Bourgogne, entre Paris et Lyon.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-amies-aines"
+  ]
+ },
+ {
+  "id": "l-angers",
+  "carte": "france",
+  "nom": "Angers",
+  "lon": -0.53,
+  "lat": 47.48,
+  "repere": "Près du confluent de la Maine et de la Loire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-amies-aines"
+  ]
+ },
+ {
+  "id": "l-noumea",
+  "carte": "pacifique",
+  "nom": "Nouméa",
+  "lon": 166.44,
+  "lat": -22.26,
+  "repere": "Au sud-ouest de la Grande Terre, à l'est de l'Australie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-nouvelle-caledonie",
+   "e-pa-villes-fragmentees"
+  ]
+ },
+ {
+  "id": "l-papeete",
+  "carte": "pacifique",
+  "nom": "Papeete",
+  "lon": -149.57,
+  "lat": -17.53,
+  "repere": "Sur Tahiti, au centre du Pacifique Sud.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pacifique-alimentation"
+  ]
+ },
+ {
+  "id": "l-wallis",
+  "carte": "pacifique",
+  "nom": "Wallis-et-Futuna",
+  "lon": -176.16,
+  "lat": -13.28,
+  "repere": "Entre les Fidji et les Samoa.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-wallis-futuna"
+  ]
+ },
+ {
+  "id": "l-suva",
+  "carte": "pacifique",
+  "nom": "Suva",
+  "lon": 178.44,
+  "lat": -18.13,
+  "repere": "Capitale des Fidji, à l'ouest de la ligne de changement de date.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-kiribati-fidji",
+   "e-pa-vunidogoloa"
+  ]
+ },
+ {
+  "id": "l-honiara",
+  "carte": "pacifique",
+  "nom": "Honiara",
+  "lon": 159.95,
+  "lat": -9.44,
+  "repere": "Capitale des îles Salomon, à l'est de la Nouvelle-Guinée.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-salomon"
+  ]
+ },
+ {
+  "id": "l-bougainville",
+  "carte": "pacifique",
+  "nom": "Bougainville (Arawa)",
+  "lon": 155.57,
+  "lat": -6.23,
+  "repere": "Entre la Papouasie-Nouvelle-Guinée et les îles Salomon.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-bougainville"
+  ]
+ },
+ {
+  "id": "l-nauru",
+  "carte": "pacifique",
+  "nom": "Nauru",
+  "lon": 166.93,
+  "lat": -0.52,
+  "repere": "Juste au sud de l'équateur, à l'ouest des Kiribati.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-nauru-mines"
+  ]
+ },
+ {
+  "id": "l-tarawa",
+  "carte": "pacifique",
+  "nom": "Tarawa",
+  "lon": 173.02,
+  "lat": 1.34,
+  "repere": "Capitale des Kiribati, juste au nord de l'équateur.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-kiribati-peche"
+  ]
+ },
+ {
+  "id": "l-funafuti",
+  "carte": "pacifique",
+  "nom": "Funafuti",
+  "lon": 179.22,
+  "lat": -8.52,
+  "repere": "Capitale de Tuvalu, au nord des Fidji.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-tuvalu",
+   "e-pa-tuvalu-kofe"
+  ]
+ },
+ {
+  "id": "l-kwajalein",
+  "carte": "pacifique",
+  "nom": "Kwajalein",
+  "lon": 167.7,
+  "lat": 8.7,
+  "repere": "Dans les îles Marshall, au nord de l'équateur.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-ebeye"
+  ]
+ },
+ {
+  "id": "l-palaos",
+  "carte": "pacifique",
+  "nom": "Palaos",
+  "lon": 134.63,
+  "lat": 7.49,
+  "repere": "À l'est des Philippines.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-palaos"
+  ]
+ },
+ {
+  "id": "l-guam",
+  "carte": "pacifique",
+  "nom": "Guam",
+  "lon": 144.8,
+  "lat": 13.44,
+  "repere": "À l'extrémité sud des Mariannes, à l'est des Philippines.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-tonga",
+  "carte": "pacifique",
+  "nom": "Nuku'alofa",
+  "lon": -175.22,
+  "lat": -21.14,
+  "repere": "Capitale des Tonga, au sud-est des Fidji.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-tonga-cable",
+   "e-pa-tonga-remises"
+  ]
+ },
+ {
+  "id": "l-cook",
+  "carte": "pacifique",
+  "nom": "Avarua (îles Cook)",
+  "lon": -159.79,
+  "lat": -21.2,
+  "repere": "Entre les Tonga et la Polynésie française.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-cook"
+  ]
+ },
+ {
+  "id": "l-rapa-nui",
+  "carte": "pacifique",
+  "nom": "Rapa Nui",
+  "lon": -109.4,
+  "lat": -27.1,
+  "repere": "L'île la plus isolée, à l'ouest du Chili.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-pa-rapa-nui"
+  ]
+ },
+ {
+  "id": "l-honolulu",
+  "carte": "pacifique",
+  "nom": "Honolulu",
+  "lon": -157.86,
+  "lat": 21.3,
+  "repere": "À Hawaï, au centre du Pacifique Nord.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-am-potosi",
+  "carte": "ameriques",
+  "nom": "Potosí",
+  "lon": -65.75,
+  "lat": -19.57,
+  "repere": "Dans les Andes, loin de la mer, au sud du lac Titicaca.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-potosi"
+  ]
+ },
+ {
+  "id": "l-am-mexico",
+  "carte": "ameriques",
+  "nom": "Mexico",
+  "lon": -99.13,
+  "lat": 19.44,
+  "repere": "Sur un haut plateau, entre les deux océans.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-mexico"
+  ]
+ },
+ {
+  "id": "l-am-lima",
+  "carte": "ameriques",
+  "nom": "Lima",
+  "lon": -77.05,
+  "lat": -12.05,
+  "repere": "Sur la côte pacifique, au pied des Andes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-am-acapulco",
+  "carte": "ameriques",
+  "nom": "Acapulco",
+  "lon": -99.92,
+  "lat": 16.85,
+  "repere": "Sur le Pacifique, au sud de Mexico.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-manille"
+  ]
+ },
+ {
+  "id": "l-am-veracruz",
+  "carte": "ameriques",
+  "nom": "Veracruz",
+  "lon": -96.16,
+  "lat": 19.18,
+  "repere": "Sur le golfe du Mexique, à l'est de Mexico.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-seville"
+  ]
+ },
+ {
+  "id": "l-am-havane",
+  "carte": "ameriques",
+  "nom": "La Havane",
+  "lon": -82.37,
+  "lat": 23.13,
+  "repere": "Au nord-ouest de Cuba, face au détroit de Floride.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-seville"
+  ]
+ },
+ {
+  "id": "l-am-carthagene",
+  "carte": "ameriques",
+  "nom": "Carthagène des Indes",
+  "lon": -75.52,
+  "lat": 10.4,
+  "repere": "Sur la côte sud de la mer des Caraïbes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-seville"
+  ]
+ },
+ {
+  "id": "l-am-panama",
+  "carte": "ameriques",
+  "nom": "Panama",
+  "lon": -79.53,
+  "lat": 8.97,
+  "repere": "Sur l'isthme, côté Pacifique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-am-huancavelica",
+  "carte": "ameriques",
+  "nom": "Huancavelica",
+  "lon": -74.99,
+  "lat": -12.79,
+  "repere": "Dans les Andes, au sud-est de Lima.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-huancavelica"
+  ]
+ },
+ {
+  "id": "l-am-salvador",
+  "carte": "ameriques",
+  "nom": "Salvador de Bahia",
+  "lon": -38.48,
+  "lat": -12.97,
+  "repere": "Sur la côte atlantique du Brésil.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-am-recife",
+  "carte": "ameriques",
+  "nom": "Recife (Pernambouc)",
+  "lon": -34.91,
+  "lat": -8.06,
+  "repere": "À la pointe orientale du Brésil.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-recife"
+  ]
+ },
+ {
+  "id": "l-am-sao-paulo",
+  "carte": "ameriques",
+  "nom": "São Paulo",
+  "lon": -46.63,
+  "lat": -23.56,
+  "repere": "Sur le plateau, en arrière de la côte sud du Brésil.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-am-asuncion",
+  "carte": "ameriques",
+  "nom": "Asunción",
+  "lon": -57.63,
+  "lat": -25.29,
+  "repere": "Sur le Paraguay, à l'intérieur du continent.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-paraguay"
+  ]
+ },
+ {
+  "id": "l-am-barbade",
+  "carte": "ameriques",
+  "nom": "La Barbade",
+  "lon": -59.62,
+  "lat": 13.1,
+  "repere": "La plus orientale des Petites Antilles.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-barbade"
+  ]
+ },
+ {
+  "id": "l-am-quebec",
+  "carte": "ameriques",
+  "nom": "Québec",
+  "lon": -71.25,
+  "lat": 46.84,
+  "repere": "Sur le Saint-Laurent, là où il se resserre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-quebec",
+   "e-am-le-jeune"
+  ]
+ },
+ {
+  "id": "l-am-nouvelle-amsterdam",
+  "carte": "ameriques",
+  "nom": "La Nouvelle-Amsterdam",
+  "lon": -74.0,
+  "lat": 40.72,
+  "repere": "À l'embouchure de l'Hudson, l'actuelle New York.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-nouvelle-amsterdam"
+  ]
+ },
+ {
+  "id": "l-am-jamestown",
+  "carte": "ameriques",
+  "nom": "Jamestown",
+  "lon": -76.8,
+  "lat": 37.2,
+  "repere": "En Virginie, au fond de la baie de Chesapeake.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-jamestown",
+   "e-am-tabac"
+  ]
+ },
+ {
+  "id": "l-am-plymouth",
+  "carte": "ameriques",
+  "nom": "Plymouth",
+  "lon": -70.7,
+  "lat": 42.0,
+  "repere": "En Nouvelle-Angleterre, au sud de Boston.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-am-nouvelle-angleterre"
+  ]
+ },
+ {
+  "id": "l-guadeloupe",
+  "carte": "monde",
+  "nom": "Guadeloupe",
+  "lon": -61.53,
+  "lat": 16.24,
+  "repere": "Dans les Petites Antilles, au nord de la Martinique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-chlordecone",
+   "e-fr-antilles"
+  ]
+ },
+ {
+  "id": "l-kourou",
+  "carte": "monde",
+  "nom": "Kourou",
+  "lon": -52.65,
+  "lat": 5.16,
+  "repere": "Sur la côte de la Guyane, au nord du Brésil.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-kourou"
+  ]
+ },
+ {
+  "id": "l-mayotte",
+  "carte": "monde",
+  "nom": "Mayotte",
+  "lon": 45.13,
+  "lat": -12.82,
+  "repere": "Dans le canal de Mozambique, au nord-ouest de Madagascar.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-mayotte"
+  ]
+ },
+ {
+  "id": "l-reunion",
+  "carte": "monde",
+  "nom": "La Réunion",
+  "lon": 55.54,
+  "lat": -21.12,
+  "repere": "À l'est de Madagascar.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-fr-reunion",
+   "e-reunion-mediation"
+  ]
+ },
+ {
+  "id": "l-spm",
+  "carte": "monde",
+  "nom": "Saint-Pierre-et-Miquelon",
+  "lon": -56.19,
+  "lat": 46.78,
+  "repere": "Au sud de Terre-Neuve.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-kerguelen",
+  "carte": "monde",
+  "nom": "Kerguelen",
+  "lon": 69.66,
+  "lat": -49.18,
+  "repere": "Au sud de l'océan Indien, entre l'Afrique du Sud et l'Australie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ]
+ },
+ {
+  "id": "l-karabakh",
+  "carte": "monde",
+  "nom": "Haut-Karabakh",
+  "lon": 46.75,
+  "lat": 39.82,
+  "repere": "Dans le Caucase, à l'ouest de la mer Caspienne.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-karabakh"
+  ]
+ },
+ {
+  "id": "l-somaliland",
+  "carte": "monde",
+  "nom": "Somaliland (Hargeisa)",
+  "lon": 44.07,
+  "lat": 9.56,
+  "repere": "Dans la Corne de l'Afrique, sur le golfe d'Aden.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-somaliland"
+  ]
+ },
+ {
+  "id": "l-taipei",
+  "carte": "monde",
+  "nom": "Taipei",
+  "lon": 121.57,
+  "lat": 25.04,
+  "repere": "Au nord de Taïwan, face à la Chine continentale.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-taiwan"
+  ]
+ },
+ {
+  "id": "l-singapour",
+  "carte": "monde",
+  "nom": "Singapour",
+  "lon": 103.85,
+  "lat": 1.29,
+  "repere": "À la pointe de la péninsule malaise, près de l'équateur.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-tuas"
+  ]
+ },
+ {
+  "id": "l-dubai",
+  "carte": "monde",
+  "nom": "Dubaï (Jebel Ali)",
+  "lon": 55.29,
+  "lat": 25.21,
+  "repere": "Sur la rive sud du golfe Persique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-jebel-ali"
+  ]
+ },
+ {
+  "id": "l-tallinn",
+  "carte": "monde",
+  "nom": "Tallinn",
+  "lon": 24.73,
+  "lat": 59.43,
+  "repere": "Sur le golfe de Finlande.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-estonie"
+  ]
+ },
+ {
+  "id": "l-kigali",
+  "carte": "monde",
+  "nom": "Kigali",
+  "lon": 30.06,
+  "lat": -1.95,
+  "repere": "Dans la région des Grands Lacs, juste au sud de l'équateur.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-rwanda"
+  ]
+ },
+ {
+  "id": "l-donetsk",
+  "carte": "monde",
+  "nom": "Donetsk",
+  "lon": 37.83,
+  "lat": 48.0,
+  "repere": "Dans l'est de l'Ukraine.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-donbass"
+  ]
+ },
+ {
+  "id": "l-porto-rico",
+  "carte": "monde",
+  "nom": "Porto Rico",
+  "lon": -66.13,
+  "lat": 18.44,
+  "repere": "Dans les Grandes Antilles, à l'est de la République dominicaine.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-porto-rico"
+  ]
+ },
+ {
+  "id": "l-nusantara",
+  "carte": "monde",
+  "nom": "Nusantara (Balikpapan)",
+  "lon": 116.83,
+  "lat": -1.25,
+  "repere": "Sur la côte est de Bornéo.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-et-nusantara"
+  ]
+ },
+ {
+  "id": "l-glasgow",
+  "carte": "monde",
+  "nom": "Glasgow",
+  "lon": -4.24,
+  "lat": 55.86,
+  "repere": "À l'ouest de l'Écosse.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-glasgow"
+  ]
+ },
+ {
+  "id": "l-le-cap",
+  "carte": "monde",
+  "nom": "Le Cap",
+  "lon": 18.43,
+  "lat": -33.92,
+  "repere": "À la pointe sud-ouest de l'Afrique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-le-cap-arnm"
+  ]
+ },
+ {
+  "id": "l-meliandou",
+  "carte": "monde",
+  "nom": "Méliandou (Guéckédou)",
+  "lon": -10.15,
+  "lat": 8.55,
+  "repere": "En Guinée forestière, près de la Sierra Leone et du Liberia.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "natural-earth"
+   }
+  ],
+  "exemples": [
+   "e-meliandou"
+  ]
+ }
+]

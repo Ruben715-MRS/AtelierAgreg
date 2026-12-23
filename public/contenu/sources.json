@@ -1269,5 +1269,464 @@
   "ref": "Musée canadien de l'histoire, « Governance and Sites of Power »",
   "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/governance-and-sites-of-power/",
   "consulte": "2026-12-23"
+ },
+ {
+  "id": "r23",
+  "niveau": 2,
+  "ref": "Rapport du jury, agrégation externe de géographie, session 2023",
+  "detail": "Rapport ancien : ceux de 2024 à 2026 priment sur la méthode",
+  "url": "https://devenirenseignant.gouv.fr/media/11232/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "r20",
+  "niveau": 2,
+  "ref": "Rapport du jury, agrégation externe de géographie, session 2020",
+  "detail": "Rapport ancien : ceux de 2024 à 2026 priment sur la méthode",
+  "url": "https://devenirenseignant.gouv.fr/media/6926/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "r19",
+  "niveau": 2,
+  "ref": "Rapport du jury, agrégation externe de géographie, session 2019",
+  "detail": "Rapport ancien : ceux de 2024 à 2026 priment sur la méthode",
+  "url": "https://devenirenseignant.gouv.fr/media/8843/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-bilan-2025",
+  "niveau": 3,
+  "ref": "Insee Première n° 2087, « Bilan démographique 2025 », janvier 2026",
+  "url": "https://www.insee.fr/fr/statistiques/8719824",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-aav",
+  "niveau": 3,
+  "ref": "Insee, « Aires d'attraction des villes », La France et ses territoires, 2021",
+  "url": "https://www.insee.fr/fr/statistiques/5039879",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-rural",
+  "niveau": 3,
+  "ref": "Insee, « Une nouvelle définition du rural », La France et ses territoires, 2021",
+  "url": "https://www.insee.fr/fr/statistiques/5039991",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-def-aav",
+  "niveau": 3,
+  "ref": "Insee, définition « Aire d'attraction des villes »",
+  "url": "https://www.insee.fr/fr/metadonnees/definition/c2173",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-def-uu",
+  "niveau": 3,
+  "ref": "Insee, définition « Unité urbaine »",
+  "url": "https://www.insee.fr/fr/metadonnees/definition/c1501",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-def-bv",
+  "niveau": 3,
+  "ref": "Insee, définition « Bassin de vie »",
+  "url": "https://www.insee.fr/fr/metadonnees/definition/c2060",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-def-ze",
+  "niveau": 3,
+  "ref": "Insee, définition « Zone d'emploi »",
+  "url": "https://www.insee.fr/fr/metadonnees/definition/c1361",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-mayotte-2026",
+  "niveau": 3,
+  "ref": "Insee, « Au 1er janvier 2026 la population à Mayotte est de 323 153 habitants »",
+  "url": "https://www.insee.fr/fr/information/9022279",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "bdt-mayotte",
+  "niveau": 3,
+  "ref": "Banque des Territoires, sur le recensement de Mayotte, 7 juillet 2026",
+  "url": "https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/mayotte-le-recensement-exhaustif-conforte-linsee-face-aux-polemiques",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-marseille",
+  "niveau": 3,
+  "ref": "Insee Analyses Provence-Alpes-Côte d'Azur, sur les quartiers de Marseille, revenus de 2021",
+  "url": "https://www.insee.fr/fr/statistiques/9060625",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-frontaliers",
+  "niveau": 3,
+  "ref": "Insee Analyses Auvergne-Rhône-Alpes n° 185, sur les actifs transfrontaliers, 2024",
+  "url": "https://www.insee.fr/fr/statistiques/8290738",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-genevois",
+  "niveau": 3,
+  "ref": "Insee, « Portrait du territoire transfrontalier », édition 2025",
+  "url": "https://www.insee.fr/fr/statistiques/8731099",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-reunion-sols",
+  "niveau": 3,
+  "ref": "Insee Analyses Réunion n° 100, sur la consommation d'espaces, 2025",
+  "url": "https://www.insee.fr/fr/statistiques/8588797",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-guyane",
+  "niveau": 3,
+  "ref": "Insee, « L'essentiel sur… la Guyane »",
+  "url": "https://www.insee.fr/fr/statistiques/4313999",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-qpv",
+  "niveau": 3,
+  "ref": "Insee Première n° 2008, sur les quartiers prioritaires de 2024",
+  "url": "https://www.insee.fr/fr/statistiques/8236231",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "dgcl-bis-206",
+  "niveau": 1,
+  "ref": "Direction générale des collectivités locales, BIS n° 206, « Les structures territoriales au 1er janvier 2026 »",
+  "url": "https://www.collectivites-locales.gouv.fr/actualites/bis-206-les-structures-territoriales-au-1er-janvier",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "dgcl-metropoles",
+  "niveau": 1,
+  "ref": "Direction générale des collectivités locales, liste des 21 métropoles au 1er janvier 2026",
+  "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/EPCI/listem%C3%A9tropolejanvier2026.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "dgcl-cu",
+  "niveau": 1,
+  "ref": "Direction générale des collectivités locales, liste des communautés urbaines au 1er janvier 2026",
+  "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/EPCI/listeCUjanvier2026.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ecologie-notre",
+  "niveau": 1,
+  "ref": "Ministère de la Transition écologique, « Loi portant nouvelle organisation territoriale de la République »",
+  "url": "https://www.ecologie.gouv.fr/politiques-publiques/loi-portant-nouvelle-organisation-territoriale-republique-notre",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ecologie-3ds",
+  "niveau": 1,
+  "ref": "Ministère de la Transition écologique, « Adoption définitive de la loi 3DS », 2022",
+  "url": "https://www.ecologie.gouv.fr/adoption-definitive-loi-3ds-relative-differenciation-decentralisation-deconcentration-et",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "an-reforme",
+  "niveau": 1,
+  "ref": "Assemblée nationale, réponse à la question écrite n° 68563, sur la réforme territoriale",
+  "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE68563.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "an-datar",
+  "niveau": 1,
+  "ref": "Assemblée nationale, réponse à la question écrite n° 6775, sur la DATAR",
+  "url": "https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE6775.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ecologie-zan",
+  "niveau": 1,
+  "ref": "Ministère de la Transition écologique, « Artificialisation des sols »",
+  "url": "https://www.ecologie.gouv.fr/politiques-publiques/artificialisation-sols",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "maireinfo-zan",
+  "niveau": 3,
+  "ref": "Maire-Info, colloque sur le cadre juridique du ZAN, 2026",
+  "url": "https://www.maire-info.com/imprimer2.php?param=30709",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "senat-corse",
+  "niveau": 1,
+  "ref": "Sénat, compte rendu analytique du 26 octobre 2026",
+  "url": "https://www.senat.fr/cra/s20261026/s20261026.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "lcp-corse",
+  "niveau": 3,
+  "ref": "LCP, « L'Assemblée nationale vote en faveur de l'autonomie de la Corse », 23 juin 2026",
+  "url": "https://lcp.fr/actualites/l-assemblee-nationale-vote-en-faveur-de-l-autonomie-de-la-corse-437977",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "senat-france-services",
+  "niveau": 1,
+  "ref": "Sénat, synthèse du rapport n° 772 sur France services, 2025-2026",
+  "url": "https://www.senat.fr/rap/r25-772/r25-772-syn.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "bdt-acv",
+  "niveau": 3,
+  "ref": "Banque des Territoires, « Revitalisation : les députés appellent à prolonger Action cœur de ville »",
+  "url": "https://www.banquedesterritoires.fr/revitalisation-les-deputes-appellent-prolonger-action-coeur-de-ville",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "zee-shom",
+  "niveau": 1,
+  "ref": "limitesmaritimes.gouv.fr, « Superficies des espaces maritimes », 26 janvier 2023",
+  "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "sdes-mer",
+  "niveau": 1,
+  "ref": "Service des données et études statistiques, « Chiffres clés de la mer et du littoral »",
+  "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-mer-littoral/elements-contexte.php",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "touteleurope-rup",
+  "niveau": 3,
+  "ref": "Toute l'Europe, « Les régions ultrapériphériques »",
+  "url": "https://www.touteleurope.eu/agriculture-et-territoires/les-regions-ultraperipheriques-territoires-europeens-au-coeur-des-oceans/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "asfe-registre",
+  "niveau": 3,
+  "ref": "Alliance solidaire des Français de l'étranger, sur le décret du 22 janvier 2026",
+  "url": "https://alliancesolidaire.org/2026/01/29/francais-a-letranger-pres-de-18-million-dinscrits-a-letranger-en-2026-une-hausse-marquee-en-un-an/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "verkor-afp",
+  "niveau": 3,
+  "ref": "AFP, reprise par Connaissance des énergies, inauguration de l'usine Verkor, 11 décembre 2025",
+  "url": "https://www.connaissancedesenergies.org/afp/voitures-electriques-la-gigafactory-de-batteries-de-verkor-inauguree-dans-le-nord-251211",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "publicsenat-nddl",
+  "niveau": 3,
+  "ref": "Public Sénat, « Aéroport NDDL : abandon d'un projet vieux de 50 ans », janvier 2018",
+  "url": "https://www.publicsenat.fr/actualites/non-classe/aeroport-nddl-abandon-d-un-projet-vieux-de-50-ans-81507",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "afp-signal",
+  "niveau": 3,
+  "ref": "AFP, reprise par Linfodurable, sur la démolition du Signal, 3 février 2023",
+  "url": "https://www.linfodurable.fr/sur-la-dune-medocaine-la-demolition-du-signal-symbole-de-lerosion-cotiere-36712",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "bdt-precheur",
+  "niveau": 3,
+  "ref": "Banque des Territoires, « Le Prêcheur organise un repli face au changement climatique », janvier 2025",
+  "url": "https://www.banquedesterritoires.fr/experience/le-precheur-organise-un-repli-face-au-changement-climatique-97",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ecologie-soline",
+  "niveau": 1,
+  "ref": "Ministère de la Transition écologique, communiqué du 18 décembre 2024 sur l'arrêt de la cour administrative d'appel de Bordeaux",
+  "url": "https://www.ecologie.gouv.fr/presse/sainte-soline-ministres-agnes-pannier-runacher-annie-genevard-prennent-acte-decision-cour",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pleinchamp-soline",
+  "niveau": 3,
+  "ref": "Pleinchamp, « Sainte-Soline et trois autres réserves jugées illégales », décembre 2024",
+  "url": "https://www.pleinchamp.com/actualite/sainte-soline-et-trois-autres-reserves-jugees-illegales",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "communes-osm",
+  "niveau": 3,
+  "ref": "Contours des communes françaises, dépôt france-geojson de G. David, d'après l'IGN et l'Insee",
+  "detail": "Position des petites communes",
+  "url": "https://github.com/gregoiredavid/france-geojson",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "afp-metabief",
+  "niveau": 3,
+  "ref": "AFP, reprise par Connaissance des énergies, sur Métabief, septembre 2024",
+  "url": "https://www.connaissancedesenergies.org/afp/climat-cette-station-du-jura-annonce-la-fermeture-de-30-de-son-domaine-skiable-240920",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ce-basque",
+  "niveau": 1,
+  "ref": "Conseil d'État, décision n° 504736 du 11 juin 2026, meublés de tourisme du Pays basque",
+  "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-06-11/504736",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "audap-habitat",
+  "niveau": 3,
+  "ref": "Agence d'urbanisme Atlantique et Pyrénées, Observatoire de l'habitat Pays Basque, 2024",
+  "url": "https://www.audap.org/fileadmin/2-Ressources/mediatheque/etudes/fichiers/observatoire_habitat_pays_basque_2024.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "batiweb-gpe",
+  "niveau": 3,
+  "ref": "Batiweb, sur le retard de la ligne 15 Sud du Grand Paris Express, 2026",
+  "url": "https://www.batiweb.com/actualites/urbanisme/grand-paris-express-un-retard-annonce-sur-l-ouverture-de-la-ligne-15-sud-48997",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cndp-guerande",
+  "niveau": 3,
+  "ref": "Comité régional des pêches des Pays de la Loire, présentation au débat public sur le banc de Guérande, 11 juin 2013",
+  "detail": "Point de vue d'un acteur, et non une expertise",
+  "url": "https://cpdp.debatpublic.fr/cpdp-saint-nazaire/DOCS/REUNIONS_PUBLIQUES/1106/ST_NAZAIRE_PRESENTATION_COREPEM.PDF",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "haropa-2025",
+  "niveau": 3,
+  "ref": "Le Journal des entreprises, sur le trafic d'Haropa Port en 2025",
+  "url": "https://www.lejournaldesentreprises.com/article/le-havre-rouen-paris-trafic-et-investissements-en-hausse-pour-haropa-port-2135129",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "drac-minier",
+  "niveau": 1,
+  "ref": "Direction régionale des affaires culturelles des Hauts-de-France, sur le Bassin minier, 2025",
+  "url": "https://www.culture.gouv.fr/regions/drac-hauts-de-france/politique-et-actions-des-services/quels-enjeux-culturels-pour-le-bassin-minier-aujourd-hui-et-demain",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "culture-causses",
+  "niveau": 1,
+  "ref": "Ministère de la Culture, « Les Causses et les Cévennes, paysage culturel de l'agro-pastoralisme méditerranéen »",
+  "url": "https://www.culture.gouv.fr/regions/drac-occitanie/la-direction-regionale-des-affaires-culturelles-drac-occitanie/patrimoines-et-architecture/patrimoine-mondial-en-region/les-causses-et-les-cevennes-paysage-culturel-de-l-agro-pastoralisme-mediterraneen",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "unesco-causses",
+  "niveau": 1,
+  "ref": "Unesco, Comité du patrimoine mondial, décision 35 COM 8B.39, 2011",
+  "detail": "Extrait de recherche lu ; la page refuse les lectures automatiques",
+  "url": "https://whc.unesco.org/fr/decisions/4310/"
+ },
+ {
+  "id": "charmes-revanche",
+  "niveau": 3,
+  "ref": "É. Charmes, « La revanche des villages », La Vie des idées, 2017",
+  "url": "https://laviedesidees.fr/La-revanche-des-villages",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "charmes-guilluy",
+  "niveau": 3,
+  "ref": "É. Charmes, « Une France contre l'autre ? », La Vie des idées, 2014, sur C. Guilluy, La France périphérique",
+  "detail": "Compte rendu critique lu, et non l'ouvrage",
+  "url": "https://laviedesidees.fr/Une-France-contre-l-autre",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cordobes-guilluy",
+  "niveau": 3,
+  "ref": "S. Cordobes, « Les dangers du populisme géographique », EspacesTemps.net, 2014",
+  "url": "https://www.espacestemps.net/articles/les-dangers-du-populisme-geographique/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "davezies-cr",
+  "niveau": 3,
+  "ref": "E. Korsu, « La richesse des villes », EspacesTemps.net, compte rendu de L. Davezies, La République et ses territoires, 2008",
+  "detail": "Compte rendu lu, et non l'ouvrage",
+  "url": "https://www.espacestemps.net/articles/la-richesse-des-villes/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "came-2018",
+  "niveau": 3,
+  "ref": "O. Bouba-Olga et M. Grossetti, « La mythologie CAME », 2018",
+  "detail": "Résumé lu",
+  "url": "https://ideas.repec.org/p/hal/wpaper/hal-01724699.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "lebras-desert",
+  "niveau": 3,
+  "ref": "H. Le Bras, séance de l'École de Paris du management, 2005, sur le « désert français »",
+  "url": "https://ecole.org/en/download-seance-cr/666",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "kayser-1991",
+  "niveau": 3,
+  "ref": "B. Kayser, « Agriculture et ruralité : les nouveaux rapports », Économie rurale, 1991",
+  "url": "https://ageconsearch.umn.edu/record/351658/files/ecoru_0013-0559_1991_num_202_1_4175.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "rieutort-2009",
+  "niveau": 3,
+  "ref": "L. Rieutort, « Dynamiques rurales françaises et re-territorialisation de l'agriculture », L'Information géographique, 2009",
+  "detail": "Notice lue ; la définition vient du rapport 2020",
+  "url": "https://revues.armand-colin.com/geographie-economie/linformation-geographique/linformation-geographique-vol-73-12009-geographie-rurale-suites/dynamiques-rurales-francaises-re",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "reghezza-crue",
+  "niveau": 3,
+  "ref": "M. Reghezza, « À quand la crue ? », entretien, La Vie des idées",
+  "url": "https://laviedesidees.fr/A-quand-la-crue",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "gay-2021-cr",
+  "niveau": 3,
+  "ref": "Académie des sciences d'outre-mer, compte rendu de J.-C. Gay, La France d'outre-mer, 2021",
+  "detail": "Compte rendu lu, et non l'ouvrage",
+  "url": "https://www.academieoutremer.fr/images/files/20220303_6894687b93897b7c1ed482142b67f41b.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "estebe-2013",
+  "niveau": 3,
+  "ref": "P. Estèbe, entretien, Observatoire des inégalités, 2013",
+  "detail": "Extrait de recherche lu ; le texte complet n'a pas pu être ouvert",
+  "url": "https://www.inegalites.fr/Arretons-de-ceder-au-lobby-des-elus-ruraux-par-Philippe-Estebe"
+ },
+ {
+  "id": "vanier-cr",
+  "niveau": 3,
+  "ref": "B. Antheaume, compte rendu de M. Vanier, Le Pouvoir des territoires, Cahiers de géographie du Québec, 2009",
+  "detail": "Extrait de recherche lu ; le texte complet n'a pas pu être ouvert",
+  "url": "https://doi.org/10.7202/038786ar"
+ },
+ {
+  "id": "natural-earth",
+  "niveau": 3,
+  "ref": "Natural Earth, contours, fleuves et lieux habités, domaine public",
+  "detail": "Fonds de carte simplifiés et position des villes",
+  "url": "https://www.naturalearthdata.com/",
+  "consulte": "2026-12-23"
  }
 ]

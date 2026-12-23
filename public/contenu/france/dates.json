@@ -1,0 +1,265 @@
+[
+ {
+  "id": "d-fr-datar",
+  "date": "1963",
+  "fait": "Création de la DATAR",
+  "question": "Quel outil l'État crée-t-il en 1963 pour aménager le territoire ?",
+  "attendus": [
+   "Service du Premier ministre",
+   "Décret du 14 février 1963",
+   "Rééquilibrer Paris et la province"
+  ],
+  "portee": "L'État central conduit l'aménagement : c'est le temps des métropoles d'équilibre, avant la décentralisation.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "an-datar"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-conservatoire",
+  "date": "1975",
+  "fait": "Création du Conservatoire du littoral",
+  "question": "Quelle rupture marque la création du Conservatoire du littoral ?",
+  "attendus": [
+   "1975",
+   "Acheter pour préserver",
+   "Ouvrir au public"
+  ],
+  "portee": "Après les grands aménagements touristiques, la protection devient un but de l'action publique sur les côtes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r19",
+    "page": 35
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-reforme-2010",
+  "date": "2010",
+  "fait": "Loi de réforme des collectivités territoriales",
+  "question": "Quelle réforme de 2010 le programme cite-t-il ?",
+  "attendus": [
+   "Loi du 16 décembre 2010",
+   "Collectivités territoriales",
+   "Première des réformes citées par le programme"
+  ],
+  "portee": "Elle ouvre la série de réformes que le programme demande de connaître : 2010, 2014, 2015, 2022.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 10
+   },
+   {
+    "id": "an-reforme"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-fr-causses",
+  "date": "2011",
+  "fait": "Les Causses et les Cévennes au patrimoine mondial",
+  "question": "Quand les Causses et les Cévennes ont-ils été inscrits par l'Unesco ?",
+  "attendus": [
+   "2011",
+   "Agropastoralisme méditerranéen",
+   "Le rapport 2020 écrit 2020 : erreur"
+  ],
+  "portee": "Une activité agricole devient un paysage protégé. Attention : le rapport 2020 du jury donne la date de 2020, l'Unesco celle de 2011.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "unesco-causses"
+   },
+   {
+    "id": "culture-causses"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-fr-maptam",
+  "date": "2014",
+  "fait": "Loi MAPTAM",
+  "question": "Que change la loi du 27 janvier 2014 ?",
+  "attendus": [
+   "Modernisation de l'action publique territoriale",
+   "Affirmation des métropoles"
+  ],
+  "portee": "La loi reconnaît le fait métropolitain dans les institutions.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "an-reforme"
+   },
+   {
+    "id": "prog-2027",
+    "page": 10
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-regions",
+  "date": "2015",
+  "fait": "De 22 à 13 régions en métropole",
+  "question": "Quel texte réduit le nombre des régions ?",
+  "attendus": [
+   "Loi du 16 janvier 2015",
+   "De 22 à 13",
+   "Appliquée en 2016"
+  ],
+  "portee": "Le découpage change d'échelle sans que les identités régionales suivent : l'Alsace en est le débat le plus vif.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "an-reforme"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-notre",
+  "date": "2015",
+  "fait": "Loi NOTRe",
+  "question": "Que fait la loi du 7 août 2015 ?",
+  "attendus": [
+   "Renforce les régions",
+   "Seuil intercommunal porté à 15 000 habitants",
+   "Fin de la clause de compétence générale"
+  ],
+  "portee": "Elle pousse à des intercommunalités plus vastes, parfois éloignées des bassins de vie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ecologie-notre"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-nddl",
+  "date": "2018",
+  "fait": "Abandon de l'aéroport de Notre-Dame-des-Landes",
+  "question": "Quelle décision est prise le 17 janvier 2018 ?",
+  "attendus": [
+   "Abandon du projet d'aéroport",
+   "Après la consultation de 2016",
+   "Projet né dans les années 1960"
+  ],
+  "portee": "Un grand projet d'État cède devant un conflit d'aménagement devenu national.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "publicsenat-nddl"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-climat-resilience",
+  "date": "2021",
+  "fait": "Loi Climat et résilience",
+  "question": "Quel objectif foncier la loi d'août 2021 fixe-t-elle ?",
+  "attendus": [
+   "Zéro artificialisation nette en 2050",
+   "Moitié moins d'espaces consommés d'ici 2031"
+  ],
+  "portee": "Le sol devient une ressource à partager entre communes, donc un objet de conflit.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ecologie-zan"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-3ds",
+  "date": "2022",
+  "fait": "Loi 3DS",
+  "question": "Que signifient les trois D de la loi du 21 février 2022 ?",
+  "attendus": [
+   "Différenciation",
+   "Décentralisation",
+   "Déconcentration",
+   "Et simplification"
+  ],
+  "portee": "La règle peut varier selon les territoires, sans nouvelle grande décentralisation.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ecologie-3ds"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-chido",
+  "date": "2024",
+  "fait": "Cyclone Chido à Mayotte",
+  "question": "Que révèle le cyclone de décembre 2024 à Mayotte ?",
+  "attendus": [
+   "Décembre 2024",
+   "Habitat de tôle détruit",
+   "Recensement exhaustif ensuite"
+  ],
+  "portee": "La catastrophe révèle une vulnérabilité sociale autant que climatique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "bdt-mayotte"
+   },
+   {
+    "id": "insee-mayotte-2026"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-solde",
+  "date": "2025",
+  "fait": "Premier solde naturel négatif depuis la guerre",
+  "question": "Quel seuil démographique la France franchit-elle en 2025 ?",
+  "attendus": [
+   "Plus de décès que de naissances",
+   "−6 000",
+   "Première fois depuis la fin de la Seconde Guerre mondiale"
+  ],
+  "portee": "La croissance ne tient plus que par les migrations.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-bilan-2025"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-fr-corse",
+  "date": "2026",
+  "fait": "Rejet par le Sénat de l'autonomie de la Corse",
+  "question": "Où en est l'autonomie de la Corse fin 2026 ?",
+  "attendus": [
+   "Votée par l'Assemblée le 23 juin 2026 (271 contre 202)",
+   "Rejetée par le Sénat, séance du 26 octobre (134 contre 181)"
+  ],
+  "portee": "La différenciation bute sur la Constitution et sur l'unité de la République.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "lcp-corse"
+   },
+   {
+    "id": "senat-corse"
+   }
+  ],
+  "priorite": 1
+ }
+]

@@ -19,20 +19,28 @@
   - L'onglet « Duels » devient « Exercices » : duels, périodisation (8 sujets), chronologie (six dates de mémoire, les manquées reviennent d'abord).
   - Amériques et Campagne : 48 notions, 18 auteurs, 31 dates, 41 exemples, 17 sujets, 6 duels. Un sujet est réellement tombé en 2026 ; 4 ont un exemple de traitement.
   - Programme du jour : la séance de 45 minutes alterne duel, chronologie et périodisation.
-- **Tests** : `npm test` (18 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
+- **Lot 4 (23 décembre 2026)** : France, localisations, tableau de bord. Livré, **en attente de l'essai sur iPhone et iPad**.
+  - France : 26 notions, 11 auteurs, 13 dates, 29 exemples, 8 sujets, 3 duels. Deux sujets sont réellement tombés (2020 et 2023) ; 5 ont un exemple de traitement avec croquis.
+  - Localisations : 75 lieux sur 4 cartes muettes (France, Pacifique, Amériques, monde). On place au doigt ou au clavier, la correction donne l'écart, puis on justifie un lieu par écrit.
+  - Tableau de bord, depuis l'accueil : question de la semaine, points faibles, couverture par question, rythme des cartes, rétroplanning jusqu'à l'écrit.
+  - Programme du jour : la question de la semaine passe devant ; la localisation entre dans l'alternance des exercices.
+- **Tests** : `npm test` (22 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
 
-- Essai réel dans Safari des lots 1, 2 et 3 : liste dans `docs/4-essai-et-installation.md`.
+- Essai réel dans Safari des lots 1 à 4 : liste dans `docs/4-essai-et-installation.md`.
 
 ## À faire
 
-- Lot 4, 18-24 janvier : France, localisations, tableau de bord
-- Gel des fonctions le 25 janvier
+- Corrections après vos essais. Aucune nouvelle fonction : gel au plus tard le 25 janvier
+- Compléter la France avec un manuel de concours, si vous en déposez un dans `sources/`
 
 ## À vérifier
 
-- 87 contenus marqués « à vérifier » dans l'application, dont 41 ajoutés au lot 3
+- 104 contenus marqués « à vérifier » dans l'application, dont 17 ajoutés au lot 4
+- France : notion « Justice spatiale » ; Estèbe et Vanier, non lus ; date d'inscription des Causses et Cévennes ; six sujets proposés et trois duels (raisonnements de l'application)
+- France : suites à actualiser avant l'écrit : Corse, Sainte-Soline, artificialisation, ligne 18 du Grand Paris Express
+- Localisations : positions de Kwajalein, Rapa Nui, Jamestown et Plymouth, saisies à la main. Le Haut-Karabakh, Mayotte ou Nusantara sont placés par une ville ou une île, et non par un contour
 - Amériques : notions encomienda, patronage, engenho et habitation, seigneurie et capitainerie, bandeirantes ; traité de 1660 ; Nouvelle-Amsterdam ; Havard, Wachtel, Chaunu
 - Campagne : fermage et métayage ; film *Farrebique*
 - Amériques et Campagne : sujets proposés, exemples de traitement, duels et 7 périodisations sur 8 (raisonnements de l'application). Seule celle de « Travailler » vient du jury
