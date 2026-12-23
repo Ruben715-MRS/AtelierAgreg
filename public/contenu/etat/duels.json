@@ -35,10 +35,21 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 3
+   },
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "brenner-2004"
+   },
+   {
+    "id": "agnew-2024"
    }
   ]
  },
@@ -59,7 +70,7 @@
     ],
     "tension": "Un univers de signes, ou une construction venue d'en haut.",
     "arguments": [
-     "Raffestin demande si la capitale exprime une sémiosphère nationale ou met le pouvoir en scène.",
+     "Le titre de Raffestin demande si la capitale exprime une sémiosphère nationale ou met le pouvoir en scène.",
      "Le Bras rappelle qu'en France l'État a fait la nation : le signe peut précéder la communauté."
     ],
     "depassement": "La capitale fabrique le sentiment qu'elle prétend exprimer."
@@ -71,7 +82,7 @@
     ],
     "tension": "La signification d'un lieu, ou le processus d'un transfert.",
     "arguments": [
-     "Raffestin interroge ce que dit la capitale.",
+     "Le titre de Raffestin interroge ce que dit la capitale.",
      "Laporte suit un déplacement concret, de Bonn à Berlin, entre 1990 et 2010."
     ],
     "depassement": "Un symbole se construit aussi par des décisions, des bureaux et des compromis."
@@ -81,7 +92,15 @@
   "statut": "a-verifier",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "prog-2027",
+    "page": 6
+   },
+   {
+    "id": "laporte-these"
    }
   ]
  },
@@ -106,7 +125,7 @@
      "Pour Weber, l'État se reconnaît au monopole de la violence légitime.",
      "Guermond invite à partir de la citoyenneté, qui déborde ou divise le territoire."
     ],
-    "depassement": "Un quasi-État peut avoir l'une sans l'autre : comparer Somaliland et Porto Rico."
+    "depassement": "Les cas limites séparent les deux. Le Somaliland fonctionne presque sans reconnaissance ; les Portoricains sont citoyens des États-Unis, sans tous les droits électoraux."
    },
    {
     "auteurs": [
@@ -122,10 +141,22 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "prog-2027",
+    "page": 6
+   },
+   {
+    "id": "aj-somaliland"
    }
   ]
  }

@@ -11,10 +11,31 @@
    "Mondialisation : un processus que des États ont aussi organisé"
   ],
   "piege": "Répondre oui puis non, ou réciter firmes, ONG et Union européenne sans jamais regarder l'espace.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "prog-2027",
+    "page": 7
+   },
+   {
+    "id": "prog-2027",
+    "page": 8
+   },
+   {
+    "id": "onu-membres"
+   },
+   {
+    "id": "agnew-2024"
+   },
+   {
+    "id": "aj-somaliland"
+   },
+   {
+    "id": "mpa-tuas"
    }
   ],
   "guide": {
@@ -196,23 +217,34 @@
    "Et : la capitale exprime-t-elle l'État, ou contribue-t-elle à le faire ?"
   ],
   "piege": "Aligner des monographies de capitales, ou citer un transfert sans lien avec l'argument.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 6
+   },
+   {
+    "id": "allemagne-gouv"
+   },
+   {
+    "id": "star-nusantara"
+   },
+   {
+    "id": "r26",
+    "page": 20
    }
   ],
   "guide": {
    "avertissement": "Proposition de l'application, et non un corrigé du jury.",
    "contexte": [
-    "Alternative de Raffestin (1993) : expression d'une sémiosphère nationale, ou mise en scène du pouvoir.",
-    "Discipline : des fonctions de la ville à la fabrique des symboles et à l'habiter.",
+    "Le titre de Raffestin (1993) pose une alternative : expression d'une sémiosphère nationale, ou mise en scène du pouvoir.",
+    "Programme : les lieux du pouvoir sont mis en scène et mis en tourisme ; l'aménagement des capitales traduit la trajectoire de l'État.",
     "Actualité : Nusantara, dont le transfert officiel dépend encore d'une décision du président indonésien."
    ],
    "problematiques": [
     {
      "texte": "La capitale est-elle le reflet d'un État déjà constitué, ou un instrument pour le constituer ?",
-     "force": "Reprend l'alternative de Raffestin et permet un dépassement.",
+     "force": "Prolonge l'alternative du titre de Raffestin et permet un dépassement.",
      "risque": "Rester dans le symbole et oublier les habitants."
     },
     {
@@ -236,7 +268,7 @@
          ]
         },
         {
-         "titre": "Une scène : palais, parlement, places",
+         "titre": "Une scène à bâtir : gouvernement, parlement, justice",
          "exemples": [
           "e-et-nusantara"
          ]
@@ -274,7 +306,7 @@
          ]
         },
         {
-         "titre": "Des capitales qu'un autre État conteste",
+         "titre": "Des capitales d'États peu ou pas reconnus",
          "exemples": [
           "e-et-taiwan",
           "e-et-somaliland"
@@ -301,7 +333,7 @@
        "partie": "2. Un partage durable",
        "items": [
         "Six ministères au siège à Bonn",
-        "Relations quotidiennes entre les deux villes"
+        "Lien entre les deux villes"
        ]
       }
      ],
@@ -485,10 +517,21 @@
    "Échelles : de la maison de Baarle à l'externalisation de l'asile"
   ],
   "piege": "Faire un sujet sur les frontières en oubliant l'État. « Les effets-frontières sur les territoires » est tombé en 2022.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "r22",
+    "page": 10
+   },
+   {
+    "id": "dutchnews-baarle"
+   },
+   {
+    "id": "uk-rwanda-2024"
    }
   ]
  },
@@ -504,10 +547,18 @@
    "Cas limite : Tuvalu"
   ],
   "piege": "Répondre en juriste sans montrer d'espace.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 3
+   },
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "pm-falepili"
    }
   ]
  },
@@ -516,17 +567,18 @@
   "epreuve": "composition",
   "nature": "propose",
   "intitule": "L'État dans la vie quotidienne",
-  "pourquoi": "Le programme demande de lire l'État jusque dans les « socles culturels et intimes ».",
+  "pourquoi": "Selon le programme, l'État pénètre les « socles culturels et intimes » par des œuvres, de grands projets et des événements.",
   "termes": [
    "Vie quotidienne : gestes, papiers, guichets, école, soin",
    "Dans : l'État est-il présent, pesant, attendu, absent ?",
    "Échelle : partir du quartier, sans s'y enfermer"
   ],
   "piege": "Rester à grande échelle sans relier aux politiques nationales.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 7
    }
   ]
  },
@@ -542,10 +594,11 @@
    "Emboîter : tribunal national, Union européenne, accords mondiaux"
   ],
   "piege": "Traiter l'environnement et oublier l'État comme objet.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 7
    }
   ]
  },
@@ -561,10 +614,15 @@
    "Et : l'insularité change-t-elle la nature de l'État ?"
   ],
   "piege": "Se limiter au Pacifique, ou réciter l'insularité comme un handicap.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
    }
   ]
  }

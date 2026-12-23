@@ -348,10 +348,20 @@
    "Échelles : l'inégalité change selon la maille"
   ],
   "piege": "Opposer métropoles et reste du pays, comme si cela suffisait.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 9
+   },
+   {
+    "id": "charmes-guilluy"
+   },
+   {
+    "id": "davezies-cr"
+   },
+   {
+    "id": "insee-mayotte-2026"
    }
   ],
   "guide": {
@@ -498,23 +508,39 @@
   "epreuve": "composition",
   "nature": "propose",
   "intitule": "Les littoraux français, des territoires convoités",
-  "pourquoi": "Le programme demande une géographie de la mer. « Aménager les littoraux en France » était un dossier en 2019, et non une composition.",
+  "pourquoi": "Le programme inclut les territoires maritimes et demande d'analyser la dépendance à la mer. « Aménager les littoraux en France » était un dossier en 2019, et non une composition.",
   "termes": [
    "Littoral : interface, et non trait de côte",
    "Convoités : par qui, pour quoi ?",
    "Français : outre-mer compris"
   ],
   "piege": "Réciter les usages. Oublier l'outre-mer. Écrire « loi Littorale ».",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 8
+   },
+   {
+    "id": "prog-2027",
+    "page": 10
+   },
+   {
+    "id": "r19",
+    "page": 31
+   },
+   {
+    "id": "r19",
+    "page": 34
+   },
+   {
+    "id": "sdes-mer"
    }
   ],
   "guide": {
    "avertissement": "Proposition de l'application, et non un corrigé du jury.",
    "contexte": [
-    "Conservatoire du littoral en 1975, loi Littoral ensuite.",
+    "Conservatoire du littoral en 1975, loi Littoral onze ans plus tard.",
     "97 % de l'espace maritime français est outre-mer.",
     "Actualité : recul du trait de côte, éolien, logement."
    ],
@@ -641,10 +667,20 @@
    "Statistique, institutionnel, vécu : trois découpages"
   ],
   "piege": "Réciter les lois de 2010 à 2022. Oublier les découpages statistiques.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 10
+   },
+   {
+    "id": "dgcl-bis-206"
+   },
+   {
+    "id": "insee-genevois"
+   },
+   {
+    "id": "senat-corse"
    }
   ],
   "guide": {
@@ -762,7 +798,7 @@
        ]
       }
      ],
-     "conseil": "L'épaisseur des flèches porte l'argument : plus d'un actif sur deux traverse la frontière."
+     "conseil": "L'épaisseur des flèches porte l'argument : plus d'un actif en emploi sur deux traverse la frontière."
     }
    ],
    "auteurs": [
@@ -783,10 +819,11 @@
    "Et : dépendance dans quel sens ?"
   ],
   "piege": "Faire l'éloge ou le procès des métropoles. Oublier Lyon ou l'outre-mer.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 9
    }
   ]
  },
@@ -802,10 +839,11 @@
    "Territoires : produits par le conflit"
   ],
   "piege": "Raconter une lutte après l'autre.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 9
    }
   ]
  },
@@ -821,10 +859,11 @@
    "Le point d'interrogation appelle une réponse"
   ],
   "piege": "Traiter l'outre-mer comme un bloc. N'en montrer que les crises.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 8
    }
   ]
  }

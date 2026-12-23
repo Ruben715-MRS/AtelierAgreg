@@ -71,5 +71,5 @@ export function ecranReglages() {
     h('section', {}, h('h2', {}, 'Révisions'),
       champ({ label: 'Nouvelles cartes par jour', unLigne: true, valeur: String(r.nouvellesParJour), inputmode: 'numeric', surSaisie: v => { const n = parseInt(v, 10); if (n >= 0 && n <= 50) regler({ nouvellesParJour: n }); } }),
       h('label', { class: 'coche' }, h('input', { type: 'checkbox', checked: r.masquerAVerifier, onchange: e => regler({ masquerAVerifier: e.target.checked }) }), h('span', {}, 'Masquer ce qui reste à vérifier, dans la mémoire et les fiches'))),
-    h('section', {}, h('h2', {}, 'Fiabilité'), h('p', {}, '« Vérifié » veut dire qu\'au moins une source a été ouverte et qu\'elle dit ce qui est affiché. « À vérifier » veut dire que seules vos notes, ou un raisonnement de l\'application, appuient le contenu.')));
+    h('section', {}, h('h2', {}, 'Fiabilité'), h('p', {}, '« Vérifié » veut dire qu\'au moins une source a été ouverte et qu\'elle dit ce qui est affiché. « À vérifier » veut dire que seules vos notes, ou un raisonnement de l\'application, appuient le contenu. Pour un sujet proposé, un duel ou une périodisation, « Vérifié » porte sur les faits, les citations et les thèses citées. La problématique, le plan, la paire ou la césure restent des propositions, et non un corrigé.')));
 }

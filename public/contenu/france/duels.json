@@ -35,10 +35,22 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "cordobes-guilluy"
+   },
+   {
+    "id": "charmes-guilluy"
+   },
+   {
+    "id": "charmes-revanche"
+   },
+   {
+    "id": "lebras-desert"
+   },
+   {
+    "id": "davezies-cr"
    }
   ]
  },
@@ -78,10 +90,19 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "came-2018"
+   },
+   {
+    "id": "davezies-cr"
+   },
+   {
+    "id": "estebe-2013"
+   },
+   {
+    "id": "cordobes-guilluy"
    }
   ]
  },
@@ -103,7 +124,7 @@
     "tension": "Une renaissance, ou des marges.",
     "arguments": [
      "Kayser décrit dès 1990 un espace rural qui trouve d'autres fonctions.",
-     "Depraz rappelle que des marges subsistent, subies ou choisies."
+     "Depraz voit dans la marge un espace d'exclusion, mais aussi un espace des possibles."
     ],
     "depassement": "La renaissance existe, mais elle trie les lieux."
    },
@@ -121,10 +142,24 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "r20",
+    "page": 20
+   },
+   {
+    "id": "kayser-1991"
+   },
+   {
+    "id": "r26",
+    "page": 11
+   },
+   {
+    "id": "rieutort-2009"
+   },
+   {
+    "id": "charmes-revanche"
    }
   ]
  }

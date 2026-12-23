@@ -35,10 +35,19 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "leroyladurie-agulhon"
+   },
+   {
+    "id": "nyrb-weber"
+   },
+   {
+    "id": "clio-vigreux"
+   },
+   {
+    "id": "clio-marache"
    }
   ]
  },
@@ -78,10 +87,21 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "lemonde-mendras"
+   },
+   {
+    "id": "clio-biblio"
+   },
+   {
+    "id": "r26",
+    "page": 51
+   },
+   {
+    "id": "r26",
+    "page": 52
    }
   ]
  },
@@ -114,17 +134,27 @@
     ],
     "tension": "Une campagne productrice, ou une campagne à désenclaver.",
     "arguments": [
-     "Brelot montre une ferme qui fabrique et vend des outils.",
+     "Brelot étudie une ferme-atelier où l'on fabrique aussi des outils.",
      "Weber décrit des campagnes longtemps à l'écart du marché et de la nation."
     ],
     "depassement": "Changer d'échelle : la Franche-Comté n'est pas le Massif central."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "proto-indus"
+   },
+   {
+    "id": "clio-biblio"
+   },
+   {
+    "id": "r26",
+    "page": 47
+   },
+   {
+    "id": "nyrb-weber"
    }
   ]
  }

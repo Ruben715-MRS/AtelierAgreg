@@ -57,11 +57,11 @@
   "sujet": "Les campagnes et la politique en France (1815-années 1970)",
   "debut": {
    "date": "1815",
-   "argument": "Le retour des Bourbons rouvre la question des acquis de la Révolution : terre, droits, usages."
+   "argument": "Émigrés et soldats reviennent dans des campagnes que la Révolution et l'Empire ont transformées."
   },
   "fin": {
-   "date": "1981, ou la décennie 1970",
-   "argument": "Le Larzac montre une paysannerie devenue minoritaire, mais capable de mobiliser le pays."
+   "date": "Années 1970",
+   "argument": "La lutte du Larzac, ouverte en 1971, montre une paysannerie minoritaire mais capable de mobiliser. Elle s'achève en 1981, après la borne : le dire."
   },
   "cesures": [
    {
@@ -72,9 +72,9 @@
    },
    {
     "date": "Années 1870-1880",
-    "titre": "École, armée, mairies républicaines",
-    "force": "Avec Weber : l'intégration nationale s'accélère.",
-    "risque": "Suppose qu'il n'y avait rien avant, ce qu'Agulhon conteste."
+    "titre": "École, armée, premiers syndicats",
+    "force": "Avec Weber : l'intégration nationale s'accélère. En 1884, la loi autorise les syndicats.",
+    "risque": "Suppose qu'il n'y avait rien avant, ce que le Var étudié par Agulhon dément."
    },
    {
     "date": "Années 1930-1945",
@@ -85,8 +85,16 @@
   ],
   "piege": "Confondre vote et politique : une révolte forestière ou une coopérative sont aussi politiques.",
   "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   },
    {
     "id": "clio-vigreux"
    },
@@ -94,11 +102,18 @@
     "id": "leroyladurie-agulhon"
    },
    {
-    "id": "swarthmore-larzac"
+    "id": "nyrb-weber"
+   },
+   {
+    "id": "r26",
+    "page": 49
    },
    {
     "id": "r26",
     "page": 51
+   },
+   {
+    "id": "swarthmore-larzac"
    }
   ]
  },
@@ -115,15 +130,15 @@
   },
   "cesures": [
    {
-    "date": "Années 1860-1880",
-    "titre": "Chemin de fer, marché national, école",
-    "force": "L'échelle des échanges change et les prix se jouent plus loin.",
+    "date": "Années 1880",
+    "titre": "Marché national, chemin de fer, école",
+    "force": "Le jury 2026 y situe une intégration croissante au marché national.",
     "risque": "Weber retarde ce tournant, Mayaud l'avance : choisir et dire pourquoi."
    },
    {
     "date": "1914-1918",
     "titre": "La guerre",
-    "force": "Des millions de ruraux découvrent d'autres horizons ; le retour change les villages.",
+    "force": "Les hommes partent au front ; l'État cherche à encadrer les prix et la production.",
     "risque": "Mesurer les effets par des exemples, au-delà du monument aux morts."
    },
    {
@@ -135,11 +150,19 @@
   ],
   "piege": "Un récit du désenclavement, où la ville apporte la lumière.",
   "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 19
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   },
+   {
+    "id": "r26",
+    "page": 45
    },
    {
     "id": "r26",
@@ -148,6 +171,16 @@
    {
     "id": "r26",
     "page": 51
+   },
+   {
+    "id": "r26",
+    "page": 52
+   },
+   {
+    "id": "nyrb-weber"
+   },
+   {
+    "id": "clio-biblio"
    }
   ]
  },
@@ -156,11 +189,11 @@
   "sujet": "Les femmes dans les campagnes françaises (1815-années 1970)",
   "debut": {
    "date": "1815",
-   "argument": "Un travail indispensable et peu reconnu, dans une société où l'homme représente la maison."
+   "argument": "Les femmes travaillent autant que les hommes, mais leurs activités sont moins reconnues et moins valorisées."
   },
   "fin": {
    "date": "Années 1970",
-   "argument": "Beaucoup de jeunes femmes ont quitté la terre pour l'école, l'usine et les services."
+   "argument": "Beaucoup de jeunes femmes sont parties vers les villes."
   },
   "cesures": [
    {
@@ -171,14 +204,14 @@
    },
    {
     "date": "Années 1950",
-    "titre": "Traite mécanique, salariat, instruction",
+    "titre": "Traite mécanique et départs vers la ville",
     "force": "La machine masculinise la traite, les filles partent.",
     "risque": "Des mouvements différents selon les régions d'élevage et les niveaux d'aisance."
    }
   ],
   "piege": "Un paragraphe « femmes » détaché du reste. Ici, le sujet impose sa propre chronologie.",
   "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "r26",
@@ -191,6 +224,9 @@
    {
     "id": "r26",
     "page": 52
+   },
+   {
+    "id": "odt-rural"
    }
   ]
  }

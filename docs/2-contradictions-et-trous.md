@@ -182,6 +182,29 @@ Erreurs ou imprécisions de l'application, corrigées :
 Non lus : érudit, Presses universitaires du Midi, Géoconfluences, université de Genève et Unesco refusent la lecture automatique.
 Un article sur la fermeture des thermes Henry, signé par un « rédacteur IA », a été écarté.
 
+## Contrôle des sujets proposés, des duels et des périodisations (0.4.4)
+
+« Vérifié » porte ici sur les faits, les citations et les thèses citées. L'intitulé, la problématique, le plan, la paire et la césure restent des propositions de l'application.
+
+Erreurs corrigées :
+
+- **Circuler dans les Amériques** : le « commerce triangulaire » était dit anachronique. La lettre de cadrage d'histoire l'emploie (p. 8). Le piège est de s'y limiter.
+- **Agulhon et Weber** : Agulhon (1970) ne peut pas contester un livre de 1976. C'est son étude du Var qui dément l'idée d'une politisation tardive.
+- **Porto Rico** : présenté comme un quasi-État. Le programme en fait un « État libre associé », cas distinct.
+- **Larzac** : 1981 servait de borne de fin, hors du programme. La borne est « années 1970 ».
+- **Service personnel de l'encomienda** : interdit en 1549, et non en 1549-1550.
+- **Littoraux** : le programme ne demande pas une « géographie de la mer ». Il cite les territoires maritimes et la dépendance à la mer.
+- **Atolls** : les 88,6 % de Duvat portent sur le Pacifique et l'océan Indien.
+
+Formulations sans source, retirées ou ramenées à ce que dit la source :
+
+- Croquis de Seine-Saint-Denis : habitat, communes « sans centre municipal », métropole « bien dotée ».
+- Guimier : l'idée qu'une meilleure offre de soins ne suffirait pas.
+- Havard : sa position est maintenant donnée d'après la réponse de White, qui la critique. Ouvrage non lu.
+- Périodisations : effets culturels de la guerre de 1914, mairies républicaines, départ des filles vers « l'école, l'usine et les services », « effondrement » démographique au Nord-Est.
+
+Reste « à vérifier » : le duel sur les capitales, qui oppose deux fois un auteur à Raffestin (1993), dont seul le titre est connu.
+
 ## Liens
 
 - Lettre de cadrage Amériques (agrégation d'histoire, p. 5-9) : https://www.devenirenseignant.gouv.fr/media/20305/download

@@ -34,8 +34,8 @@ export function controlerFiabilite(contenu) {
       if (x.nature === 'tombe' && !(x.session && x.statut === 'verifie' && x.lien)) {
         erreurs.push(`${ici} : un sujet tombé exige une session, un lien et une vérification`);
       }
-      if (x.nature === 'propose' && (x.session || x.statut === 'verifie')) {
-        erreurs.push(`${ici} : un sujet proposé ne peut ni porter une session ni être « vérifié »`);
+      if (x.nature === 'propose' && (x.session || x.lien)) {
+        erreurs.push(`${ici} : un sujet proposé ne peut ni porter une session ni renvoyer à un sujet officiel`);
       }
     }
     if (type === 'sujets' && x.guide) {

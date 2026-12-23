@@ -29,16 +29,25 @@
     "tension": "L'accommodement, ou l'empire dans l'accommodement.",
     "arguments": [
      "White insiste sur un équilibre né de l'impuissance réciproque.",
-     "Havard rappelle qu'un projet impérial français traverse les alliances et les métissages."
+     "Havard, d'après la réponse de White, défend l'idée d'une maîtrise française : l'accommodement n'y serait qu'un outil."
     ],
     "depassement": "S'allier peut être une façon de dominer, et accepter l'alliance une façon de s'en servir."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "white-1991"
+   },
+   {
+    "id": "wachtel-livreshebdo"
+   },
+   {
+    "id": "wachtel-itinerario"
+   },
+   {
+    "id": "havard-editeur"
    }
   ]
  },
@@ -70,17 +79,20 @@
     ],
     "tension": "Un choc entre deux mondes biologiques, ou la fin d'un ordre social.",
     "arguments": [
-     "Crosby raisonne à l'échelle des écosystèmes.",
+     "Crosby raisonne à l'échelle des échanges entre continents.",
      "Wachtel regarde la conquête du Pérou avec les yeux des Indiens."
     ],
     "depassement": "Changer d'échelle : l'épidémie est mondiale, ses effets se lisent dans une communauté."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "jones-2003"
+   },
+   {
+    "id": "wachtel-livreshebdo"
    }
   ]
  },
@@ -101,7 +113,7 @@
     ],
     "tension": "Connecter, ou comparer.",
     "arguments": [
-     "Gruzinski suit les liens d'un ensemble qui va de Manille à Lisbonne en passant par Mexico.",
+     "Gruzinski suit les liens d'une monarchie ibérique qui s'étend sur quatre continents.",
      "Elliott confronte deux empires pour expliquer ressemblances et écarts."
     ],
     "depassement": "Comparer des colonies qui se connaissent et s'imitent, c'est déjà étudier des connexions."
@@ -120,10 +132,19 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "gruzinski-2001"
+   },
+   {
+    "id": "elliott-cr"
+   },
+   {
+    "id": "universalis-chaunu"
+   },
+   {
+    "id": "white-1991"
    }
   ]
  }

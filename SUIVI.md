@@ -36,6 +36,10 @@
   - 48 sources ajoutées, toutes ouvertes le 23 décembre 2026. Les notes ne servent plus de source à ces 29 fiches.
   - Sept fiches ont changé de sens ou de cadrage : Châtel-Guyon, Lyon, La Réunion, Mecklembourg, Capdepuy, Estèbe, santé mondiale. Détail dans `docs/2-contradictions-et-trous.md`.
   - « Vérifié » ne veut pas dire « ouvrage lu » : pour les auteurs, la limite de la fiche dit ce qui a été lu (résumé, entretien, notice d'éditeur).
+- **Correction 0.4.4 (23 décembre 2026)** : sujets proposés, duels et périodisations contrôlés phrase par phrase.
+  - 44 sujets sur 44, 18 duels sur 19 et les 7 périodisations restantes passent à « vérifié ». Le duel sur les capitales reste « à vérifier ».
+  - Règle changée : un sujet proposé peut être « vérifié ». Il reste étiqueté « Sujet proposé », sans session ni lien officiel. L'écran du sujet et les Réglages disent que le mot ne couvre ni la problématique ni le plan.
+  - Sources précisées avec leur page. Rapport 2022 ajouté. Corrections listées dans `docs/2-contradictions-et-trous.md`.
 - **Tests** : `npm test` (22 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
@@ -50,17 +54,17 @@
 ## À vérifier
 
 - 1 fiche : Raffestin (1993), article non lu
-- Le reste des contenus marqués « à vérifier » : sujets proposés, périodisations et duels, qui sont des raisonnements de l'application
+- 1 duel : « La capitale exprime-t-elle la nation ou le pouvoir ? », qui dépend de Raffestin
+- Plans, problématiques et césures proposés : faits contrôlés, mais aucun enseignant ni jury ne les a relus
 - Ouvrages non lus, connus par un résumé, un entretien ou une notice : Chaunu, Wachtel, Havard, Estèbe, Vanier, Laporte, Capdepuy, Staszak (début de l'article seulement)
 - France : suites à actualiser avant l'écrit : Corse, Sainte-Soline, artificialisation, ligne 18 du Grand Paris Express
 - Localisations : positions de Kwajalein, Rapa Nui, Jamestown et Plymouth, saisies à la main. Le Haut-Karabakh, Mayotte ou Nusantara sont placés par une ville ou une île, et non par un contour
 - Traité de 1660 : lu dans un mémoire français du XVIIIe siècle, partisan ; à croiser avec un ouvrage d'historien
-- Amériques et Campagne : sujets proposés, exemples de traitement, duels et 7 périodisations sur 8 (raisonnements de l'application). Seule celle de « Travailler » vient du jury
+- Périodisations : seule celle de « Travailler dans les campagnes » vient du jury
 - Aucun manuel de concours lu sur les Amériques ni sur la Campagne
 - Pacifique : liste des alliés de Taïwan, vérifiée en août 2026, à recontrôler avant l'oral
 - Abandon du pacte chinois par les Salomon : annoncé par la presse, texte officiel non consulté
 - Dossiers 2025 et 2026 : documents non accessibles
-- Santé : sujets proposés, exemples de traitement et duels (raisonnements de l'application)
 - Fiches Vaillant, Hoyez et Gasquet-Blanchard, Picheral, Chasles : fondées sur le programme ou des notices, leurs textes n'ont pas été lus
 - Article de Gesler (1992) : résumé lu seulement
 - Origine de l'expression « géographie impliquée » chez Vigneron : attestée par le programme seul

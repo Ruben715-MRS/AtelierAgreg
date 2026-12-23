@@ -208,17 +208,31 @@
    "Ou : une alternative à dépasser"
   ],
   "piege": "Répondre « les deux » dès l'introduction. Faire de Hau'ofa une réponse toute faite.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   },
+   {
+    "id": "bonnemaison-1990"
+   },
+   {
+    "id": "itnews-tonga"
+   },
+   {
+    "id": "cnn-salomon-2026"
    }
   ],
   "guide": {
    "avertissement": "Proposition de l'application, et non un corrigé du jury.",
    "contexte": [
     "Bonnemaison (1990) et Hau'ofa (1993) renversent le regard continental.",
-    "Discipline : de la distance mesurée à la mise en réseau et aux représentations.",
+    "Programme : ne pas associer d'avance l'insularité à l'isolement ou à la fermeture.",
     "Actualité : rupture du câble de Tonga en 2022, nouveaux traités de sécurité."
    ],
    "problematiques": [
@@ -349,10 +363,15 @@
    "Échelles : de la base à l'océan"
   ],
   "piege": "Écrire une dissertation de géopolitique où les îles ne sont que des cases. Parler d'Indopacifique : hors sujet.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 12
+   },
+   {
+    "id": "prog-2027",
+    "page": 13
    }
   ]
  },
@@ -367,11 +386,19 @@
    "Et sociétés : lesquelles, avec quels droits fonciers ?",
    "Pacifique : ne pas oublier les rives"
   ],
-  "piege": "Annoncer la disparition des atolls : 88,6 % des îles étudiées par Duvat étaient stables ou plus étendues.",
-  "statut": "a-verifier",
+  "piege": "Annoncer la disparition des atolls : 88,6 % des îles étudiées par Duvat, dans le Pacifique et l'océan Indien, étaient stables ou plus étendues.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 14
+   },
+   {
+    "id": "prog-2027",
+    "page": 15
+   },
+   {
+    "id": "duvat-2019"
    }
   ]
  },
@@ -387,10 +414,11 @@
    "Et : l'image précède-t-elle le voyage ?"
   ],
   "piege": "Décrire des plages. Employer Gauguin comme simple illustration.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 15
    }
   ]
  },
@@ -406,10 +434,11 @@
    "Échelles : Nouméa, archipels, région, Paris"
   ],
   "piege": "Ne parler que de la Nouvelle-Calédonie, ou que de puissance maritime.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 15
    }
   ]
  },
@@ -425,10 +454,15 @@
    "Temps long : navigation, traite, diasporas"
   ],
   "piege": "Tout expliquer par le climat.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 14
+   },
+   {
+    "id": "prog-2027",
+    "page": 15
    }
   ]
  },
@@ -444,10 +478,15 @@
    "Le point d'interrogation appelle une réponse"
   ],
   "piege": "Appliquer MIRAB partout.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 15
+   },
+   {
+    "id": "r26",
+    "page": 18
    }
   ]
  }

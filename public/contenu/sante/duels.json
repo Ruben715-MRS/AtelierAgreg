@@ -35,10 +35,19 @@
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "sorre-1933"
+   },
+   {
+    "id": "salem-1995"
+   },
+   {
+    "id": "omran-1971"
+   },
+   {
+    "id": "tomasi-2015"
    }
   ]
  },
@@ -72,16 +81,27 @@
     "tension": "Le territoire de l'aménageur, ou la position de la personne.",
     "arguments": [
      "Vigneron traite les inégalités par l'organisation territoriale de l'offre.",
-     "Le programme associe Hoyez et Gasquet-Blanchard au genre, au corps et à l'âge : à offre égale, l'expérience diffère."
+     "Le programme associe Hoyez et Gasquet-Blanchard au genre, au corps et à l'âge. On peut en tirer qu'à offre égale, l'expérience diffère."
     ],
     "depassement": "Un même cabinet n'est pas également accessible à tous."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "vigneron-2012"
+   },
+   {
+    "id": "gesler-retour"
+   },
+   {
+    "id": "prog-2027",
+    "page": 2
+   },
+   {
+    "id": "r24",
+    "page": 38
    }
   ]
  },
@@ -115,16 +135,34 @@
     "tension": "Corriger l'offre, ou analyser des rapports de pouvoir.",
     "arguments": [
      "Vigneron attend une réponse de l'organisation du système de santé.",
-     "Guimier montre des résistances qu'une meilleure offre ne suffit pas à lever, car elles visent le pouvoir central."
+     "Guimier relie les résistances vaccinales à une défiance envers le pouvoir central : un rapport de pouvoir, et pas seulement une question d'offre."
     ],
     "depassement": "L'acceptabilité s'ajoute à l'équipement et à l'accessibilité."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 2
+   },
+   {
+    "id": "chasles-fiche"
+   },
+   {
+    "id": "vigneron-2012"
+   },
+   {
+    "id": "guimier-2021"
+   },
+   {
+    "id": "r24",
+    "page": 38
+   },
+   {
+    "id": "r24",
+    "page": 39
    }
   ]
  },
@@ -158,16 +196,22 @@
     "tension": "Un problème d'organisation, ou un problème de pensée de la santé.",
     "arguments": [
      "Vigneron vise l'adaptation de l'offre à la géographie des besoins.",
-     "Salem met en cause le poids du biomédical et cherche des réponses sociales à des problèmes « d'abord sociaux »."
+     "Salem reproche aux décideurs de chercher des solutions biomédicales à des problèmes « d'abord sociaux »."
     ],
     "depassement": "Changer la carte des soins sans agir sur les conditions de vie ne suffit pas."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "vigneron-2012"
+   },
+   {
+    "id": "chasles-fiche"
+   },
+   {
+    "id": "salem-1995"
    }
   ]
  }

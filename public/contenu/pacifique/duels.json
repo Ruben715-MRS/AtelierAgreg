@@ -29,16 +29,24 @@
     "tension": "La mer vue des îles, ou vue des navires européens.",
     "arguments": [
      "Hau'ofa décrit une mer d'îles depuis l'Océanie.",
-     "Blais étudie comment les voyages européens ont fait du Pacifique un « bout du monde »."
+     "Blais est citée par le programme pour les voyages de Cook et de Darwin, qui nourrissent l'image européenne d'un « bout du monde »."
     ],
     "depassement": "Confronter les deux regards montre que la distance se fabrique aussi."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "bonnemaison-1990"
+   },
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
    }
   ]
  },
@@ -71,17 +79,21 @@
     ],
     "tension": "Déconstruire une région, ou s'en donner une.",
     "arguments": [
-     "Grataloup montre l'arbitraire des divisions du monde.",
+     "Grataloup traite les divisions du monde comme des constructions.",
      "Hau'ofa revendique une unité océanienne vécue et politique."
     ],
     "depassement": "Une région inventée peut devenir réelle quand des acteurs s'en saisissent : le « continent bleu »."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 12
+   },
+   {
+    "id": "fip-2050"
    }
   ]
  },
@@ -103,7 +115,7 @@
     "tension": "Mesurer la vulnérabilité, ou refuser l'image de la petitesse.",
     "arguments": [
      "Duvat mesure, atoll par atoll, et montre des évolutions contrastées.",
-     "Hau'ofa refuse que l'on définisse les Océaniens par leur faiblesse."
+     "Hau'ofa refuse l'image de petites îles isolées et lui oppose une mer d'îles."
     ],
     "depassement": "Reconnaître le risque sans retirer aux habitants leur capacité d'agir."
    },
@@ -117,14 +129,24 @@
      "Duvat apporte des données sur la surface des îles.",
      "Staszak invite à analyser le regard porté sur les lieux lointains."
     ],
-    "depassement": "L'île engloutie est aussi une image exotique : elle circule mieux que les mesures."
+    "depassement": "L'île engloutie peut devenir une image exotique : la confronter aux mesures."
    }
   ],
   "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "duvat-2019"
+   },
+   {
+    "id": "duvat-magnan-2019"
+   },
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "staszak-2008"
    }
   ]
  }

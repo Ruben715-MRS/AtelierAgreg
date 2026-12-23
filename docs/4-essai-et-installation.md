@@ -63,6 +63,12 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 1. Toucher « Mettre à jour » si l'application le propose.
 2. Ouvrir la fiche de Châtel-Guyon : elle porte « vérifié » et un nouveau titre.
 
+### Correction 0.4.4, une minute
+
+1. Toucher « Mettre à jour » si l'application le propose.
+2. Ouvrir le sujet « Les littoraux français, des territoires convoités » : il porte « vérifié », ses sources, et une phrase qui rappelle ce que ce mot couvre.
+3. Ouvrir le duel « La capitale exprime-t-elle la nation ou le pouvoir ? », le terminer : il reste « à vérifier ».
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.

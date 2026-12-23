@@ -11,14 +11,29 @@
    "Les Amériques, au pluriel : comparer sans juxtaposer"
   ],
   "piege": "Traiter l'économie et oublier les travailleurs. Réduire le travail à l'esclavage.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 6
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "r26",
+    "page": 43
+   },
+   {
+    "id": "robins-2012"
+   },
+   {
+    "id": "encyclopedia-encomienda"
    }
   ],
   "guide": {
@@ -95,7 +110,7 @@
        "idee": "L'esclavage africain s'étend, sans être partout.",
        "sousParties": [
         {
-         "titre": "La Barbade, une société refaite en une génération",
+         "titre": "La Barbade, du tabac au sucre",
          "exemples": [
           "e-am-barbade"
          ]
@@ -137,14 +152,18 @@
    "Colonisation : un processus long, et non un événement"
   ],
   "piege": "Un plan victimes, puis résistances. Parler « des Indiens » en général.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "memoria-arauco"
    }
   ],
   "guide": {
@@ -220,7 +239,7 @@
        "idee": "Des trajectoires opposées selon les régions.",
        "sousParties": [
         {
-         "titre": "Une guerre autochtone redessine le continent",
+         "titre": "Une guerre autochtone redessine la région des Grands Lacs",
          "exemples": [
           "e-am-huronie"
          ]
@@ -263,14 +282,15 @@
    "Comparer Mexico et Nouvelle-Amsterdam à la même date"
   ],
   "piege": "Décrire des plans en damier sans sociétés urbaines.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 6
    }
   ]
  },
@@ -286,14 +306,15 @@
    "Des mines aux pêcheries"
   ],
   "piege": "Un catalogue de produits. Oublier l'environnement et les travailleurs.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 6
    }
   ]
  },
@@ -309,14 +330,15 @@
    "Sociétés : autochtones, coloniales, métissées"
   ],
   "piege": "Faire une histoire des missions sans les fidèles ni les refus.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 7
    }
   ]
  },
@@ -331,15 +353,20 @@
    "Dans et vers : fleuves et pistes comptent autant que l'océan",
    "Qui contrôle les circulations, et qui s'y soustrait ?"
   ],
-  "piege": "Le seul commerce triangulaire, anachronique pour une bonne part de la période.",
-  "statut": "a-verifier",
+  "piege": "S'en tenir au commerce triangulaire. La lettre y ajoute les routes entre Amériques, la liaison directe entre le Brésil et l'Afrique, et le Pacifique.",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
    }
   ]
  },
@@ -355,14 +382,15 @@
    "L'écart entre la loi et le terrain"
   ],
   "piege": "Décrire des institutions empire par empire.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 7
    }
   ]
  },
@@ -378,14 +406,15 @@
    "Arauco, Grands Lacs, Paraguay, Caraïbe"
   ],
   "piege": "Plaquer la frontière linéaire des États actuels.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 7
    }
   ]
  },
@@ -401,14 +430,15 @@
    "Le point d'interrogation commande une réponse"
   ],
   "piege": "Répondre oui en récitant des routes, sans mesurer ce qui n'est pas relié.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 18
    },
    {
-    "id": "prog-hist-2027"
+    "id": "prog-hist-2027",
+    "page": 5
    }
   ]
  }

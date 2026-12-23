@@ -12,10 +12,32 @@
    "Socio-spatiales : que perd-on si l'on sépare le social du spatial ?"
   ],
   "piege": "Dresser un tableau des écarts, du monde au quartier, sans expliquer ce qui les fabrique.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 1
+   },
+   {
+    "id": "prog-2027",
+    "page": 3
+   },
+   {
+    "id": "r24",
+    "page": 21
+   },
+   {
+    "id": "r24",
+    "page": 37
+   },
+   {
+    "id": "insee-2085"
+   },
+   {
+    "id": "mariette-pitti-2020"
+   },
+   {
+    "id": "tomasi-2015"
    }
   ],
   "guide": {
@@ -123,13 +145,13 @@
    ],
    "croquis": [
     {
-     "titre": "La Seine-Saint-Denis, un désert médical urbain aux marges d'une métropole bien dotée",
+     "titre": "La Seine-Saint-Denis, un désert médical urbain",
      "echelle": "Département et agglomération",
      "legende": [
       {
        "partie": "1. Un cumul de désavantages",
        "items": [
-        "Habitat populaire dense",
+        "Accès aux soins difficile",
         "Faible densité de généralistes",
         "Lits d'hôpitaux publics peu nombreux"
        ]
@@ -138,7 +160,7 @@
        "partie": "2. Des réponses locales inégales",
        "items": [
         "Commune à forte offre municipale",
-        "Commune sans centre municipal",
+        "Commune moins dotée",
         "Centre de santé associatif"
        ]
       }
@@ -160,7 +182,7 @@
        "partie": "2. Une exposition produite par des rapports sociaux",
        "items": [
         "Coupe de bois et activités en forêt",
-        "Migrations de travail",
+        "Coupeurs venus aussi des provinces voisines",
         "Faible accès au système de santé",
         "Frontière avec le Vietnam"
        ]
@@ -190,10 +212,23 @@
    "Qui se déplace : malades, soignants, agents pathogènes, médicaments, savoirs ?"
   ],
   "piege": "Ne traiter que la diffusion des épidémies, ou séparer les virus, les patients et les soignants en trois tiroirs.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 2
+   },
+   {
+    "id": "irdes-2024"
+   },
+   {
+    "id": "girard-daum-2020"
+   },
+   {
+    "id": "spf-arbo-2025"
+   },
+   {
+    "id": "ebola-spatial"
    }
   ],
   "guide": {
@@ -277,7 +312,7 @@
        "idee": "Entrer par les acteurs et les conflits d'échelle.",
        "sousParties": [
         {
-         "titre": "Fermer les frontières : un effet réel, un coût inégal",
+         "titre": "Fermer les frontières : un effet sur la diffusion, un coût à discuter",
          "exemples": [
           "e-meliandou"
          ]
@@ -364,10 +399,15 @@
    "One Health : dépassement du complexe pathogène, ou retour ?"
   ],
   "piege": "Raconter une succession d'écoles, de Sorre à One Health, sans terrain.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 1
+   },
+   {
+    "id": "prog-2027",
+    "page": 3
    }
   ]
  },
@@ -383,10 +423,11 @@
    "Échelles : du domicile à l'organisation mondiale"
   ],
   "piege": "Réduire le sujet aux déserts médicaux de l'Hexagone.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "r24",
+    "page": 38
    }
   ]
  },
@@ -402,10 +443,15 @@
    "Potentiel et réel : l'accessibilité n'est pas le recours"
   ],
   "piege": "Confondre accès et distance.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 2
+   },
+   {
+    "id": "r24",
+    "page": 38
    }
   ]
  },
@@ -421,10 +467,15 @@
    "Territoires : où vieillit-on, avec qui, à quel coût ?"
   ],
   "piege": "Réduire le vieillissement à un problème, ou à la France seule.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 2
+   },
+   {
+    "id": "r23",
+    "page": 24
    }
   ]
  },
@@ -440,10 +491,11 @@
    "Santé mondiale : coopération ou dépendance ?"
   ],
   "piege": "Oublier les échelles fines : le pouvoir s'exerce aussi au domicile et à l'hôpital.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 1
    }
   ]
  },
@@ -459,10 +511,15 @@
    "Pluriel : hôpital, domicile, station thermale, centre de quartier"
   ],
   "piege": "Faire un catalogue de lieux sans thèse sur ce qu'est un lieu de soin.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-2027"
+    "id": "prog-2027",
+    "page": 2
+   },
+   {
+    "id": "prog-2027",
+    "page": 3
    }
   ]
  }

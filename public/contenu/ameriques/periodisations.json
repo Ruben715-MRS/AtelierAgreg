@@ -3,12 +3,12 @@
   "id": "p-am-travail",
   "sujet": "Travailler dans les Amériques, années 1550 – années 1660",
   "debut": {
-   "date": "1549-1550",
-   "argument": "Le service personnel dû par les Indiens de l'encomienda est interdit : il faut trouver d'autres façons de contraindre."
+   "date": "Vers 1550",
+   "argument": "Le service personnel dû par les Indiens de l'encomienda est interdit en 1549 : en principe, il faut trouver d'autres façons de contraindre."
   },
   "fin": {
    "date": "Années 1660",
-   "argument": "Le travail forcé des Africains structure déjà le Brésil et gagne les Antilles, pas encore la Virginie."
+   "argument": "Le travail forcé des Africains structure déjà le Brésil et gagne les Antilles, pas encore massivement la Virginie."
   },
   "cesures": [
    {
@@ -26,7 +26,7 @@
   ],
   "piege": "Une seule chronologie pour toutes les Amériques. Dire où la césure vaut, et où elle ne vaut pas.",
   "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-hist-2027",
@@ -37,10 +37,19 @@
     "page": 8
    },
    {
+    "id": "encyclopedia-encomienda"
+   },
+   {
+    "id": "mccaa-encomienda"
+   },
+   {
     "id": "loc-potosi"
    },
    {
     "id": "ebsco-barbade"
+   },
+   {
+    "id": "ev-tabac"
    }
   ]
  },
@@ -77,7 +86,7 @@
   ],
   "piege": "Un récit de batailles entre Européens. La Huronie (1649) et Curalaba (1598) sont aussi des dates de rivalités.",
   "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-hist-2027",
@@ -118,20 +127,20 @@
    },
    {
     "date": "Début du XVIIe siècle",
-    "titre": "Lente reprise démographique en Amérique hispanique, choc au Nord-Est",
-    "force": "Les rythmes s'inversent : reprise ici, effondrement là.",
+    "titre": "Lente reprise démographique en Amérique hispanique, implantations durables au Nord-Est",
+    "force": "Les rythmes divergent : une population se reconstitue ici, la colonisation durable commence là.",
     "risque": "Reprise lente et inégale : rester prudent sur les chiffres."
    },
    {
     "date": "1649",
     "titre": "Destruction de la Huronie",
-    "force": "Une guerre entre nations autochtones redessine l'intérieur du continent.",
+    "force": "Une guerre entre nations autochtones redessine la région des Grands Lacs.",
     "risque": "Ne pas l'expliquer par le seul commerce européen."
    }
   ],
   "piege": "« Face à » ne veut pas dire seulement « contre » : alliance, conversion, fuite et commerce comptent aussi.",
   "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-hist-2027",
@@ -146,6 +155,9 @@
    },
    {
     "id": "ebsco-castor"
+   },
+   {
+    "id": "mch-expansion"
    }
   ]
  },
@@ -153,11 +165,11 @@
   "id": "p-am-circulations",
   "sujet": "Circuler dans les Amériques et vers elles, années 1550 – années 1660",
   "debut": {
-   "date": "1564-1565",
-   "argument": "Les routes régulières se mettent en place, jusqu'au Pacifique avec le retour de Manille."
+   "date": "1565",
+   "argument": "Une route de retour est trouvée entre Manille et l'Amérique, qui relie désormais deux océans."
   },
   "fin": {
-   "date": "1651-1663",
+   "date": "1651, puis les années 1660",
    "argument": "Les Actes de navigation anglais ferment un empire commercial : une autre organisation commence."
   },
   "cesures": [
@@ -176,7 +188,7 @@
   ],
   "piege": "Oublier que beaucoup circulent sous la contrainte, et que d'autres restent.",
   "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-hist-2027",
@@ -188,6 +200,9 @@
    },
    {
     "id": "ebsco-galion"
+   },
+   {
+    "id": "gruzinski-2001"
    },
    {
     "id": "acte-1651"

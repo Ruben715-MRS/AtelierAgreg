@@ -59,5 +59,5 @@ export function presenterSujet(id) {
     h('header', { class: 'titre' }, h('p', { class: 'discret' }, `${origine(s)}, ${question(s.questionId).titre}`), h('h1', { class: 'sujet' }, s.intitule)),
     h('div', { class: 'actions' }, bouton(travaux.length ? 'Recommencer à zéro' : 'Commencer', () => ouvrirTravail(creerTravail(s)), travaux.length ? 'clair' : '')),
     travaux.length > 0 && h('ul', { class: 'liste' }, travaux.map(w => ligne(`#/travail/${w.id}/${etapeSuivante(w)}`, `Reprendre la version du ${enClair(w.cree)}`, resume(w)))),
-    h('section', {}, h('h2', {}, 'Pourquoi ce sujet'), h('p', {}, s.pourquoi), s.lien && h('p', {}, h('a', { href: s.lien, target: '_blank', rel: 'noopener noreferrer' }, 'Ouvrir le sujet officiel (PDF)')), provenance(s)));
+    h('section', {}, h('h2', {}, 'Pourquoi ce sujet'), h('p', {}, s.pourquoi), s.lien && h('p', {}, h('a', { href: s.lien, target: '_blank', rel: 'noopener noreferrer' }, 'Ouvrir le sujet officiel (PDF)')), s.nature === 'propose' && h('p', { class: 'aide' }, "Sujet imaginé par l'application. « Vérifié » porte sur les faits et les renvois au programme ; l'intitulé, les problématiques et le plan restent des propositions."), provenance(s)));
 }

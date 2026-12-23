@@ -153,15 +153,21 @@
    "Politique : élections, mais aussi usages, impôts, prix, terre"
   ],
   "piege": "Une histoire électorale, ou l'image de paysans conservateurs par nature.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
    {
     "id": "prog-2027",
     "page": 19
    },
    {
-    "id": "prog-2027",
-    "page": 20
+    "id": "clio-demoiselles"
+   },
+   {
+    "id": "clio-vigreux"
    }
   ],
   "guide": {
@@ -273,7 +279,7 @@
    "Chemin de fer, école, guerre, télévision, marché commun"
   ],
   "piege": "Un récit du progrès apporté par la ville.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
@@ -293,7 +299,7 @@
    "Travail, corps, éducation, départs"
   ],
   "piege": "Un tableau immobile du XIXe siècle, puis une libération soudaine.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
@@ -317,15 +323,11 @@
    "Cloches, processions, JAC"
   ],
   "piege": "Un déclin régulier et général.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 19
-   },
-   {
-    "id": "prog-2027",
-    "page": 20
    }
   ]
  },
@@ -341,7 +343,7 @@
    "Forêts, vignes, remembrement, parcs"
   ],
   "piege": "Projeter l'écologie actuelle sur 1815.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
@@ -362,11 +364,15 @@
   "termes": [
    "Et : échanges, dépendance, mépris, imitation",
    "Petites villes, entre les deux",
-   "Migrations de retour et néo-ruraux"
+   "Départs vers la ville, puis néo-ruraux et périurbanisation"
   ],
   "piege": "Deux blocs opposés, avec un exode à sens unique.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   },
    {
     "id": "prog-2027",
     "page": 20
@@ -388,7 +394,7 @@
    "1815 : retour des soldats de l'Empire"
   ],
   "piege": "Un récit militaire, sans le village.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
