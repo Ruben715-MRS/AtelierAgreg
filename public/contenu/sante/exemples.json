@@ -1,0 +1,757 @@
+[
+ {
+  "id": "e-glasgow",
+  "titre": "Vingt-huit ans d'écart entre deux enfances",
+  "lieu": "Glasgow, Écosse",
+  "horsFrance": true,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Quel exemple urbain montre un écart d'espérance de vie de 28 ans à 13 kilomètres de distance ?",
+  "attendus": [
+   "Agglomération de Glasgow",
+   "Rapport de l'OMS sur les déterminants sociaux, 2008",
+   "La biologie n'explique rien de tout cela"
+  ],
+  "faits": "Selon l'OMS, un enfant né dans une banlieue de Glasgow peut espérer vivre 28 ans de moins qu'un autre né à 13 kilomètres. L'organisation attribue ces écarts à l'environnement social où l'on naît, grandit, vit, travaille et vieillit.",
+  "usage": "Montrer que la distance qui compte est sociale : l'écart se lit dans une même agglomération d'un pays riche.",
+  "limite": "Chiffre ancien (rapport de 2008), à présenter comme tel. Il oppose deux cas extrêmes.",
+  "themes": [
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-csdh"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-franc-moisin",
+  "titre": "Un centre de santé militant",
+  "lieu": "Quartier du Franc-Moisin, Saint-Denis",
+  "horsFrance": false,
+  "echelles": [
+   "quartier"
+  ],
+  "question": "Quel acteur local de Saint-Denis associe soin et action sociale ?",
+  "attendus": [
+   "Centre de santé du Franc-Moisin, devenu La Place Santé",
+   "Médiatrices en santé et interprètes",
+   "Fragilité financière"
+  ],
+  "faits": "Le centre est né d'une initiative de professionnels militants, soutenue par la commune et les institutions. Il emploie des médiatrices en santé et fait appel à des interprètes. Vingt ans après sa création, son financement n'était toujours pas assuré.",
+  "usage": "Incarner l'accessibilité sociale et culturelle, et des acteurs qui ne sont pas des institutions.",
+  "limite": "Constat de 2014 : la situation financière actuelle n'a pas été vérifiée.",
+  "themes": [
+   "accès aux soins",
+   "acteurs"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "spf-francmoisin"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-seine-saint-denis",
+  "titre": "Un désert médical urbain",
+  "lieu": "Seine-Saint-Denis",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Avec quels faits montrer qu'un désert médical peut être urbain ?",
+  "attendus": [
+   "89e département sur 100 pour les généralistes",
+   "94e pour les lits d'hôpitaux publics",
+   "Disparités entre communes",
+   "Médecins salariés de centres municipaux"
+  ],
+  "faits": "À la fin des années 2010, le département est 94e sur 100 pour les lits d'hôpitaux publics et 89e pour les généralistes par habitant. Le handicap est triple : moins de médecins, moins de lits, moins d'accès aux soins. Les communes sont inégales, selon leur politique locale de santé.",
+  "usage": "Sortir du cliché rural et changer d'échelle : la moyenne départementale cache les communes.",
+  "limite": "Texte engagé, ce qui se signale. Données antérieures à 2020.",
+  "themes": [
+   "accès aux soins",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mariette-pitti-2020"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-guingamp",
+  "titre": "Une maternité fermée, un territoire mobilisé",
+  "lieu": "Guingamp, Côtes-d'Armor",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Quel exemple breton montre un conflit autour d'un équipement de santé ?",
+  "attendus": [
+   "Maternité de Guingamp",
+   "Accouchements suspendus depuis avril 2023",
+   "Plus d'un millier de manifestants en février 2025",
+   "Fermeture définitive officialisée en novembre 2026"
+  ],
+  "faits": "Les accouchements y sont suspendus depuis avril 2023. Plus d'un millier de personnes ont manifesté en février 2025. L'agence régionale de santé a officialisé la fermeture définitive en novembre 2026.",
+  "usage": "Montrer l'équipement de santé comme enjeu politique et symbole d'un territoire, et le jeu entre agence, élus et habitants.",
+  "limite": "Source de presse. Ne pas en déduire à elle seule un effet sur la santé des mères.",
+  "themes": [
+   "accès aux soins",
+   "acteurs"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "france3-guingamp"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-auvergne-rhone-alpes",
+  "titre": "L'accès au médecin généraliste, du rural à la frontière suisse",
+  "lieu": "Auvergne-Rhône-Alpes",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Que montre l'accessibilité aux généralistes en Auvergne-Rhône-Alpes ?",
+  "attendus": [
+   "3,7 consultations accessibles par an et par habitant en 2022",
+   "15 % des habitants en commune sous-dotée",
+   "Ain au plus bas (2,7), y compris près de la Suisse"
+  ],
+  "faits": "En 2022, un habitant a accès en moyenne à 3,7 consultations par an ; 15 % vivent dans une commune sous-dotée. Dans le rural, un habitant sur trois a un accès difficile. L'Ain, pourtant dynamique, est au plus bas (2,7).",
+  "usage": "Discuter un indicateur, et montrer qu'une croissance démographique peut aussi créer du manque.",
+  "limite": "Accessibilité potentielle : ni le recours réel, ni les soins pris en Suisse n'y figurent.",
+  "themes": [
+   "accès aux soins"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-ara-187"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-sud-est-vaccination",
+  "titre": "Une géographie des résistances vaccinales",
+  "lieu": "Sud-Est français, Marseille, Cévennes",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Quel gradient dessine la vaccination en France, et comment Guimier l'explique-t-elle ?",
+  "attendus": [
+   "Gradient Nord / Sud défavorable au Midi",
+   "Médecins plus sceptiques dans le Sud-Est",
+   "Distance au pouvoir central et identité locale"
+  ],
+  "faits": "Les couvertures contre l'hépatite B et la rougeole dessinent un gradient Nord / Sud défavorable à la France méridionale. Lucie Guimier l'explique par plusieurs facteurs mêlés : influence des généralistes, distance au pouvoir parisien, identités locales.",
+  "usage": "Montrer les dimensions politiques et culturelles de la santé, au-delà de l'offre.",
+  "limite": "Gradient établi avant l'extension de l'obligation de 2018 et persistant ensuite : dater les cartes.",
+  "themes": [
+   "acteurs",
+   "représentations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "guimier-2021"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-chikungunya-hexagone",
+  "titre": "Le chikungunya s'installe dans l'Hexagone",
+  "lieu": "France hexagonale et La Réunion",
+  "horsFrance": false,
+  "echelles": [
+   "national",
+   "regional",
+   "monde"
+  ],
+  "question": "Avec quels faits montrer l'arrivée durable d'une maladie à vecteur en France hexagonale ?",
+  "attendus": [
+   "809 cas autochtones de chikungunya en 2025",
+   "Moustique Aedes albopictus",
+   "Lien avec l'épidémie de La Réunion",
+   "Nouvelles régions touchées : Nouvelle-Aquitaine, Grand Est, Bourgogne-Franche-Comté"
+  ],
+  "faits": "En 2025, 809 cas autochtones de chikungunya sont recensés dans l'Hexagone. Trois régions sont touchées pour la première fois. Santé publique France relie cette saison à l'épidémie de l'océan Indien, en particulier de La Réunion, et à une souche bien adaptée au moustique Aedes albopictus.",
+  "usage": "Articuler circulation mondiale des personnes, présence du vecteur et foyers locaux.",
+  "limite": "L'effet du climat n'est pas mesuré par ce bilan : ne pas le lui attribuer.",
+  "themes": [
+   "circulations",
+   "environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "spf-arbo-2025"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-chlordecone",
+  "titre": "Une contamination durable et inégale",
+  "lieu": "Guadeloupe et Martinique",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Quel exemple antillais relie pollution, alimentation et inégalités d'exposition ?",
+  "attendus": [
+   "Chlordécone, pesticide",
+   "81,3 % des adultes en Guadeloupe, 85,5 % en Martinique ont des traces détectables",
+   "Pêcheurs et agriculteurs les plus imprégnés"
+  ],
+  "faits": "D'après l'étude Kannari 2, du chlordécone est détectable dans le sang de 81,3 % des adultes en Guadeloupe et de 85,5 % en Martinique. Le seuil de référence est dépassé chez 14,3 % et 18,7 % d'entre eux. Pêcheurs, agriculteurs et habitants des zones contaminées sont les plus touchés.",
+  "usage": "Santé environnementale et inégalités : l'exposition dépend du métier, du lieu de vie et de l'alimentation.",
+  "limite": "Premiers résultats, en baisse depuis 2013. Détectable ne veut pas dire malade.",
+  "themes": [
+   "environnement",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "spf-kannari2"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-esperance-vie-niveau",
+  "titre": "Treize ans d'écart entre riches et pauvres",
+  "lieu": "France",
+  "horsFrance": false,
+  "echelles": [
+   "national"
+  ],
+  "question": "Quel écart d'espérance de vie sépare les 5 % les plus aisés et les plus modestes en France ?",
+  "attendus": [
+   "13 ans chez les hommes, 9 ans chez les femmes, 2020-2024",
+   "Insee Première n° 2085, décembre 2025",
+   "Effet de la région à niveau de vie égal"
+  ],
+  "faits": "Sur 2020-2024, l'écart entre les 5 % les plus aisés et les 5 % les plus modestes atteint 13 ans chez les hommes et 9 ans chez les femmes. À sexe, âge et niveau de vie donnés, on vit plus longtemps en Pays de la Loire et en Occitanie, moins longtemps dans les Hauts-de-France.",
+  "usage": "Poser le gradient social, puis montrer que le lieu compte encore à niveau de vie égal.",
+  "limite": "Ne pas confondre avec l'étude de 2018, qui donnait 13 et 8 ans.",
+  "themes": [
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-2085"
+   },
+   {
+    "id": "insee-1687"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-mulhouse",
+  "titre": "Un carrefour plus qu'une densité",
+  "lieu": "Mulhouse, Haut-Rhin",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Pourquoi Mulhouse sert-elle à discuter le rôle de la densité dans l'épidémie de Covid-19 ?",
+  "attendus": [
+   "Rassemblement évangélique de février 2020",
+   "Carrefour autoroutier et aéroport de Bâle-Mulhouse",
+   "Les liens entre lieux comptent plus que la densité"
+  ],
+  "faits": "Mulhouse devient au début de mars 2020 le premier foyer de propagation en France. Girard et Daum soulignent sa position de carrefour autoroutier et aéroportuaire, et un rassemblement de plus de 2 000 personnes en février. Ce sont les interactions avec d'autres lieux qui expliquent la diffusion, plus que la densité.",
+  "usage": "Réfuter une causalité simple et introduire la connexité.",
+  "limite": "Article écrit en juin 2020, à chaud.",
+  "themes": [
+   "circulations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "girard-daum-2020"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-mondolkiri",
+  "titre": "Le paludisme en lisière de forêt",
+  "lieu": "Mondolkiri, Cambodge",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que montre l'étude du paludisme au Mondolkiri sur le rôle du milieu ?",
+  "attendus": [
+   "Villages entourés de forêt : 39 % de prévalence contre 9 %",
+   "Mais rôle des activités en forêt, de la coupe illégale, de l'accès aux soins",
+   "Critique de la culturalisation et du blâme des victimes"
+  ],
+  "faits": "Dans l'est du Cambodge, les villages entourés à plus de 70 % de forêt ont une prévalence de 39 %, contre 9 % ailleurs. Mais Tomasi et Vanny montrent que le milieu ne détermine pas tout : travail en forêt, coupe illégale, faible accès aux soins de populations marginalisées. Ils refusent d'accuser les victimes.",
+  "usage": "Réactiver Sorre sans déterminisme : le milieu, les pratiques et la marginalisation s'articulent.",
+  "limite": "Étude locale : ne pas l'étendre au paludisme en général.",
+  "themes": [
+   "environnement",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "tomasi-2015"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-artibonite",
+  "titre": "Le choléra importé",
+  "lieu": "Vallée de l'Artibonite, Haïti",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national",
+   "monde"
+  ],
+  "question": "Comment le choléra réapparaît-il en Haïti en 2010 ?",
+  "attendus": [
+   "Après le séisme du 12 janvier 2010",
+   "Premiers cas à Meille, en aval d'un camp de l'ONU",
+   "Souche présente en Asie du Sud",
+   "Diffusion le long du fleuve Artibonite"
+  ],
+  "faits": "La maladie avait disparu d'Haïti depuis environ un siècle. Le premier cas est enregistré en octobre 2010, dans le département de l'Artibonite. Les premiers malades viennent de Meille, à 150 mètres en aval d'un camp des Nations unies. La souche est apparentée à une variante d'Asie du Sud. La diffusion suit le fleuve.",
+  "usage": "Emboîter les échelles : une aide mondiale, un camp, un fleuve. Montrer qu'une circulation peut suivre l'aide elle-même.",
+  "limite": "Ne pas présenter la pauvreté comme cause unique.",
+  "themes": [
+   "circulations",
+   "environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "tabarly-2012"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-meliandou",
+  "titre": "D'un village de trente et un foyers à une épidémie régionale",
+  "lieu": "Meliandou, Guinée forestière",
+  "horsFrance": true,
+  "echelles": [
+   "quartier",
+   "regional",
+   "monde"
+  ],
+  "question": "Que nous apprend l'origine de l'épidémie d'Ebola de 2013-2016 ?",
+  "attendus": [
+   "Village de Meliandou, 31 foyers, décembre 2013",
+   "Forêt très réduite par mines et exploitation du bois",
+   "Diffusion selon distance, densité et fermeture des frontières"
+  ],
+  "faits": "Le premier malade connu est un enfant de Meliandou, village de 31 foyers, en décembre 2013. L'OMS rapporte une perte de forêt estimée à plus de 80 %, qui aurait rapproché la faune des habitations. Une modélisation de la diffusion retient la distance, la densité et la fermeture des frontières.",
+  "usage": "Relier déforestation, zoonose et circulation transfrontalière.",
+  "limite": "L'origine exacte de l'infection n'est pas identifiée : garder le conditionnel.",
+  "themes": [
+   "circulations",
+   "environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-ebola"
+   },
+   {
+    "id": "ebola-spatial"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-delta-fleuve-rouge",
+  "titre": "Eau, canards, rizières et grippe aviaire",
+  "lieu": "Delta du fleuve Rouge, Vietnam",
+  "horsFrance": true,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Quel terrain asiatique illustre l'approche One Health à propos de la grippe aviaire ?",
+  "attendus": [
+   "Delta du fleuve Rouge",
+   "Association zones humides, riz et canards",
+   "Circulation du virus plus forte près de l'eau"
+  ],
+  "faits": "Une étude comparant quatre sites en Thaïlande, au Vietnam et à Madagascar confirme le rôle des systèmes associant zones humides, riz et canards. Dans le delta du fleuve Rouge, le virus circule davantage près de l'eau.",
+  "usage": "Donner un terrain concret à One Health : un système agricole, pas seulement un virus.",
+  "limite": "L'effet de la densité de canards est établi dans les hautes terres et en Thaïlande, pas dans le delta : ne pas confondre les sites.",
+  "themes": [
+   "environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "h5n1-deltas"
+   },
+   {
+    "id": "oms-onehealth"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-badanti",
+  "titre": "Le soin des aînés confié à des migrantes",
+  "lieu": "Rome et Milan, Italie",
+  "horsFrance": true,
+  "echelles": [
+   "quartier",
+   "national",
+   "monde"
+  ],
+  "question": "Que révèlent les « badanti » italiennes sur la géographie du care ?",
+  "attendus": [
+   "Soin à domicile par des travailleuses migrantes",
+   "Offre publique limitée et aides versées en argent",
+   "Genre, classe et migration",
+   "Souvent des femmes d'Europe de l'Est"
+  ],
+  "faits": "En Italie, l'offre publique de soins de longue durée est limitée et les aides passent par des versements en argent. Les familles emploient des travailleuses migrantes, souvent des femmes d'âge moyen venues d'Europe de l'Est. Gallo et Scrinzi montrent, à Rome et à Milan, comment genre et classe organisent cette délégation.",
+  "usage": "Montrer le domicile comme lieu de soin et relier vieillissement, migrations et rapports de domination.",
+  "limite": "Enquêtes de 2005 à 2011. Dix-sept employeurs interrogés : une étude qualitative, pas une statistique.",
+  "themes": [
+   "care",
+   "vieillissement",
+   "circulations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "badanti-milan"
+   },
+   {
+    "id": "badanti-perception"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-tourisme-medical",
+  "titre": "Les plateformes médicales d'Asie du Sud-Est",
+  "lieu": "Thaïlande, Singapour, Malaisie",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quel effet le tourisme médical peut-il avoir sur le pays d'accueil ?",
+  "attendus": [
+   "Thaïlande, Singapour et Malaisie, plateformes régionales",
+   "Risque d'aggraver le départ de médecins du public vers le privé",
+   "Équité d'accès pour les habitants"
+  ],
+  "faits": "Ces trois pays sont des plateformes régionales du tourisme médical. Pocock et Phua avancent que sa croissance peut aggraver le départ de spécialistes du secteur public vers le privé, au détriment de l'équité d'accès. Ils demandent des données fiables avant de conclure.",
+  "usage": "Montrer qu'une mobilité de patients recompose l'offre locale.",
+  "limite": "Article de 2011, cadre théorique : les effets y sont présentés comme possibles, non mesurés.",
+  "themes": [
+   "circulations",
+   "accès aux soins"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "tourisme-medical-asie"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pacifique-alimentation",
+  "titre": "Importer sa nourriture, importer un risque",
+  "lieu": "Kiribati, Tonga et autres États insulaires du Pacifique",
+  "horsFrance": true,
+  "echelles": [
+   "regional",
+   "monde"
+  ],
+  "question": "Comment relier commerce mondial et obésité dans le Pacifique ?",
+  "attendus": [
+   "9 des 10 pays où l'obésité adulte est la plus fréquente",
+   "Aliments importés : 53 % des dépenses alimentaires à Kiribati, 52 % aux Tonga",
+   "Association, non preuve de causalité"
+  ],
+  "faits": "Selon l'OMS, neuf des dix pays où l'obésité des adultes est la plus fréquente sont des États insulaires du Pacifique. Une étude de 2014 estime les produits importés à 53 % des dépenses alimentaires à Kiribati et à 52 % aux Tonga. Elle les associe à l'obésité, avec prudence.",
+  "usage": "Montrer une cause commerciale et politique, contre l'explication par les seuls comportements. Croisement possible avec la question Pacifique.",
+  "limite": "Les auteurs appellent à la prudence sur la causalité. Éviter tout regard culturaliste.",
+  "themes": [
+   "alimentation",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-pacifique"
+   },
+   {
+    "id": "pacifique-commerce"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-le-cap-arnm",
+  "titre": "Produire des vaccins au Sud",
+  "lieu": "Le Cap, Afrique du Sud",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "monde"
+  ],
+  "question": "Quel exemple illustre une géographie de l'industrie vaccinale en recomposition ?",
+  "attendus": [
+   "Plateforme ARN messager, entreprise Afrigen, Le Cap",
+   "Annoncée par l'OMS en juin 2021",
+   "Quatorze partenaires industriels",
+   "L'Afrique importe environ 90 % de ses vaccins"
+  ],
+  "faits": "En juin 2021, l'OMS annonce un programme de transfert de technologie de l'ARN messager, dont la plateforme est chez Afrigen, au Cap. Au 1er mai 2025, il compte quatorze partenaires, de l'Argentine au Vietnam. L'enjeu : l'Afrique importe environ 90 % de ses vaccins.",
+  "usage": "Traiter la recherche et l'industrie comme objets géographiques, et la dépendance comme rapport de pouvoir.",
+  "limite": "Un transfert de technologie n'est pas encore une production de masse.",
+  "themes": [
+   "industrie",
+   "acteurs"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-arnm"
+   },
+   {
+    "id": "oms-afrique-vaccins"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-infirmiers",
+  "titre": "Qui soigne les pays riches ?",
+  "lieu": "Monde",
+  "horsFrance": true,
+  "echelles": [
+   "monde"
+  ],
+  "question": "Avec quels chiffres montrer la mondialisation du travail de soin ?",
+  "attendus": [
+   "Un infirmier sur sept né à l'étranger",
+   "23 % dans les pays à revenu élevé",
+   "78 % des infirmiers dans des pays regroupant 49 % de la population"
+  ],
+  "faits": "Selon l'OMS (2025), un infirmier sur sept dans le monde est né à l'étranger, et 23 % dans les pays à revenu élevé, contre 1 à 3 % dans les pays à revenu faible ou intermédiaire inférieur. Environ 78 % des infirmiers exercent dans des pays qui regroupent 49 % de la population mondiale.",
+  "usage": "Inverser le regard sur les mobilités : ce sont aussi les soignants qui se déplacent.",
+  "limite": "« Né à l'étranger » ne veut pas dire « formé à l'étranger ».",
+  "themes": [
+   "circulations",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-infirmiers"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-paludisme-afrique",
+  "titre": "Une maladie concentrée",
+  "lieu": "Afrique subsaharienne",
+  "horsFrance": true,
+  "echelles": [
+   "monde"
+  ],
+  "question": "Quelle part du paludisme mondial la région Afrique de l'OMS concentre-t-elle ?",
+  "attendus": [
+   "94 % des cas, 95 % des décès en 2025",
+   "Nigeria, République démocratique du Congo, Éthiopie : plus de la moitié des décès de la région"
+  ],
+  "faits": "En 2025, la région Afrique de l'OMS concentre environ 94 % des cas de paludisme et 95 % des décès (604 000). Trois pays regroupent un peu plus de la moitié des décès de la région : Nigeria, République démocratique du Congo, Éthiopie.",
+  "usage": "Donner la mesure mondiale, puis descendre d'échelle vers un terrain comme le Mondolkiri.",
+  "limite": "La région de l'OMS ne coïncide pas avec le continent. Ne pas en tirer un déterminisme climatique.",
+  "themes": [
+   "environnement",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-paludisme"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-bath",
+  "titre": "Un lieu qui ne soigne pas tout le monde",
+  "lieu": "Bath, Angleterre",
+  "horsFrance": true,
+  "echelles": [
+   "local"
+  ],
+  "question": "Comment Bath permet-elle de critiquer le paysage thérapeutique ?",
+  "attendus": [
+   "Station étudiée par Gesler",
+   "Environnements physique, social et symbolique",
+   "Mendiants et baigneurs du XVIIIe siècle n'y vivent pas le même lieu"
+  ],
+  "faits": "Bath est l'un des premiers terrains de Gesler. Il y applique ses trois environnements, physique, social et symbolique. Il rappelle que mendiants et baigneurs du XVIIIe siècle n'y vivaient pas la même expérience.",
+  "usage": "Donner un terrain au concept et le critiquer dans la même phrase.",
+  "limite": "Exemple historique : le compléter par un lieu de soin contemporain.",
+  "themes": [
+   "lieux du soin",
+   "représentations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "gesler-retour"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-a7-lyon",
+  "titre": "Asthme, autoroute et vallée de la Chimie",
+  "lieu": "Sud et ouest de Lyon",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Quel exemple lyonnais de gradient socio-environnemental figure dans vos notes ?",
+  "attendus": [
+   "Feyzin et Saint-Fons, exposés",
+   "Écully et Caluire, plus aisés et moins exposés"
+  ],
+  "faits": "Vos notes opposent Feyzin et Saint-Fons, populaires et exposés à l'autoroute A7 et à l'industrie, à Écully et Caluire, plus aisés.",
+  "usage": "Croiser exposition et position sociale à l'échelle d'une métropole.",
+  "limite": "Aucune source dans vos notes : chercher une étude sur l'asthme avant de l'employer.",
+  "themes": [
+   "environnement",
+   "inégalités"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-anki"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-mecklembourg",
+  "titre": "Naître et avorter dans un Land rural",
+  "lieu": "Mecklembourg-Poméranie-Occidentale, Allemagne",
+  "horsFrance": true,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Quel exemple allemand de rupture d'accès aux soins reproductifs figure dans vos notes ?",
+  "attendus": [
+   "Fermetures de maternités",
+   "Contrôle social villageois"
+  ],
+  "faits": "Vos notes décrivent une réduction de l'offre de naissance et un contrôle social villageois qui décourage le recours à l'avortement et à la contraception.",
+  "usage": "Penser ensemble distance et stigmatisation.",
+  "limite": "Aucune source dans vos notes.",
+  "themes": [
+   "accès aux soins"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-anki"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-chatel-guyon",
+  "titre": "Du thermalisme médical au bien-être",
+  "lieu": "Châtel-Guyon, Puy-de-Dôme",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Quel exemple auvergnat illustre la reconversion thermale dans vos notes ?",
+  "attendus": [
+   "Thermes Henry remplacés",
+   "Complexe Aïga, 2020"
+  ],
+  "faits": "Vos notes indiquent la fermeture des thermes Henry en 2019 et l'ouverture du complexe Aïga en 2020, orienté vers le bien-être.",
+  "usage": "Suivre un lieu de soin qui devient un lieu de consommation.",
+  "limite": "Dates et montants sans source dans vos notes.",
+  "themes": [
+   "lieux du soin"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-anki"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-reunion-mediation",
+  "titre": "Prévenir en créole",
+  "lieu": "La Réunion",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Quel exemple réunionnais de prévention territorialisée figure dans vos notes ?",
+  "attendus": [
+   "Projet « Kultiv nout santé »",
+   "Médiation en créole, contrats locaux de santé"
+  ],
+  "faits": "Vos notes citent un projet de prévention de l'obésité en créole, porté par des contrats locaux de santé.",
+  "usage": "Montrer l'adaptation culturelle d'une politique de prévention.",
+  "limite": "Aucune source dans vos notes.",
+  "themes": [
+   "acteurs",
+   "alimentation"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-anki"
+   }
+  ],
+  "priorite": 2
+ }
+]

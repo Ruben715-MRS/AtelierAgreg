@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "jury",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "epreuve",
+      "etape",
+      "critere",
+      "erreur",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^j-"
+      },
+      "epreuve": {
+        "type": "string",
+        "enum": [
+          "composition",
+          "dossier"
+        ]
+      },
+      "etape": {
+        "type": "string",
+        "enum": [
+          "analyse",
+          "problematique",
+          "plan",
+          "exemples",
+          "croquis",
+          "conclusion",
+          "redaction"
+        ]
+      },
+      "critere": {
+        "type": "string",
+        "minLength": 1
+      },
+      "erreur": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      }
+    }
+  },
+  "minItems": 1
+}

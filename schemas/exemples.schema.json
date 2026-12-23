@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "exemples",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "titre",
+      "lieu",
+      "horsFrance",
+      "echelles",
+      "question",
+      "attendus",
+      "faits",
+      "usage",
+      "limite",
+      "themes",
+      "statut",
+      "sources",
+      "priorite"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^e-"
+      },
+      "titre": {
+        "type": "string",
+        "minLength": 1
+      },
+      "lieu": {
+        "type": "string",
+        "minLength": 1
+      },
+      "horsFrance": {
+        "type": "boolean"
+      },
+      "echelles": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "quartier",
+            "local",
+            "regional",
+            "national",
+            "monde"
+          ]
+        },
+        "minItems": 1
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "attendus": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "faits": {
+        "type": "string",
+        "minLength": 1
+      },
+      "usage": {
+        "type": "string",
+        "minLength": 1
+      },
+      "limite": {
+        "type": "string",
+        "minLength": 1
+      },
+      "themes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      },
+      "priorite": {
+        "type": "integer",
+        "enum": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "minItems": 1
+}

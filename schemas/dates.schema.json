@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "dates",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "date",
+      "fait",
+      "question",
+      "attendus",
+      "portee",
+      "statut",
+      "sources",
+      "priorite"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^d-"
+      },
+      "date": {
+        "type": "string",
+        "minLength": 1
+      },
+      "fait": {
+        "type": "string",
+        "minLength": 1
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "attendus": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "portee": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      },
+      "priorite": {
+        "type": "integer",
+        "enum": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "minItems": 1
+}

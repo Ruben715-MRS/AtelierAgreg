@@ -1,0 +1,49 @@
+// Règles de fiabilité que les schémas ne savent pas exprimer.
+export function controlerFiabilite(contenu) {
+  const erreurs = [];
+  const sources = new Map(contenu.sources.map(s => [s.id, s]));
+  const ids = new Set();
+  const tous = Object.entries(contenu).flatMap(([type, liste]) => liste.map(x => [type, x]));
+  for (const [type, x] of tous) {
+    if (ids.has(x.id)) erreurs.push(`${type}/${x.id} : identifiant en double`);
+    ids.add(x.id);
+  }
+  for (const s of contenu.sources) {
+    if (s.niveau !== 4 && !s.url && !s.detail) erreurs.push(`sources/${s.id} : ni adresse ni précision sur ce qui a été lu`);
+  }
+  for (const [type, x] of tous) {
+    if (type === 'sources') continue;
+    const ici = `${type}/${x.id}`;
+    const citees = x.sources.map(r => sources.get(r.id));
+    x.sources.forEach((r, i) => { if (!citees[i]) erreurs.push(`${ici} : source inconnue « ${r.id} »`); });
+    if (x.statut === 'verifie' && !citees.some(s => s && s.niveau < 4 && s.consulte)) {
+      erreurs.push(`${ici} : « vérifié » sans source consultée de niveau 1 à 3`);
+    }
+    if (type === 'sujets') {
+      if (x.nature === 'tombe' && !(x.session && x.statut === 'verifie' && x.lien)) {
+        erreurs.push(`${ici} : un sujet tombé exige une session, un lien et une vérification`);
+      }
+      if (x.nature === 'propose' && (x.session || x.statut === 'verifie')) {
+        erreurs.push(`${ici} : un sujet proposé ne peut ni porter une session ni être « vérifié »`);
+      }
+    }
+    for (const ref of references(x)) if (!ids.has(ref)) erreurs.push(`${ici} : renvoi inconnu « ${ref} »`);
+    if (type === 'duels') {
+      for (const p of x.paires) for (const a of p.auteurs) {
+        if (!x.auteurs.includes(a)) erreurs.push(`${ici} : ${a} n'est pas proposé au choix`);
+      }
+    }
+  }
+  return erreurs;
+}
+
+function references(x) {
+  const trouvees = [];
+  if (x.auteurs) trouvees.push(...x.auteurs);
+  for (const p of x.paires ?? []) trouvees.push(...p.auteurs);
+  if (x.guide) {
+    trouvees.push(...x.guide.auteurs);
+    for (const plan of x.guide.plans) for (const p of plan.parties) for (const sp of p.sousParties) trouvees.push(...sp.exemples);
+  }
+  return trouvees;
+}

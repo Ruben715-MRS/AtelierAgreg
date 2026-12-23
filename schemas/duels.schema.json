@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "duels",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "sujet",
+      "auteurs",
+      "paires",
+      "avertissement",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^du-"
+      },
+      "sujet": {
+        "type": "string",
+        "minLength": 1
+      },
+      "auteurs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^a-"
+        },
+        "minItems": 3
+      },
+      "paires": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "auteurs",
+            "tension",
+            "arguments",
+            "depassement"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "auteurs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^a-"
+              },
+              "minItems": 2
+            },
+            "tension": {
+              "type": "string",
+              "minLength": 1
+            },
+            "arguments": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2
+            },
+            "depassement": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "minItems": 1
+      },
+      "avertissement": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      }
+    }
+  },
+  "minItems": 1
+}

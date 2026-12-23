@@ -37,7 +37,8 @@ Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelle
 | « Corinne Hoyez » | **Anne-Cécile** Hoyez | Vérifié |
 | « Gasquez-Blanchard » (graphie du programme officiel) | Clélia **Gasquet-Blanchard** : elle signe ainsi | Vérifié |
 | « 18 agences en métropole + 5 outre-mer » | **18 au total**, dont 5 outre-mer | Extrait (vie-publique.fr) |
-| Mecklembourg, asthme et A7 à Lyon, *badanti* de Milan, H5N1 au Vietnam, Châtel-Guyon, vaccination en Vendée | Plausibles, mais **aucune source** dans les notes | À vérifier un par un |
+| Mecklembourg, asthme et A7 à Lyon, Châtel-Guyon, vaccination en Vendée | Plausibles, mais **aucune source** dans les notes | À vérifier un par un |
+| *Badanti* de Milan, H5N1 au Vietnam | **Sourcés depuis** : Gallo et Scrinzi (*Sociology*), Paul et Gilbert (*PLoS ONE*, 2014) | Utilisables, avec les limites indiquées dans les fiches |
 
 ## 3. Autres questions
 

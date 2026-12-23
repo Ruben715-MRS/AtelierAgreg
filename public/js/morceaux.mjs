@@ -1,0 +1,31 @@
+import { h } from './dom.mjs';
+import { source, STATUTS, ECHELLES, corps } from './contenu.mjs';
+
+export const statut = s => h('span', { class: `statut ${s}` }, STATUTS[s]);
+
+export function sources(refs) {
+  return h('ul', { class: 'sources' }, refs.map(r => {
+    const s = source(r.id);
+    return h('li', {},
+      s.url ? h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.ref) : s.ref,
+      r.page && `, p. ${r.page}`, s.detail && h('span', { class: 'discret' }, `. ${s.detail}`),
+      s.niveau === 4 && h('span', { class: 'discret' }, '. Notes personnelles, sans source'));
+  }));
+}
+
+export const provenance = x => h('details', { class: 'provenance' },
+  h('summary', {}, statut(x.statut), h('span', {}, `${x.sources.length} source${x.sources.length > 1 ? 's' : ''}`)), sources(x.sources));
+
+export const textes = x => corps(x).map(([titre, texte]) => [titre && h('h3', {}, titre), h('p', {}, texte)]);
+
+// Barre d'échelle de carte : les échelles couvertes sont encrées.
+export function barreEchelles(couvertes, { legende = true } = {}) {
+  const noms = Object.keys(ECHELLES);
+  const dit = noms.filter(e => couvertes.has(e)).map(e => ECHELLES[e].toLowerCase()).join(', ') || 'aucune';
+  return h('div', { class: 'barre-echelles', role: 'img', 'aria-label': `Échelles couvertes : ${dit}` },
+    noms.map(e => h('span', { class: couvertes.has(e) ? 'plein' : '' }, legende && ECHELLES[e])));
+}
+
+export function progression(valeur, total, texte) {
+  return h('div', { class: 'progression' }, h('p', {}, texte), h('progress', { value: String(valeur), max: String(total || 1), 'aria-label': texte }));
+}

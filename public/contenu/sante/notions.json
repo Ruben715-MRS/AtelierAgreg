@@ -1,0 +1,757 @@
+[
+ {
+  "id": "n-definition-oms",
+  "terme": "Santé (OMS)",
+  "question": "Comment l'OMS définit-elle la santé, et en quoi cette définition sert-elle le géographe ?",
+  "attendus": [
+   "Un état de complet bien-être",
+   "Physique, mental et social",
+   "Pas seulement l'absence de maladie ou d'infirmité"
+  ],
+  "reponse": "La Constitution de l'OMS définit la santé comme « un état de complet bien-être physique, mental et social », qui « ne consiste pas seulement en une absence de maladie ou d'infirmité ». Le mot « social » autorise le géographe à sortir de la seule maladie : logement, revenus, lieux de vie deviennent des objets de santé.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-constitution"
+   },
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Ne pas s'arrêter là : la charte d'Ottawa déplace la définition de l'état vers la ressource."
+ },
+ {
+  "id": "n-ottawa",
+  "terme": "Charte d'Ottawa (1986)",
+  "question": "Que change la charte d'Ottawa dans la manière de définir la santé ?",
+  "attendus": [
+   "La santé est une ressource de la vie quotidienne, non le but de la vie",
+   "Elle met en valeur les ressources sociales et individuelles",
+   "La promotion de la santé dépasse le secteur sanitaire"
+  ],
+  "reponse": "La charte présente la santé comme une ressource de la vie quotidienne, et non comme le but de la vie. Elle insiste sur la capacité d'un groupe ou d'un individu à réaliser ses ambitions et à évoluer avec son milieu. La promotion de la santé ne relève donc pas du seul secteur sanitaire : elle engage le logement, l'éducation, l'alimentation, les revenus.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "opiq-ottawa"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-one-health",
+  "terme": "One Health (« une seule santé »)",
+  "question": "Qu'est-ce que l'approche One Health ? Donnez une limite possible.",
+  "attendus": [
+   "Santés humaine, animale, végétale et des écosystèmes liées",
+   "Approche intégrée, collaboration entre secteurs",
+   "Zoonoses, antibiorésistance, vecteurs, alimentation"
+  ],
+  "reponse": "Selon l'OMS, l'approche vise à optimiser ensemble la santé des humains, des animaux, des végétaux et des écosystèmes, par la collaboration entre secteurs. Elle s'applique aux zoonoses, à la résistance aux antimicrobiens, aux maladies à vecteurs, à la sécurité des aliments. Le programme la traduit par « santé intégrée globale ». Limite à discuter : une approche globale peut laisser dans l'ombre les inégalités sociales et les rapports de pouvoir, que le programme place au centre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-onehealth"
+   },
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Ne pas en faire un slogan : montrer sur un terrain qui coopère, et qui supporte le coût."
+ },
+ {
+  "id": "n-pluriel",
+  "terme": "Géographies de la santé (pluriel)",
+  "question": "Pourquoi le programme écrit-il « géographies » au pluriel ?",
+  "attendus": [
+   "Diversification des fondements épistémologiques et des méthodes",
+   "Diversification des objets et des contextes spatiaux",
+   "Un commun demeure : territorialités, spatialités, analyse multiscalaire"
+  ],
+  "reponse": "Le pluriel traduit la diversification des fondements épistémologiques, des méthodes, des objets et des contextes étudiés. La commission du Comité national français de géographie revendique ce passage « du singulier au pluriel ». Le jury attend aussi que l'on nomme ce qui reste commun : l'attention aux territorialités et aux spatialités de la santé, l'analyse à plusieurs échelles, le jeu sur les métriques cartographiques.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "cnfg"
+   },
+   {
+    "id": "r24",
+    "page": 39
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-triptyque",
+  "terme": "Le triptyque du programme",
+  "question": "Quelles approches le programme articule-t-il, et autour de quoi ?",
+  "attendus": [
+   "Environnementales",
+   "Sociales",
+   "Organisationnelles et critiques",
+   "Au centre : inégalités socio-spatiales et rapports de pouvoir"
+  ],
+  "reponse": "Le programme décrit un triptyque articulant approches environnementales, sociales, organisationnelles et critiques. Au cœur de l'analyse : les inégalités socio-spatiales et les rapports de pouvoir.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Un triptyque n'est pas un plan : une partie par approche donnerait un plan à tiroirs."
+ },
+ {
+  "id": "n-geo-sante",
+  "terme": "Géographie de la santé",
+  "question": "Proposez une définition de la géographie de la santé en deux phrases.",
+  "attendus": [
+   "Déterminants naturels et sociaux des états de santé en des lieux donnés",
+   "Systèmes de santé, offre et recours",
+   "Territoires, échelles, inégalités"
+  ],
+  "reponse": "Champ de la géographie qui met en perspective les déterminants naturels et sociaux des états de santé en des lieux donnés, et l'organisation des systèmes de santé. Sa marque propre est l'entrée par le territoire, dans ses trois sens (fonctionnel, politique, culturel et social), et par le jeu des échelles.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "menard-2002"
+   },
+   {
+    "id": "r24",
+    "page": 37
+   },
+   {
+    "id": "r24",
+    "page": 38
+   }
+  ],
+  "priorite": 1,
+  "piege": "Le jury a sanctionné la définition recopiée d'un document (rapport 2024, p. 39) : la vôtre doit conclure un raisonnement."
+ },
+ {
+  "id": "n-medicale-vers-sante",
+  "terme": "De la géographie médicale à la géographie de la santé",
+  "question": "Quelle rupture sépare la géographie médicale de la géographie de la santé ?",
+  "attendus": [
+   "Au départ : géographie coloniale et tropicale, approche causale milieu-maladie",
+   "Puis la santé comme fait social complexe, approche systémique",
+   "Tournant actoriel, inégalités, rapports de pouvoir"
+  ],
+  "reponse": "Les questions de santé entrent en géographie par la géographie coloniale et tropicale, dans une approche causale reliant milieu et état sanitaire. La santé est ensuite pensée comme un fait social complexe : on abandonne la recherche de causalités simples pour analyser des situations spatiales, des acteurs, des inégalités et des rapports de pouvoir.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 37
+   },
+   {
+    "id": "menard-2002"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Éviter le récit d'un progrès linéaire : la dimension environnementale revient aujourd'hui avec One Health."
+ },
+ {
+  "id": "n-complexe-pathogene",
+  "terme": "Complexe pathogène",
+  "question": "Qu'est-ce que le complexe pathogène ? Est-ce un déterminisme ?",
+  "attendus": [
+   "Un ensemble d'êtres vivants en relation, qui aboutit à une maladie",
+   "L'homme y est à la fois patient et agent",
+   "Exemples : paludisme et anophèle, maladie du sommeil et glossines, peste et puces"
+  ],
+  "reponse": "Notion proposée par Maximilien Sorre en 1933. Des êtres vivants en relation (agent, vecteur, hôtes, homme) forment un complexe dont l'activité aboutit à une maladie. L'homme y entre « à la fois comme patient et comme agent ». Sorre écrit que la malaria « est à bien des égards une affection sociale au même titre que la tuberculose » : le réduire à un déterminisme du milieu est donc une erreur.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sorre-1933"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Date souvent fausse : l'article est de 1933, la reprise dans Les fondements biologiques de 1943."
+ },
+ {
+  "id": "n-geo-impliquee",
+  "terme": "Géographie impliquée",
+  "question": "À quoi renvoie la « géographie impliquée » que le programme associe à Vigneron ?",
+  "attendus": [
+   "Une géographie qui éclaire la planification territoriale de l'offre",
+   "Dans le contexte de l'émergence de la santé publique",
+   "Limite : proximité avec le décideur"
+  ],
+  "reponse": "Le programme associe l'expression à Emmanuel Vigneron et à l'intérêt des décideurs pour une géographie qui éclaire la planification territoriale de l'offre de santé. À discuter : une géographie proche du décideur risque de reprendre ses catégories ; le rapport 2024 invite à poser la question de l'engagement du géographe.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "r24",
+    "page": 39
+   }
+  ],
+  "priorite": 1,
+  "piege": "Le texte où Vigneron emploie cette expression n'a pas été retrouvé : attribuer l'expression en citant le programme."
+ },
+ {
+  "id": "n-geo-systemes",
+  "terme": "Géographie des systèmes de santé",
+  "question": "Que recouvre la « géographie des systèmes de santé », associée à Salem ?",
+  "attendus": [
+   "Définir des systèmes de santé à partir des faits de santé",
+   "Dépasser la juxtaposition maladies / soins",
+   "La santé se comprend dans la géographie générale des lieux"
+  ],
+  "reponse": "L'expression est associée à Gérard Salem par le programme. D'après Béatrice Ménard, qui s'appuie sur lui, il s'agit d'une approche globale et différenciée d'un espace, qui définit des systèmes de santé à partir de faits de santé, sans juxtaposer géographie des maladies et géographie des soins.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "menard-2002"
+   },
+   {
+    "id": "salem-1995"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-paysage-therapeutique",
+  "terme": "Paysage thérapeutique",
+  "question": "Quelles sont les trois dimensions du paysage thérapeutique ? Quelle critique faut-il connaître ?",
+  "attendus": [
+   "Environnement physique (naturel et bâti)",
+   "Environnement social",
+   "Environnement symbolique",
+   "Un même lieu n'est pas thérapeutique pour tous"
+  ],
+  "reponse": "Concept de Wilbert Gesler (1992). Un lieu de soin s'analyse par ses environnements physique, social et symbolique. Gesler précise que ce n'est pas la recherche d'un lieu idéal, mais une grille d'analyse de lieux réels, hôpitaux compris. À Bath au XVIIIe siècle, mendiants et baigneurs ne vivaient pas le même lieu.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "gesler-1992"
+   },
+   {
+    "id": "gesler-retour"
+   },
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Ne pas réduire le concept aux jardins et aux stations thermales."
+ },
+ {
+  "id": "n-care",
+  "terme": "Géographie du care",
+  "question": "Qu'apporte la géographie du care à la question ?",
+  "attendus": [
+   "Pratiques d'attention, d'accompagnement et de prise en charge",
+   "Inégalités sociales et territoriales qui structurent leur accès et leur mise en œuvre",
+   "Expériences selon position sociale, genre, âge, lieu"
+  ],
+  "reponse": "Selon le programme, elle met en lumière les pratiques d'attention, d'accompagnement et de prise en charge, ainsi que les inégalités sociales et territoriales qui structurent leur accès et leur mise en œuvre. Elle permet d'étudier aussi le domicile, la famille et les aidants, et non le seul hôpital.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-accessibilite",
+  "terme": "Accessibilité",
+  "question": "Pourquoi l'accessibilité ne se réduit-elle pas à la distance ?",
+  "attendus": [
+   "Répartition de l'offre dans les territoires",
+   "Capacité des populations à s'approprier l'offre",
+   "Dimensions sociales, culturelles, économiques et territoriales"
+  ],
+  "reponse": "Le jury la définit par deux faces : la répartition de l'offre de soins et la capacité des populations à s'approprier cette offre. Le programme y range des dimensions sociales, culturelles, économiques et territoriales. Un cabinet proche peut rester inaccessible faute de couverture, de langue, de temps ou de confiance.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 38
+   },
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-apl",
+  "terme": "Accessibilité potentielle localisée (APL)",
+  "question": "Que mesure l'APL, et que ne dit-elle pas ?",
+  "attendus": [
+   "Adéquation spatiale entre offre et demande de soins de premier recours",
+   "Activité des praticiens, temps d'accès, consommation de soins par âge",
+   "Exprimée en consultations par an et par habitant",
+   "Elle ne mesure ni le recours réel ni les refus de soins"
+  ],
+  "reponse": "Indicateur développé par la Drees et l'Irdes. Il mesure à échelon fin l'adéquation entre l'offre et la demande de soins de premier recours, en tenant compte de l'activité des praticiens, du temps d'accès et de la consommation par âge. À 2,5 consultations par an et par habitant ou moins, une commune est dite sous-dotée. C'est une accessibilité potentielle : elle ne dit rien du recours réel.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-ara-187"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Toujours donner le seuil avec le chiffre : il change le nombre d'habitants concernés."
+ },
+ {
+  "id": "n-desert-medical",
+  "terme": "Désert médical",
+  "question": "Pourquoi l'expression « désert médical » est-elle discutable ?",
+  "attendus": [
+   "Expression du débat public",
+   "Associée au rural, alors qu'il existe des déserts urbains",
+   "Elle masque l'accès social et les disparités fines"
+  ],
+  "reponse": "L'Insee relève qu'elle appartient au débat public et traduit un sentiment de difficulté. Audrey Mariette et Laure Pitti montrent un « désert médical urbain » en Seine-Saint-Denis, avec des écarts forts entre communes. L'expression cache aussi les obstacles sociaux : renoncement, refus de soins, absence de mutuelle.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-ara-187"
+   },
+   {
+    "id": "mariette-pitti-2020"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Le jury regrette les copies limitées aux déserts médicaux de l'Hexagone (rapport 2024, p. 38)."
+ },
+ {
+  "id": "n-territoire-trois-sens",
+  "terme": "Territoire et santé",
+  "question": "Quels sont les trois sens de « territoire » attendus par le jury sur la santé ?",
+  "attendus": [
+   "Fonctionnel",
+   "Politique",
+   "Culturel et social"
+  ],
+  "reponse": "Le corrigé 2024 distingue trois acceptions : fonctionnelle (bassins, aires de recours), politique (découpages et action publique), culturelle et sociale (appropriation, identités). Les meilleures copies définissent d'abord le mot, puis montrent ses liens avec la santé.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 38
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-territorialisation",
+  "terme": "Territorialisation des politiques de santé",
+  "question": "Qu'est-ce que territorialiser une politique de santé ? Quel effet pervers est décrit ?",
+  "attendus": [
+   "L'État régionalise son action et ouvre à d'autres acteurs",
+   "Les collectivités se mobilisent",
+   "Effet : différenciation accrue selon les acteurs locaux"
+  ],
+  "reponse": "À propos du Programme national nutrition santé, Honta, Haschar-Noé et Sallé montrent un État qui régionalise son action, et des collectivités qui se saisissent de la santé. Mais les financements restent cloisonnés, et les petites communes peinent à répondre aux appels à projets : la territorialisation peut accroître les différences entre territoires.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "honta-2011"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-determinants",
+  "terme": "Déterminants sociaux de la santé",
+  "question": "Que désignent les déterminants sociaux de la santé ?",
+  "attendus": [
+   "Conditions dans lesquelles on naît, grandit, travaille, vit et vieillit",
+   "Forces plus larges qui façonnent ces conditions",
+   "Poids supérieur à la génétique ou à l'accès aux soins, selon l'OMS"
+  ],
+  "reponse": "L'OMS désigne ainsi les conditions dans lesquelles les gens naissent, grandissent, travaillent, vivent et vieillissent, et les forces plus larges qui les façonnent. Elle estime qu'ils pèsent davantage sur l'état de santé que la génétique ou l'accès aux soins.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-determinants"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-gradient",
+  "terme": "Gradient social de santé",
+  "question": "Quelle différence entre un gradient et un simple écart entre riches et pauvres ?",
+  "attendus": [
+   "Relation continue le long de l'échelle sociale",
+   "Revenu, études, lieu de résidence",
+   "Il concerne toute la société"
+  ],
+  "reponse": "La santé s'améliore à chaque degré de l'échelle sociale : l'OMS relie quartier défavorisé, bas revenu, études courtes et moins d'années en bonne santé. Le gradient concerne donc toute la société, et pas seulement les plus pauvres.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-determinants"
+   },
+   {
+    "id": "insee-2085"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Le programme parle d'inégalités socio-spatiales : relier le gradient à des lieux, pas seulement à des revenus."
+ },
+ {
+  "id": "n-inegalites-terr",
+  "terme": "Inégalités territoriales et inégalités sociales",
+  "question": "Selon Vigneron, les inégalités territoriales de santé se réduisent-elles aux inégalités sociales ?",
+  "attendus": [
+   "Non : elles se recouvrent en partie seulement",
+   "S'y ajoute l'effet de la distance, géographique ou sociale",
+   "Présentes à toutes les échelles, dispositif centre / périphérie"
+  ],
+  "reponse": "Non. Elles se recouvrent en partie, mais s'y ajoute l'effet de la distance : géographique dans le rural, sociale dans les banlieues. Vigneron observe une configuration centre / périphérie à toutes les échelles, qui complique l'ancienne opposition Nord / Sud.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "vigneron-2012"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-transition-epi",
+  "terme": "Transition épidémiologique",
+  "question": "Quels sont les trois âges d'Omran ? Quelle critique adresser au modèle ?",
+  "attendus": [
+   "Âge de la pestilence et de la famine",
+   "Âge du recul des pandémies",
+   "Âge des maladies de dégénérescence et de société",
+   "Critique : lecture linéaire, démentie par les cumuls et les retours"
+  ],
+  "reponse": "Omran (1971) décrit trois âges successifs, de la pestilence et de la famine aux maladies dégénératives et dues aux modes de vie. Il distingue des modèles classique, accéléré et tardif : il n'ignore donc pas la diversité des trajectoires. Critique à construire : le retour des épidémies et le cumul des maladies infectieuses et chroniques rendent la succession trop simple.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "omran-1971"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-esperance-vie",
+  "terme": "Espérance de vie à la naissance",
+  "question": "Définissez l'espérance de vie à la naissance. Quelle erreur de lecture éviter ?",
+  "attendus": [
+   "Durée de vie moyenne d'une génération fictive",
+   "Soumise aux conditions de mortalité par âge de l'année",
+   "Ce n'est pas une prédiction pour les nouveau-nés"
+  ],
+  "reponse": "Durée de vie moyenne d'une génération fictive soumise aux conditions de mortalité par âge de l'année considérée. C'est un résumé de la mortalité d'une année, non la durée que vivront les enfants nés cette année-là.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-ev"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-evsi",
+  "terme": "Espérance de vie sans incapacité",
+  "question": "Qu'ajoute l'espérance de vie sans incapacité à l'espérance de vie ?",
+  "attendus": [
+   "Années vécues sans limitation des activités quotidiennes",
+   "Conditions de santé et de mortalité de l'année",
+   "France, 2022 : 65,3 ans pour les femmes, 63,8 pour les hommes"
+  ],
+  "reponse": "Elle mesure les années que l'on peut espérer vivre sans limitation des activités de la vie quotidienne. En France, en 2022 : 65,3 ans pour les femmes et 63,8 ans pour les hommes. L'écart entre femmes et hommes y est bien plus faible que pour l'espérance de vie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-evsi"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Indicateur fondé sur des déclarations : prudence dans les comparaisons entre pays."
+ },
+ {
+  "id": "n-mortalite-infantile",
+  "terme": "Taux de mortalité infantile",
+  "question": "Que rapporte le taux de mortalité infantile ?",
+  "attendus": [
+   "Enfants nés vivants et décédés avant un an",
+   "Rapportés à l'ensemble des naissances vivantes"
+  ],
+  "reponse": "Il rapporte le nombre d'enfants nés vivants et décédés à moins d'un an à l'ensemble des enfants nés vivants. Il s'exprime en général pour mille naissances.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-tmi"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Ne pas confondre avec la mortalité des moins de cinq ans, fréquente dans les données internationales."
+ },
+ {
+  "id": "n-incidence-prevalence",
+  "terme": "Incidence et prévalence",
+  "question": "Distinguez incidence et prévalence.",
+  "attendus": [
+   "Incidence : nouveaux cas, sur une période",
+   "Prévalence : personnes concernées, à un moment donné",
+   "Un flux et un stock"
+  ],
+  "reponse": "L'incidence compte les nouveaux cas apparus pendant une période dans une population. La prévalence mesure la proportion de personnes concernées à un moment donné. La première est un flux, la seconde un stock : une maladie chronique peut avoir une incidence faible et une prévalence forte.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "inserm-epi"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-mortalite-morbidite",
+  "terme": "Mortalité, morbidité, létalité",
+  "question": "Quelle population sert de référence à la mortalité et à la létalité ?",
+  "attendus": [
+   "Mortalité : décès rapportés à toute la population",
+   "Létalité : décès rapportés aux seuls malades",
+   "Morbidité : fréquence des maladies"
+  ],
+  "reponse": "La mortalité rapporte les décès à l'ensemble de la population. La létalité les rapporte aux seules personnes atteintes. La morbidité mesure la fréquence des maladies. Une maladie très létale peut peser peu dans la mortalité si elle reste rare.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'article sur le Covid-19 du dossier 2024 écrit « létalité » pour des taux par habitant : un exemple de critique d'indicateur."
+ },
+ {
+  "id": "n-endemie-epidemie",
+  "terme": "Endémie, épidémie, pandémie",
+  "question": "Distinguez endémie, épidémie et pandémie.",
+  "attendus": [
+   "Endémie : présence continue dans une région ou une population",
+   "Épidémie : développement et propagation rapides",
+   "Pandémie : extension à un continent, voire au monde"
+  ],
+  "reponse": "L'endémie est la présence continue d'une maladie dans une région ou une population. L'épidémie est son développement rapide. La pandémie est une épidémie étendue à un continent, voire au monde. Le dernier critère est donc d'abord spatial.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "inserm-glossaire"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-zoonose",
+  "terme": "Zoonose",
+  "question": "Qu'est-ce qu'une zoonose, et pourquoi intéresse-t-elle le géographe ?",
+  "attendus": [
+   "Maladie infectieuse transmissible entre animaux vertébrés et humains",
+   "Environ 60 à 75 % des maladies infectieuses émergentes chez l'humain",
+   "Lieux de contact : élevages, marchés, lisières"
+  ],
+  "reponse": "Maladie infectieuse pouvant se transmettre naturellement entre animaux vertébrés et êtres humains. L'OMS estime que les zoonoses forment environ 60 à 75 % des maladies infectieuses émergentes. Le géographe étudie les lieux du contact : élevage, marché, lisière forestière, ville en extension.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-zoonoses"
+   },
+   {
+    "id": "oms-onehealth"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-vecteur-reservoir",
+  "terme": "Vecteur et réservoir",
+  "question": "Distinguez vecteur et réservoir.",
+  "attendus": [
+   "Vecteur : organisme vivant qui transmet l'agent pathogène",
+   "Souvent un insecte hématophage",
+   "Réservoir : homme, animal ou milieu où l'agent survit ou se multiplie"
+  ],
+  "reponse": "Le vecteur est un organisme vivant qui transmet l'agent d'un hôte à un autre, souvent un insecte se nourrissant de sang, comme l'anophèle pour le paludisme. Le réservoir est l'homme, l'animal ou le milieu où l'agent survit ou se multiplie, sans forcément rendre malade.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-vecteurs"
+   },
+   {
+    "id": "inserm-glossaire"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-soins-primaires",
+  "terme": "Soins de santé primaires",
+  "question": "Pourquoi les soins de santé primaires ne sont-ils pas de simples soins de proximité ?",
+  "attendus": [
+   "Approche de la santé par la société dans son ensemble",
+   "Répartition équitable",
+   "De la promotion et de la prévention au traitement, au plus près"
+  ],
+  "reponse": "L'OMS les définit comme une approche associant toute la société, qui vise le meilleur niveau de santé et sa répartition équitable, depuis la promotion et la prévention jusqu'au traitement, au plus près des lieux de vie. La proximité n'en est qu'un moyen.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-ssp"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-ars",
+  "terme": "Agence régionale de santé",
+  "question": "Quelles sont les deux grandes missions d'une agence régionale de santé ?",
+  "attendus": [
+   "Piloter la politique de santé publique en région",
+   "Réguler l'offre de santé (ville, hôpital, médico-social)",
+   "Établissement public sous tutelle ministérielle"
+  ],
+  "reponse": "Établissement public placé sous la tutelle des ministères sociaux et de la santé. L'agence pilote la politique de santé publique en région (veille, prévention, crises) et régule l'offre : médecine de ville, hôpital, médico-social. La loi Hôpital, patients, santé et territoires de 2009 lui confie la définition des territoires de santé.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ars-role"
+   },
+   {
+    "id": "irdes-2024"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Vos notes donnent 18 agences au total. Ce nombre n'a pas été vérifié à la source."
+ },
+ {
+  "id": "n-cls",
+  "terme": "Contrat local de santé",
+  "question": "À quoi sert un contrat local de santé ?",
+  "attendus": [
+   "Contrat entre une ville et l'agence régionale de santé",
+   "Fixe des orientations locales de santé",
+   "Permet d'étudier l'emboîtement des échelles d'action"
+  ],
+  "reponse": "Texte qui fixe les orientations choisies par une ville pour sa politique de santé, en lien avec l'agence régionale de santé. Céline Véniat s'en sert pour étudier les inégalités dans une ville de Seine-Saint-Denis et l'articulation entre ville, département, région et État.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "cnrs-cls"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-hesitation-resistance",
+  "terme": "Hésitation et résistance vaccinales",
+  "question": "Pourquoi Lucie Guimier préfère-t-elle « résistances » à « hésitation » vaccinale ?",
+  "attendus": [
+   "Hésitation : report ou refus malgré l'offre (OMS, 2014)",
+   "Résistance : choix militants, collectifs et argumentés",
+   "Elle met au jour des rapports de pouvoir"
+  ],
+  "reponse": "L'hésitation désigne le report ou le refus d'un vaccin malgré une offre de qualité. Guimier choisit « résistances », car elle étudie des choix militants et collectifs, qui mettent en jeu le rapport au pouvoir politique. Le choix du mot fait passer d'une question de comportement à une question géopolitique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "guimier-2021"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-sante-environnementale",
+  "terme": "Santé environnementale",
+  "question": "Pourquoi l'environnement ne suffit-il pas à expliquer une inégalité de santé ?",
+  "attendus": [
+   "Qualité de l'air, de l'eau, de l'alimentation",
+   "L'exposition est socialement et spatialement inégale",
+   "Refus de la causalité linéaire"
+  ],
+  "reponse": "Le programme juge la dimension environnementale « majeure », mais demande de refuser déterminisme et causalité linéaire. En 2019, 99 % de la population mondiale vivait là où les seuils de l'OMS sur l'air n'étaient pas respectés : tout le monde est exposé, mais ni aux mêmes niveaux, ni avec les mêmes moyens de se protéger.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "oms-air"
+   }
+  ],
+  "priorite": 1,
+  "piege": "La seconde moitié de cette dernière phrase est un raisonnement, à appuyer sur un exemple situé."
+ },
+ {
+  "id": "n-refus-determinisme",
+  "terme": "Refus du déterminisme",
+  "question": "Donnez un exemple qui montre qu'une corrélation spatiale n'est pas une cause.",
+  "attendus": [
+   "Densité et mortalité du Covid-19 : lien apparent",
+   "Il ne résiste pas au changement d'échelle",
+   "Le rôle des connexions entre les lieux est plus fort"
+  ],
+  "reponse": "Au printemps 2020, faible densité et faible surmortalité semblent aller ensemble. Girard et Daum montrent que ce lien ne résiste pas à l'examen à plusieurs échelles : plus que la densité, ce sont les interactions avec d'autres lieux qui expliquent la diffusion. Mulhouse, carrefour autoroutier et aéroportuaire, en est l'exemple.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "girard-daum-2020"
+   },
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-quarantaine",
+  "terme": "Quarantaine, isolement, confinement",
+  "question": "Qui est visé par la quarantaine, l'isolement et le confinement ?",
+  "attendus": [
+   "Quarantaine : personnes exposées, non malades",
+   "Isolement : malades",
+   "Confinement : toute une population sur un territoire"
+  ],
+  "reponse": "La quarantaine vise des personnes exposées mais sans signe de maladie, l'isolement des malades, le confinement toute une population sur un territoire. Le cordon sanitaire, lui, vise un territoire dont on interdit la sortie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-sante-publique-mondiale",
+  "terme": "Santé publique, internationale, mondiale",
+  "question": "Qu'est-ce qui distingue santé internationale et santé mondiale ?",
+  "attendus": [
+   "Santé publique : action collective sur une population",
+   "Internationale : coopération entre États",
+   "Mondiale : enjeux transnationaux, acteurs multiples"
+  ],
+  "reponse": "La santé publique organise l'action collective pour une population. La santé internationale repose sur la coopération entre États. La santé mondiale traite d'enjeux transnationaux et mêle États, organisations, fondations, entreprises et associations.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 2
+ }
+]

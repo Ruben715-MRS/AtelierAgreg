@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "notions",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "terme",
+      "question",
+      "attendus",
+      "reponse",
+      "statut",
+      "sources",
+      "priorite"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^n-"
+      },
+      "terme": {
+        "type": "string",
+        "minLength": 1
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "attendus": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 2
+      },
+      "reponse": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      },
+      "priorite": {
+        "type": "integer",
+        "enum": [
+          1,
+          2
+        ]
+      },
+      "piege": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "minItems": 1
+}

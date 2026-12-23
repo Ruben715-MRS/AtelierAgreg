@@ -1,0 +1,157 @@
+[
+ {
+  "id": "d-xixe",
+  "date": "XIXe siècle",
+  "fait": "Villermé à Paris, Snow à Londres : cartographier la maladie",
+  "question": "Quels deux médecins du XIXe siècle citer comme précurseurs d'une lecture spatiale de la santé ?",
+  "attendus": [
+   "Louis-René Villermé : surmortalité et quartiers de Paris",
+   "John Snow : choléra et eau à Londres"
+  ],
+  "portee": "Villermé relie la surmortalité de quartiers parisiens à leur densité et au niveau social des habitants. Snow cartographie le choléra londonien et montre le rôle de l'eau. La lecture spatiale précède donc la discipline.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "vigneron-2012"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-1933",
+  "date": "1933",
+  "fait": "Sorre publie « Complexes pathogènes et géographie médicale »",
+  "question": "De quand date l'article fondateur de Sorre, et quelle erreur est fréquente ?",
+  "attendus": [
+   "1933, Annales de géographie",
+   "1943 est la date de la reprise en ouvrage"
+  ],
+  "portee": "Point de départ d'une géographie médicale attentive aux relations entre vivants, avant l'ouvrage de 1943.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sorre-1933"
+   },
+   {
+    "id": "irdes-2024"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-1946",
+  "date": "1946",
+  "fait": "Constitution de l'OMS",
+  "question": "Quand la Constitution de l'OMS est-elle adoptée, et quand entre-t-elle en vigueur ?",
+  "attendus": [
+   "Adoptée le 22 juillet 1946",
+   "En vigueur le 7 avril 1948"
+  ],
+  "portee": "La santé devient un état de bien-être, et un droit fondamental porté par une institution mondiale.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "oms-constitution"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-1978",
+  "date": "1978",
+  "fait": "Groupe de travail du Comité national français de géographie, confié à Picheral",
+  "question": "Quelle étape institutionnelle marque 1978 en France ?",
+  "attendus": [
+   "Groupe de travail au Comité national français de géographie",
+   "Confié à Henri Picheral",
+   "Devenu commission"
+  ],
+  "portee": "La discipline s'organise. Le rapport 2024 fait de cette institutionnalisation un axe possible de problématisation.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "irdes-2024"
+   },
+   {
+    "id": "r24",
+    "page": 36
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-1986",
+  "date": "1986",
+  "fait": "Charte d'Ottawa",
+  "question": "Quel texte de 1986 fait de la santé une ressource ?",
+  "attendus": [
+   "Charte d'Ottawa",
+   "Promotion de la santé"
+  ],
+  "portee": "Première conférence internationale pour la promotion de la santé, du 17 au 21 novembre 1986. L'action sort du seul secteur du soin.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "opiq-ottawa"
+   },
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-1992",
+  "date": "1992",
+  "fait": "Gesler publie « Therapeutic landscapes »",
+  "question": "Quel article de 1992 ouvre la géographie de la santé à la géographie culturelle ?",
+  "attendus": [
+   "Gesler, « Therapeutic landscapes »",
+   "Social Science & Medicine"
+  ],
+  "portee": "Les lieux de soin deviennent des lieux vécus et symboliques. C'est un article, et non un livre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "gesler-1992"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-1995",
+  "date": "1995",
+  "fait": "Salem publie « Géographie de la santé, santé de la géographie »",
+  "question": "Quel article de 1995 dresse le constat d'une géographie de la santé « mal-aimée » ?",
+  "attendus": [
+   "Gérard Salem",
+   "Espace, populations, sociétés"
+  ],
+  "portee": "Texte du dossier 2024. Il sert à expliquer le retard français par rapport aux universités anglophones.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "salem-1995"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-2009",
+  "date": "2009",
+  "fait": "Loi Hôpital, patients, santé et territoires",
+  "question": "Quelle loi inscrit le mot « territoires » dans son titre ?",
+  "attendus": [
+   "Loi Hôpital, patients, santé et territoires, 2009",
+   "Agences régionales de santé"
+  ],
+  "portee": "Le territoire entre dans le vocabulaire légal de la santé, après les territoires de santé de l'ordonnance de 2003. La synthèse de l'Irdes donne tantôt le 21, tantôt le 22 juillet : s'en tenir à l'année.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "irdes-2024"
+   }
+  ],
+  "priorite": 2
+ }
+]

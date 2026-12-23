@@ -1,0 +1,233 @@
+[
+ {
+  "id": "a-sorre",
+  "nom": "Maximilien Sorre",
+  "question": "Que soutient Sorre en 1933, et comment l'employer sans contresens ?",
+  "attendus": [
+   "Complexe pathogène, 1933",
+   "La maladie naît de relations entre êtres vivants dans un milieu",
+   "L'homme est patient et agent"
+  ],
+  "these": "Des maladies résultent de complexes d'êtres vivants, dont l'homme est à la fois patient et agent. La géographie médicale doit en étudier l'aire et les conditions.",
+  "contexte": "Géographie classique, dialogue avec la parasitologie. Article de 1933, notion reprise en 1943 dans Les fondements biologiques de la géographie humaine.",
+  "limite": "Notion conçue pour les maladies à transmission vivante : elle éclaire mal les maladies chroniques et l'offre de soins.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sorre-1933"
+   },
+   {
+    "id": "irdes-2024"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-picheral",
+  "nom": "Henri Picheral",
+  "question": "Quel rôle joue Picheral dans l'institutionnalisation de la discipline ?",
+  "attendus": [
+   "Géographie des soins, années 1970, Montpellier",
+   "Groupe de travail du Comité national français de géographie, 1978",
+   "Lien avec l'aménagement du territoire"
+  ],
+  "these": "Il ajoute à la géographie des maladies celle des soins, en lien avec l'aménagement du territoire.",
+  "contexte": "Équipe de Montpellier ; groupe de travail du Comité national français de géographie qui lui est confié en 1978 ; Dictionnaire raisonné de géographie de la santé, 2001.",
+  "limite": "Fiche établie d'après la synthèse de l'Irdes : ses textes n'ont pas été lus.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "irdes-2024"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-salem",
+  "nom": "Gérard Salem",
+  "question": "Que reproche Salem à la géographie française et à la santé publique en 1995 ?",
+  "attendus": [
+   "La géographie de la santé est une « mal-aimée » des deux côtés",
+   "« Inculture de santé publique » et poids du biomédical",
+   "La santé doit se penser dans la géographie générale des lieux"
+  ],
+  "these": "La santé est une entrée pour comprendre la société. Les décisions sanitaires ne peuvent ignorer la géographie générale des lieux.",
+  "contexte": "Article-manifeste de 1995. Atlas mondial de la santé avec Florence Fournet en 2020.",
+  "limite": "Le constat de retard date de 1995 : la présentation du Comité national français de géographie décrit depuis une spécialité « arrivée à maturité ».",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "salem-1995"
+   },
+   {
+    "id": "salem-fournet-2020"
+   },
+   {
+    "id": "cnfg"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-vigneron",
+  "nom": "Emmanuel Vigneron",
+  "question": "Quelle est la thèse de Vigneron sur les inégalités territoriales de santé en France ?",
+  "attendus": [
+   "Marquées, et qui se creusent depuis les années 2000",
+   "Non réductibles aux inégalités sociales : effet de la distance",
+   "À toutes les échelles, centre / périphérie",
+   "Adapter l'offre à la géographie des besoins"
+  ],
+  "these": "Les inégalités territoriales de santé ne se réduisent pas aux inégalités sociales : la distance, géographique ou sociale, s'y ajoute. L'organisation territoriale de l'offre doit les corriger.",
+  "contexte": "Géographie de l'aménagement sanitaire, proche des politiques publiques. Le programme lui associe l'expression « géographie impliquée ».",
+  "limite": "Approche surtout quantitative et cartographique, centrée sur l'offre et la mortalité : les expériences des patients y apparaissent peu.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "vigneron-2012"
+   },
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "irdes-2024"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-gesler",
+  "nom": "Wilbert Gesler",
+  "question": "D'où vient le concept de paysage thérapeutique et que cherche-t-il à dépasser ?",
+  "attendus": [
+   "Article de 1992",
+   "Nouvelle géographie culturelle, anthropologie médicale",
+   "Dépasser la mesure de l'accès : sens et expérience des lieux"
+  ],
+  "these": "Un lieu de soin se comprend par ses environnements physique, social et symbolique. Le lieu n'est plus une simple localisation : il est chargé d'expérience et de sens.",
+  "contexte": "Formé à la géographie quantitative, Gesler dit l'avoir jugée insuffisante pour les questions politiques, sociales et culturelles.",
+  "limite": "Un lieu peut soigner les uns et exclure les autres ; Gesler l'admet lui-même à propos de Bath.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "gesler-1992"
+   },
+   {
+    "id": "gesler-retour"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-chasles",
+  "nom": "Virginie Chasles",
+  "question": "Sur quels thèmes mobiliser Virginie Chasles ?",
+  "attendus": [
+   "Injustices environnementales et santé",
+   "Accès aux soins, désertification médicale",
+   "Tourisme médical et circulation des soignants",
+   "Terrains : Lyon, Saint-Étienne, Baronnies provençales, Inde"
+  ],
+  "these": "Les expositions aux dégradations environnementales et leurs effets sont inégaux, et liés à la valeur sociale accordée aux individus.",
+  "contexte": "Professeure à Saint-Étienne, coanimatrice de la commission « Géographies de la santé » du Comité national français de géographie.",
+  "limite": "Fiche établie d'après sa présentation professionnelle : lire un article avant de lui prêter une thèse précise.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "chasles-fiche"
+   },
+   {
+    "id": "cnfg"
+   },
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-vaillant",
+  "nom": "Zoé Vaillant",
+  "question": "À quel champ le programme rattache-t-il Zoé Vaillant ?",
+  "attendus": [
+   "Inégalités territoriales et socio-spatiales",
+   "Travaux sur les atlas et les dynamiques sanitaires, avec Salem et Rican"
+  ],
+  "these": "Le programme l'associe à l'inscription des faits de santé dans les études sur les inégalités territoriales et socio-spatiales.",
+  "contexte": "L'Irdes la rattache à l'équipe de Gérard Salem et Stéphane Rican (atlas de santé, dynamiques sanitaires).",
+  "limite": "Aucun de ses textes n'a été lu. Vos notes parlent de « cumul des vulnérabilités » : expression à vérifier avant de la lui attribuer.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "irdes-2024"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-hoyez-gasquet",
+  "nom": "Anne-Cécile Hoyez et Clélia Gasquet-Blanchard",
+  "question": "Quel prisme le programme associe-t-il à Hoyez et Gasquet-Blanchard ?",
+  "attendus": [
+   "Genre, corps, âge",
+   "Expériences différenciées de la maladie et du soin"
+  ],
+  "these": "Le programme les associe à la lecture des inégalités de santé par le genre, le corps et l'âge.",
+  "contexte": "Codirection, avec Sébastien Fleuret, de l'Abécédaire de la géographie de la santé (2019).",
+  "limite": "Fiche fondée sur le programme et une notice d'ouvrage. Le programme écrit « Gasquez-Blanchard » ; l'autrice signe Gasquet-Blanchard.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027"
+   },
+   {
+    "id": "abecedaire-2019"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-guimier",
+  "nom": "Lucie Guimier",
+  "question": "Comment Guimier explique-t-elle la moindre couverture vaccinale du Sud-Est français ?",
+  "attendus": [
+   "Gradient Nord / Sud des couvertures vaccinales",
+   "Rôle des médecins généralistes",
+   "Distance au pouvoir central, identité locale",
+   "Refus d'une cause unique"
+  ],
+  "these": "Les résistances vaccinales ont une empreinte spatiale. Elles tiennent à un enchevêtrement de facteurs, dont le rapport au pouvoir central.",
+  "contexte": "Géographe spécialisée en santé publique, associée à l'Institut français de géopolitique ; revue Hérodote, 2021.",
+  "limite": "Une moyenne départementale ne décrit pas les individus : prudence dans l'interprétation.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "guimier-2021"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-omran",
+  "nom": "Abdel Omran",
+  "question": "Que propose Omran, et comment le discuter ?",
+  "attendus": [
+   "Transition épidémiologique, 1971",
+   "Trois âges successifs",
+   "Modèles classique, accéléré et tardif"
+  ],
+  "these": "Avec la modernisation, les maladies dégénératives remplacent les maladies infectieuses comme première cause de décès.",
+  "contexte": "Texte de 1971, qui cherche aussi à éclairer les politiques de population.",
+  "limite": "Succession trop régulière, à confronter aux épidémies récentes et aux cumuls de maladies.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "omran-1971"
+   }
+  ],
+  "priorite": 1
+ }
+]

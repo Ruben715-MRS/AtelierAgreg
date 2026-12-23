@@ -1,0 +1,21 @@
+{
+ "questions": [
+  {
+   "id": "sante",
+   "titre": "Géographies de la santé",
+   "dossier": "sante"
+  }
+ ],
+ "communs": [
+  "sources",
+  "jury"
+ ],
+ "parQuestion": [
+  "notions",
+  "auteurs",
+  "dates",
+  "exemples",
+  "sujets",
+  "duels"
+ ]
+}

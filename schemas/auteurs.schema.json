@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "auteurs",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "nom",
+      "question",
+      "attendus",
+      "these",
+      "contexte",
+      "limite",
+      "statut",
+      "sources",
+      "priorite"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^a-"
+      },
+      "nom": {
+        "type": "string",
+        "minLength": 1
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "attendus": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 2
+      },
+      "these": {
+        "type": "string",
+        "minLength": 1
+      },
+      "contexte": {
+        "type": "string",
+        "minLength": 1
+      },
+      "limite": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      },
+      "priorite": {
+        "type": "integer",
+        "enum": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "minItems": 1
+}

@@ -1,0 +1,446 @@
+[
+ {
+  "id": "prog-2027",
+  "niveau": 1,
+  "ref": "Programme de l'agrégation externe de géographie, session 2027",
+  "detail": "Lettre de cadrage « Géographies de la santé »",
+  "url": "https://www.devenirenseignant.gouv.fr/media/20180/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "sujet-esd-2024",
+  "niveau": 1,
+  "ref": "Sujets officiels de l'épreuve sur dossier, session 2024",
+  "detail": "Option A, « Géographie de la santé », quatorze documents",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "r24",
+  "niveau": 2,
+  "ref": "Rapport du jury, agrégation externe de géographie, session 2024",
+  "detail": "Pages du fichier PDF",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "r25",
+  "niveau": 2,
+  "ref": "Rapport du jury, agrégation externe de géographie, session 2025",
+  "detail": "Pages du fichier PDF",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "r26",
+  "niveau": 2,
+  "ref": "Rapport du jury, agrégation externe de géographie, session 2026",
+  "detail": "Pages du fichier PDF",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "sorre-1933",
+  "niveau": 3,
+  "ref": "Max. Sorre, « Complexes pathogènes et géographie médicale », Annales de géographie, n° 235, 1933, p. 1-18",
+  "url": "https://seer.ufu.br/index.php/hygeia/article/download/16854/9280",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "gesler-1992",
+  "niveau": 3,
+  "ref": "W. M. Gesler, « Therapeutic landscapes: medical issues in light of the new cultural geography », Social Science & Medicine, 34 (7), 1992, p. 735-746",
+  "detail": "Résumé lu, article non lu",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "gesler-retour",
+  "niveau": 3,
+  "ref": "W. Gesler, « Commentary on the origins and early development of the therapeutic landscapes concept », Medicine Anthropology Theory, 4 (1), 2017",
+  "detail": "L'auteur revient sur son concept vingt-cinq ans après",
+  "url": "https://www.medanthrotheory.org/mat/article/download/4722/6506?inline=1",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "vigneron-2012",
+  "niveau": 3,
+  "ref": "E. Vigneron, « Inégalités de santé, inégalités de soins dans les territoires français », Académie nationale de médecine, séance du 22 mai 2012",
+  "url": "https://www.academie-medecine.fr/inegalites-de-sante-inegalites-de-soins-dans-les-territoires-francais/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "salem-1995",
+  "niveau": 3,
+  "ref": "G. Salem, « Géographie de la santé, santé de la géographie », Espace, populations, sociétés, 1995-1, p. 25-30",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 2",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "menard-2002",
+  "niveau": 3,
+  "ref": "B. Ménard, « Questions de géographie de la santé », L'Espace géographique, 2002/3, p. 264-275",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 1",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cnfg",
+  "niveau": 3,
+  "ref": "Comité national français de géographie, commission « Géographies de la santé », présentation",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 7",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mariette-pitti-2020",
+  "niveau": 3,
+  "ref": "A. Mariette et L. Pitti, « Covid-19 en Seine-Saint-Denis (2/2) : comment le système de santé accroît les inégalités », Métropolitiques, 10 juillet 2020",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 10",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "tomasi-2015",
+  "niveau": 3,
+  "ref": "S. Tomasi et R. Vanny, « Environnement et santé : une approche géographique du paludisme au Mondolkiri (Cambodge) », Dynamiques environnementales, 36, 2015",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 11",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "girard-daum-2020",
+  "niveau": 3,
+  "ref": "E. Girard et T. Daum, « La mortalité du Covid-19 en Europe et en France métropolitaine : des espaces ruraux davantage protecteurs ? », Géoconfluences, 16 juin 2020",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 12",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "tabarly-2012",
+  "niveau": 3,
+  "ref": "S. Tabarly, « Choléra : géographie d'une pandémie. Étude de cas : Haïti, 2010-2012 », Géoconfluences, octobre 2012",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 13",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "honta-2011",
+  "niveau": 3,
+  "ref": "M. Honta, N. Haschar-Noé et L. Sallé, « La fabrique des territoires de santé publique en France », Cahiers de géographie du Québec, vol. 55, n° 156, 2011",
+  "detail": "Extrait lu dans le dossier du concours 2024, document 6",
+  "url": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "guimier-2021",
+  "niveau": 3,
+  "ref": "L. Guimier, « Les résistances françaises aux vaccinations : continuité et ruptures à la lumière de la pandémie de Covid-19 », Hérodote, n° 183, 2021, p. 227 et suivantes",
+  "url": "https://herodote.org/IMG/pdf/guimier.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "irdes-2024",
+  "niveau": 3,
+  "ref": "M.-O. Safon et V. Suhard, La géographie de la santé, synthèse documentaire, Irdes, février 2024",
+  "detail": "Historique de la discipline, p. 4-6",
+  "url": "https://www.irdes.fr/documentation/syntheses/la-geographie-de-la-sante.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "salem-fournet-2020",
+  "niveau": 3,
+  "ref": "G. Salem et F. Fournet, Atlas mondial de la santé, Autrement, 2020",
+  "detail": "Notice de libraire lue, ouvrage non lu",
+  "url": "https://www.livres-medicaux.com/medecine-legale/21795-atlas-mondial-de-la-sante.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "abecedaire-2019",
+  "niveau": 3,
+  "ref": "S. Fleuret, C. Gasquet-Blanchard et A.-C. Hoyez (dir.), Abécédaire de la géographie de la santé. Dimension territoriale de la santé, Éditions Matériologiques, 2019",
+  "detail": "Notice lue, ouvrage non lu",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "chasles-fiche",
+  "niveau": 3,
+  "ref": "Virginie Chasles, présentation au conseil scientifique du Parc naturel régional des Baronnies provençales",
+  "consulte": "2026-12-23",
+  "url": "https://www.baronnies-provencales.fr/wp-content/uploads/sites/3/2025/02/fiche_Virginie_CHASLES.pdf"
+ },
+ {
+  "id": "omran-1971",
+  "niveau": 3,
+  "ref": "A. R. Omran, « The epidemiologic transition: a theory of the epidemiology of population change », Milbank Quarterly, 1971, réédition 2005",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690264",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-1687",
+  "niveau": 3,
+  "ref": "Insee Première, n° 1687, février 2018 (espérance de vie par niveau de vie)",
+  "url": "https://www.insee.fr/fr/statistiques/3319895",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-2085",
+  "niveau": 3,
+  "ref": "Insee Première, n° 2085, décembre 2025 (espérance de vie par niveau de vie, 2020-2024)",
+  "url": "https://www.insee.fr/fr/statistiques/8679561",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-ara-187",
+  "niveau": 3,
+  "ref": "Insee Analyses Auvergne-Rhône-Alpes, n° 187, décembre 2024 (accès aux médecins généralistes)",
+  "url": "https://www.insee.fr/fr/statistiques/fichier/8307592/ar_ina_187.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-evsi",
+  "niveau": 3,
+  "ref": "Insee, France, portrait social, fiche « État de santé de la population »",
+  "url": "https://www.insee.fr/fr/statistiques/8242363?sommaire=8242421",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-tmi",
+  "niveau": 3,
+  "ref": "Insee, définition « Taux de mortalité infantile »",
+  "url": "https://www.insee.fr/fr/metadonnees/definition/c1279",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-ev",
+  "niveau": 3,
+  "ref": "Insee, définition « Espérance de vie à la naissance »",
+  "url": "https://www.insee.fr/fr/metadonnees/definition/c1374",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "inserm-epi",
+  "niveau": 3,
+  "ref": "Inserm, Repères en épidémiologie",
+  "url": "https://presse.inserm.fr/wp-content/uploads/2022/12/repere_epidemiologie.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "inserm-glossaire",
+  "niveau": 3,
+  "ref": "Inserm, glossaire du dossier « Vaccinations », 2014",
+  "url": "https://ipubli.inserm.fr/bitstream/handle/10608/10048/SKS_2014_Vaccinations_annexe2.pdf?sequence=23&isAllowed=y",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "spf-arbo-2025",
+  "niveau": 3,
+  "ref": "Santé publique France, « Chikungunya, dengue et Zika en France hexagonale. Bilan 2025 »",
+  "url": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-et-zika-en-france-hexagonale-bilan-2025",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "spf-kannari2",
+  "niveau": 3,
+  "ref": "Santé publique France, premiers résultats de l'étude Kannari 2 (chlordécone), 2026",
+  "url": "https://www.santepubliquefrance.fr/presse/impregnation-de-la-population-antillaise-au-chlordecone-sante-publique-france-publie-les",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "spf-francmoisin",
+  "niveau": 3,
+  "ref": "Y. Géry et D. Ménard, « Centre de santé du Franc-Moisin », La Santé en action, n° 428, 2014, p. 25-27",
+  "detail": "Résumé lu, entretien non lu",
+  "url": "https://www.santepubliquefrance.fr/regions-et-territoires/ile-de-france/article/centre-de-sante-du-franc-moisin-un-mariage-entre-laction-sociale-et-la-pratique-du-soin-interview",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "france3-guingamp",
+  "niveau": 3,
+  "ref": "France 3 Bretagne, article du 11 novembre 2026 sur la maternité de Guingamp",
+  "url": "https://france3-regions.franceinfo.fr/bretagne/cotes-d-armor/guingamp/il-ne-sera-plus-possible-de-naitre-a-guingamp-l-ars-officialise-la-fermeture-definitive-de-la-maternite-malgre-le-regret-des-habitants-et-des-elus-3447801.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ars-role",
+  "niveau": 1,
+  "ref": "Agences régionales de santé, « Qu'est-ce qu'une agence régionale de santé »",
+  "url": "https://www.ars.sante.fr/quest-ce-quune-agence-regionale-de-sante",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-constitution",
+  "niveau": 1,
+  "ref": "Organisation mondiale de la santé, Constitution",
+  "url": "https://www.who.int/fr/about/governance/constitution",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-onehealth",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Une seule santé »",
+  "url": "https://www.who.int/fr/news-room/fact-sheets/detail/one-health",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-zoonoses",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Zoonoses », 2026",
+  "url": "https://www.who.int/fr/news-room/fact-sheets/detail/zoonoses",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-vecteurs",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Maladies à transmission vectorielle »",
+  "url": "https://www.who.int/fr/news-room/fact-sheets/detail/vector-borne-diseases",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-determinants",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Social determinants of health »",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-csdh",
+  "niveau": 3,
+  "ref": "OMS, communiqué sur le rapport de la Commission des déterminants sociaux de la santé, Closing the Gap in a Generation, 2008",
+  "url": "https://www.who.int/news/item/28-08-2009-inequities-are-killing-people-on-grand-scale-reports-who-s-commission",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-paludisme",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Malaria », décembre 2026",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-infirmiers",
+  "niveau": 3,
+  "ref": "OMS, communiqué sur le rapport State of the World's Nursing 2025, 12 mai 2025",
+  "url": "https://www.who.int/news/item/11-05-2025-nursing-workforce-grows--but-inequities-threaten-global-health-goals",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-arnm",
+  "niveau": 3,
+  "ref": "OMS, programme de transfert de technologie de l'ARN messager",
+  "url": "https://www.who.int/initiatives/mrna-technology-transfer-(mrna-tt)-programme",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-afrique-vaccins",
+  "niveau": 3,
+  "ref": "OMS, Bureau régional de l'Afrique, « Towards Africa's first mRNA vaccine technology transfer hub »",
+  "url": "https://www.afro.who.int/news/towards-africas-first-mrna-vaccine-technology-transfer-hub",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-ebola",
+  "niveau": 3,
+  "ref": "OMS, « Origins of the 2014 Ebola epidemic », 2015",
+  "url": "https://www.who.int/news-room/spotlight/one-year-into-the-ebola-epidemic/origins-of-the-2014-ebola-epidemic",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebola-spatial",
+  "niveau": 3,
+  "ref": "A. M. Kramer et al., « Spatial spread of the West Africa Ebola epidemic », Royal Society Open Science, 2016",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5108957/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-vieillissement",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Vieillissement et santé »",
+  "url": "https://www.who.int/fr/news-room/fact-sheets/detail/ageing-and-health",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-air",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Pollution de l'air ambiant et santé », 24 octobre 2024",
+  "url": "https://www.who.int/fr/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-ssp",
+  "niveau": 3,
+  "ref": "OMS, aide-mémoire « Soins de santé primaires »",
+  "url": "https://www.who.int/fr/news-room/fact-sheets/detail/primary-health-care",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oms-pacifique",
+  "niveau": 3,
+  "ref": "OMS, « Study finds Pacific accounts for 9 of the 10 most obese countries in the world », 4 mars 2024",
+  "url": "https://www.who.int/cookislands/news/detail/04-03-2024-study-finds-pacific-accounts-for-9-of-the-10-most-obese-countries-in-the-world",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pacifique-commerce",
+  "niveau": 3,
+  "ref": "« Trade as a structural driver of dietary risk factors for noncommunicable diseases in the Pacific », Globalization and Health, 10:48, 2014",
+  "url": "https://link.springer.com/article/10.1186/1744-8603-10-48",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "h5n1-deltas",
+  "niveau": 3,
+  "ref": "M. C. Paul, M. Gilbert et al., « Agro-Environmental Determinants of Avian Influenza Circulation: A Multisite Study in Thailand, Vietnam and Madagascar », PLoS ONE, 2014",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4100877/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "badanti-milan",
+  "niveau": 3,
+  "ref": "E. Gallo et F. Scrinzi, « Outsourcing Elderly Care to Migrant Workers: The Impact of Gender and Class on the Experience of Male Employers », Sociology, 50 (2), en ligne en 2015, à partir de la p. 366",
+  "detail": "Enquêtes menées à Rome et à Milan entre 2005 et 2011",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797194",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "badanti-perception",
+  "niveau": 3,
+  "ref": "K. Vecchione et A. Barrett, « Older Italians' Views of and Experiences with Immigrant Careworkers », Innovation in Aging, 3, 2019",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6841373/",
+  "consulte": "2026-12-23",
+  "detail": "Résumé lu"
+ },
+ {
+  "id": "tourisme-medical-asie",
+  "niveau": 3,
+  "ref": "N. S. Pocock et K. H. Phua, « Medical tourism and policy implications for health systems: a conceptual framework from a comparative study of Thailand, Singapore and Malaysia », Globalization and Health, 7:12, 2011",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3114730/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "opiq-ottawa",
+  "niveau": 3,
+  "ref": "M. Tétreault, « La Charte d'Ottawa pour la promotion de la santé », L'inhalo, vol. 32, n° 2, 2015",
+  "url": "https://www.opiq.qc.ca/wp-content/uploads/2016/08/OPIQ_Charte_Ottawa.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cnrs-cls",
+  "niveau": 3,
+  "ref": "« Lutter contre les inégalités de santé en Seine-Saint-Denis », entretien avec Céline Véniat, CNRS Le journal",
+  "url": "https://lejournal.cnrs.fr/print/3229",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "notes-anki",
+  "niveau": 4,
+  "ref": "Vos cartes Anki, paquet « 1-Santé »"
+ },
+ {
+  "id": "notes-historiaxe",
+  "niveau": 4,
+  "ref": "HistoriAxe, dictionnaire, domaine Santé"
+ },
+ {
+  "id": "notes-thesagreg",
+  "niveau": 4,
+  "ref": "ThesAgreg, fiches Santé"
+ }
+]

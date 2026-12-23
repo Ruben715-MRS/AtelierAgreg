@@ -1,0 +1,252 @@
+[
+ {
+  "id": "j-contexte",
+  "epreuve": "composition",
+  "etape": "analyse",
+  "critere": "Le sujet est situé dans le temps, l'espace, la discipline et l'actualité.",
+  "erreur": "Définir hors de tout contexte.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 10
+   },
+   {
+    "id": "r26",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "j-termes",
+  "epreuve": "composition",
+  "etape": "analyse",
+  "critere": "Les termes sont confrontés entre eux, avec leur polysémie et leurs notions voisines.",
+  "erreur": "Aligner les définitions une à une, dans l'ordre du sujet.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 10
+   },
+   {
+    "id": "r26",
+    "page": 15
+   }
+  ]
+ },
+ {
+  "id": "j-accroche",
+  "epreuve": "composition",
+  "etape": "analyse",
+  "critere": "L'accroche est courte, reliée au sujet et réemployée plus loin.",
+  "erreur": "Une accroche délayée ou automatique, vite oubliée.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 21
+   },
+   {
+    "id": "r26",
+    "page": 15
+   }
+  ]
+ },
+ {
+  "id": "j-problematique",
+  "epreuve": "composition",
+  "etape": "problematique",
+  "critere": "Une seule problématique, issue de l'analyse, qui fait avancer au-delà des mots du sujet.",
+  "erreur": "Reformuler le sujet, enchaîner les questions, employer « dans quelle mesure » sans rien mesurer.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 10
+   },
+   {
+    "id": "r26",
+    "page": 15
+   },
+   {
+    "id": "r24",
+    "page": 21
+   },
+   {
+    "id": "r24",
+    "page": 26
+   }
+  ]
+ },
+ {
+  "id": "j-plan",
+  "epreuve": "composition",
+  "etape": "plan",
+  "critere": "Le plan répond à la problématique et progresse d'une partie à l'autre.",
+  "erreur": "Le plan à tiroirs, ou un plan par échelles qui tourne au catalogue.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 14
+   },
+   {
+    "id": "r26",
+    "page": 16
+   },
+   {
+    "id": "r24",
+    "page": 27
+   }
+  ]
+ },
+ {
+  "id": "j-titres",
+  "epreuve": "composition",
+  "etape": "plan",
+  "critere": "Les titres énoncent des idées qui s'enchaînent, et les transitions disent pourquoi.",
+  "erreur": "Des titres qui juxtaposent des thèmes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 16
+   },
+   {
+    "id": "r24",
+    "page": 27
+   }
+  ]
+ },
+ {
+  "id": "j-exemples",
+  "epreuve": "composition",
+  "etape": "exemples",
+  "critere": "Les exemples sont précis, situés, et discutés au service d'un argument.",
+  "erreur": "Réciter une étude de cas, en faire une sous-partie entière.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 10
+   },
+   {
+    "id": "r26",
+    "page": 16
+   },
+   {
+    "id": "r24",
+    "page": 24
+   }
+  ]
+ },
+ {
+  "id": "j-varietes",
+  "epreuve": "composition",
+  "etape": "exemples",
+  "critere": "Les exemples varient les échelles et les régions du monde.",
+  "erreur": "Se limiter à la France ou à une seule échelle.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 24
+   },
+   {
+    "id": "r26",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "j-auteurs",
+  "epreuve": "composition",
+  "etape": "exemples",
+  "critere": "Les auteurs sont replacés dans leur contexte et servent l'analyse.",
+  "erreur": "Accumuler des noms, employer un terme à la mode sans le maîtriser.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 10
+   },
+   {
+    "id": "r26",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "j-croquis",
+  "epreuve": "composition",
+  "etape": "croquis",
+  "critere": "Au moins un croquis adapté au sujet, avec titre, échelle, orientation, et une légende en deux parties ou plus.",
+  "erreur": "Un croquis appris et plaqué, sans lien avec le sujet.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 17
+   },
+   {
+    "id": "r24",
+    "page": 24
+   },
+   {
+    "id": "r24",
+    "page": 28
+   }
+  ]
+ },
+ {
+  "id": "j-integration",
+  "epreuve": "composition",
+  "etape": "croquis",
+  "critere": "Le croquis est annoncé, cité et commenté dans le texte.",
+  "erreur": "Le renvoyer dans une planche d'annexes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 17
+   }
+  ]
+ },
+ {
+  "id": "j-conclusion",
+  "epreuve": "composition",
+  "etape": "conclusion",
+  "critere": "La conclusion répond à la problématique.",
+  "erreur": "Résumer les trois parties, ou ajouter une idée ou un exemple oublié.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 17
+   },
+   {
+    "id": "r26",
+    "page": 15
+   }
+  ]
+ },
+ {
+  "id": "j-langue",
+  "epreuve": "composition",
+  "etape": "redaction",
+  "critere": "Phrases courtes, langue relue, présentation claire.",
+  "erreur": "Verbiage, sauts de ligne qui hachent le raisonnement.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 35
+   },
+   {
+    "id": "r26",
+    "page": 16
+   }
+  ]
+ }
+]

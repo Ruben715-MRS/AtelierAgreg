@@ -1,0 +1,13 @@
+{
+  "name": "atelier-agreg",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "valider": "node outils/valider.mjs",
+    "construire": "node outils/valider.mjs && node outils/generer-sw.mjs",
+    "test": "node --test tests/unites.test.mjs",
+    "test:parcours": "node --test tests/parcours.test.mjs",
+    "servir": "node outils/servir.mjs"
+  }
+}

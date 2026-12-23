@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sujets",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "epreuve",
+      "nature",
+      "intitule",
+      "pourquoi",
+      "termes",
+      "piege",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^s-"
+      },
+      "epreuve": {
+        "type": "string",
+        "enum": [
+          "composition",
+          "dossier"
+        ]
+      },
+      "nature": {
+        "type": "string",
+        "enum": [
+          "tombe",
+          "propose"
+        ]
+      },
+      "intitule": {
+        "type": "string",
+        "minLength": 1
+      },
+      "pourquoi": {
+        "type": "string",
+        "minLength": 1
+      },
+      "termes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "piege": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      },
+      "session": {
+        "type": "integer"
+      },
+      "lien": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "guide": {
+        "type": "object",
+        "required": [
+          "avertissement",
+          "contexte",
+          "problematiques",
+          "plans",
+          "croquis",
+          "auteurs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "avertissement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contexte": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "problematiques": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "texte",
+                "force",
+                "risque"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "texte": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "force": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "risque": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "plans": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "titre",
+                "parties"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "titre": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "parties": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "titre",
+                      "idee",
+                      "sousParties"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "titre": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "idee": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "sousParties": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "required": [
+                            "titre",
+                            "exemples"
+                          ],
+                          "additionalProperties": false,
+                          "properties": {
+                            "titre": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "exemples": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "pattern": "^e-"
+                              },
+                              "minItems": 1
+                            }
+                          }
+                        },
+                        "minItems": 2
+                      },
+                      "transition": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  "minItems": 2
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "croquis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "titre",
+                "echelle",
+                "legende",
+                "conseil"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "titre": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "echelle": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "legende": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "partie",
+                      "items"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "partie": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "minItems": 1
+                      }
+                    }
+                  },
+                  "minItems": 2
+                },
+                "conseil": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "auteurs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^a-"
+            },
+            "minItems": 1
+          }
+        }
+      },
+      "questions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "intitule",
+            "page",
+            "attendus"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "intitule": {
+              "type": "string",
+              "minLength": 1
+            },
+            "page": {
+              "type": "integer"
+            },
+            "attendus": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          }
+        },
+        "minItems": 1
+      }
+    }
+  },
+  "minItems": 1
+}

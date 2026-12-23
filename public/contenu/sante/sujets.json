@@ -1,0 +1,535 @@
+[
+ {
+  "id": "s-inegalites",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Santé et inégalités socio-spatiales",
+  "pourquoi": "Le programme place les inégalités socio-spatiales et les rapports de pouvoir « au cœur de l'analyse ».",
+  "termes": [
+   "Santé : un état, une ressource, ou un accès aux soins ?",
+   "Et : la santé révèle-t-elle les inégalités, en résulte-t-elle, les produit-elle ?",
+   "Inégalités : différence ou injustice ? À partir de quand un écart devient-il une inégalité ?",
+   "Socio-spatiales : que perd-on si l'on sépare le social du spatial ?"
+  ],
+  "piege": "Dresser un tableau des écarts, du monde au quartier, sans expliquer ce qui les fabrique.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Définition de 1946, puis charte d'Ottawa : la santé dépend de ressources sociales, donc inégalement réparties.",
+    "Discipline : d'une approche causale du milieu à l'analyse des inégalités et des pouvoirs (rapport 2024, p. 37).",
+    "Actualité : l'Insee publie en décembre 2025 un écart de 13 ans d'espérance de vie chez les hommes entre les 5 % les plus aisés et les plus modestes."
+   ],
+   "problematiques": [
+    {
+     "texte": "Les inégalités de santé ne font-elles que refléter les inégalités sociales, ou l'espace contribue-t-il à les produire ?",
+     "force": "Pose une vraie alternative et donne un rôle à l'espace.",
+     "risque": "Peut glisser vers « les deux » : il faut montrer comment l'espace agit."
+    },
+    {
+     "texte": "La santé est à la fois un révélateur et un facteur des inégalités socio-spatiales, que l'action publique réduit autant qu'elle les recompose.",
+     "force": "Forme affirmative, admise par le jury (rapport 2024, p. 21). Conduit directement un plan.",
+     "risque": "Annonce presque le plan : garder l'intérêt de la démonstration."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Du constat à la fabrique, puis à l'action",
+     "parties": [
+      {
+       "titre": "Des écarts de santé qui dessinent une géographie sociale",
+       "idee": "Mesurer sans s'arrêter à la mesure.",
+       "sousParties": [
+        {
+         "titre": "Un gradient social, et non deux mondes séparés",
+         "exemples": [
+          "e-esperance-vie-niveau"
+         ]
+        },
+        {
+         "titre": "Des écarts à toutes les échelles, jusque dans une même agglomération",
+         "exemples": [
+          "e-paludisme-afrique",
+          "e-glasgow"
+         ]
+        },
+        {
+         "titre": "Ce que les indicateurs montrent et cachent",
+         "exemples": [
+          "e-auvergne-rhone-alpes"
+         ]
+        }
+       ],
+       "transition": "Ces écarts sont mesurés. Reste à savoir si les lieux n'en sont que le décor."
+      },
+      {
+       "titre": "L'espace participe à la fabrique des inégalités de santé",
+       "idee": "Montrer des mécanismes : exposition, accès, marginalisation.",
+       "sousParties": [
+        {
+         "titre": "Des expositions inégales selon le métier et le lieu de vie",
+         "exemples": [
+          "e-chlordecone",
+          "e-pacifique-alimentation"
+         ]
+        },
+        {
+         "titre": "Des accès inégaux, au-delà de la distance",
+         "exemples": [
+          "e-seine-saint-denis"
+         ]
+        },
+        {
+         "titre": "Le milieu n'agit qu'à travers des rapports sociaux",
+         "exemples": [
+          "e-mondolkiri"
+         ]
+        }
+       ],
+       "transition": "Si l'espace contribue aux inégalités, agir sur les territoires peut-il les corriger ?"
+      },
+      {
+       "titre": "Agir par les territoires : corriger ou déplacer les inégalités",
+       "idee": "Entrer par les acteurs et leurs conflits.",
+       "sousParties": [
+        {
+         "titre": "Territorialiser, au risque de différencier",
+         "exemples": [
+          "e-guingamp"
+         ]
+        },
+        {
+         "titre": "Des acteurs locaux qui inventent, mais restent fragiles",
+         "exemples": [
+          "e-franc-moisin"
+         ]
+        },
+        {
+         "titre": "Une solution ici peut créer un manque ailleurs",
+         "exemples": [
+          "e-infirmiers",
+          "e-tourisme-medical"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "La Seine-Saint-Denis, un désert médical urbain aux marges d'une métropole bien dotée",
+     "echelle": "Département et agglomération",
+     "legende": [
+      {
+       "partie": "1. Un cumul de désavantages",
+       "items": [
+        "Habitat populaire dense",
+        "Faible densité de généralistes",
+        "Lits d'hôpitaux publics peu nombreux"
+       ]
+      },
+      {
+       "partie": "2. Des réponses locales inégales",
+       "items": [
+        "Commune à forte offre municipale",
+        "Commune sans centre municipal",
+        "Centre de santé associatif"
+       ]
+      }
+     ],
+     "conseil": "Localiser peu de communes, mais exactement. N'inventer aucune valeur chiffrée."
+    },
+    {
+     "titre": "Le Mondolkiri : milieu forestier, travail et exposition au paludisme",
+     "echelle": "Province",
+     "legende": [
+      {
+       "partie": "1. Un milieu favorable au vecteur",
+       "items": [
+        "Forêt dense",
+        "Village entouré de forêt, prévalence forte"
+       ]
+      },
+      {
+       "partie": "2. Une exposition produite par des rapports sociaux",
+       "items": [
+        "Coupe de bois et activités en forêt",
+        "Migrations de travail",
+        "Faible accès au système de santé",
+        "Frontière avec le Vietnam"
+       ]
+      }
+     ],
+     "conseil": "Schéma plutôt que carte si la localisation des villages vous manque."
+    }
+   ],
+   "auteurs": [
+    "a-vigneron",
+    "a-salem",
+    "a-chasles",
+    "a-hoyez-gasquet"
+   ]
+  }
+ },
+ {
+  "id": "s-mobilites",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Santé et mobilités",
+  "pourquoi": "Le programme inscrit la question dans « le contexte de la mondialisation, notamment des mobilités internationales ». Il cite les circulations des virus et le tourisme de santé.",
+  "termes": [
+   "Santé : ce qui circule (virus), ce que l'on cherche (soins), ce que l'on a (capacité à se déplacer)",
+   "Mobilités : déplacements effectifs, mais aussi capacité à être mobile, ou empêchement",
+   "Et : la mobilité menace-t-elle la santé, ou en est-elle une condition ?",
+   "Qui se déplace : malades, soignants, agents pathogènes, médicaments, savoirs ?"
+  ],
+  "piege": "Ne traiter que la diffusion des épidémies, ou séparer les virus, les patients et les soignants en trois tiroirs.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "La pandémie de Covid-19 a fait de la mobilité à la fois un risque et une cible de l'action publique.",
+    "Programme : circulations de virus, mobilités migratoires et touristiques, transports mondialisés.",
+    "Discipline : l'étude des circulations de savoirs, de médicaments et de patients fait partie des thèmes récents relevés par l'Irdes."
+   ],
+   "problematiques": [
+    {
+     "texte": "Les mobilités mettent-elles la santé en danger, ou la capacité à se déplacer est-elle devenue une condition inégale de la santé ?",
+     "force": "Renverse l'évidence de l'épidémie et introduit l'inégalité.",
+     "risque": "Traiter les deux moitiés l'une après l'autre, sans les relier."
+    },
+    {
+     "texte": "Les mobilités liées à la santé relient les territoires autant qu'elles les hiérarchisent : elles diffusent la maladie et le soin selon les mêmes rapports de force.",
+     "force": "Un fil directeur unique, les rapports de force, pour tous les objets qui circulent.",
+     "risque": "Affirmation forte : la nuancer par un cas où maladie et soin ne suivent pas les mêmes routes."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "De la circulation subie à la mobilité inégale, puis contrôlée",
+     "parties": [
+      {
+       "titre": "Des circulations qui relient les lieux et diffusent la maladie",
+       "idee": "Montrer que ce sont les liens, plus que la densité, qui comptent.",
+       "sousParties": [
+        {
+         "titre": "La connexité avant la densité",
+         "exemples": [
+          "e-mulhouse"
+         ]
+        },
+        {
+         "titre": "Du lointain au local : importation et milieu d'accueil",
+         "exemples": [
+          "e-artibonite",
+          "e-chikungunya-hexagone"
+         ]
+        },
+        {
+         "titre": "L'émergence naît aussi de lieux peu connectés",
+         "exemples": [
+          "e-meliandou"
+         ]
+        }
+       ],
+       "transition": "Les humains ne transportent pas seulement des virus : ils se déplacent aussi pour soigner et être soignés."
+      },
+      {
+       "titre": "Se déplacer pour soigner ou être soigné : des mobilités inégales",
+       "idee": "Passer de ce qui circule à qui peut circuler.",
+       "sousParties": [
+        {
+         "titre": "Des patients choisis, des systèmes de santé sous tension",
+         "exemples": [
+          "e-tourisme-medical"
+         ]
+        },
+        {
+         "titre": "Des soignants venus d'ailleurs, un manque déplacé",
+         "exemples": [
+          "e-infirmiers",
+          "e-badanti"
+         ]
+        },
+        {
+         "titre": "L'immobilité contrainte des autres",
+         "exemples": [
+          "e-guingamp",
+          "e-auvergne-rhone-alpes"
+         ]
+        }
+       ],
+       "transition": "Puisque la mobilité répartit inégalement risques et soins, qui la gouverne ?"
+      },
+      {
+       "titre": "Gouverner les mobilités : contrôler, produire ailleurs, faire accepter",
+       "idee": "Entrer par les acteurs et les conflits d'échelle.",
+       "sousParties": [
+        {
+         "titre": "Fermer les frontières : un effet réel, un coût inégal",
+         "exemples": [
+          "e-meliandou"
+         ]
+        },
+        {
+         "titre": "Déplacer les techniques plutôt que les personnes",
+         "exemples": [
+          "e-le-cap-arnm"
+         ]
+        },
+        {
+         "titre": "Des politiques qui se heurtent aux territoires vécus",
+         "exemples": [
+          "e-sud-est-vaccination"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Le chikungunya en 2025 : de l'océan Indien aux foyers de l'Hexagone",
+     "echelle": "Monde et France, deux cartouches",
+     "legende": [
+      {
+       "partie": "1. Une circulation à longue distance",
+       "items": [
+        "Épidémie de La Réunion",
+        "Liaisons vers l'Hexagone"
+       ]
+      },
+      {
+       "partie": "2. Un milieu d'accueil favorable",
+       "items": [
+        "Présence d'Aedes albopictus",
+        "Régions déjà touchées",
+        "Régions touchées pour la première fois"
+       ]
+      }
+     ],
+     "conseil": "Les régions sont données par Santé publique France : ne pas ajouter de foyers précis de mémoire."
+    },
+    {
+     "titre": "Mulhouse, un carrefour dans la diffusion du Covid-19",
+     "echelle": "Régionale",
+     "legende": [
+      {
+       "partie": "1. Un nœud très connecté",
+       "items": [
+        "Autoroutes A35 et A36",
+        "Aéroport de Bâle-Mulhouse",
+        "Frontières allemande et suisse"
+       ]
+      },
+      {
+       "partie": "2. Une diffusion par les liens",
+       "items": [
+        "Rassemblement de février 2020",
+        "Diffusion vers d'autres régions"
+       ]
+      }
+     ],
+     "conseil": "Montrer les liens plutôt que la densité : c'est l'argument."
+    }
+   ],
+   "auteurs": [
+    "a-chasles",
+    "a-omran",
+    "a-guimier"
+   ]
+  }
+ },
+ {
+  "id": "s-environnement",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Santé et environnement : approches géographiques",
+  "pourquoi": "La dimension environnementale est dite « majeure » par le programme.",
+  "termes": [
+   "Environnement : milieu naturel, cadre de vie ou système de relations ?",
+   "Approches : le sujet demande aussi de l'épistémologie",
+   "One Health : dépassement du complexe pathogène, ou retour ?"
+  ],
+  "piege": "Raconter une succession d'écoles, de Sorre à One Health, sans terrain.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-territoires",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "La santé et ses territoires",
+  "pourquoi": "Le corrigé 2024 distingue trois sens de « territoire » : fonctionnel, politique, culturel et social.",
+  "termes": [
+   "Territoires : bassin de recours, circonscription, espace vécu",
+   "Ses : la santé produit-elle ses propres territoires ?",
+   "Échelles : du domicile à l'organisation mondiale"
+  ],
+  "piege": "Réduire le sujet aux déserts médicaux de l'Hexagone.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-acceder",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Accéder aux soins",
+  "pourquoi": "Le programme demande de penser équipement, accessibilité et acceptabilité de l'offre.",
+  "termes": [
+   "Accéder : un verbe, donc une expérience et un parcours",
+   "Soins : curatifs, préventifs, d'accompagnement",
+   "Potentiel et réel : l'accessibilité n'est pas le recours"
+  ],
+  "piege": "Confondre accès et distance.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-vieillir",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Vieillissement, santé et territoires",
+  "pourquoi": "Le programme cite le vieillissement et la gestion de la dépendance. « Vieillir en France » est tombé en territoires en 2023.",
+  "termes": [
+   "Vieillissement : d'une population ou d'un individu ?",
+   "Dépendance : état médical ou relation sociale ?",
+   "Territoires : où vieillit-on, avec qui, à quel coût ?"
+  ],
+  "piege": "Réduire le vieillissement à un problème, ou à la France seule.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-geopolitique",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "La santé, enjeu de pouvoir",
+  "pourquoi": "Le programme parle de complexité « politique, géopolitique, culturelle et sociale ».",
+  "termes": [
+   "Pouvoir : des États, des firmes, des médecins, des collectifs",
+   "Enjeu : ce qui se gagne et ce qui se perd",
+   "Santé mondiale : coopération ou dépendance ?"
+  ],
+  "piege": "Oublier les échelles fines : le pouvoir s'exerce aussi au domicile et à l'hôpital.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-lieux-soin",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Les lieux du soin",
+  "pourquoi": "Le programme cite le « paysage thérapeutique » de Gesler, le thermalisme et la circulation de modèles architecturaux.",
+  "termes": [
+   "Lieu : localisation, ou expérience et sens ?",
+   "Soin : guérir et prendre soin",
+   "Pluriel : hôpital, domicile, station thermale, centre de quartier"
+  ],
+  "piege": "Faire un catalogue de lieux sans thèse sur ce qu'est un lieu de soin.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-esd-2024",
+  "epreuve": "dossier",
+  "nature": "tombe",
+  "session": 2024,
+  "intitule": "Géographie de la santé",
+  "pourquoi": "Épreuve sur dossier, option A, session 2024 : le seul sujet de santé trouvé dans les sessions 2019-2020 et 2022-2026. Moyenne 7,97, note maximale 18.",
+  "termes": [],
+  "piege": "Grouper les questions, ou épuiser son temps sur les deux premières (rapport 2024, p. 35).",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sujet-esd-2024"
+   },
+   {
+    "id": "r24",
+    "page": 34
+   }
+  ],
+  "lien": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "questions": [
+   {
+    "intitule": "Comment la géographie de la santé s'inscrit-elle dans les différents champs de la géographie et dans son histoire ? Comment interroge-t-elle la place de la géographie dans les sciences humaines et sociales ?",
+    "page": 36,
+    "attendus": [
+     "Un axe : l'institutionnalisation, de 1995 à la commission du Comité national français de géographie",
+     "Le temps long : géographie coloniale et tropicale, approche causale, complexe pathogène resté implicite dans le corpus",
+     "Les ruptures : santé comme fait social complexe, approche systémique, tournant actoriel",
+     "Le retard français expliqué : « inculture de santé publique », poids du biomédical",
+     "Le contact avec la santé publique, la sociologie et l'histoire ; l'apport propre : le territoire"
+    ]
+   },
+   {
+    "intitule": "Comment articuler santé et territoire ?",
+    "page": 38,
+    "attendus": [
+     "Définir le territoire dans ses trois sens : fonctionnel, politique, culturel et social",
+     "L'accessibilité comme porte d'entrée : répartition de l'offre et capacité à se l'approprier",
+     "Une approche par les acteurs et à plusieurs échelles",
+     "Ne pas se limiter aux déserts médicaux de l'Hexagone",
+     "S'étonner que « territoire » soit peu employé dans les documents"
+    ]
+   },
+   {
+    "intitule": "Comment la géographie de la santé peut-elle contribuer à l'action en faveur de la santé des populations ?",
+    "page": 38,
+    "attendus": [
+     "Révéler des phénomènes en les spatialisant",
+     "Contextualiser : replacer la santé dans un territoire",
+     "Dénoncer la fabrique des inégalités",
+     "Analyser les sources des documents et la visibilité des géographes",
+     "Entrer par les acteurs et poser la question de l'engagement du géographe"
+    ]
+   },
+   {
+    "intitule": "Proposer une définition de la géographie de la santé. Vous considérerez notamment les méthodes d'analyse, les outils et les objectifs de la géographie de la santé.",
+    "page": 39,
+    "attendus": [
+     "Une synthèse hiérarchisée, et non une définition recopiée",
+     "La tension entre singulier et pluriel",
+     "La transversalité des objets et des approches",
+     "Le commun : territorialités, spatialités, analyse multiscalaire, métriques cartographiques"
+    ]
+   }
+  ]
+ }
+]

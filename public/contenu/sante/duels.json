@@ -1,0 +1,174 @@
+[
+ {
+  "id": "du-milieu-societe",
+  "sujet": "Le milieu explique-t-il la maladie ?",
+  "auteurs": [
+   "a-sorre",
+   "a-vigneron",
+   "a-salem",
+   "a-omran"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-sorre",
+     "a-salem"
+    ],
+    "tension": "Partir des relations écologiques, ou partir de la société.",
+    "arguments": [
+     "Sorre étudie un complexe d'êtres vivants dans un milieu. L'homme en est aussi un agent, ce qui interdit d'en faire un pur déterministe.",
+     "Salem voit dans la santé une entrée pour comprendre la société, et refuse de l'isoler de la géographie générale des lieux."
+    ],
+    "depassement": "Le Mondolkiri : la forêt compte, mais à travers le travail et la marginalisation."
+   },
+   {
+    "auteurs": [
+     "a-sorre",
+     "a-omran"
+    ],
+    "tension": "L'espace d'une maladie, ou le temps d'une société.",
+    "arguments": [
+     "Sorre raisonne par aires et par milieux.",
+     "Omran raisonne par âges successifs liés à la modernisation."
+    ],
+    "depassement": "Croiser les deux : les transitions n'ont ni le même rythme ni la même forme selon les lieux."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-mesurer-comprendre",
+  "sujet": "Faut-il mesurer l'accès aux soins ou comprendre l'expérience du soin ?",
+  "auteurs": [
+   "a-vigneron",
+   "a-gesler",
+   "a-hoyez-gasquet",
+   "a-picheral"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-vigneron",
+     "a-gesler"
+    ],
+    "tension": "La distance mesurée, ou le lieu vécu.",
+    "arguments": [
+     "Vigneron montre par la cartographie que la distance réduit le recours, par exemple pour la chirurgie de la cataracte.",
+     "Gesler juge que mesurer des temps de trajet laisse de côté l'essentiel : le sens du lieu, l'accueil, les croyances."
+    ],
+    "depassement": "L'accessibilité selon le jury réunit les deux : répartition et appropriation."
+   },
+   {
+    "auteurs": [
+     "a-vigneron",
+     "a-hoyez-gasquet"
+    ],
+    "tension": "Le territoire de l'aménageur, ou la position de la personne.",
+    "arguments": [
+     "Vigneron traite les inégalités par l'organisation territoriale de l'offre.",
+     "Le programme associe Hoyez et Gasquet-Blanchard au genre, au corps et à l'âge : à offre égale, l'expérience diffère."
+    ],
+    "depassement": "Un même cabinet n'est pas également accessible à tous."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-geographe-action",
+  "sujet": "Le géographe de la santé doit-il conseiller ou critiquer ?",
+  "auteurs": [
+   "a-vigneron",
+   "a-salem",
+   "a-chasles",
+   "a-guimier"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-vigneron",
+     "a-chasles"
+    ],
+    "tension": "Éclairer la planification, ou dénoncer des injustices.",
+    "arguments": [
+     "Le programme associe Vigneron à une géographie « impliquée », utile à la planification de l'offre.",
+     "Chasles travaille sur les injustices environnementales et sur la valeur sociale accordée aux individus."
+    ],
+    "depassement": "Le rapport 2024 (p. 38-39) invite à poser la question de l'engagement : révéler, contextualiser, dénoncer."
+   },
+   {
+    "auteurs": [
+     "a-vigneron",
+     "a-guimier"
+    ],
+    "tension": "Corriger l'offre, ou analyser des rapports de pouvoir.",
+    "arguments": [
+     "Vigneron attend une réponse de l'organisation du système de santé.",
+     "Guimier montre des résistances qu'une meilleure offre ne suffit pas à lever, car elles visent le pouvoir central."
+    ],
+    "depassement": "L'acceptabilité s'ajoute à l'équipement et à l'accessibilité."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-inegalites",
+  "sujet": "D'où viennent les inégalités territoriales de santé ?",
+  "auteurs": [
+   "a-vigneron",
+   "a-chasles",
+   "a-salem",
+   "a-gesler"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-vigneron",
+     "a-chasles"
+    ],
+    "tension": "L'éloignement des soins, ou l'exposition aux nuisances.",
+    "arguments": [
+     "Pour Vigneron, la distance aux soins s'ajoute aux inégalités sociales.",
+     "Pour Chasles, les dégradations environnementales et leurs effets sont eux aussi inégalement répartis."
+    ],
+    "depassement": "Des territoires cumulent les deux : à démontrer sur un exemple, sans l'affirmer partout."
+   },
+   {
+    "auteurs": [
+     "a-vigneron",
+     "a-salem"
+    ],
+    "tension": "Un problème d'organisation, ou un problème de pensée de la santé.",
+    "arguments": [
+     "Vigneron vise l'adaptation de l'offre à la géographie des besoins.",
+     "Salem met en cause le poids du biomédical et cherche des réponses sociales à des problèmes « d'abord sociaux »."
+    ],
+    "depassement": "Changer la carte des soins sans agir sur les conditions de vie ne suffit pas."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]
