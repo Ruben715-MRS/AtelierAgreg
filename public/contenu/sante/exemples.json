@@ -968,151 +968,194 @@
  },
  {
   "id": "e-a7-lyon",
-  "titre": "Asthme, autoroute et vallée de la Chimie",
-  "lieu": "Sud et ouest de Lyon",
+  "titre": "Pollution de l'air à Lyon : un gradient à nuancer",
+  "lieu": "Agglomération de Lyon",
   "horsFrance": false,
   "echelles": [
    "local"
   ],
-  "question": "Quel exemple lyonnais de gradient socio-environnemental figure dans vos notes ?",
+  "question": "À Lyon, les plus pauvres sont-ils les plus exposés à la pollution de l'air ?",
   "attendus": [
-   "Feyzin et Saint-Fons, exposés",
-   "Écully et Caluire, plus aisés et moins exposés"
+   "Feyzin et Saint-Fons, exposés au sud",
+   "Un gradient social moins simple qu'attendu"
   ],
   "explications": [
    {
-    "texte": "Communes au sud de Lyon, le long de l'autoroute et des usines chimiques.",
-    "statut": "a-verifier"
+    "texte": "Communes au sud de Lyon, près de l'A7. L'Insee y repère des concentrations élevées de particules, mais aussi à Écully, commune de l'ouest.",
+    "statut": "verifie",
+    "sources": [
+     "insee-lyon-pollution"
+    ]
    },
    {
-    "texte": "Communes de l'ouest et du nord, plus aisées et plus loin des axes. L'écart est social et environnemental.",
-    "statut": "a-verifier"
+    "texte": "Dans l'agglomération, les quartiers les plus exposés au dioxyde d'azote sont de niveau social intermédiaire. À Lille, l'exposition augmente avec la pauvreté ; à Paris, c'est l'inverse.",
+    "statut": "verifie",
+    "sources": [
+     "unicef-air-2021"
+    ]
    }
   ],
-  "faits": "Vos notes opposent Feyzin et Saint-Fons, populaires et exposés à l'autoroute A7 et à l'industrie, à Écully et Caluire, plus aisés.",
-  "usage": "Croiser exposition et position sociale à l'échelle d'une métropole.",
-  "limite": "Aucune source dans vos notes : chercher une étude sur l'asthme avant de l'employer.",
+  "faits": "La pollution suit d'abord les grands axes et le centre. Saint-Fons et l'ouest de Feyzin sont parmi les secteurs exposés, mais la porte du Valvert à Écully aussi. Les quartiers de niveau social intermédiaire ont les moyennes de dioxyde d'azote les plus élevées.",
+  "usage": "Discuter le gradient socio-environnemental : comparer Lyon, Lille et Paris plutôt que l'affirmer.",
+  "limite": "Vos notes opposaient communes pauvres exposées et communes aisées épargnées : les études lues ne le confirment pas. Aucune donnée locale sur l'asthme n'a été trouvée. Être plus exposé et être plus vulnérable sont deux choses différentes.",
   "themes": [
    "environnement",
    "inégalités"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-anki"
+    "id": "insee-lyon-pollution"
+   },
+   {
+    "id": "unicef-air-2021"
    }
   ],
   "priorite": 2
  },
  {
   "id": "e-mecklembourg",
-  "titre": "Naître et avorter dans un Land rural",
+  "titre": "Naître dans un Land peu peuplé",
   "lieu": "Mecklembourg-Poméranie-Occidentale, Allemagne",
   "horsFrance": true,
   "echelles": [
    "regional"
   ],
-  "question": "Quel exemple allemand de rupture d'accès aux soins reproductifs figure dans vos notes ?",
+  "question": "Que montrent les maternités du Mecklembourg-Poméranie-Occidentale ?",
   "attendus": [
    "Fermetures de maternités",
-   "Contrôle social villageois"
+   "De 30 maternités vers 1990 à 14 récemment"
   ],
   "explications": [
    {
-    "texte": "Il faut aller plus loin pour accoucher, dans un Land peu peuplé du nord-est de l'Allemagne.",
-    "statut": "a-verifier"
+    "texte": "Le nombre de naissances est passé de 23 500 en 1990 à environ 10 000 en 2023. Les petites maternités deviennent difficiles à maintenir.",
+    "statut": "verifie",
+    "sources": [
+     "nordkurier-maternites"
+    ]
    },
    {
-    "texte": "Tout le monde se connaît : consulter pour un avortement se sait vite. L'obstacle est social autant que spatial.",
-    "statut": "a-verifier"
+    "texte": "Des experts proposent de regrouper encore, quitte à allonger les trajets. Des élus veulent garder des maternités proches : sécurité et proximité s'opposent.",
+    "statut": "verifie",
+    "sources": [
+     "aerzteblatt-maternites"
+    ]
    }
   ],
-  "faits": "Vos notes décrivent une réduction de l'offre de naissance et un contrôle social villageois qui décourage le recours à l'avortement et à la contraception.",
-  "usage": "Penser ensemble distance et stigmatisation.",
-  "limite": "Aucune source dans vos notes.",
+  "faits": "Selon un député du Land, il restait 15 maternités en 2021, contre 30 au début des années 1990. La presse locale en compte ensuite 14. Celle de Crivitz a fermé en 2019 malgré les protestations. Un rapport d'experts de 2021 recommande de concentrer encore les accouchements.",
+  "usage": "Montrer le conflit entre qualité des soins, coût et proximité.",
+  "limite": "Vos notes ajoutaient un contrôle social villageois qui freinerait l'avortement : aucune source lue ne le confirme pour ce Land. N'employez pas cet argument.",
   "themes": [
    "accès aux soins"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-anki"
+    "id": "nordkurier-maternites"
+   },
+   {
+    "id": "aerzteblatt-maternites"
    }
   ],
   "priorite": 2
  },
  {
   "id": "e-chatel-guyon",
-  "titre": "Du thermalisme médical au bien-être",
+  "titre": "Une station thermale entre soin et bien-être",
   "lieu": "Châtel-Guyon, Puy-de-Dôme",
   "horsFrance": false,
   "echelles": [
    "local"
   ],
-  "question": "Quel exemple auvergnat illustre la reconversion thermale dans vos notes ?",
+  "question": "Que montre le nouvel établissement thermal de Châtel-Guyon ?",
   "attendus": [
-   "Thermes Henry remplacés",
-   "Complexe Aïga, 2020"
+   "Thermes Henry remplacés en 2020",
+   "Aïga : cure médicale et bien-être réunis"
   ],
   "explications": [
    {
-    "texte": "Cet établissement soignait des patients, sur ordonnance.",
-    "statut": "a-verifier"
+    "texte": "Leur fermeture coïncide avec l'ouverture des nouveaux thermes. La ville le rappelle dans son circuit de visite.",
+    "statut": "verifie",
+    "sources": [
+     "chatelguyon-circuit"
+    ]
    },
    {
-    "texte": "Il vend du bien-être à des clients. Le même lieu passe du soin au loisir.",
-    "statut": "a-verifier"
+    "texte": "On y suit encore des cures conventionnées, pour la digestion ou les rhumatismes. S'y ajoutent un spa, une résidence et un restaurant : le soin n'est pas remplacé, il est élargi.",
+    "statut": "verifie",
+    "sources": [
+     "terravolcana-aiga"
+    ]
    }
   ],
-  "faits": "Vos notes indiquent la fermeture des thermes Henry en 2019 et l'ouverture du complexe Aïga en 2020, orienté vers le bien-être.",
-  "usage": "Suivre un lieu de soin qui devient un lieu de consommation.",
-  "limite": "Dates et montants sans source dans vos notes.",
+  "faits": "En 2020, le complexe Aïga remplace les thermes Henry. L'opération, d'environ 35 millions d'euros, est portée par France Thermes avec la Caisse des Dépôts. Le lieu associe cures conventionnées et spa.",
+  "usage": "Montrer un lieu de soin qui s'ouvre au tourisme et à la prévention, sans cesser de soigner.",
+  "limite": "Vos notes parlaient d'un passage du médical au bien-être : c'est trop simple, l'établissement reste médical. Les sources sont surtout promotionnelles.",
   "themes": [
    "lieux du soin"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-anki"
+    "id": "chatelguyon-circuit"
+   },
+   {
+    "id": "terravolcana-aiga"
+   },
+   {
+    "id": "jde-france-thermes"
    }
   ],
   "priorite": 2
  },
  {
   "id": "e-reunion-mediation",
-  "titre": "Prévenir en créole",
-  "lieu": "La Réunion",
+  "titre": "Prévenir au plus près des habitants",
+  "lieu": "Saint-Denis, La Réunion",
   "horsFrance": false,
   "echelles": [
    "local",
    "regional"
   ],
-  "question": "Quel exemple réunionnais de prévention territorialisée figure dans vos notes ?",
+  "question": "Quel exemple réunionnais illustre une prévention ancrée dans les quartiers ?",
   "attendus": [
-   "Projet « Kultiv nout santé »",
-   "Médiation en créole, contrats locaux de santé"
+   "Projet « Kultiv nout santé », Saint-Denis",
+   "Ateliers dès le CE1, villages santé dans les quartiers"
   ],
   "explications": [
    {
-    "texte": "Le nom est en créole : « Cultive notre santé ». La langue dit à qui l'on s'adresse.",
-    "statut": "a-verifier"
+    "texte": "Le nom est en créole. Le projet est porté par le contrat local de santé de Saint-Denis, signé en décembre 2023 par la ville, l'ARS et la préfecture.",
+    "statut": "verifie",
+    "sources": [
+     "ars-kultiv",
+     "ars-cls-saint-denis"
+    ]
    },
    {
-    "texte": "Médiation : un intermédiaire rapproche habitants et soignants. Le contrat local de santé fournit le cadre et les moyens.",
-    "statut": "a-verifier"
+    "texte": "On va vers les gens, à l'école et au pied des immeubles, avec les associations et les bailleurs sociaux.",
+    "statut": "verifie",
+    "sources": [
+     "pnns-kultiv"
+    ]
    }
   ],
-  "faits": "Vos notes citent un projet de prévention de l'obésité en créole, porté par des contrats locaux de santé.",
-  "usage": "Montrer l'adaptation culturelle d'une politique de prévention.",
-  "limite": "Aucune source dans vos notes.",
+  "faits": "« Kultiv nout santé » associe des ateliers de nutrition à l'école, un diagnostic de la condition physique des élèves et des villages santé dans les quartiers. Il est déployé par le contrat local de santé de Saint-Denis.",
+  "usage": "Montrer une politique nationale de nutrition adaptée à un territoire.",
+  "limite": "Vos notes parlaient de médiation en créole : seul le nom du projet est en créole dans les sources lues. Aucun effet mesuré n'a été trouvé.",
   "themes": [
    "acteurs",
    "alimentation"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-anki"
+    "id": "ars-kultiv"
+   },
+   {
+    "id": "pnns-kultiv"
+   },
+   {
+    "id": "ars-cls-saint-denis"
    }
   ],
   "priorite": 2

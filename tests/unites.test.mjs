@@ -247,7 +247,7 @@ test('dossier : avancement et texte de correction', () => {
 });
 
 test('texte de correction : travail, statuts, sources et interdits', () => {
-  const c = charger(), tous = [...c.exemples, ...c.auteurs];
+  const c = charger(), tous = [...c.exemples, ...c.auteurs].map(x => x.id === 'e-a7-lyon' ? { ...x, statut: 'a-verifier' } : x);
   const w = { intitule: 'Santé et mobilités', termes: 'MES TERMES', problematique: '', evaluation: { 'j-plan': 1 }, croquis: [],
     parties: [{ titre: 'Idée', sousParties: [{ titre: 'A', exemples: [{ ref: 'e-mulhouse' }, { ref: 'e-a7-lyon' }, { libre: 'Mon cas' }] }] }] };
   const t = texteCorrection({ travail: w, sujet: c.sujets[1], question: index.questions[0], criteres: c.jury.filter(x => x.epreuve === 'composition'), trouver: id => tous.find(x => x.id === id), source: id => c.sources.find(s => s.id === id), nommer: x => x.titre ?? x.nom, echelles: { local: 'Local', national: 'National' } });

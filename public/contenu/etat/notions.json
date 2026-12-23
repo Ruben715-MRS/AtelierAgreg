@@ -494,27 +494,40 @@
   ],
   "explications": [
    {
-    "texte": "Failli : il n'assure plus ses fonctions. Fragile : il risque de ne plus y arriver. Tampon : placé entre deux puissances rivales.",
-    "statut": "a-verifier"
+    "texte": "Failli : il n'assure plus ses fonctions essentielles. Fragile : il risque de ne plus y arriver. Tampon : placé entre de grandes puissances pour les séparer.",
+    "statut": "verifie",
+    "sources": [
+     "oqlf-etat-failli",
+     "universalis-etat-tampon"
+    ]
    },
    {
-    "texte": "Le pouvoir ne tient plus tout le territoire : des espaces échappent à l'administration.",
-    "statut": "a-verifier"
+    "texte": "Le gouvernement ne contrôle plus tout son territoire : d'autres acteurs y prennent sa place.",
+    "statut": "verifie"
    },
    {
-    "texte": "Dire « failli », c'est comparer à un modèle, souvent occidental. Demandez qui classe et dans quel but.",
-    "statut": "a-verifier"
+    "texte": "Classer un État n'est pas neutre. Une chercheuse montre que ces catégories ont servi à la politique étrangère des États-Unis. Demandez qui classe et dans quel but.",
+    "statut": "verifie",
+    "sources": [
+     "irsem-etats-faillis"
+    ]
    }
   ],
   "reponse": "Le programme cite les États émergents, faillis, fragiles et tampons. Ces mots décrivent un lien distendu entre État et territoire, visible dans les zones grises. Ils supposent aussi une norme de ce qu'un État devrait être : il faut dire qui classe, et avec quels critères.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 5
    },
    {
-    "id": "notes-docx"
+    "id": "oqlf-etat-failli"
+   },
+   {
+    "id": "universalis-etat-tampon"
+   },
+   {
+    "id": "irsem-etats-faillis"
    }
   ],
   "priorite": 1,

@@ -515,21 +515,24 @@
   ],
   "explications": [
    {
-    "texte": "Petites Antilles : l'arc d'îles à l'est de la Caraïbe. Anglais et Français se répartissent les îles.",
-    "statut": "a-verifier"
+    "texte": "Petites Antilles : l'arc d'îles à l'est de la Caraïbe. Français et Anglais gardent chacun les îles qu'ils occupent déjà.",
+    "statut": "verifie"
    },
    {
-    "texte": "Ces deux îles restent à leurs habitants. Le détail reste à contrôler dans un ouvrage.",
-    "statut": "a-verifier"
+    "texte": "Ces deux îles sont reconnues aux seuls Caraïbes. Le traité est daté du 31 mars 1660.",
+    "statut": "verifie"
    },
    {
-    "texte": "Les Caraïbes signent : ils sont reconnus comme une puissance avec laquelle on négocie.",
-    "statut": "a-verifier"
+    "texte": "Quinze chefs caraïbes traitent au nom des autres. On négocie avec eux, même si le rapport de force reste inégal.",
+    "statut": "verifie"
    }
   ],
-  "portee": "Pour la lettre de cadrage d'histoire, il illustre des rivalités qui s'accentuent quand l'emprise est acquise. La réserve de la Dominique et de Saint-Vincent aux Caraïbes est à vérifier dans un ouvrage.",
-  "statut": "a-verifier",
+  "portee": "Pour la lettre de cadrage d'histoire, il illustre des rivalités qui s'accentuent quand l'emprise est acquise. Le texte est connu ici par un mémoire français du XVIIIe siècle, qui défend les droits de la France : citez-le avec cette réserve.",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "commissaires-1660"
+   },
    {
     "id": "prog-hist-2027",
     "page": 8

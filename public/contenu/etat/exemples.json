@@ -723,32 +723,32 @@
   ],
   "explications": [
    {
-    "texte": "Elle redistribue les rôles entre régions, départements et communes.",
-    "statut": "a-verifier"
+    "texte": "Elle confie de nouvelles compétences aux régions et précise le rôle de chaque collectivité.",
+    "statut": "verifie"
    },
    {
-    "texte": "Intercommunalité : groupement de communes qui gèrent ensemble des services.",
-    "statut": "a-verifier"
+    "texte": "Intercommunalité : groupement de communes. Sa taille minimale passe en principe de 5 000 à 15 000 habitants.",
+    "statut": "verifie"
    },
    {
-    "texte": "La recomposition vient d'en haut. L'État choisit à qui il confie quoi.",
-    "statut": "a-verifier"
+    "texte": "La recomposition vient d'en haut : le préfet peut créer une intercommunalité, modifier son périmètre ou la fusionner.",
+    "statut": "verifie"
    }
   ],
-  "faits": "La loi du 7 août 2015 porte une nouvelle organisation territoriale de la République. Elle renforce les régions et les intercommunalités.",
+  "faits": "La loi du 7 août 2015 donne à la région le premier rôle dans le soutien à l'économie, et un schéma d'aménagement, le SRADDET. Elle supprime la clause de compétence générale des régions et des départements, et agrandit les intercommunalités.",
   "usage": "Discuter le rescaling : une recomposition par le bas peut être décidée d'en haut.",
-  "limite": "Le contenu précis de la loi reste à relire : seule sa date et son objet ont été contrôlés.",
+  "limite": "Le ministère décrit la loi et ses objectifs. Il ne dit pas si elle a réellement réduit les écarts entre territoires.",
   "themes": [
    "rescaling",
    "aménagement"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "senat-notre"
+    "id": "ecologie-notre"
    },
    {
-    "id": "notes-docx"
+    "id": "senat-notre"
    }
   ],
   "priorite": 1

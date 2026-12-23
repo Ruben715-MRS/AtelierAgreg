@@ -37,7 +37,7 @@ Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelle
 | « Corinne Hoyez » | **Anne-Cécile** Hoyez | Vérifié |
 | « Gasquez-Blanchard » (graphie du programme officiel) | Clélia **Gasquet-Blanchard** : elle signe ainsi | Vérifié |
 | « 18 agences en métropole + 5 outre-mer » | **18 au total**, dont 5 outre-mer | Extrait (vie-publique.fr) |
-| Mecklembourg, asthme et A7 à Lyon, Châtel-Guyon, vaccination en Vendée | Plausibles, mais **aucune source** dans les notes | À vérifier un par un |
+| Mecklembourg, asthme et A7 à Lyon, Châtel-Guyon, vaccination en Vendée | Contrôlés en 0.4.3, sauf la Vendée : voir « Contrôle des 30 fiches » | En partie faux, corrigé |
 | *Badanti* de Milan, H5N1 au Vietnam | **Sourcés depuis** : Gallo et Scrinzi (*Sociology*), Paul et Gilbert (*PLoS ONE*, 2014) | Utilisables, avec les limites indiquées dans les fiches |
 
 ## 3. Autres questions
@@ -80,7 +80,7 @@ Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelle
 | Loi britannique sur le Rwanda (2024) | Abrogée en 2025 | Vérifié |
 | RCEP ; population de Wallis-et-Futuna | 1er janvier 2022 ; 11 151 habitants (Insee) | Vérifié |
 | Alliés de Taïwan | 12 États en avril 2026. Liste des trois États du Pacifique non confirmée par une source ouverte | Partiel |
-| Raffestin (1993), Laporte (2016) | Textes non lus | À vérifier |
+| Raffestin (1993), Laporte (2016) | Raffestin introuvable. Laporte : présentation de la thèse lue | Raffestin à vérifier |
 
 ### France, contrôlée au lot 4
 
@@ -93,11 +93,11 @@ Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelle
 | Mayotte, « 500 000 habitants » | 323 153 au 1er janvier 2026, d'après un recensement exhaustif. Le chiffre reste contesté par des élus | Vérifié |
 | « Exception démographique » française | Dépassée : solde naturel négatif en 2025 (−6 000) | Vérifié |
 | Verkor et ProLogium présentés au même stade | Verkor est inaugurée (décembre 2025). Rien de comparable n'a été établi pour ProLogium | Verkor vérifié |
-| Causses et Cévennes à l'Unesco « depuis 2020 » (rapport 2020 du jury) | Inscription en **2011** selon l'Unesco. Page de l'Unesco non ouverte | À vérifier |
+| Causses et Cévennes à l'Unesco « depuis 2020 » (rapport 2020 du jury) | Inscription le **28 juin 2011**, selon le plan de gestion du site (DREAL Occitanie) | Vérifié |
 | « Premier parc éolien en mer », 80 éoliennes, 480 MW | Aucune page ouverte ne le confirme | Écarté des fiches |
 | Autonomie de la Corse | Votée par l'Assemblée le 23 juin 2026, **rejetée par le Sénat le 26 octobre 2026** | Vérifié, à suivre |
 | Guilluy, « France périphérique » | Très discuté (Charmes, Cordobes) : à citer pour le débat, jamais comme preuve | Vérifié par ses critiques |
-| Estèbe (2013), Vanier (2008) | Textes non ouverts | À vérifier |
+| Estèbe (2013), Vanier (2008) | Entretien d'Estèbe lu. Vanier : entretien de 2017 lu, ouvrage non lu | Vérifié, avec cette réserve |
 
 ## 4. Les deux dépôts
 
@@ -154,6 +154,33 @@ Affirmations retirées, faute de source lue :
 - Les trains entiers vers Montpellier en 1907 ; le blé « d'Amérique et de Russie » ; l'Espagne sans comptoir en Afrique ; les savoirs du sucre passés de Recife à la Caraïbe ; les déchets parmi les compétences données aux régions par la loi NOTRe.
 
 Limites : quelques sources n'ont été lues qu'en résumé ou en accès libre partiel (Springer, Universalis, Lhomme 1970). C'est indiqué dans leur notice. Herodote.net, EBSCO, Encyclopedia.com, macommune.info ou Jura Tourisme conviennent pour un fait simple, pas pour une référence à citer dans une copie.
+
+## Contrôle des 30 fiches (0.4.3)
+
+Affirmations de vos notes que les sources lues contredisent :
+
+- **Châtel-Guyon** : l'établissement Aïga reste médical (cures conventionnées, rhumatologie, digestion). Le bien-être s'ajoute, il ne remplace pas le soin.
+- **Lyon** : Écully figure aussi parmi les secteurs exposés (Insee, 2016). Les quartiers les plus exposés au dioxyde d'azote sont de niveau social intermédiaire (UNICEF et Réseau Action Climat, 2021). L'exemple devient un contre-exemple au gradient simple.
+
+Affirmations de vos notes sans preuve trouvée, retirées ou signalées :
+
+- **La Réunion** : « médiation en créole ». Seul le nom du projet est en créole.
+- **Mecklembourg** : « contrôle social villageois » autour de l'avortement. Les fermetures de maternités, elles, sont établies.
+- **Lyon** : aucun chiffre local sur l'asthme.
+- **Capdepuy** : le mot « archipélité » n'est pas dans le résumé de l'article.
+- **Wachtel** : le mot « déstructuration » n'est pas dans les pages lues.
+
+Erreurs ou imprécisions de l'application, corrigées :
+
+- **Santé internationale** : elle se définit surtout par son regard sur les pays en développement, et non par la seule coopération entre États.
+- **Cordon sanitaire** : on peut le franchir sous conditions ; la sortie n'est pas toujours interdite.
+- **Statut du fermage** : ordonnance d'octobre 1945 et loi d'avril 1946, et non 1946 seulement.
+- **Laporte** : « vingt ans séparent la décision de l'installation » était faux.
+- **Estèbe** : « de l'égalité à la compétition » n'est pas dans l'entretien.
+- **Nouvelle-Amsterdam** : la lettre de cadrage écrit 1624. Les colons arrivent en 1624, le poste est fixé à Manhattan en 1625.
+
+Non lus : érudit, Presses universitaires du Midi, Géoconfluences, université de Genève et Unesco refusent la lecture automatique.
+Un article sur la fermeture des thermes Henry, signé par un « rédacteur IA », a été écarté.
 
 ## Liens
 

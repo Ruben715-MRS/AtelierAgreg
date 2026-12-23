@@ -1626,13 +1626,6 @@
   "consulte": "2026-12-23"
  },
  {
-  "id": "unesco-causses",
-  "niveau": 1,
-  "ref": "Unesco, Comité du patrimoine mondial, décision 35 COM 8B.39, 2011",
-  "detail": "Extrait de recherche lu ; la page refuse les lectures automatiques",
-  "url": "https://whc.unesco.org/fr/decisions/4310/"
- },
- {
   "id": "charmes-revanche",
   "niveau": 3,
   "ref": "É. Charmes, « La revanche des villages », La Vie des idées, 2017",
@@ -1710,16 +1703,9 @@
  {
   "id": "estebe-2013",
   "niveau": 3,
-  "ref": "P. Estèbe, entretien, Observatoire des inégalités, 2013",
-  "detail": "Extrait de recherche lu ; le texte complet n'a pas pu être ouvert",
-  "url": "https://www.inegalites.fr/Arretons-de-ceder-au-lobby-des-elus-ruraux-par-Philippe-Estebe"
- },
- {
-  "id": "vanier-cr",
-  "niveau": 3,
-  "ref": "B. Antheaume, compte rendu de M. Vanier, Le Pouvoir des territoires, Cahiers de géographie du Québec, 2009",
-  "detail": "Extrait de recherche lu ; le texte complet n'a pas pu être ouvert",
-  "url": "https://doi.org/10.7202/038786ar"
+  "ref": "P. Estèbe, entretien, Observatoire des inégalités, 14 mars 2013",
+  "url": "https://www.inegalites.fr/Arretons-de-ceder-au-lobby-des-elus-ruraux-par-Philippe-Estebe",
+  "consulte": "2026-12-23"
  },
  {
   "id": "natural-earth",
@@ -2230,6 +2216,351 @@
   "niveau": 3,
   "ref": "Monographie n° 59 bis, « Paysan et maçon émigrant de la Marche (Creuse) », Les Ouvriers des deux mondes",
   "url": "https://ouvriersdeuxmondes.huma-num.fr/monographie/paysan-macon-emigrant-marche-59b/download/pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "universalis-chaunu",
+  "niveau": 3,
+  "ref": "Encyclopædia Universalis, « Pierre Chaunu »",
+  "url": "https://www.universalis.fr/encyclopedie/pierre-chaunu/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "commissaires-1660",
+  "niveau": 3,
+  "ref": "Mémoires des commissaires du roi et de ceux de Sa Majesté britannique, XVIIIe siècle, numérisation de l'université McGill",
+  "detail": "Source française partisane : elle défend les droits de la France sur Sainte-Lucie. Passages sur le traité lus",
+  "url": "https://public-content.library.mcgill.ca/digitization/rbsc_memorials-english-french-nova-scotia_Lande00146_v2.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-nouvelle-amsterdam",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Founding of New Amsterdam »",
+  "url": "https://ebsco.com/research-starters/history/founding-new-amsterdam",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-encomienda",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Encomienda »",
+  "url": "https://www.encyclopedia.com/history/latin-america-and-caribbean/latin-american-history/encomienda",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-patronage",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Catholic Church in Iberian America »",
+  "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/catholic-church-iberian-america",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-engenho",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Engenho »",
+  "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/engenho",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "bnf-habitation",
+  "niveau": 3,
+  "ref": "P. Cheney, « Habitation sucrière », Patrimoines partagés, Bibliothèque nationale de France",
+  "url": "https://heritage.bnf.fr/france-ameriques/en/habitation-sucriere-sugar-plantation",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-capitaineries",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Captaincy System »",
+  "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/captaincy-system",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "encyclopedia-bandeiras",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Bandeiras »",
+  "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bandeiras",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-jesuites-bresil",
+  "niveau": 3,
+  "ref": "E. A. Riedinger, EBSCO Research Starters, sur les jésuites au Brésil colonial",
+  "url": "https://ebsco.com/research-starters/history/jesuits-colonial-brazil",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cannes-farrebique",
+  "niveau": 3,
+  "ref": "Festival de Cannes, notice du film Farrebique",
+  "url": "https://www.festival-cannes.com/fr/films/farrebique",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "idfa-farrebique",
+  "niveau": 3,
+  "ref": "IDFA, « Farrebique, the Four Seasons »",
+  "url": "https://www.idfa.nl/en/film/10463e78-d208-4bc3-8089-5b3fe4b23fce/farrebique-the-four-seasons",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "an-fermage",
+  "niveau": 1,
+  "ref": "Assemblée nationale, rapport d'information n° 3233, sur le régime juridique des baux ruraux, 2020",
+  "detail": "Passages sur l'histoire et la définition du bail rural lus",
+  "url": "https://www.assemblee-nationale.fr/dyn/15/rapports/cion_lois/l15b3233_rapport-information.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "universalis-metayage",
+  "niveau": 3,
+  "ref": "Encyclopædia Universalis, « Métayage »",
+  "url": "https://www.universalis.fr/encyclopedie/metayage/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "hypergeo-equite",
+  "niveau": 3,
+  "ref": "Hypergéo, « Équité territoriale »",
+  "url": "https://hypergeo.eu/pdf/test8.php?id=416",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oqlf-etat-failli",
+  "niveau": 3,
+  "ref": "Commission d'enrichissement de la langue française, « État failli », 2012, repris par l'Office québécois de la langue française",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26539717/etat-failli",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "universalis-etat-tampon",
+  "niveau": 3,
+  "ref": "Encyclopædia Universalis, « État tampon »",
+  "url": "https://www.universalis.fr/encyclopedie/etat-tampon/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "irsem-etats-faillis",
+  "niveau": 3,
+  "ref": "S. Le Gouriellec, note de recherche stratégique n° 18, IRSEM, 2015",
+  "url": "https://irsem.fr/storage/file_manager_files/2025/03/nrs-n18-2015.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "focus-taiwan-2026",
+  "niveau": 3,
+  "ref": "Focus Taiwan (agence CNA), sur le Forum des îles du Pacifique, 29 août 2026",
+  "url": "https://focustaiwan.tw/politics/202608290007",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oqlf-letalite",
+  "niveau": 3,
+  "ref": "Office québécois de la langue française, « Taux de létalité »",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/100408/taux-de-letalite",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oqlf-mortalite",
+  "niveau": 3,
+  "ref": "Office québécois de la langue française, « Taux de mortalité »",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/100415/taux-de-mortalite",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oqlf-morbidite",
+  "niveau": 3,
+  "ref": "Office québécois de la langue française, « Morbidité »",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/100206/morbidite",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cmaj-quarantaine",
+  "niveau": 3,
+  "ref": "Journal de l'Association médicale canadienne, « La quarantaine… est différente de l'isolement », 2020",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7588243",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oqlf-confinement",
+  "niveau": 3,
+  "ref": "Office québécois de la langue française, « Confinement »",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26558089/confinement",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "oqlf-cordon",
+  "niveau": 3,
+  "ref": "Office québécois de la langue française, « Cordon sanitaire »",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8448338/cordon-sanitaire",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "kerouedan-2013",
+  "niveau": 3,
+  "ref": "D. Kerouedan, cours au Collège de France, 20 février 2013, diaporama",
+  "url": "https://www.college-de-france.fr/sites/default/files/documents/dominique-kerouedan/UPL4950569603381775938_PPT_COURS_1_20_FEVRIER.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "capdepuy-2026",
+  "niveau": 3,
+  "ref": "V. Capdepuy, « Penser la dimension archipélagique de l'Océanie : essai de métagéographie transculturelle », Géoconfluences, janvier 2026",
+  "detail": "Résumé lu dans la lettre n° 218 de Géoconfluences, reprise par l'académie de Bordeaux ; article non ouvert",
+  "url": "https://ent2d.ac-bordeaux.fr/disciplines/lettres-histoire/la-lettre-dinformation-de-geoconfluences-no-218-janvier-2026/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "terravolcana-aiga",
+  "niveau": 3,
+  "ref": "Terra Volcana, office de tourisme, « Aïga Resort »",
+  "url": "https://www.terravolcana.com/en/offers/aiga-resort-chatel-guyon-en-5954957",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "chatelguyon-circuit",
+  "niveau": 3,
+  "ref": "Ville de Châtel-Guyon, « Circuit 1 : au cœur de la station », 2026",
+  "url": "https://www.chatel-guyon.fr/wp-content/uploads/2026/05/Circuit-1-au-coeur-de-la-station.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "jde-france-thermes",
+  "niveau": 3,
+  "ref": "Le Journal des entreprises, « France Thermes dynamise son offre axée sur le bien-être », 10 avril 2019",
+  "url": "https://www.lejournaldesentreprises.com/article/france-thermes-dynamise-son-offre-axee-sur-le-bien-etre-155248",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ars-kultiv",
+  "niveau": 1,
+  "ref": "ARS La Réunion, communiqué sur Nutrition Marmay, 2 avril 2026",
+  "url": "https://www.lareunion.ars.sante.fr/system/files/2026-04/CP_Lancement%20de%20Nutrition%20Marmail_02042026.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ars-cls-saint-denis",
+  "niveau": 1,
+  "ref": "Ville de Saint-Denis et ARS La Réunion, communiqué sur le contrat local de santé, 19 décembre 2023",
+  "url": "https://www.lareunion.ars.sante.fr/system/files/2023-12/CP_CLS.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pnns-kultiv",
+  "niveau": 3,
+  "ref": "Réseau national nutrition santé, page La Réunion",
+  "url": "https://www.reseau-national-nutrition-sante.fr/fr/la-reunion.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-lyon-pollution",
+  "niveau": 1,
+  "ref": "Insee Analyses Auvergne-Rhône-Alpes, n° 26, exposition des Lyonnais à la pollution, 29 septembre 2016",
+  "url": "https://www.insee.fr/fr/statistiques/2128989",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "unicef-air-2021",
+  "niveau": 3,
+  "ref": "UNICEF France et Réseau Action Climat, rapport sur l'injustice sociale dans l'air, 2021",
+  "url": "https://reseauactionclimat.org/wp-content/uploads/2021/10/injusticesocialedanslair_rapport_final_webpages.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "havard-editeur",
+  "niveau": 3,
+  "ref": "Sorbonne Université Presses, page de Gilles Havard, présentation d'Empire et métissages",
+  "detail": "Présentation de l'éditeur lue ; ouvrage non lu",
+  "url": "https://sup.sorbonne-universite.fr/auteur/havard",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "havard-annales",
+  "niveau": 3,
+  "ref": "Annales, compte rendu de G. Havard, Empire et métissages, 1660-1715",
+  "detail": "Page de présentation lue : titre, dates et référence",
+  "url": "https://cambridge.org/core/journals/annales-histoire-sciences-sociales/article/gilles-havard-empire-et-metissages-francais-et-indiens-dans-le-pays-den-haut-16601715-quebecparis-septentrionpresses-de-luniversite-de-parissorbonne-2003-858-p/01705F15CEC5A821BDA84F030A68A4A2",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "wachtel-livreshebdo",
+  "niveau": 3,
+  "ref": "Livres Hebdo, « Du passé au présent », sur Nathan Wachtel",
+  "url": "https://www.livreshebdo.fr/article/du-passe-au-present",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "wachtel-itinerario",
+  "niveau": 3,
+  "ref": "Itinerario, compte rendu de N. Wachtel, The Vision of the Vanquished, 1530-1570",
+  "detail": "Page de présentation lue : titre et dates",
+  "url": "https://www.cambridge.org/core/journals/itinerario/article/nathan-wachtel-the-vision-of-the-vanquished-the-spanish-conquest-of-peru-through-indian-eyes-15301570-transl-by-benand-sian-reynolds-the-harvester-press-hassock1977-viii-328-pp-isbn-0-85527-119-1-price-1150-p/93CB0E289A53710AACC87FA999E77080",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "laporte-these",
+  "niveau": 3,
+  "ref": "A. Laporte, De Bonn à Berlin, thèse de géographie, 2011, présentation par son auteur",
+  "detail": "Présentation reprise par un blog ; ni la thèse ni l'ouvrage de 2016 n'ont été lus",
+  "url": "https://www.paperblog.fr/5895565/la-ville-capitale-le-pouvoir-la-symbolique-et-la-toponymie-2-complements-bibliositographiques/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "vanier-2017",
+  "niveau": 3,
+  "ref": "Entretien de M. Vanier, Le Courrier des maires, 17 novembre 2017",
+  "url": "https://www.eup.fr/fileadmin/redaction/EUP/Documents/Presentation_EUP/Presse/RP/2017.11.17_SOUTRA_Martin-Vanier_Courrier-des-maires.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "inet-2026",
+  "niveau": 3,
+  "ref": "Étude d'élèves de l'INET et Agence France Locale, sur la coopération interterritoriale, avril 2026",
+  "detail": "Introduction lue",
+  "url": "https://www.agence-france-locale.fr/app/uploads/2026/03/etude-inet-2026.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "staszak-2008",
+  "niveau": 3,
+  "ref": "J.-F. Staszak, « Qu'est-ce que l'exotisme ? », Le Globe, 2008, p. 7-30",
+  "detail": "Début de l'introduction lu",
+  "url": "https://www.persee.fr/doc/globe_0398-3412_2008_num_148_1_1537",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cannes-pacifiction",
+  "niveau": 3,
+  "ref": "Festival de Cannes, notice du film Pacifiction",
+  "url": "https://www.festival-cannes.com/fr/films/pacifiction",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "hypergeo-raffestin",
+  "niveau": 3,
+  "ref": "Hypergéo, page citant C. Raffestin sur le territoire et la sémiosphère",
+  "url": "https://hypergeo.eu/pdf/test8.php?id=336",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "nordkurier-maternites",
+  "niveau": 3,
+  "ref": "Nordkurier, sur les maternités du Mecklembourg-Poméranie-Occidentale",
+  "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mv-will-trotz-geburtenrueckgangs-flaechendeckende-geburtshilfe-2728966",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "aerzteblatt-maternites",
+  "niveau": 3,
+  "ref": "Deutsches Ärzteblatt, sur les maternités du Mecklembourg-Poméranie-Occidentale, 9 avril 2021",
+  "url": "https://www.aerzteblatt.de/news/mecklenburg-vorpommern-gutachter-schlagen-weitere-reduzierung-von-geburtenstationen-vor-697a7475-cdea-4893-b928-19f0af820796",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "dreal-causses",
+  "niveau": 1,
+  "ref": "DREAL Occitanie, plan de gestion du bien Causses et Cévennes",
+  "url": "https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/Plan-de-gestion_cle2af1f6.pdf",
   "consulte": "2026-12-23"
  }
 ]

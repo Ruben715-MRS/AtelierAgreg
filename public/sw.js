@@ -1,5 +1,5 @@
 // Fichier produit par outils/generer-sw.mjs : ne pas modifier public/sw.js à la main.
-const VERSION = '51bcb7cb8093';
+const VERSION = 'fadc94aedb2a';
 const FICHIERS = [
   "./",
   "contenu/ameriques/auteurs.json",

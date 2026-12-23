@@ -44,29 +44,40 @@
   ],
   "explications": [
    {
-    "texte": "Le titre tient les deux bouts : la domination et le mélange.",
-    "statut": "a-verifier"
+    "texte": "Le titre tient les deux bouts : la domination et le mélange. L'éditeur parle d'une « marge d'empire ».",
+    "statut": "verifie",
+    "sources": [
+     "havard-editeur"
+    ]
    },
    {
     "texte": "Son étude commence quand la vôtre se termine. Citez-le comme un prolongement.",
-    "statut": "a-verifier"
+    "statut": "verifie",
+    "sources": [
+     "havard-annales"
+    ]
    },
    {
-    "texte": "Vivre ensemble n'empêche pas de vouloir dominer. C'est sa nuance face à White.",
-    "statut": "a-verifier"
+    "texte": "Vivre ensemble n'empêche pas de vouloir dominer. White écrit lui-même que Havard conteste l'existence d'un middle ground dans cette région.",
+    "statut": "verifie",
+    "sources": [
+     "white-1991"
+    ]
    }
   ],
-  "these": "Dans le pays d'en haut, l'accommodement avec les Autochtones ne supprime pas l'empire : les Français cherchent aussi à étendre leur domination.",
+  "these": "Dans le pays d'en haut, des Français adoptent des façons de vivre indiennes, mais la région devient aussi une marge de l'empire français.",
   "contexte": "Historien français. Empire et métissages, 2003.",
-  "limite": "Commence en 1660 : borne de fin de votre question. Connu ici par des notices et des résumés.",
-  "statut": "a-verifier",
+  "limite": "Commence en 1660 : borne de fin de votre question. Connu ici par la présentation de l'éditeur et par la réponse de White ; ouvrage non lu.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-docx"
+    "id": "havard-editeur"
    },
    {
-    "id": "prog-hist-2027",
-    "page": 7
+    "id": "havard-annales"
+   },
+   {
+    "id": "white-1991"
    }
   ],
   "priorite": 2
@@ -216,30 +227,36 @@
   "question": "Que change La Vision des vaincus (1971) ?",
   "attendus": [
    "Lire la conquête du point de vue des Indiens du Pérou",
-   "Mémoire, déstructuration des sociétés",
+   "Une vision « binoculaire »",
    "1530-1570"
   ],
   "explications": [
    {
     "texte": "Le titre inverse le regard habituel, qui est celui des conquérants.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "Déstructuration : ce qui tenait la société ensemble se défait. La mémoire, elle, continue de vivre.",
-    "statut": "a-verifier"
+    "texte": "Binoculaire : avec deux yeux. On regarde les vaincus et les vainqueurs, car le récit des uns aide à comprendre les actes des autres.",
+    "statut": "verifie",
+    "sources": [
+     "wachtel-livreshebdo"
+    ]
    },
    {
     "texte": "L'étude s'arrête quand votre période commence. Elle aide surtout à poser le point de départ.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    }
   ],
-  "these": "La conquête se lit aussi du côté des vaincus : leurs traditions en gardent la mémoire et leurs sociétés se désorganisent.",
+  "these": "La conquête se lit aussi du côté des vaincus, sans cesser de regarder les vainqueurs.",
   "contexte": "Historien et anthropologue français. La Vision des vaincus, 1971.",
-  "limite": "Le mot « vaincus » insiste sur la défaite ; les travaux récents insistent davantage sur les capacités d'action. Ouvrage non lu ici.",
-  "statut": "a-verifier",
+  "limite": "Ouvrage non lu ici. Le mot « déstructuration », présent dans vos notes, n'a pas été retrouvé dans les pages lues.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-docx"
+    "id": "wachtel-livreshebdo"
+   },
+   {
+    "id": "wachtel-itinerario"
    }
   ],
   "priorite": 1
@@ -255,25 +272,31 @@
   ],
   "explications": [
    {
-    "texte": "Une œuvre immense, écrite à deux, à partir des registres du port.",
-    "statut": "a-verifier"
+    "texte": "Une thèse monumentale, soutenue en 1954 et écrite avec son épouse Huguette.",
+    "statut": "verifie"
    },
    {
     "texte": "Quantitative : fondée sur des séries de chiffres. On voit les hausses et les crises du commerce.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "Les chiffres viennent des registres officiels. Ce qui passe en fraude n'y figure pas.",
-    "statut": "a-verifier"
+    "texte": "Prudence de méthode : un registre officiel ne compte pas ce qui passe en fraude. Un historien fait cette remarque pour les métaux enregistrés à Séville.",
+    "statut": "verifie",
+    "sources": [
+     "spate-argent"
+    ]
    }
   ],
   "these": "Compter les navires et les tonnages permet de mesurer les rythmes du monopole sévillan et de l'Atlantique espagnol.",
-  "contexte": "Historien français. Séville et l'Atlantique, années 1950, avec Huguette Chaunu.",
-  "limite": "Les comptes officiels ignorent la contrebande. Ouvrage non lu ici.",
-  "statut": "a-verifier",
+  "contexte": "Historien français. Séville et l'Atlantique (1504-1650), publié dans les années 1950, avec Huguette Chaunu.",
+  "limite": "Les registres officiels ne disent rien de la fraude. Ouvrage non lu ici.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-docx"
+    "id": "universalis-chaunu"
+   },
+   {
+    "id": "spate-argent"
    }
   ],
   "priorite": 2

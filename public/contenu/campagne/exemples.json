@@ -616,7 +616,7 @@
  {
   "id": "e-ca-farrebique",
   "titre": "Farrebique, film de Georges Rouquier",
-  "lieu": "Aveyron",
+  "lieu": "Goutrens, Aveyron",
   "periode": "1946",
   "horsFrance": false,
   "echelles": [
@@ -630,33 +630,36 @@
   ],
   "explications": [
    {
-    "texte": "Entre documentaire et mise en scène, tourné dans une vraie ferme.",
-    "statut": "a-verifier"
+    "texte": "Rouquier filme sa propre famille, dans la ferme de Farrebique, pendant un an. Une grande partie des scènes est mise en scène.",
+    "statut": "verifie"
    },
    {
-    "texte": "On les suit au fil des saisons : pain, labour, veillée.",
-    "statut": "a-verifier"
+    "texte": "On les suit au fil des saisons : la moisson, le pain partagé par le grand-père.",
+    "statut": "verifie"
    },
    {
-    "texte": "C'est juste avant les tracteurs. Le contraste avec 1960 est frappant.",
-    "statut": "a-verifier"
+    "texte": "L'électricité arrive pendant le film. C'est un monde filmé juste avant sa transformation.",
+    "statut": "verifie"
    }
   ],
-  "faits": "Rouquier filme une famille de paysans dans sa ferme. Le jury s'en sert pour montrer une campagne encore traditionnelle en 1945.",
+  "faits": "En 1944-1945, Georges Rouquier filme pendant un an sa famille dans la ferme de Farrebique, en Rouergue. Le rapport 2026 décrit, après 1945, une France rurale encore très traditionnelle.",
   "usage": "Un point de départ visuel avant la modernisation.",
-  "limite": "Un film est une mise en scène : il choisit la lenteur et l'harmonie.",
+  "limite": "Ce n'est pas un document brut : le film est en grande partie mis en scène, par un proche des personnes filmées.",
   "themes": [
    "Vivre",
    "Sensibilités"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "cannes-farrebique"
+   },
+   {
+    "id": "idfa-farrebique"
+   },
    {
     "id": "r26",
     "page": 51
-   },
-   {
-    "id": "notes-docx"
    }
   ],
   "priorite": 2

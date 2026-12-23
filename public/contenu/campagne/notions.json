@@ -351,26 +351,32 @@
   "explications": [
    {
     "texte": "Le paysan paie la même somme, que l'année soit bonne ou mauvaise. Le risque est pour lui.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "Il donne une part de ce qu'il récolte, souvent la moitié. Le risque est partagé, la dépendance aussi.",
-    "statut": "a-verifier"
+    "texte": "Il donne une part de ce qu'il récolte, en principe la moitié. Le propriétaire fournit de quoi cultiver : le risque est partagé, la dépendance aussi.",
+    "statut": "verifie",
+    "sources": [
+     "universalis-metayage"
+    ]
    },
    {
-    "texte": "Il cultive sa propre terre. C'est l'idéal de beaucoup de paysans.",
-    "statut": "a-verifier"
+    "texte": "Il cultive sa propre terre. Il ne doit donc ni loyer ni part de récolte.",
+    "statut": "verifie"
    }
   ],
-  "reponse": "Le fermier paie un loyer fixe, le métayer partage la récolte avec le propriétaire, le propriétaire exploitant travaille sa terre. En 1946, le statut du fermage protège le fermier par un bail de neuf ans.",
-  "statut": "a-verifier",
+  "reponse": "Le fermier paie un loyer fixe, le métayer partage la récolte avec le propriétaire, le propriétaire exploitant travaille sa terre. L'ordonnance du 17 octobre 1945 et la loi du 13 avril 1946 créent le statut du fermage et du métayage, qui protège le locataire. Le bail dure au moins neuf ans.",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "an-fermage"
+   },
+   {
+    "id": "universalis-metayage"
+   },
    {
     "id": "r26",
     "page": 53
-   },
-   {
-    "id": "notes-historiaxe"
    }
   ],
   "priorite": 2,

@@ -1037,35 +1037,35 @@
   ],
   "explications": [
    {
-    "texte": "Trois archipels peu peuplés, dont la reconnaissance vaut cher pour Taipei.",
-    "statut": "a-verifier"
+    "texte": "Trois archipels peu peuplés, dont la reconnaissance compte beaucoup pour Taipei.",
+    "statut": "verifie"
    },
    {
     "texte": "Un quart des alliés de Taïwan est donc dans le Pacifique.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
     "texte": "La Chine a réduit l'envoi de ses touristes. Choisir Taïwan a un prix.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    }
   ],
-  "faits": "En 2026, 12 États entretiennent des relations diplomatiques avec Taïwan. Vos cartes et la presse y rangent trois États du Pacifique : Palaos, les îles Marshall et Tuvalu. Le jury rappelle que Palaos l'a payé d'une chute du tourisme chinois.",
+  "faits": "En 2026, 12 États entretiennent des relations diplomatiques avec Taïwan. Trois sont dans le Pacifique : Palaos, les îles Marshall et Tuvalu. Le jury rappelle que Palaos l'a payé d'une chute du tourisme chinois.",
   "usage": "Montrer la valeur diplomatique d'un très petit État.",
-  "limite": "Le total est vérifié ; la liste des trois États vient de résumés de presse, à confirmer sur le site du ministère taïwanais.",
+  "limite": "La liste change vite : elle est vérifiée en août 2026. Contrôlez-la la veille de l'oral.",
   "themes": [
    "géopolitique"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "amcham-2026"
    },
    {
-    "id": "r26",
-    "page": 19
+    "id": "focus-taiwan-2026"
    },
    {
-    "id": "notes-anki"
+    "id": "r26",
+    "page": 19
    }
   ],
   "priorite": 1

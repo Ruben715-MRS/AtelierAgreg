@@ -326,28 +326,28 @@
   "nom": "Philippe Estèbe",
   "question": "Quelle question Estèbe pose-t-il à l'égalité des territoires ?",
   "attendus": [
-   "L'égalité des territoires, une passion française",
+   "Critique de « l'égalité des territoires »",
    "Aider des personnes ou des lieux ?",
-   "De l'égalité à la compétition entre territoires"
+   "Des transferts des villes vers les campagnes"
   ],
   "explications": [
    {
-    "texte": "Cette passion remonte loin : l'État veut être présent partout de la même façon.",
-    "statut": "a-verifier"
+    "texte": "Il vise l'idée d'équiper tous les lieux de la même façon, par exemple en très haut débit.",
+    "statut": "verifie"
    },
    {
-    "texte": "Une aide versée à une commune ne va pas forcément à ses habitants pauvres.",
-    "statut": "a-verifier"
+    "texte": "Un quartier peut rester pauvre alors que ses anciens habitants s'en sont sortis. Il faut suivre les gens, pas seulement les lieux.",
+    "statut": "verifie"
    },
    {
-    "texte": "Au lieu d'être servis également, les territoires doivent se battre pour des financements.",
-    "statut": "a-verifier"
+    "texte": "Selon lui, la dépense publique par habitant est plus forte dans les communes rurales. C'est un argument de débat, à confronter à d'autres.",
+    "statut": "verifie"
    }
   ],
-  "these": "L'égalité entre territoires peut masquer le sort des personnes ; mieux vaut s'interroger sur l'accès de chacun que sur l'équipement de chaque commune.",
-  "contexte": "Entretien de 2013 à l'Observatoire des inégalités.",
-  "limite": "Texte non ouvert ici, seulement un extrait : à relire avant de le citer.",
-  "statut": "a-verifier",
+  "these": "L'égalité entre territoires peut masquer le sort des personnes : ce qui compte, c'est ce que deviennent les gens, pas l'équipement de chaque commune.",
+  "contexte": "Géographe. Entretien de mars 2013, repris par l'Observatoire des inégalités.",
+  "limite": "C'est un entretien, au ton volontiers polémique. Son ouvrage sur l'égalité des territoires n'a pas été lu ici.",
+  "statut": "verifie",
   "sources": [
    {
     "id": "estebe-2013"
@@ -360,31 +360,40 @@
   "nom": "Martin Vanier",
   "question": "Que propose Vanier avec l'interterritorialité ?",
   "attendus": [
-   "Le Pouvoir des territoires, 2008",
-   "Aucun périmètre n'est le bon",
-   "Penser les relations entre territoires"
+   "Le Pouvoir des territoires, essai sur l'interterritorialité",
+   "Dépasser les limites administratives",
+   "Penser en réseaux"
   ],
   "explications": [
    {
-    "texte": "« Inter » : entre. On cesse de chercher la bonne limite pour regarder les liens.",
-    "statut": "a-verifier"
+    "texte": "« Inter » : entre. On regarde les liens entre territoires, au lieu de chercher seulement la bonne limite.",
+    "statut": "verifie",
+    "sources": [
+     "inet-2026"
+    ]
    },
    {
-    "texte": "On dort dans une commune, on travaille dans une autre, on se soigne ailleurs. Aucun découpage ne contient tout.",
-    "statut": "a-verifier"
+    "texte": "On dort dans une commune, on travaille dans une autre, on se soigne ailleurs. Les collectivités ont donc intérêt à agir ensemble.",
+    "statut": "verifie"
    },
    {
-    "texte": "Transports, eau, logement demandent des accords entre collectivités voisines.",
-    "statut": "a-verifier"
+    "texte": "Il se méfie d'une politique qui transforme chaque problème en question de territoire. Une fracture sociale ne se règle pas par un découpage.",
+    "statut": "verifie",
+    "sources": [
+     "vanier-2017"
+    ]
    }
   ],
-  "these": "Il n'existe pas de périmètre idéal : il faut organiser les relations entre des territoires qui se chevauchent.",
-  "contexte": "Essai de 2008, utile sur la pertinence des découpages.",
-  "limite": "Ouvrage non lu ici, compte rendu non ouvert : formulation à vérifier.",
-  "statut": "a-verifier",
+  "these": "Les activités débordent les limites administratives : mieux vaut penser en réseaux et faire coopérer les territoires que chercher à tout régler dans un périmètre.",
+  "contexte": "Géographe. Essai publié chez Economica, réédité en 2010, utile sur la pertinence des découpages.",
+  "limite": "Résumé fondé sur un entretien de 2017 et sur une étude qui le cite. Ouvrage non lu ici.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "vanier-cr"
+    "id": "vanier-2017"
+   },
+   {
+    "id": "inet-2026"
    }
   ],
   "priorite": 2

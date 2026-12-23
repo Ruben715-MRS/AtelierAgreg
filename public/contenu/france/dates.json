@@ -109,29 +109,32 @@
   "fait": "Les Causses et les Cévennes au patrimoine mondial",
   "question": "Quand les Causses et les Cévennes ont-ils été inscrits par l'Unesco ?",
   "attendus": [
-   "2011",
+   "28 juin 2011",
    "Agropastoralisme méditerranéen",
    "Le rapport 2020 écrit 2020 : erreur"
   ],
   "explications": [
    {
-    "texte": "L'année exacte vient de l'Unesco. C'est elle qu'il faut écrire.",
-    "statut": "a-verifier"
+    "texte": "L'année vient du plan de gestion du site lui-même. C'est elle qu'il faut écrire.",
+    "statut": "verifie",
+    "sources": [
+     "dreal-causses"
+    ]
    },
    {
     "texte": "Agropastoralisme : cultiver et élever des troupeaux qui pâturent. C'est cette pratique qui est reconnue.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
     "texte": "Un rapport du jury peut se tromper : quand deux sources se contredisent, prenez la plus proche du fait.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    }
   ],
-  "portee": "Une activité agricole devient un paysage protégé. Attention : le rapport 2020 du jury donne la date de 2020, l'Unesco celle de 2011.",
-  "statut": "a-verifier",
+  "portee": "Une activité agricole devient un paysage protégé. Attention : le rapport 2020 du jury donne la date de 2020 ; le plan de gestion du site donne le 28 juin 2011.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "unesco-causses"
+    "id": "dreal-causses"
    },
    {
     "id": "culture-causses"

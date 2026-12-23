@@ -153,30 +153,30 @@
   ],
   "explications": [
    {
-    "texte": "Confier : le roi donne à un colon le droit d'exiger quelque chose d'un groupe d'habitants.",
-    "statut": "a-verifier"
+    "texte": "Confier : la Couronne donne à un colon le droit d'exiger quelque chose d'un groupe d'habitants.",
+    "statut": "verifie"
    },
    {
     "texte": "Tribut : impôt payé en biens ou en travail. L'échange est présenté comme juste, mais il est imposé.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "Le colon ne reçoit pas de terre. C'est ce qui distingue l'encomienda du grand domaine, l'hacienda.",
-    "statut": "a-verifier"
+    "texte": "Le titre ne donne aucun droit de propriété sur le sol. L'hacienda, elle, est un grand domaine. Le lien entre les deux est discuté par les historiens.",
+    "statut": "verifie"
    }
   ],
   "reponse": "La Couronne confie à un Espagnol un groupe d'Indiens, qui lui doit un tribut ou du travail ; il doit en échange les protéger et les faire évangéliser. Elle porte sur des personnes, non sur un sol. Le service personnel est interdit en 1549, mais l'écart entre la loi et le terrain reste fort.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "encyclopedia-encomienda"
+   },
    {
     "id": "mccaa-encomienda"
    },
    {
     "id": "prog-hist-2027",
     "page": 6
-   },
-   {
-    "id": "notes-historiaxe"
    }
   ],
   "priorite": 1,
@@ -270,27 +270,30 @@
   ],
   "explications": [
    {
-    "texte": "Le pape lui a cédé ce pouvoir. Le roi peut choisir les évêques d'Amérique.",
-    "statut": "a-verifier"
+    "texte": "Le pape Jules II accorde ce droit au roi d'Espagne en 1508 ; le roi du Portugal l'obtient en 1522. Le roi choisit donc les évêques d'Amérique.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-patronage"
+    ]
    },
    {
-    "texte": "Baptême, mariage, école, confession : l'Église suit les gens dans toute leur vie.",
-    "statut": "a-verifier"
+    "texte": "Missions, catéchisme, paroisses : l'Église est au contact direct des populations autochtones.",
+    "statut": "verifie"
    },
    {
-    "texte": "Un curé est présent là où aucun officier du roi ne vit. Il sert donc aussi l'État.",
-    "statut": "a-verifier"
+    "texte": "Le curé est l'une des figures d'autorité du village, à côté du représentant du roi et du chef autochtone.",
+    "statut": "verifie"
    }
   ],
   "reponse": "Le patronage donne au souverain ibérique un rôle dans l'organisation de l'Église d'outre-mer, dont la nomination des évêques. L'Église devient un acteur politique de premier ordre, d'autant plus que les agents du pouvoir sont peu nombreux.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "encyclopedia-patronage"
+   },
    {
     "id": "prog-hist-2027",
     "page": 7
-   },
-   {
-    "id": "notes-historiaxe"
    }
   ],
   "priorite": 2
@@ -452,27 +455,36 @@
   ],
   "explications": [
    {
-    "texte": "Le moulin écrase la canne. Le mot a fini par désigner tout le domaine : champs, bâtiments, esclaves.",
-    "statut": "a-verifier"
+    "texte": "Le moulin écrase la canne, puis on cuit le jus pour obtenir le sucre. Le mot a fini par désigner tout le domaine.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-engenho"
+    ]
    },
    {
-    "texte": "Faux ami : ce n'est pas seulement une maison, c'est une exploitation agricole.",
-    "statut": "a-verifier"
+    "texte": "Faux ami : ce n'est pas seulement une maison, c'est une exploitation. Le maître y exerce une autorité presque sans contrôle.",
+    "statut": "verifie",
+    "sources": [
+     "bnf-habitation"
+    ]
    },
    {
     "texte": "Servile : esclave. Le modèle se met en place peu à peu, il n'existe pas tout fait en 1550.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    }
   ],
-  "reponse": "L'engenho est le moulin à sucre et, par extension, le domaine sucrier du Brésil. L'habitation est l'exploitation agricole des Antilles françaises, de taille variable. Les deux mots disent un système : monoculture, défrichement, transformation sur place, esclavage.",
-  "statut": "a-verifier",
+  "reponse": "L'engenho est le moulin à sucre et, par extension, le domaine sucrier du Brésil. L'habitation est l'exploitation coloniale des Antilles françaises. Les deux mots disent un système : cultiver la canne, la transformer sur place, faire travailler des esclaves.",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "encyclopedia-engenho"
+   },
+   {
+    "id": "bnf-habitation"
+   },
    {
     "id": "prog-hist-2027",
     "page": 8
-   },
-   {
-    "id": "notes-historiaxe"
    }
   ],
   "priorite": 1,
@@ -605,29 +617,32 @@
   "explications": [
    {
     "texte": "Censitaire : paysan qui verse une redevance au seigneur pour la terre qu'il cultive.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "Donataire : celui qui reçoit du roi une large bande de terre, à lui de la développer.",
-    "statut": "a-verifier"
+    "texte": "Donataire : celui qui reçoit du roi une large bande de côte. Il doit la peupler et la défendre à ses frais, et peut y distribuer des terres.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-capitaineries"
+    ]
    },
    {
-    "texte": "On apporte un modèle d'Europe, mais la terre abonde et les bras manquent : il change en route.",
-    "statut": "a-verifier"
+    "texte": "La capitainerie vient de la seigneurie portugaise, déjà adaptée dans les îles de l'Atlantique. On transpose, puis on transforme.",
+    "statut": "verifie"
    }
   ],
   "reponse": "En Nouvelle-France, la Compagnie puis le roi concèdent des seigneuries, que des seigneurs font exploiter par des censitaires. Au Brésil, la Couronne découpe d'abord le littoral en capitaineries confiées à des donataires. Dans les deux cas, une institution européenne est transposée et transformée.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "mch-seigneurs"
    },
    {
-    "id": "prog-hist-2027",
-    "page": 7
+    "id": "encyclopedia-capitaineries"
    },
    {
-    "id": "notes-historiaxe"
+    "id": "prog-hist-2027",
+    "page": 7
    }
   ],
   "priorite": 2
@@ -789,30 +804,39 @@
   ],
   "explications": [
    {
-    "texte": "Bandeira : bannière. Le mot désigne la troupe qui part vers l'intérieur.",
-    "statut": "a-verifier"
+    "texte": "Bandeira : troupe armée de colons et d'Indiens qui part vers l'intérieur. Les premières partent à la fin du XVIe siècle.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-bandeiras"
+    ]
    },
    {
-    "texte": "Ils cherchent des captifs à vendre et de l'or. Ils repoussent ainsi la frontière du Brésil.",
-    "statut": "a-verifier"
+    "texte": "Ils cherchent des captifs et de l'or. Leurs expéditions font connaître l'ouest du Brésil.",
+    "statut": "verifie"
    },
    {
-    "texte": "Les villages des jésuites réunissent beaucoup de monde au même endroit : une proie facile.",
-    "statut": "a-verifier"
+    "texte": "En 1628, une troupe d'environ trois mille hommes brûle plusieurs missions et emmène leurs habitants en esclavage.",
+    "statut": "verifie",
+    "sources": [
+     "encyclopedia-bandeiras"
+    ]
    }
   ],
   "reponse": "Ce sont des hommes partis surtout de la région de São Paulo, qui s'enfoncent dans l'intérieur pour capturer des Autochtones et chercher des métaux. Ils attaquent les missions jésuites du Paraguay. En 1640, le conflit conduit à l'expulsion des jésuites de São Paulo.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "prog-hist-2027",
-    "page": 7
+    "id": "encyclopedia-bandeiras"
+   },
+   {
+    "id": "ebsco-jesuites-bresil"
    },
    {
     "id": "ebsco-paraguay"
    },
    {
-    "id": "notes-historiaxe"
+    "id": "prog-hist-2027",
+    "page": 7
    }
   ],
   "priorite": 2

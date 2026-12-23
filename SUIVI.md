@@ -31,6 +31,11 @@
   - 74 affichent leur propre source, avec un lien, sous le texte. 60 s'appuient sur la source déjà citée par leur fiche ou par le dossier officiel.
   - 71 sources ajoutées, toutes ouvertes le 23 décembre 2026. Le validateur refuse une explication rattachée à une source inconnue, non consultée ou de niveau 4.
   - Affirmations fausses ou sans preuve corrigées ou retirées : liste dans `docs/2-contradictions-et-trous.md`.
+- **Correction 0.4.3 (23 décembre 2026)** : les 30 fiches encore « à vérifier » ont été contrôlées une à une.
+  - 29 fiches sont passées à « vérifié », avec leurs explications. Une seule reste « à vérifier » : Raffestin (1993), article introuvable en ligne.
+  - 48 sources ajoutées, toutes ouvertes le 23 décembre 2026. Les notes ne servent plus de source à ces 29 fiches.
+  - Sept fiches ont changé de sens ou de cadrage : Châtel-Guyon, Lyon, La Réunion, Mecklembourg, Capdepuy, Estèbe, santé mondiale. Détail dans `docs/2-contradictions-et-trous.md`.
+  - « Vérifié » ne veut pas dire « ouvrage lu » : pour les auteurs, la limite de la fiche dit ce qui a été lu (résumé, entretien, notice d'éditeur).
 - **Tests** : `npm test` (22 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
@@ -44,20 +49,18 @@
 
 ## À vérifier
 
-- 85 explications, dans 30 fiches qui sont elles-mêmes « à vérifier »
-- 104 contenus marqués « à vérifier » dans l'application, dont 17 ajoutés au lot 4
-- France : notion « Justice spatiale » ; Estèbe et Vanier, non lus ; date d'inscription des Causses et Cévennes ; six sujets proposés et trois duels (raisonnements de l'application)
+- 1 fiche : Raffestin (1993), article non lu
+- Le reste des contenus marqués « à vérifier » : sujets proposés, périodisations et duels, qui sont des raisonnements de l'application
+- Ouvrages non lus, connus par un résumé, un entretien ou une notice : Chaunu, Wachtel, Havard, Estèbe, Vanier, Laporte, Capdepuy, Staszak (début de l'article seulement)
 - France : suites à actualiser avant l'écrit : Corse, Sainte-Soline, artificialisation, ligne 18 du Grand Paris Express
 - Localisations : positions de Kwajalein, Rapa Nui, Jamestown et Plymouth, saisies à la main. Le Haut-Karabakh, Mayotte ou Nusantara sont placés par une ville ou une île, et non par un contour
-- Amériques : notions encomienda, patronage, engenho et habitation, seigneurie et capitainerie, bandeirantes ; traité de 1660 ; Nouvelle-Amsterdam ; Havard, Wachtel, Chaunu
-- Campagne : fermage et métayage ; film *Farrebique*
+- Traité de 1660 : lu dans un mémoire français du XVIIIe siècle, partisan ; à croiser avec un ouvrage d'historien
 - Amériques et Campagne : sujets proposés, exemples de traitement, duels et 7 périodisations sur 8 (raisonnements de l'application). Seule celle de « Travailler » vient du jury
 - Aucun manuel de concours lu sur les Amériques ni sur la Campagne
-- État : Raffestin (1993) et Laporte (2016), non lus ; notion « États faillis, fragiles, tampons »
-- Pacifique : Capdepuy et Staszak, non lus ; liste des alliés de Taïwan dans le Pacifique
+- Pacifique : liste des alliés de Taïwan, vérifiée en août 2026, à recontrôler avant l'oral
 - Abandon du pacte chinois par les Salomon : annoncé par la presse, texte officiel non consulté
 - Dossiers 2025 et 2026 : documents non accessibles
-- Santé : exemples Lyon A7, Mecklembourg, Châtel-Guyon, La Réunion ; notions létalité, quarantaine, santé mondiale ; sujets proposés, exemples de traitement et duels (raisonnements de l'application)
+- Santé : sujets proposés, exemples de traitement et duels (raisonnements de l'application)
 - Fiches Vaillant, Hoyez et Gasquet-Blanchard, Picheral, Chasles : fondées sur le programme ou des notices, leurs textes n'ont pas été lus
 - Article de Gesler (1992) : résumé lu seulement
 - Origine de l'expression « géographie impliquée » chez Vigneron : attestée par le programme seul

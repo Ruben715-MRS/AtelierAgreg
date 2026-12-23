@@ -666,29 +666,38 @@
   "question": "Faut-il viser l'égalité des territoires ou celle des personnes ?",
   "attendus": [
    "Égalité des lieux : mêmes équipements partout",
-   "Équité : donner plus à ceux qui ont moins",
+   "Équité : mêmes conditions d'accès pour tous",
    "Soutenir un lieu ne suffit pas à soutenir ses habitants"
   ],
   "explications": [
    {
     "texte": "Une école et une poste dans chaque commune : on traite les lieux de la même façon.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "On ne donne pas la même chose à tous, on corrige un écart. C'est plus juste, mais moins égal.",
-    "statut": "a-verifier"
+    "texte": "On regarde ce que chacun peut atteindre : services, emploi. Cela peut demander d'aider davantage ceux qui ont le moins.",
+    "statut": "verifie",
+    "sources": [
+     "hypergeo-equite"
+    ]
    },
    {
-    "texte": "Aider un quartier pauvre peut profiter à des promoteurs ou à de nouveaux venus. Demandez toujours : qui en bénéficie ?",
-    "statut": "a-verifier"
+    "texte": "Les habitants changent : un quartier peut rester pauvre alors que ses anciens habitants vont mieux. Demandez toujours : qui en bénéficie ?",
+    "statut": "verifie",
+    "sources": [
+     "estebe-2013"
+    ]
    }
   ],
   "reponse": "Le programme demande de penser inégalités territoriales et justice spatiale. Le débat oppose deux cibles : équiper chaque territoire, ou garantir à chaque personne l'accès aux droits, où qu'elle vive. Les deux ne se recouvrent pas.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-2027",
     "page": 9
+   },
+   {
+    "id": "hypergeo-equite"
    },
    {
     "id": "estebe-2013"

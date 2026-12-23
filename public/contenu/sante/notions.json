@@ -897,22 +897,28 @@
   "explications": [
    {
     "texte": "On divise les décès par tous les habitants, malades ou non.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "On divise les décès par les seuls malades. La létalité dit si la maladie est dangereuse quand on l'a.",
-    "statut": "a-verifier"
+    "texte": "On divise les décès par les seuls malades. La létalité dit si la maladie est grave quand on l'a.",
+    "statut": "verifie"
    },
    {
-    "texte": "Elle ne parle pas de décès, mais de malades : une population peut mourir peu et être souvent malade.",
-    "statut": "a-verifier"
+    "texte": "Elle compte des malades, pas des décès : soit les nouveaux cas (incidence), soit tous les cas (prévalence).",
+    "statut": "verifie"
    }
   ],
   "reponse": "La mortalité rapporte les décès à l'ensemble de la population. La létalité les rapporte aux seules personnes atteintes. La morbidité mesure la fréquence des maladies. Une maladie très létale peut peser peu dans la mortalité si elle reste rare.",
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-historiaxe"
+    "id": "oqlf-mortalite"
+   },
+   {
+    "id": "oqlf-letalite"
+   },
+   {
+    "id": "oqlf-morbidite"
    }
   ],
   "priorite": 1,
@@ -1237,23 +1243,29 @@
   ],
   "explications": [
    {
-    "texte": "Elles ont peut-être été contaminées. On attend de voir si la maladie se déclare.",
-    "statut": "a-verifier"
+    "texte": "Elles ont peut-être été contaminées. On les met à l'écart pendant l'incubation, le temps de voir si la maladie se déclare.",
+    "statut": "verifie"
    },
    {
-    "texte": "La maladie est là : on évite qu'ils la transmettent.",
-    "statut": "a-verifier"
+    "texte": "La maladie est là : on les sépare des autres pour éviter la transmission.",
+    "statut": "verifie"
    },
    {
-    "texte": "On ne trie plus les personnes : on limite les déplacements de tous. C'est la mesure la plus territoriale.",
-    "statut": "a-verifier"
+    "texte": "On ne trie plus les personnes : tout le monde reste chez soi autant que possible. C'est la mesure la plus territoriale.",
+    "statut": "verifie"
    }
   ],
-  "reponse": "La quarantaine vise des personnes exposées mais sans signe de maladie, l'isolement des malades, le confinement toute une population sur un territoire. Le cordon sanitaire, lui, vise un territoire dont on interdit la sortie.",
-  "statut": "a-verifier",
+  "reponse": "La quarantaine vise des personnes exposées mais sans signe de maladie, l'isolement des malades, le confinement toute une population. Le cordon sanitaire, lui, surveille les limites d'un territoire atteint : on ne le franchit qu'à certaines conditions.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-historiaxe"
+    "id": "cmaj-quarantaine"
+   },
+   {
+    "id": "oqlf-confinement"
+   },
+   {
+    "id": "oqlf-cordon"
    }
   ],
   "priorite": 2
@@ -1264,28 +1276,28 @@
   "question": "Qu'est-ce qui distingue santé internationale et santé mondiale ?",
   "attendus": [
    "Santé publique : action collective sur une population",
-   "Internationale : coopération entre États",
-   "Mondiale : enjeux transnationaux, acteurs multiples"
+   "Internationale : regard tourné vers les pays en développement",
+   "Mondiale : problèmes communs, transnationaux"
   ],
   "explications": [
    {
     "texte": "Exemples : vacciner, assainir l'eau, prévenir le tabac. L'échelle habituelle est l'État ou la ville.",
-    "statut": "a-verifier"
+    "statut": "verifie"
    },
    {
-    "texte": "Les États restent les acteurs principaux et passent des accords entre eux.",
-    "statut": "a-verifier"
+    "texte": "Le mot date d'une époque où l'on parle d'aide et de développement. On regarde ce qui différencie les pays pauvres.",
+    "statut": "verifie"
    },
    {
-    "texte": "Transnational : qui traverse les frontières sans passer par les seuls États. Fondations et entreprises y pèsent, ce qui pose la question de leur légitimité.",
-    "statut": "a-verifier"
+    "texte": "Transnational : qui traverse les frontières. Épidémies, climat, vieillissement concernent tous les pays. Le risque est d'oublier les besoins propres aux plus pauvres.",
+    "statut": "verifie"
    }
   ],
-  "reponse": "La santé publique organise l'action collective pour une population. La santé internationale repose sur la coopération entre États. La santé mondiale traite d'enjeux transnationaux et mêle États, organisations, fondations, entreprises et associations.",
-  "statut": "a-verifier",
+  "reponse": "La santé publique organise l'action collective pour une population. La santé internationale s'intéresse surtout aux pays en développement. La santé mondiale part de problèmes communs à tous, qui traversent les frontières et demandent des solutions ensemble.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-historiaxe"
+    "id": "kerouedan-2013"
    }
   ],
   "priorite": 2

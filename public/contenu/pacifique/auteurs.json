@@ -252,33 +252,33 @@
  {
   "id": "a-capdepuy",
   "nom": "Vincent Capdepuy",
-  "question": "Quelle notion Capdepuy proposerait-il pour dépasser l'opposition entre rupture et réseau ?",
+  "question": "Que montre Capdepuy à partir de l'histoire du mot « archipel » ?",
   "attendus": [
-   "Archipélité",
-   "Penser ensemble la terre et la mer",
-   "Article de 2026, selon vos notes"
+   "« Archipel » a d'abord désigné une mer",
+   "Un regard européen qui oublie la mer",
+   "L'Océanie comme espace de relations"
   ],
   "explications": [
    {
-    "texte": "Archipélité : ce qui fait le propre d'un archipel, où l'on vit avec les îles et avec la mer.",
-    "statut": "a-verifier"
+    "texte": "Le mot nommait la mer Égée. Il a changé de sens pour désigner un groupe d'îles : la mer a disparu du mot.",
+    "statut": "verifie"
    },
    {
-    "texte": "On n'étudie pas la terre d'un côté et l'eau de l'autre : l'espace vécu est fait des deux.",
-    "statut": "a-verifier"
+    "texte": "On regarde les terres, et l'océan paraît vide. C'est une façon de voir, pas un fait de nature.",
+    "statut": "verifie"
    },
    {
-    "texte": "Il est très récent et n'a pas pu être ouvert. Lisez-le avant de le citer.",
-    "statut": "a-verifier"
+    "texte": "Avec Epeli Hau'ofa, dans les années 1990, l'océan relie : on y circule, on y tisse des réseaux.",
+    "statut": "verifie"
    }
   ],
-  "these": "D'après vos notes, l'archipélité est la géographicité propre d'un espace entrecoupé de terre et de mer. Elle évite de privilégier l'une ou l'autre.",
-  "contexte": "Géohistorien, cité par le programme pour le découpage du Pacifique.",
-  "limite": "L'article (Géoconfluences, 2026) n'a pas pu être ouvert : à relire avant de citer.",
-  "statut": "a-verifier",
+  "these": "Le mot « archipel » a glissé de la mer vers les îles. Ce glissement révèle une géographie centrée sur l'Europe, qui oublie la mer ; il faut penser l'Océanie comme un espace relié par l'océan.",
+  "contexte": "Géohistorien, cité par le programme pour le découpage du Pacifique. Article de Géoconfluences, janvier 2026.",
+  "limite": "Seul le résumé de l'article a été lu. Le mot « archipélité », présent dans vos notes, n'y figure pas : ne l'attribuez pas à l'auteur sans avoir ouvert l'article.",
+  "statut": "verifie",
   "sources": [
    {
-    "id": "notes-docx"
+    "id": "capdepuy-2026"
    },
    {
     "id": "prog-2027",
@@ -333,23 +333,35 @@
   ],
   "explications": [
    {
-    "texte": "Un lieu n'est pas exotique en soi : il le devient dans le regard d'un étranger.",
-    "statut": "a-verifier"
+    "texte": "L'exotisme est d'abord un discours. Un lieu ne l'est pas en soi : il faut chercher qui le dit exotique.",
+    "statut": "verifie",
+    "sources": [
+     "staszak-2008"
+    ]
    },
    {
-    "texte": "Qui regarde, qui est regardé, qui en tire profit ? Répondez avant de citer une image.",
-    "statut": "a-verifier"
+    "texte": "Qui parle, et dans quelles conditions sociales, politiques et culturelles ? Répondez avant de citer une image.",
+    "statut": "verifie",
+    "sources": [
+     "staszak-2008"
+    ]
    },
    {
-    "texte": "Gauguin est un peintre installé en Polynésie, Pacifiction un film récent situé à Tahiti. Ce sont des regards à analyser, pas des preuves.",
-    "statut": "a-verifier"
+    "texte": "Le peintre Gauguin et le film Pacifiction (2022), situé à Tahiti, montrent des regards à analyser. Ce ne sont pas des preuves.",
+    "statut": "verifie",
+    "sources": [
+     "cannes-pacifiction"
+    ]
    }
   ],
-  "these": "L'exotisme n'est pas dans l'objet mais dans le regard porté sur lui : il faut l'analyser avant d'employer une œuvre.",
+  "these": "L'exotisme est un discours et un imaginaire : pour le comprendre, il faut examiner qui l'énonce et dans quelles conditions.",
   "contexte": "Géographe des représentations. Le programme l'écrit « Staszack » ; la graphie de l'auteur est Staszak.",
-  "limite": "Résumé à vérifier dans ses textes ; le programme ne donne que le renvoi.",
-  "statut": "a-verifier",
+  "limite": "Seul le début de l'article de 2008 a été lu.",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "staszak-2008"
+   },
    {
     "id": "prog-2027",
     "page": 13
@@ -357,6 +369,9 @@
    {
     "id": "prog-2027",
     "page": 15
+   },
+   {
+    "id": "cannes-pacifiction"
    }
   ],
   "priorite": 1

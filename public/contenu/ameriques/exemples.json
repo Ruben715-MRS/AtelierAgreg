@@ -285,7 +285,7 @@
   "id": "e-am-nouvelle-amsterdam",
   "titre": "Nouvelle-Amsterdam",
   "lieu": "Île de Manhattan",
-  "periode": "À partir de 1624",
+  "periode": "À partir de 1624-1625",
   "horsFrance": false,
   "echelles": [
    "local",
@@ -293,42 +293,45 @@
   ],
   "question": "Que montre la naissance de la Nouvelle-Amsterdam ?",
   "attendus": [
-   "Quelques colons, 1624",
+   "Quelques colons, 1624-1625",
    "Compagnie des Indes occidentales",
-   "Fourrures et commerce avant peuplement"
+   "Un comptoir avant d'être une ville"
   ],
   "explications": [
    {
-    "texte": "C'est la future New York. Elle naît petite et marchande.",
-    "statut": "a-verifier"
+    "texte": "C'est la future New York. Les premiers colons, une trentaine de familles wallonnes, arrivent en 1624 ; le poste est fixé à la pointe de Manhattan en 1625.",
+    "statut": "verifie",
+    "sources": [
+     "ebsco-nouvelle-amsterdam"
+    ]
    },
    {
-    "texte": "Pour la compagnie, ce n'est qu'un comptoir parmi d'autres, en Afrique et au Brésil.",
-    "statut": "a-verifier"
+    "texte": "La même compagnie est active au Brésil. Manhattan n'est qu'un point de son réseau atlantique.",
+    "statut": "verifie"
    },
    {
-    "texte": "On vient acheter des peaux, pas fonder un pays. Le peuplement suit lentement.",
-    "statut": "a-verifier"
+    "texte": "La compagnie laisse de petites garnisons et des marchands de fourrures dans les postes voisins. En 1626, Pieter Minuit regroupe les colons à Manhattan.",
+    "statut": "verifie"
    }
   ],
-  "faits": "Quelques colons s'installent en 1624 sur l'île de Manhattan, dans le cadre de la Compagnie des Indes occidentales, active aussi au Brésil et en Afrique.",
+  "faits": "La lettre de cadrage date la fondation de 1624. Dans le détail, les colons arrivent en 1624 et le poste est fixé à la pointe de Manhattan en juillet 1625, dans le cadre de la Compagnie des Indes occidentales.",
   "usage": "Relier une petite implantation du Nord à une stratégie à l'échelle de l'Atlantique.",
-  "limite": "Les Anglais prennent la ville en 1664 : c'est presque la borne de fin.",
+  "limite": "Les Anglais prennent la ville en 1664 : c'est presque la borne de fin. Retenez 1624, la date du jury, et connaissez la nuance de 1625.",
   "themes": [
    "Villes",
    "Circulations"
   ],
-  "statut": "a-verifier",
+  "statut": "verifie",
   "sources": [
    {
     "id": "prog-hist-2027",
     "page": 6
    },
    {
-    "id": "ebsco-bresil"
+    "id": "ebsco-nouvelle-amsterdam"
    },
    {
-    "id": "notes-docx"
+    "id": "ebsco-bresil"
    }
   ],
   "priorite": 2

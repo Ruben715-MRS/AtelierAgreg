@@ -118,8 +118,11 @@
   ],
   "explications": [
    {
-    "texte": "Sémiosphère : l'univers de signes qu'un groupe partage. La capitale dirait alors ce que la nation pense d'elle-même.",
-    "statut": "a-verifier"
+    "texte": "Sémiosphère : l'ensemble des signes propres à une culture. La capitale dirait alors ce que la nation pense d'elle-même.",
+    "statut": "a-verifier",
+    "sources": [
+     "hypergeo-raffestin"
+    ]
    },
    {
     "texte": "Ici, la capitale dit ce que le pouvoir veut montrer. C'est une scène, avec un décor et un public.",
@@ -132,12 +135,15 @@
   ],
   "these": "La capitale peut se lire comme l'expression d'un univers de signes partagé par la nation, ou comme la scène que le pouvoir se donne. Son titre pose la question sans la fermer.",
   "contexte": "Géographe du pouvoir et de la territorialité. L'article paraît dans un ouvrage collectif sur les capitales, à Ottawa.",
-  "limite": "Article non lu ici, seul le titre est cité par le programme. Le résumé ci-contre explique ce titre : à vérifier dans le texte.",
+  "limite": "Article introuvable en ligne : seul son titre est connu, par le programme. La thèse ci-dessus explique ce titre et reste à vérifier dans le texte.",
   "statut": "a-verifier",
   "sources": [
    {
     "id": "prog-2027",
     "page": 6
+   },
+   {
+    "id": "hypergeo-raffestin"
    },
    {
     "id": "notes-docx"
@@ -151,23 +157,26 @@
   "question": "Quel transfert de capitale Laporte a-t-il étudié ?",
   "attendus": [
    "De Bonn à Berlin, 1990-2010",
-   "Ouvrage de 2016"
+   "Les quartiers du pouvoir"
   ],
   "explications": [
    {
-    "texte": "Vingt ans séparent la décision de l'installation : une capitale ne se déplace pas d'un coup.",
-    "statut": "a-verifier"
+    "texte": "Après la réunification de 1990, l'Allemagne transfère son parlement et son gouvernement. C'est un cas récent de capitale déplacée.",
+    "statut": "verifie"
    },
    {
-    "texte": "Il est récent et spécialisé. Il peut appuyer un exemple sur les capitales relocalisées.",
-    "statut": "a-verifier"
+    "texte": "Ce sont les lieux où travaillent élus, ministères, presse et lobbys. Leur forme dit une idée de l'État et une mémoire.",
+    "statut": "verifie"
    }
   ],
-  "these": "Un transfert de capitale est un processus long, qui recompose les lieux et les symboles de l'État.",
-  "contexte": "Géographe. De Bonn à Berlin. Le transfert d'une capitale (1990-2010), Presses universitaires du Midi, 2016.",
-  "limite": "Ouvrage non lu ici : la thèse résumée est à vérifier. Le partage durable entre les deux villes, lui, est établi.",
-  "statut": "a-verifier",
+  "these": "Déplacer une capitale révèle le lien entre pouvoir et espace : Berlin reçoit une organisation née à Bonn, mais hérite des lieux de l'Empire, du nazisme et de la RDA.",
+  "contexte": "Géographe. Thèse de 2011, puis De Bonn à Berlin. Le transfert d'une capitale (1990-2010), Presses universitaires du Midi, 2016.",
+  "limite": "Résumé fondé sur la présentation de la thèse par son auteur. L'ouvrage de 2016 n'a pas été lu ici.",
+  "statut": "verifie",
   "sources": [
+   {
+    "id": "laporte-these"
+   },
    {
     "id": "prog-2027",
     "page": 6

@@ -58,6 +58,11 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 1. Ouvrir la fiche « Chlordécone » : la source s'affiche sous la première explication, et le lien s'ouvre.
 2. Revenir à l'application : la séance en cours est toujours là.
 
+### Correction 0.4.3, une minute
+
+1. Toucher « Mettre à jour » si l'application le propose.
+2. Ouvrir la fiche de Châtel-Guyon : elle porte « vérifié » et un nouveau titre.
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.
