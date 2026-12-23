@@ -1,0 +1,326 @@
+[
+ {
+  "id": "d-ca-1815",
+  "date": "1815-1817",
+  "annee": 1815,
+  "fait": "Fin de l'Empire, puis crise climatique du Tambora",
+  "question": "Pourquoi 1815 est-il aussi une date climatique ?",
+  "attendus": [
+   "Éruption du Tambora",
+   "Mauvaises récoltes en 1816-1817",
+   "Prix multipliés par deux ou trois, disette"
+  ],
+  "portee": "Un choc naturel rencontre une société fragile. La date politique se double d'une date vécue.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "clio-tambora"
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1829",
+  "date": "1829-1832",
+  "annee": 1829,
+  "fait": "Guerre des Demoiselles, en Ariège",
+  "question": "Pourquoi des paysans se déguisent-ils en femmes en 1829 ?",
+  "attendus": [
+   "Défense des usages de la forêt",
+   "Contre le Code forestier et les gardes",
+   "Déguisement venu du carnaval"
+  ],
+  "portee": "Une révolte qui parle le langage de la coutume, face à l'État et aux propriétaires.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "clio-demoiselles"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1833",
+  "date": "1833",
+  "annee": 1833,
+  "fait": "Loi Guizot sur l'école, un demi-siècle avant les lois Ferry",
+  "question": "Que changent les lois scolaires dans les villages ?",
+  "attendus": [
+   "1833 : loi Guizot, davantage d'instituteurs",
+   "1881-1882 : lois Ferry",
+   "L'instituteur devient une figure du village"
+  ],
+  "portee": "L'école prépare une acculturation nationale, mais elle s'installe sur un demi-siècle.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 48
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1846",
+  "date": "1846",
+  "annee": 1846,
+  "fait": "Apogée de la part rurale",
+  "question": "Que mesure le recensement de 1846 ?",
+  "attendus": [
+   "75,6 % de ruraux",
+   "26,4 millions d'habitants",
+   "Première définition statistique de l'urbain"
+  ],
+  "portee": "Un maximum démographique, à la veille d'une crise. Il sert de point de départ à l'exode rural.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "odt-rural"
+   },
+   {
+    "id": "odt-seuil"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1851",
+  "date": "Décembre 1851",
+  "annee": 1851,
+  "fait": "Insurrection contre le coup d'État",
+  "question": "Que prouve décembre 1851 sur les campagnes ?",
+  "attendus": [
+   "Soulèvement républicain, notamment dans le Var",
+   "Des ruraux défendent la République",
+   "Argument d'Agulhon"
+  ],
+  "portee": "Des villageois prennent les armes pour la République : la politisation a commencé avant 1870.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "leroyladurie-agulhon"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1863",
+  "date": "1863",
+  "annee": 1863,
+  "fait": "Le phylloxéra repéré dans le Gard",
+  "question": "Pourquoi 1863 ouvre-t-il une longue crise ?",
+  "attendus": [
+   "Roquemaure, Gard",
+   "Vignoble détruit, puis greffé",
+   "Des familles partent"
+  ],
+  "portee": "Une crise venue d'un insecte importé montre l'ouverture des campagnes au monde.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "inrae-phylloxera"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-ca-1884",
+  "date": "1884",
+  "annee": 1884,
+  "fait": "Loi sur les syndicats",
+  "question": "Quel effet a la loi de 1884 dans les campagnes ?",
+  "attendus": [
+   "Syndicats agricoles",
+   "Réponse à la baisse des prix",
+   "Défendre les prix et moderniser les exploitations"
+  ],
+  "portee": "Le jury y voit un repère de l'organisation des agriculteurs. C'est un argument pour une césure dans les années 1880.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 49
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1907",
+  "date": "1907",
+  "annee": 1907,
+  "fait": "Révolte des vignerons du Midi",
+  "question": "Quelle est l'ampleur de la révolte de 1907 ?",
+  "attendus": [
+   "Marcelin Albert, Argeliers",
+   "9 juin : plus de 500 000 manifestants à Montpellier",
+   "442 municipalités démissionnaires, morts à Narbonne"
+  ],
+  "portee": "Une mobilisation de masse, née de la mévente du vin et de la fraude. Le bilan de Narbonne varie de cinq à sept morts selon les auteurs.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sagnes-1907"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1914",
+  "date": "1914",
+  "annee": 1914,
+  "fait": "Mobilisation",
+  "question": "Que fait 1914 au travail des campagnes ?",
+  "attendus": [
+   "Près de 2 millions d'agriculteurs mobilisés sur 5",
+   "Environ 850 000 femmes à la tête d'exploitations",
+   "Pas d'émancipation durable à exagérer"
+  ],
+  "portee": "La guerre prive les fermes de bras et de chevaux. Les rôles changent, la reconnaissance suit peu.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1929",
+  "date": "1929",
+  "annee": 1929,
+  "fait": "Naissance de la JAC",
+  "question": "Pourquoi la JAC compte-t-elle après 1945 ?",
+  "attendus": [
+   "Jeunesse agricole catholique",
+   "Former de jeunes ruraux",
+   "Accompagner la modernisation"
+  ],
+  "portee": "Un mouvement d'Église prépare des cadres de la modernisation. Le lien direct avec les dirigeants d'après-guerre est à vérifier dans un ouvrage.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 49
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-ca-1936",
+  "date": "1921-1936",
+  "annee": 1936,
+  "fait": "La population urbaine devient majoritaire",
+  "question": "Pourquoi donner une fourchette pour le basculement urbain ?",
+  "attendus": [
+   "1936 : 52,9 % d'urbains",
+   "Bascule entre deux recensements",
+   "La définition compte"
+  ],
+  "portee": "La France devient urbaine tard. Une date unique donnerait une fausse précision.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "odt-rural"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1946",
+  "date": "1945-1946",
+  "annee": 1946,
+  "fait": "Refonder l'agriculture",
+  "question": "Quelles créations marquent 1945 et 1946 ?",
+  "attendus": [
+   "CGA 1945, FNSEA 1946",
+   "INRA 1946",
+   "Statut du fermage 1946"
+  ],
+  "portee": "L'État, la recherche et les syndicats s'accordent pour produire. La production est à 65 % de son niveau de 1938. Pour le jury, la césure de 1945 paraît inévitable sur « travailler ».",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 51
+   },
+   {
+    "id": "r26",
+    "page": 53
+   },
+   {
+    "id": "r26",
+    "page": 45
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1960",
+  "date": "1960-1962",
+  "annee": 1960,
+  "fait": "Lois d'orientation agricole",
+  "question": "Que visent les lois de 1960 et 1962 ?",
+  "attendus": [
+   "Debré, puis Pisani",
+   "SAFER, GAEC",
+   "Agrandir, regrouper, moderniser"
+  ],
+  "portee": "La loi choisit un modèle d'exploitation. Au même moment, en 1962, les agriculteurs deviennent minoritaires dans les campagnes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 52
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-ca-1967",
+  "date": "1967",
+  "annee": 1967,
+  "fait": "Parcs naturels régionaux et Fin des paysans",
+  "question": "Pourquoi rapprocher les deux événements de 1967 ?",
+  "attendus": [
+   "Décret du 1er mars 1967",
+   "Livre de Mendras",
+   "Un monde s'efface, un autre regard naît"
+  ],
+  "portee": "La même année, un sociologue annonce la fin d'une civilisation et l'État crée un outil de protection des espaces ruraux.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "culture-pnr"
+   },
+   {
+    "id": "lemonde-mendras"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-ca-1971",
+  "date": "1971-1981",
+  "annee": 1971,
+  "fait": "Lutte du Larzac",
+  "question": "Que montre la chronologie du Larzac ?",
+  "attendus": [
+   "28 octobre 1971 : annonce de l'extension du camp",
+   "Dix ans de lutte",
+   "1981 : abandon"
+  ],
+  "portee": "Des paysans deviennent les acteurs d'une cause nationale. La lutte dépasse la borne : dites pourquoi vous l'arrêtez là.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "swarthmore-larzac"
+   }
+  ],
+  "priorite": 1
+ }
+]

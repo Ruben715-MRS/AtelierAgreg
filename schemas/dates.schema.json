@@ -78,6 +78,9 @@
           1,
           2
         ]
+      },
+      "annee": {
+        "type": "integer"
       }
     }
   },

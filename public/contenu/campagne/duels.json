@@ -1,0 +1,131 @@
+[
+ {
+  "id": "du-ca-politisation",
+  "sujet": "Quand et comment les paysans entrent-ils en politique ?",
+  "auteurs": [
+   "a-agulhon",
+   "a-weber-e",
+   "a-marache",
+   "a-corbin"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-agulhon",
+     "a-weber-e"
+    ],
+    "tension": "Avant 1851 par la sociabilité, ou après 1870 par la nation.",
+    "arguments": [
+     "Agulhon montre un Var républicain dès la IIe République.",
+     "Weber situe entre 1870 et 1914 l'intégration des campagnes, par la route, l'école et l'armée."
+    ],
+    "depassement": "Les deux terrains diffèrent. La chronologie de la politisation est régionale. Weber écrit après Agulhon : il ne peut pas être « corrigé » par le livre de 1970."
+   },
+   {
+    "auteurs": [
+     "a-weber-e",
+     "a-marache"
+    ],
+    "tension": "L'école et l'armée, ou les comices et les cafés.",
+    "arguments": [
+     "Weber insiste sur les institutions venues du centre.",
+     "Marache ajoute les moyens indirects, où l'on apprend à débattre, voter et s'organiser."
+    ],
+    "depassement": "Une institution nationale n'agit que par des lieux locaux."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-ca-paysans",
+  "sujet": "Les paysans ont-ils disparu ?",
+  "auteurs": [
+   "a-mendras",
+   "a-mayaud",
+   "a-debatisse",
+   "a-corbin"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-mendras",
+     "a-mayaud"
+    ],
+    "tension": "La fin d'une civilisation immobile, ou la longue souplesse des petits.",
+    "arguments": [
+     "Mendras oppose l'état de paysan au métier d'agriculteur.",
+     "Mayaud montre une petite exploitation déjà ouverte au marché au XIXe siècle."
+    ],
+    "depassement": "S'il n'y a jamais eu de paysan hors du marché, sa fin est moins une rupture qu'une accélération."
+   },
+   {
+    "auteurs": [
+     "a-mendras",
+     "a-debatisse"
+    ],
+    "tension": "Une perte, ou une conquête.",
+    "arguments": [
+     "Mendras voit s'effacer un genre de vie.",
+     "Debatisse raconte une révolution voulue par de jeunes agriculteurs."
+    ],
+    "depassement": "La même transformation a ses gagnants et ses absents : demander qui parle."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-ca-industrie",
+  "sujet": "Les campagnes sont-elles en retard sur l'industrie ?",
+  "auteurs": [
+   "a-mendels",
+   "a-mayaud",
+   "a-brelot",
+   "a-weber-e"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-mendels",
+     "a-mayaud"
+    ],
+    "tension": "Une étape vers l'usine, ou un équilibre durable.",
+    "arguments": [
+     "Mendels voit dans l'industrie rurale une première phase de l'industrialisation.",
+     "Mayaud étudie des exploitations pluriactives qui durent pour elles-mêmes."
+    ],
+    "depassement": "Selon les lieux, la même activité conduit à l'usine ou permet de l'éviter."
+   },
+   {
+    "auteurs": [
+     "a-brelot",
+     "a-weber-e"
+    ],
+    "tension": "Une campagne productrice, ou une campagne à désenclaver.",
+    "arguments": [
+     "Brelot montre une ferme qui fabrique et vend des outils.",
+     "Weber décrit des campagnes longtemps à l'écart du marché et de la nation."
+    ],
+    "depassement": "Changer d'échelle : la Franche-Comté n'est pas le Massif central."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]

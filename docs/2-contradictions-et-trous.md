@@ -44,13 +44,26 @@ Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelle
 
 | Contenu | Constat | Statut |
 |---|---|---|
-| Bornes de la question Amériques | Programme officiel de géographie : **années 1550**. Une page de la bibliothèque de Paris 1 indique 1560 : ne pas la suivre | Vérifié |
-| Nassau gouverne le Brésil hollandais de 1630 à 1654 | Il gouverne de 1637 à 1644 ; 1630-1654 est la durée de la présence hollandaise | À vérifier |
+| Bornes de la question Amériques | Programme officiel de géographie : **années 1550**. L'agrégation d'histoire part des années 1560 : garder 1550, et savoir justifier l'écart | Vérifié |
+| Nassau gouverne le Brésil hollandais de 1630 à 1654 | Il gouverne de 1637 à 1644 ; 1630-1654 est la durée de la présence hollandaise | Vérifié au lot 3 |
 | Weber « corrigé » par Agulhon | Impossible dans ce sens : Agulhon publie en 1970, Weber en 1976 | Dates concordantes dans les notes |
 | Hau'ofa en accroche | À garder comme auteur, à éviter comme ouverture | Vérifié (R26 p. 15) |
 | L'Indopacifique comme cadre du sujet | Le programme l'exclut | Vérifié |
-| Maryland, Nouvelle-Amsterdam | Dates approximatives | À vérifier au lot 3 |
+| Nouvelle-Amsterdam | Installation dès 1624, vérifiée ; prise anglaise de 1664 non contrôlée, et hors bornes | En partie vérifié |
 | Noms mal écrits dans le programme : « Limmonier », « Staszack » | Limonier, Staszak | À vérifier |
+
+### Amériques et Campagne, contrôlés au lot 3
+
+| Contenu | Constat | Statut |
+|---|---|---|
+| Compagnie hollandaise des Indes occidentales « 1624 » | Fondée en **1621**. 1624 est la prise de Salvador de Bahia | Vérifié |
+| Monopole de « Cadix » | **Séville** pour toute la période du programme | Vérifié |
+| Effondrement de « 90 % » de la population autochtone | Ordre de grandeur discuté : jusqu'à 95 % en un siècle selon certains travaux, avec de fortes différences de lieu. David Jones refuse l'explication par les seuls virus | Vérifié, à nuancer |
+| « Le jury sanctionne le mot génocide » | Absent des rapports lus | Sans source, écarté |
+| Actes de navigation anglais | Le premier date de **1651** | Vérifié |
+| Weber « corrigé » par Agulhon (1970) | Le livre d'Agulhon précède celui de Weber (1976). Agulhon a en revanche contesté Weber ensuite | Vérifié |
+| 75 % de ruraux en 1846 | Exact : 75,6 % | Vérifié |
+| Morts de Narbonne, juin 1907 | De cinq à sept selon les auteurs : donner la fourchette | Vérifié |
 
 ### État et Pacifique, contrôlés au lot 2
 
@@ -93,10 +106,10 @@ Pacifique 43, Amériques 51, Campagne 43, Santé 36, État 35, France 24, plus u
 ## 5. Trous
 
 1. **France** : la question la plus pauvre partout. C'est une question nouvelle, donc un risque.
-2. **Amériques** : aucune lettre de cadrage dans le programme officiel, qui ne donne que l'intitulé. Repli : bibliographie d'été de Paris 1 (lue).
+2. **Amériques** : aucune lettre de cadrage dans le programme officiel, qui ne donne que l'intitulé. Repli : lettre de cadrage de l'agrégation d'histoire (lue, bornes 1560-1660) et bibliographie d'été de Paris 1 (lue).
 3. **Santé hors de France** : exemples rares et sans source.
 4. **Croquis** : aucun modèle dans les notes, alors que c'est décisif.
-5. **Campagne** : auteurs cités par le jury et absents des notes (Hubscher, Marache, Knittel, Brelot, Mendels), ainsi que les témoins (Nadaud, Émilie Carles, Grenadou, Hélias).
+5. **Campagne** : auteurs cités par le jury et absents des notes (Hubscher, Marache, Knittel, Brelot, Mendels), ainsi que les témoins (Nadaud, Émilie Carles, Grenadou, Hélias). Au lot 3, Hubscher, Marache, Brelot, Mendels et Nadaud sont entrés dans l'application, plusieurs par le seul rapport du jury : la fiche le dit.
 
 ## 6. Sources non lues
 
@@ -107,6 +120,8 @@ Pacifique 43, Amériques 51, Campagne 43, Santé 36, État 35, France 24, plus u
 
 ## Liens
 
+- Lettre de cadrage Amériques (agrégation d'histoire, p. 5-9) : https://www.devenirenseignant.gouv.fr/media/20305/download
+- Autres liens Amériques et Campagne : dans chaque fiche de l'application
 - Bougainville : https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote
 - Salomon : https://www.abc.net.au/news/2026-11-24/china-solomon-islands-security-pact-australia/107421976
 - Nouvelle-Calédonie : https://lcp.fr/actualites/nouvelle-caledonie-l-assemblee-nationale-rejette-le-projet-de-loi-constitutionnelle

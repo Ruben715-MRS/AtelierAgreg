@@ -9,9 +9,10 @@ const lire = chemin => JSON.parse(readFileSync(join(racine, chemin), 'utf8'));
 
 export function charger() {
   const index = lire('public/contenu/index.json');
-  const contenu = Object.fromEntries([...index.communs, ...index.parQuestion].map(t => [t, []]));
+  const contenu = Object.fromEntries([...index.communs, ...index.parQuestion, ...index.histoire].map(t => [t, []]));
   for (const t of index.communs) contenu[t] = lire(`public/contenu/${t}.json`);
   for (const q of index.questions) for (const t of index.parQuestion) contenu[t].push(...lire(`public/contenu/${q.dossier}/${t}.json`));
+  for (const q of index.questions.filter(q => q.matiere === 'histoire')) for (const t of index.histoire) contenu[t].push(...lire(`public/contenu/${q.dossier}/${t}.json`));
   return contenu;
 }
 

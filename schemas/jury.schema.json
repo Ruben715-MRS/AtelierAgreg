@@ -23,7 +23,8 @@
         "type": "string",
         "enum": [
           "composition",
-          "dossier"
+          "dossier",
+          "histoire"
         ]
       },
       "etape": {
@@ -39,7 +40,9 @@
           "corpus",
           "reponse",
           "organisation",
-          "graphique"
+          "graphique",
+          "periode",
+          "historiographie"
         ]
       },
       "critere": {

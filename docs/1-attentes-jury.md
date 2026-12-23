@@ -55,6 +55,8 @@ Les autres croquis restent possibles mais ne la remplacent pas.
 - L'historiographie est « un critère majeur d'évaluation » (R25 p. 45) : elle sert la démonstration, elle n'est pas une liste.
 - Exemples datés et localisés, témoignages et sources, libellé lu mot à mot (en 2026 : « travailler », et non « le travail »).
 - Troisième partie aussi nourrie que les autres.
+- Dans l'application, 13 critères sourcés propres à cette épreuve. Différences avec la composition de géographie : bornes et césures à justifier, débat d'historiens, exemples datés ; pas de croquis demandé par l'application.
+- Cadrage : le programme de géographie donne l'intitulé seul pour les Amériques. La lettre de l'agrégation d'**histoire** sert de meilleur appui disponible, mais elle part des années 1560, et non 1550. Elle ne lie pas le jury de géographie.
 
 ## 5. Sujets réellement tombés
 

@@ -1,22 +1,24 @@
 import { h, bouton, champ, lien, segments, remplacer } from '../dom.mjs';
-import { contenu, trouver, question } from '../contenu.mjs';
+import { contenu, trouver, question, estHistoire } from '../contenu.mjs';
 import { lister, garder } from '../magasin.mjs';
-import { ETAPES, avancement, etapeSuivante, estFini, ETAPES_DOSSIER, avancementDossier, etapeSuivanteDossier, estFiniDossier, dossierId } from '../programme.mjs';
+import { etapesDe, avancement, etapeSuivante, estFini, ETAPES_DOSSIER, avancementDossier, etapeSuivanteDossier, estFiniDossier, dossierId } from '../programme.mjs';
 import { enClair } from '../dates.mjs';
 import { provenance } from '../morceaux.mjs';
+import { periodeVide } from './exercices.mjs';
 
 const memo = { question: null };
 
 export function creerTravail(sujet, intitule, questionId) {
+  const histoire = estHistoire(sujet?.questionId ?? questionId);
   return garder({
     id: `travail-${Date.now().toString(36)}`, type: 'travail', sujetId: sujet?.id ?? null, questionId: sujet?.questionId ?? questionId ?? null, intitule: sujet?.intitule ?? intitule, cree: Date.now(),
-    termes: '', contexte: '', problematique: '', conclusion: '', croquis: [], evaluation: {},
+    termes: '', contexte: '', problematique: '', conclusion: '', croquis: [], evaluation: {}, ...(histoire && { matiere: 'histoire', periode: periodeVide(), debat: '' }),
     parties: [1, 2, 3].map(() => ({ titre: '', transition: '', sousParties: [1, 2].map(() => ({ titre: '', exemples: [] })) })),
   });
 }
 const ouvrirTravail = w => { location.hash = `#/travail/${w.id}/${etapeSuivante(w)}`; };
 const bilan = (fini, etapes, a, mot) => fini ? mot : `${etapes.filter(e => a[e.id]).length} étape(s) sur ${etapes.length}`;
-const resume = w => bilan(estFini(w), ETAPES, avancement(w), 'Plan évalué');
+const resume = w => bilan(estFini(w), etapesDe(w), avancement(w), 'Plan évalué');
 const resumeDossier = w => bilan(estFiniDossier(w), ETAPES_DOSSIER, avancementDossier(w), 'Dossier évalué');
 const origine = s => s.nature === 'tombe' ? `Tombé en ${s.session}` : 'Sujet proposé';
 const ligne = (href, titre, detail) => h('li', {}, h('a', { href }, h('strong', {}, titre), h('span', { class: 'discret' }, detail)));
@@ -31,7 +33,7 @@ export function composer() {
   const sujets = h('div', { class: 'bloc-liste' });
   const dessiner = () => {
     const l = contenu.sujets.filter(s => s.questionId === memo.question), tombes = l.filter(s => s.nature === 'tombe');
-    remplacer(sujets, h('p', { class: 'aide' }, tombes.length ? "Un sujet réellement tombé en 2026, avec les pistes du rapport. Les autres sont proposés par l'application, à partir du programme."
+    remplacer(sujets, estHistoire(memo.question) && h('p', {}, 'Composition d\'histoire : la périodisation y remplace le croquis, et les critères sont ceux de cette épreuve.'), h('p', { class: 'aide' }, tombes.length ? "Un sujet réellement tombé en 2026, avec les pistes du rapport. Les autres sont proposés par l'application, à partir du programme."
       : "Aucun sujet de composition sur cette question n'a été trouvé dans les sessions consultées. Ceux-ci sont proposés par l'application, à partir du programme."),
     h('ul', { class: 'liste' }, [...tombes, ...l.filter(s => s.nature !== 'tombe')].map(s => ligne(`#/sujet/${s.id}`, s.intitule, `${origine(s)}${s.guide ? ', avec un exemple de traitement' : ''}`))));
   };

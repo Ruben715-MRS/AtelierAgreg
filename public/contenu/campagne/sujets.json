@@ -1,0 +1,407 @@
+[
+ {
+  "id": "s-ca-travailler",
+  "epreuve": "histoire",
+  "nature": "tombe",
+  "intitule": "Travailler dans les campagnes françaises (1815-années 1970)",
+  "pourquoi": "Composition d'histoire, session 2026. Le rapport lui consacre onze pages.",
+  "termes": [
+   "Travailler : un verbe, donc un acte vécu ; qui, pour qui, avec qui, où, comment ?",
+   "Dans les campagnes : pas seulement aux champs",
+   "Campagnes, au pluriel : régions, reliefs, tailles d'exploitation"
+  ],
+  "piege": "Traiter « le travail », ou réduire les campagnes aux paysans.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sujet-hist-2026"
+   },
+   {
+    "id": "r26",
+    "page": 44
+   },
+   {
+    "id": "r26",
+    "page": 45
+   }
+  ],
+  "session": 2026,
+  "lien": "https://www.devenirenseignant.gouv.fr/media/20596/download",
+  "guide": {
+   "avertissement": "Résumé du corrigé du jury 2026 (p. 45 à 54). Les titres et le choix des exemples sont de l'application.",
+   "contexte": [
+    "Entrer par une scène de travail datée : la veillée, un atelier, un chantier de moisson.",
+    "Dire que travailler dit une place dans la société, autant qu'un revenu.",
+    "Poser d'emblée les phases et ce qui les sépare."
+   ],
+   "problematiques": [
+    {
+     "texte": "En quoi travailler devient-il, de 1815 aux années 1970, une affaire moins collective et plus spécialisée ?",
+     "force": "Donne un fil et une évolution. Suit la conclusion du jury.",
+     "risque": "Peut idéaliser l'entraide du XIXe siècle."
+    },
+    {
+     "texte": "Travailler dans les campagnes, est-ce travailler la terre ?",
+     "force": "Fait entrer artisans, ouvriers et services.",
+     "risque": "Risque d'oublier les conditions de travail."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Un plan chronologique, en trois temps",
+     "parties": [
+      {
+       "titre": "Travailler ensemble (1815 - années 1880)",
+       "idee": "Tous travaillent, partout, tout le temps, et rarement à une seule activité.",
+       "sousParties": [
+        {
+         "titre": "Compléter la terre",
+         "exemples": [
+          "e-ca-nans",
+          "e-ca-morez"
+         ]
+        },
+        {
+         "titre": "Partir pour revenir",
+         "exemples": [
+          "e-ca-creuse"
+         ]
+        },
+        {
+         "titre": "Travailler au village",
+         "exemples": [
+          "e-ca-montbarrey",
+          "e-ca-pinagot"
+         ]
+        }
+       ],
+       "transition": "Les crises des années 1880 poussent à choisir : partir, se spécialiser, s'organiser."
+      },
+      {
+       "titre": "Travailler dans un monde en crise (années 1880 - 1945)",
+       "idee": "Des campagnes plus agricoles, puis deux guerres.",
+       "sousParties": [
+        {
+         "titre": "Se défendre contre la crise",
+         "exemples": [
+          "e-ca-phylloxera",
+          "e-ca-midi-1907"
+         ]
+        },
+        {
+         "titre": "Remplacer les bras",
+         "exemples": [
+          "e-ca-picardie",
+          "e-ca-femmes-14"
+         ]
+        },
+        {
+         "titre": "Produire sous contrainte",
+         "exemples": [
+          "e-ca-marche-noir"
+         ]
+        }
+       ],
+       "transition": "La pénurie de 1945 donne au pays une raison de changer de modèle."
+      },
+      {
+       "titre": "Travailler autrement (1945 - années 1970)",
+       "idee": "La « révolution silencieuse » change les gestes et réduit le nombre de travailleurs.",
+       "sousParties": [
+        {
+         "titre": "Une bascule technique",
+         "exemples": [
+          "e-ca-farrebique",
+          "e-ca-tracteurs",
+          "e-ca-mais"
+         ]
+        },
+        {
+         "titre": "Travailler à la campagne sans la terre",
+         "exemples": [
+          "e-ca-mayenne"
+         ]
+        },
+        {
+         "titre": "Refuser une partie du modèle",
+         "exemples": [
+          "e-ca-larzac"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "periodisation": "p-ca-travailler",
+   "auteurs": [
+    "a-mayaud",
+    "a-mendras",
+    "a-hubscher"
+   ]
+  }
+ },
+ {
+  "id": "s-ca-politique",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Les campagnes et la politique en France (1815-années 1970)",
+  "pourquoi": "Le programme cite politisation, révoltes, luttes et vote.",
+  "termes": [
+   "Les campagnes : des territoires et des groupes, jamais un électeur unique",
+   "Et : la politique vient-elle aux campagnes, ou en vient-elle ?",
+   "Politique : élections, mais aussi usages, impôts, prix, terre"
+  ],
+  "piege": "Une histoire électorale, ou l'image de paysans conservateurs par nature.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Une accroche datée : en 1829, en Ariège, des hommes déguisés en femmes chassent les gardes forestiers. Folklore ou politique ?",
+    "La politique ne se limite pas au vote : usages, prix et terre en relèvent.",
+    "Un débat d'historiens commande la chronologie : Agulhon et Weber."
+   ],
+   "problematiques": [
+    {
+     "texte": "Les campagnes reçoivent-elles la politique de l'extérieur, ou la produisent-elles ?",
+     "force": "Pose le débat par le haut ou par le bas. Traverse toute la période.",
+     "risque": "Peut enfermer dans une alternative : prévoir les échanges."
+    },
+    {
+     "texte": "Comment des communautés locales deviennent-elles un groupe qui parle à l'État ?",
+     "force": "Donne une évolution nette, jusqu'aux syndicats.",
+     "risque": "Laisse de côté ceux que ces organisations ne représentent pas."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Un plan chronologique, en trois temps",
+     "parties": [
+      {
+       "titre": "Défendre la communauté (1815 - 1851)",
+       "idee": "La politique passe par les usages, l'Église et la sociabilité.",
+       "sousParties": [
+        {
+         "titre": "Défendre la forêt",
+         "exemples": [
+          "e-ca-demoiselles"
+         ]
+        },
+        {
+         "titre": "Se disputer la voix du village",
+         "exemples": [
+          "e-ca-cloches"
+         ]
+        },
+        {
+         "titre": "Devenir républicain",
+         "exemples": [
+          "e-ca-var"
+         ]
+        }
+       ],
+       "transition": "L'insurrection de 1851 est écrasée, mais le village a pris l'habitude de la politique."
+      },
+      {
+       "titre": "Entrer dans la nation (années 1850 - 1914)",
+       "idee": "L'État demande et donne. On apprend à lui parler.",
+       "sousParties": [
+        {
+         "titre": "Demander une loi",
+         "exemples": [
+          "e-ca-midi-1907"
+         ]
+        },
+        {
+         "titre": "Répondre à une crise nationale",
+         "exemples": [
+          "e-ca-phylloxera"
+         ]
+        }
+       ],
+       "transition": "La guerre et la crise renforcent les organisations."
+      },
+      {
+       "titre": "Peser quand on devient minoritaire (1914 - années 1970)",
+       "idee": "Moins nombreux, mieux organisés, plus divisés.",
+       "sousParties": [
+        {
+         "titre": "La guerre comme épreuve politique",
+         "exemples": [
+          "e-ca-femmes-14",
+          "e-ca-marche-noir"
+         ]
+        },
+        {
+         "titre": "Contester à la fin de la période",
+         "exemples": [
+          "e-ca-larzac"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "periodisation": "p-ca-politique",
+   "auteurs": [
+    "a-agulhon",
+    "a-weber-e",
+    "a-marache"
+   ]
+  }
+ },
+ {
+  "id": "s-ca-ouverture",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "L'ouverture des campagnes françaises (1815-années 1970)",
+  "pourquoi": "Le programme parle de désenclavement et de circulation des hommes, des biens et des informations.",
+  "termes": [
+   "Ouverture : à quoi, par qui, voulue ou subie ?",
+   "Existait-il des campagnes fermées ?",
+   "Chemin de fer, école, guerre, télévision, marché commun"
+  ],
+  "piege": "Un récit du progrès apporté par la ville.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   }
+  ]
+ },
+ {
+  "id": "s-ca-femmes",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Les femmes dans les campagnes françaises (1815-années 1970)",
+  "pourquoi": "Le genre est demandé par le programme, et le jury corrige l'idée d'une émancipation par la guerre.",
+  "termes": [
+   "Les femmes, au pluriel : fermière, servante, ouvrière, institutrice, religieuse",
+   "Dans les campagnes : ferme, village, usine, marché",
+   "Travail, corps, éducation, départs"
+  ],
+  "piege": "Un tableau immobile du XIXe siècle, puis une libération soudaine.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ]
+ },
+ {
+  "id": "s-ca-croire",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Croire et pratiquer dans les campagnes françaises (1815-années 1970)",
+  "pourquoi": "Le programme cite le recul et les transformations des pratiques religieuses.",
+  "termes": [
+   "Croire : une conviction. Pratiquer : des gestes, seuls ou ensemble",
+   "Des géographies très différentes selon les régions",
+   "Cloches, processions, JAC"
+  ],
+  "piege": "Un déclin régulier et général.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ]
+ },
+ {
+  "id": "s-ca-nature",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Les campagnes françaises et leur environnement (1815-années 1970)",
+  "pourquoi": "Tambora ouvre la question, le ministère de l'environnement la ferme.",
+  "termes": [
+   "Environnement : milieu, ressource, danger, paysage",
+   "Leur : qui possède, qui utilise, qui protège ?",
+   "Forêts, vignes, remembrement, parcs"
+  ],
+  "piege": "Projeter l'écologie actuelle sur 1815.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ]
+ },
+ {
+  "id": "s-ca-ville",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Campagnes et villes en France (1815-années 1970)",
+  "pourquoi": "Le programme rappelle que les campagnes ne peuvent être dissociées des espaces urbains.",
+  "termes": [
+   "Et : échanges, dépendance, mépris, imitation",
+   "Petites villes, entre les deux",
+   "Migrations de retour et néo-ruraux"
+  ],
+  "piege": "Deux blocs opposés, avec un exode à sens unique.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 20
+   },
+   {
+    "id": "odt-rural"
+   }
+  ]
+ },
+ {
+  "id": "s-ca-guerres",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Les campagnes françaises et la guerre (1815-années 1970)",
+  "pourquoi": "Le programme relie conscription, guerres et sentiment national.",
+  "termes": [
+   "La guerre : 1870, 1914, 1940, et les guerres coloniales vues du village",
+   "Et : subir, nourrir, combattre, se souvenir",
+   "1815 : retour des soldats de l'Empire"
+  ],
+  "piege": "Un récit militaire, sans le village.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   },
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ]
+ }
+]

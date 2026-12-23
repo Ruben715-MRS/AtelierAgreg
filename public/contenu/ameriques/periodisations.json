@@ -1,0 +1,197 @@
+[
+ {
+  "id": "p-am-travail",
+  "sujet": "Travailler dans les Amériques, années 1550 – années 1660",
+  "debut": {
+   "date": "1549-1550",
+   "argument": "Le service personnel dû par les Indiens de l'encomienda est interdit : il faut trouver d'autres façons de contraindre."
+  },
+  "fin": {
+   "date": "Années 1660",
+   "argument": "Le travail forcé des Africains structure déjà le Brésil et gagne les Antilles, pas encore la Virginie."
+  },
+  "cesures": [
+   {
+    "date": "1572",
+    "titre": "Mita et amalgame à Potosí",
+    "force": "L'État organise le travail autochtone à grande échelle. La production d'argent en dépend.",
+    "risque": "Date andine : justifier son poids pour le reste du continent."
+   },
+   {
+    "date": "Années 1620-1640",
+    "titre": "Tabac, engagés, puis sucre et captifs africains aux Antilles",
+    "force": "De nouvelles colonies reprennent et transforment le modèle de la plantation.",
+    "risque": "Le Brésil sucrier est plus ancien : le dire."
+   }
+  ],
+  "piege": "Une seule chronologie pour toutes les Amériques. Dire où la césure vaut, et où elle ne vaut pas.",
+  "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   },
+   {
+    "id": "loc-potosi"
+   },
+   {
+    "id": "ebsco-barbade"
+   }
+  ]
+ },
+ {
+  "id": "p-am-rivalites",
+  "sujet": "Empires et rivalités dans les Amériques, années 1550 – années 1660",
+  "debut": {
+   "date": "Années 1550",
+   "argument": "Les Français tentent de s'installer au Brésil : la domination ibérique est contestée d'emblée."
+  },
+  "fin": {
+   "date": "1660-1663",
+   "argument": "Partage des Petites Antilles, puis reprise en main de la Nouvelle-France par le roi : on passe de l'implantation à la rivalité entre empires."
+  },
+  "cesures": [
+   {
+    "date": "1607-1608",
+    "titre": "Jamestown et Québec",
+    "force": "Premières implantations anglaise et française qui durent. Avant, les échecs dominent.",
+    "risque": "Ces colonies sont minuscules : leur importance se voit surtout après coup."
+   },
+   {
+    "date": "1621",
+    "titre": "Création de la WIC",
+    "force": "Les Hollandais portent la guerre dans l'empire ibérique, au Brésil, en Afrique et dans la Caraïbe.",
+    "risque": "Césure européenne : ajouter ce que font les nations autochtones."
+   },
+   {
+    "date": "1640-1641",
+    "titre": "Fin de l'union ibérique, prise de Luanda",
+    "force": "L'ensemble formé en 1580 se défait, et les alliances changent.",
+    "risque": "Les Hollandais restent à Recife jusqu'en 1654."
+   }
+  ],
+  "piege": "Un récit de batailles entre Européens. La Huronie (1649) et Curalaba (1598) sont aussi des dates de rivalités.",
+  "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   },
+   {
+    "id": "mch-expansion"
+   },
+   {
+    "id": "ebsco-bresil"
+   },
+   {
+    "id": "ebsco-luanda"
+   }
+  ]
+ },
+ {
+  "id": "p-am-autochtones",
+  "sujet": "Les Autochtones face à la colonisation, années 1550 – années 1660",
+  "debut": {
+   "date": "Années 1550",
+   "argument": "Après la conquête, l'Amérique hispanique se stabilise et les mines s'organisent. Votre programme part de là."
+  },
+  "fin": {
+   "date": "Années 1660",
+   "argument": "L'emprise est acquise presque partout où les Européens ont pris pied : traité de 1660, gouvernement royal en Nouvelle-France en 1663."
+  },
+  "cesures": [
+   {
+    "date": "1598",
+    "titre": "Curalaba",
+    "force": "Les Mapuches imposent une frontière à l'empire espagnol.",
+    "risque": "Un cas chilien : le relier à d'autres marges."
+   },
+   {
+    "date": "Début du XVIIe siècle",
+    "titre": "Lente reprise démographique en Amérique hispanique, choc au Nord-Est",
+    "force": "Les rythmes s'inversent : reprise ici, effondrement là.",
+    "risque": "Reprise lente et inégale : rester prudent sur les chiffres."
+   },
+   {
+    "date": "1649",
+    "titre": "Destruction de la Huronie",
+    "force": "Une guerre entre nations autochtones redessine l'intérieur du continent.",
+    "risque": "Ne pas l'expliquer par le seul commerce européen."
+   }
+  ],
+  "piege": "« Face à » ne veut pas dire seulement « contre » : alliance, conversion, fuite et commerce comptent aussi.",
+  "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   },
+   {
+    "id": "memoria-arauco"
+   },
+   {
+    "id": "ebsco-castor"
+   }
+  ]
+ },
+ {
+  "id": "p-am-circulations",
+  "sujet": "Circuler dans les Amériques et vers elles, années 1550 – années 1660",
+  "debut": {
+   "date": "1564-1565",
+   "argument": "Les routes régulières se mettent en place, jusqu'au Pacifique avec le retour de Manille."
+  },
+  "fin": {
+   "date": "1651-1663",
+   "argument": "Les Actes de navigation anglais ferment un empire commercial : une autre organisation commence."
+  },
+  "cesures": [
+   {
+    "date": "1580",
+    "titre": "Union des couronnes ibériques",
+    "force": "Quatre continents relèvent d'un même roi. Les réseaux portugais livrent des captifs aux Indes espagnoles.",
+    "risque": "Union des couronnes ne veut pas dire fusion des empires."
+   },
+   {
+    "date": "Années 1640",
+    "titre": "Français et Anglais organisent leur propre traite",
+    "force": "Les circulations se diversifient et la part des migrations forcées augmente.",
+    "risque": "Débuts modestes, dit la lettre de cadrage d'histoire."
+   }
+  ],
+  "piege": "Oublier que beaucoup circulent sous la contrainte, et que d'autres restent.",
+  "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   },
+   {
+    "id": "ebsco-galion"
+   },
+   {
+    "id": "acte-1651"
+   }
+  ]
+ }
+]

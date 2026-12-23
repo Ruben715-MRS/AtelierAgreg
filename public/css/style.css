@@ -84,7 +84,11 @@ legend { padding: 0; }
 .coche { display: flex; gap: .7rem; align-items: flex-start; padding: .55rem 0; min-height: 44px; cursor: pointer; }
 input[type=checkbox] { flex: none; width: 1.35rem; height: 1.35rem; margin: .1rem 0 0; accent-color: var(--eau); }
 .segments div, .trois { display: flex; background: var(--creux); border-radius: var(--rayon); padding: 3px; }
-.segments label, .trois label { flex: 1; position: relative; }
+.segments .nombreux { display: grid; grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 700px) { .segments .nombreux { display: flex; } }
+.segments label { flex: 1 1 auto; position: relative; }
+.segments span { padding-inline: .7rem; }
+.trois label { flex: 1; position: relative; }
 .segments input, .trois input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
 .segments span, .trois span { display: grid; place-items: center; min-height: 42px; border-radius: 8px; font-size: .96rem; }
 .segments input:checked + span, .trois input:checked + span { background: var(--page); color: var(--eau); font-weight: 650; box-shadow: 0 0 0 1px var(--filet); }
@@ -259,3 +263,19 @@ dialog::backdrop { background: rgb(8 18 24 / .5); }
   #avis { bottom: 1.5rem; }
 }
 @media print { #onglets, .barre, .chrono, .actions { display: none; } }
+
+/* Exercices d'histoire */
+.ecarte { gap: 1.6rem; }
+.ecarte section { display: grid; gap: .5rem; }
+.datation { border-top: 1px solid var(--filet); }
+.datation label { display: grid; grid-template-columns: minmax(0, 1fr) 5.5rem; gap: 1rem; align-items: center; padding: .7rem 0; border-bottom: 1px solid var(--filet); }
+.datation input { text-align: center; font-variant-numeric: tabular-nums; }
+.frise { list-style: none; padding: 0; margin-left: .4rem; border-left: 1px solid var(--encre); }
+.frise > li { position: relative; margin: 0; padding: 0 0 1.4rem 1.3rem; display: grid; gap: .2rem; }
+.frise > li::before { content: ""; position: absolute; left: -6px; top: .5rem; width: 11px; height: 11px; border: 1px solid var(--encre); border-radius: 50%; background: var(--fond); }
+.frise > .juste::before { background: var(--encre); }
+.frise > li > div { display: grid; gap: .3rem; }
+.annee { font-family: var(--titre); font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.verdict { color: var(--gris); }
+.cesure:first-of-type { border-top: 0; }
+@media (min-width: 700px) { .frise > li { grid-template-columns: 9rem minmax(0, 1fr); gap: 1rem; } }

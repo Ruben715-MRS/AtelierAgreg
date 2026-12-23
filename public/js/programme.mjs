@@ -6,6 +6,13 @@ export const ETAPES = [
   { id: 'croquis', titre: 'Croquis' }, { id: 'evaluation', titre: 'Évaluation' }, { id: 'correction', titre: 'Correction' },
 ];
 
+// En histoire, la périodisation remplace le croquis et précède la problématique.
+export const ETAPES_HISTOIRE = [
+  { id: 'analyse', titre: 'Analyse' }, { id: 'periode', titre: 'Périodisation' }, { id: 'problematique', titre: 'Problématique' },
+  { id: 'plan', titre: 'Plan' }, { id: 'evaluation', titre: 'Évaluation' }, { id: 'correction', titre: 'Correction' },
+];
+export const etapesDe = w => w.matiere === 'histoire' ? ETAPES_HISTOIRE : ETAPES;
+
 export const ETAPES_DOSSIER = [
   { id: 'corpus', titre: 'Corpus' }, { id: 'presentation', titre: 'Présentation' }, { id: 'questions', titre: 'Questions' },
   { id: 'graphique', titre: 'Graphique' }, { id: 'evaluation', titre: 'Évaluation' }, { id: 'correction', titre: 'Correction' },
@@ -15,6 +22,7 @@ const rempli = t => (t ?? '').trim().length > 0;
 export function avancement(w) {
   return {
     analyse: rempli(w.termes),
+    periode: (w.periode?.cesures ?? []).some(c => rempli(c.date) && rempli(c.raison)),
     problematique: rempli(w.problematique),
     plan: (w.parties ?? []).filter(p => rempli(p.titre) && (p.sousParties ?? []).filter(s => rempli(s.titre)).length >= 2).length >= 2,
     croquis: (w.croquis ?? []).some(croquisPret),
@@ -22,7 +30,7 @@ export function avancement(w) {
     correction: Boolean(w.copieLe),
   };
 }
-export const etapeSuivante = w => { const a = avancement(w); return ETAPES.find(e => !a[e.id])?.id ?? 'correction'; };
+export const etapeSuivante = w => { const a = avancement(w); return etapesDe(w).find(e => !a[e.id])?.id ?? 'correction'; };
 export const estFini = w => { const a = avancement(w); return a.plan && a.evaluation; };
 
 
@@ -55,10 +63,25 @@ export function choisirSujet(sujets, travaux, dossiers = [], travauxDossier = []
   return { sujet };
 }
 
+// Les exercices courts alternent : le type le moins fait, puis la question, puis l'exercice le moins fait.
+export function choisirExercice({ duels, duelsFaits, periodisations = [], periodisationsFaites = [], chronologies = [], chronologiesFaites = [] }) {
+  const genres = [
+    { titre: "Duel d'auteurs", faits: duelsFaits.map(f => f.duelId), liste: duels.map(d => ({ id: d.id, questionId: d.questionId, detail: d.sujet, lien: `#/duels/${d.id}` })) },
+    { titre: 'Chronologie', faits: chronologiesFaites.map(f => f.questionId), liste: chronologies.map(q => ({ id: q.id, questionId: q.id, detail: q.titre, but: 'Dater six faits de mémoire', lien: `#/chronologie/${q.id}` })) },
+    { titre: 'Périodisation', faits: periodisationsFaites.map(f => f.exerciceId), liste: periodisations.map(p => ({ id: p.id, questionId: p.questionId, detail: p.sujet, but: 'Bornes et césures, à justifier', lien: `#/periodisation/${p.id}` })) },
+  ].filter(g => g.liste.length);
+  const genre = genres.map((g, i) => ({ g, i })).sort((a, b) => a.g.faits.length - b.g.faits.length || a.i - b.i)[0]?.g;
+  if (!genre) return null;
+  const fois = id => genre.faits.filter(x => x === id).length;
+  const foisQuestion = q => genre.liste.filter(x => x.questionId === q).reduce((s, x) => s + fois(x.id), 0);
+  const x = genre.liste.map((x, i) => ({ x, i })).sort((a, b) => foisQuestion(a.x.questionId) - foisQuestion(b.x.questionId) || fois(a.x.id) - fois(b.x.id) || a.i - b.i)[0].x;
+  return { titre: genre.titre, detail: x.detail, but: x.but, lien: x.lien };
+}
+
 const SECONDES_PAR_CARTE = 75;
 
-export function programme({ minutes, dues, nouvelles, sujets, travaux, duels, duelsFaits, dossiers = [], travauxDossier = [] }) {
-  const min = { 20: { cartes: 10, sujet: 10 }, 45: { cartes: 15, duel: 10, sujet: 20 }, 90: { cartes: 20, sujet: 70 } }[minutes];
+export function programme({ minutes, dues, nouvelles, sujets, travaux, duels, duelsFaits, dossiers = [], travauxDossier = [], ...exercices }) {
+  const min = { 20: { cartes: 10, sujet: 10 }, 45: { cartes: 15, exercice: 10, sujet: 20 }, 90: { cartes: 20, sujet: 70 } }[minutes];
   const blocs = [];
   const nombre = Math.min(dues + nouvelles, Math.floor(min.cartes * 60 / SECONDES_PAR_CARTE));
   if (nombre) {
@@ -66,12 +89,8 @@ export function programme({ minutes, dues, nouvelles, sujets, travaux, duels, du
     const detail = [r && `${r} à revoir`, n && `${n} nouvelle${n > 1 ? 's' : ''}`].filter(Boolean).join(', ');
     blocs.push({ id: 'cartes', titre: 'Mémoire', detail, minutes: min.cartes, nombre, lien: `#/memoire/seance/${nombre}` });
   }
-  if (min.duel) {
-    const fois = id => duelsFaits.filter(d => d.duelId === id).length;
-    const foisQuestion = q => duels.filter(d => d.questionId === q).reduce((s, d) => s + fois(d.id), 0);
-    const duel = duels.map((d, i) => ({ d, i })).sort((a, b) => foisQuestion(a.d.questionId) - foisQuestion(b.d.questionId) || fois(a.d.id) - fois(b.d.id) || a.i - b.i)[0]?.d;
-    if (duel) blocs.push({ id: 'duel', titre: "Duel d'auteurs", detail: duel.sujet, minutes: min.duel, lien: `#/duels/${duel.id}` });
-  }
+  const exercice = min.exercice && choisirExercice({ duels, duelsFaits, ...exercices });
+  if (exercice) blocs.push({ id: 'exercice', minutes: min.exercice, ...exercice });
   const { travail, sujet, dossier, dossierEnCours } = choisirSujet(sujets, travaux, dossiers, travauxDossier);
   const nomEtape = (etapes, id) => `Étape suivante : ${etapes.find(e => e.id === id).titre.toLowerCase()}`;
   const bloc = x => blocs.push({ id: 'sujet', minutes: min.sujet, ...x });
@@ -79,9 +98,9 @@ export function programme({ minutes, dues, nouvelles, sujets, travaux, duels, du
     const id = dossier?.id ?? dossierId(dossierEnCours), suite = dossierEnCours ? etapeSuivanteDossier(dossierEnCours) : 'corpus';
     bloc({ titre: dossier ? 'Dossier' : 'Reprendre un dossier', detail: dossiers.find(d => d.id === id).intitule, but: dossier ? 'Lire et classer les documents' : nomEtape(ETAPES_DOSSIER, suite), lien: `#/dossier/${id}/${suite}` });
   } else if (travail) {
-    bloc({ titre: 'Reprendre une composition', detail: travail.intitule, but: nomEtape(ETAPES, etapeSuivante(travail)), lien: `#/travail/${travail.id}/${etapeSuivante(travail)}` });
+    bloc({ titre: 'Reprendre une composition', detail: travail.intitule, but: nomEtape(etapesDe(travail), etapeSuivante(travail)), lien: `#/travail/${travail.id}/${etapeSuivante(travail)}` });
   } else if (sujet) {
-    bloc({ titre: 'Composition', detail: sujet.intitule, but: minutes === 90 ? 'Plan détaillé, croquis et auto-évaluation' : minutes === 45 ? 'Termes et problématique' : 'Termes et problématique, au brouillon', lien: `#/sujet/${sujet.id}` });
+    bloc({ titre: 'Composition', detail: sujet.intitule, but: minutes === 90 ? (sujet.epreuve === 'histoire' ? 'Périodisation, plan détaillé et auto-évaluation' : 'Plan détaillé, croquis et auto-évaluation') : minutes === 45 ? 'Termes et problématique' : 'Termes et problématique, au brouillon', lien: `#/sujet/${sujet.id}` });
   }
   return blocs;
 }

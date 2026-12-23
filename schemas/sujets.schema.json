@@ -24,7 +24,8 @@
       "epreuve": {
         "type": "string",
         "enum": [
-          "composition"
+          "composition",
+          "histoire"
         ]
       },
       "nature": {
@@ -94,7 +95,6 @@
           "contexte",
           "problematiques",
           "plans",
-          "croquis",
           "auteurs"
         ],
         "additionalProperties": false,
@@ -270,6 +270,10 @@
               "pattern": "^a-"
             },
             "minItems": 1
+          },
+          "periodisation": {
+            "type": "string",
+            "pattern": "^p-"
           }
         }
       }

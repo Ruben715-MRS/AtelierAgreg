@@ -14,21 +14,29 @@
   - Croquis : un seul outil pour la composition et le dossier (informations, figurés, hiérarchie, légende, contrôle). Le dessin reste sur papier. Les croquis du lot 1 restent lisibles.
   - État et Pacifique : 54 notions, 22 auteurs, 16 dates, 37 exemples, 16 sujets, 6 duels. Deux sujets sont réellement tombés en 2026.
   - Programme du jour : varie les questions et propose un dossier pour deux compositions.
-- **Tests** : `npm test` (15 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
+- **Lot 3 (23 décembre 2026)** : histoire, Amériques et Campagne. Livré, **en attente de l'essai sur iPhone et iPad**.
+  - Composition d'histoire : analyse, périodisation, problématique et débat d'historiens, plan daté, évaluation sur 13 critères sourcés, texte de correction propre à l'épreuve. Pas de croquis.
+  - L'onglet « Duels » devient « Exercices » : duels, périodisation (8 sujets), chronologie (six dates de mémoire, les manquées reviennent d'abord).
+  - Amériques et Campagne : 48 notions, 18 auteurs, 31 dates, 41 exemples, 17 sujets, 6 duels. Un sujet est réellement tombé en 2026 ; 4 ont un exemple de traitement.
+  - Programme du jour : la séance de 45 minutes alterne duel, chronologie et périodisation.
+- **Tests** : `npm test` (18 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
 
-- Essai réel dans Safari des lots 1 et 2 : liste dans `docs/4-essai-et-installation.md`.
+- Essai réel dans Safari des lots 1, 2 et 3 : liste dans `docs/4-essai-et-installation.md`.
 
 ## À faire
 
-- Lot 3, 10-17 janvier : histoire (Amériques), Campagne
 - Lot 4, 18-24 janvier : France, localisations, tableau de bord
 - Gel des fonctions le 25 janvier
 
 ## À vérifier
 
-- 46 contenus marqués « à vérifier » dans l'application
+- 87 contenus marqués « à vérifier » dans l'application, dont 41 ajoutés au lot 3
+- Amériques : notions encomienda, patronage, engenho et habitation, seigneurie et capitainerie, bandeirantes ; traité de 1660 ; Nouvelle-Amsterdam ; Havard, Wachtel, Chaunu
+- Campagne : fermage et métayage ; film *Farrebique*
+- Amériques et Campagne : sujets proposés, exemples de traitement, duels et 7 périodisations sur 8 (raisonnements de l'application). Seule celle de « Travailler » vient du jury
+- Aucun manuel de concours lu sur les Amériques ni sur la Campagne
 - État : Raffestin (1993) et Laporte (2016), non lus ; notion « États faillis, fragiles, tampons »
 - Pacifique : Capdepuy et Staszak, non lus ; liste des alliés de Taïwan dans le Pacifique
 - Abandon du pacte chinois par les Salomon : annoncé par la presse, texte officiel non consulté

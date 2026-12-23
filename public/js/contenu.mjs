@@ -20,12 +20,17 @@ export async function chargerContenu() {
     const lots = await Promise.all(index.questions.map(async q => (await lireFichier(`${q.dossier}/${t}`)).map(x => ({ ...x, questionId: q.id }))));
     contenu[t] = lots.flat();
   }));
+  const histoire = index.questions.filter(q => q.matiere === 'histoire');
+  await Promise.all(index.histoire.map(async t => {
+    contenu[t] = (await Promise.all(histoire.map(async q => (await lireFichier(`${q.dossier}/${t}`)).map(x => ({ ...x, questionId: q.id }))))).flat();
+  }));
   for (const s of contenu.sources) sources.set(s.id, s);
-  for (const t of [...index.parQuestion, 'jury', 'dossiers']) for (const x of contenu[t]) parId.set(x.id, { ...x, famille: t });
+  for (const t of [...index.parQuestion, ...index.histoire, 'jury', 'dossiers']) for (const x of contenu[t]) parId.set(x.id, { ...x, famille: t });
 }
 
 export const trouver = id => parId.get(id);
 export const question = id => contenu.questions.find(q => q.id === id);
+export const estHistoire = questionId => question(questionId)?.matiere === 'histoire';
 export const source = id => sources.get(id);
 export const nommer = x => x.terme ?? x.nom ?? (x.famille === 'dates' || x.fait ? `${x.date} : ${x.fait}` : x.titre ?? x.intitule ?? x.sujet);
 export const fiches = () => Object.keys(TYPES).flatMap(t => contenu[t].map(x => parId.get(x.id)));
@@ -34,7 +39,7 @@ export const corps = x => ({
   notions: () => [[null, x.reponse], ['Attention', x.piege]],
   auteurs: () => [['Thèse', x.these], ['Contexte', x.contexte], ['Limite', x.limite]],
   dates: () => [[null, x.portee]],
-  exemples: () => [[x.lieu, x.faits], ['À quoi il sert dans une copie', x.usage], ['Limite', x.limite]],
+  exemples: () => [[[x.lieu, x.periode].filter(Boolean).join(', '), x.faits], ['À quoi il sert dans une copie', x.usage], ['Limite', x.limite]],
 })[x.famille]().filter(([, texte]) => texte);
 
 export function cartes(ankiImportees, { masquerAVerifier }) {

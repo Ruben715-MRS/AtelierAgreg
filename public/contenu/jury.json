@@ -516,5 +516,215 @@
     "page": 24
    }
   ]
+ },
+ {
+  "id": "j-h-libelle",
+  "epreuve": "histoire",
+  "etape": "analyse",
+  "critere": "Le libellé est lu mot à mot, jusqu'à la forme des mots.",
+  "erreur": "Traiter « le travail » quand le sujet dit « travailler ».",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 44
+   }
+  ]
+ },
+ {
+  "id": "j-h-tension",
+  "epreuve": "histoire",
+  "etape": "analyse",
+  "critere": "Les termes sont définis, puis mis en tension : chaque mot compte, « et » compris.",
+  "erreur": "Juxtaposer deux notions sans interroger leur lien.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 57
+   }
+  ]
+ },
+ {
+  "id": "j-h-acteurs",
+  "epreuve": "histoire",
+  "etape": "analyse",
+  "critere": "Tous les acteurs du sujet sont présents, dans leur diversité sociale et de genre.",
+  "erreur": "Réduire les campagnes aux paysans et le travail à la terre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 44
+   },
+   {
+    "id": "r26",
+    "page": 45
+   }
+  ]
+ },
+ {
+  "id": "j-h-bornes",
+  "epreuve": "histoire",
+  "etape": "periode",
+  "critere": "Les bornes sont discutées en fonction du sujet, dès l'introduction.",
+  "erreur": "Reprendre les dates du programme sans dire ce qu'elles font au sujet.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 44
+   }
+  ]
+ },
+ {
+  "id": "j-h-cesures",
+  "epreuve": "histoire",
+  "etape": "periode",
+  "critere": "Les césures sont significatives et justifiées par la problématique.",
+  "erreur": "Découper en siècles ou en tranches égales.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 45
+   },
+   {
+    "id": "r24",
+    "page": 58
+   }
+  ]
+ },
+ {
+  "id": "j-h-historiographie",
+  "epreuve": "histoire",
+  "etape": "historiographie",
+  "critere": "L'historiographie fait avancer la démonstration : un travail, une thèse, un usage précis.",
+  "erreur": "Citer des noms sans dire ce qu'ils apportent.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r25",
+    "page": 45
+   },
+   {
+    "id": "r26",
+    "page": 45
+   }
+  ]
+ },
+ {
+  "id": "j-h-problematique",
+  "epreuve": "histoire",
+  "etape": "problematique",
+  "critere": "La problématique interroge une évolution et commande le découpage du temps.",
+  "erreur": "Poser une question générale, valable pour toute la question au programme.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 45
+   },
+   {
+    "id": "r25",
+    "page": 45
+   }
+  ]
+ },
+ {
+  "id": "j-h-plan",
+  "epreuve": "histoire",
+  "etape": "plan",
+  "critere": "Le plan suit les évolutions sur le temps long. Un plan thématique doit être imposé par le sujet.",
+  "erreur": "Dérouler trois thèmes hors du temps.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 45
+   },
+   {
+    "id": "r25",
+    "page": 45
+   }
+  ]
+ },
+ {
+  "id": "j-h-equilibre",
+  "epreuve": "histoire",
+  "etape": "plan",
+  "critere": "Les trois parties sont équilibrées et l'introduction reste mesurée.",
+  "erreur": "Sacrifier la troisième partie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 44
+   }
+  ]
+ },
+ {
+  "id": "j-h-dates",
+  "epreuve": "histoire",
+  "etape": "exemples",
+  "critere": "Chaque exemple est daté et localisé.",
+  "erreur": "Aligner des exemples nombreux mais flottants.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 44
+   },
+   {
+    "id": "r26",
+    "page": 45
+   }
+  ]
+ },
+ {
+  "id": "j-h-sources",
+  "epreuve": "histoire",
+  "etape": "exemples",
+  "critere": "Témoignages, œuvres et sources sont variés et commentés.",
+  "erreur": "Un seul type de source, ou une œuvre citée pour décorer.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 45
+   },
+   {
+    "id": "r25",
+    "page": 45
+   }
+  ]
+ },
+ {
+  "id": "j-h-nuance",
+  "epreuve": "histoire",
+  "etape": "redaction",
+  "critere": "Des contre-exemples et des écarts entre régions ou groupes nuancent le propos.",
+  "erreur": "Généraliser un cas à toute la période ou à tout l'espace.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 58
+   }
+  ]
+ },
+ {
+  "id": "j-h-conclusion",
+  "epreuve": "histoire",
+  "etape": "conclusion",
+  "critere": "La conclusion répond à la problématique et ouvre sur un contexte précis.",
+  "erreur": "Résumer le plan, ou ouvrir sur une généralité.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 58
+   }
+  ]
  }
 ]

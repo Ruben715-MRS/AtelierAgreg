@@ -32,6 +32,14 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 4. Si vous aviez commencé le lot 1, vérifier que vos travaux et vos croquis sont toujours là.
 5. Si vous aviez déjà importé votre fichier Anki : Réglages, « Retirer les cartes importées », puis importer de nouveau. Les paquets Santé, État et Pacifique seront décochés, car l'application les couvre déjà. Vos résultats sont gardés.
 
+### Ajouts du lot 3, dix minutes
+
+1. Exercices, Chronologie, Amériques : le clavier numérique s'ouvre-t-il ? Cache-t-il la ligne en cours ?
+2. Exercices, Périodisation : justifier une césure, puis comparer. La correction vous paraît-elle juste ?
+3. Composer, Campagne, « Travailler dans les campagnes » : aller jusqu'au plan, puis fermer et rouvrir. Le texte est-il là ?
+4. Vérifier que vos travaux des lots 1 et 2 sont toujours là.
+5. Si vous aviez importé votre fichier Anki : « Retirer les cartes importées », puis importer de nouveau. Seul le paquet France reste coché.
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.

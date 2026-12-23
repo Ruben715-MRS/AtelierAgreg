@@ -27,6 +27,14 @@ export function controlerFiabilite(contenu) {
         erreurs.push(`${ici} : un sujet proposé ne peut ni porter une session ni être « vérifié »`);
       }
     }
+    if (type === 'sujets' && x.guide) {
+      const cle = x.epreuve === 'histoire' ? 'periodisation' : 'croquis';
+      if (!x.guide[cle]?.length) erreurs.push(`${ici} : le guide n'a pas de ${cle}`);
+    }
+    if (type === 'sujets' && x.epreuve === 'histoire' && x.guide) {
+      const datees = new Set(contenu.exemples.filter(e => e.periode).map(e => e.id));
+      for (const ref of references(x).filter(r => r.startsWith('e-'))) if (ids.has(ref) && !datees.has(ref)) erreurs.push(`${ici} : l'exemple ${ref} n'est pas daté`);
+    }
     for (const ref of references(x)) if (!ids.has(ref)) erreurs.push(`${ici} : renvoi inconnu « ${ref} »`);
     if (type === 'dossiers') {
       const numeros = new Set(x.documents.map(d => d.numero)), classes = new Set(x.groupes.flatMap(g => g.documents));
@@ -49,6 +57,7 @@ function references(x) {
   for (const p of x.paires ?? []) trouvees.push(...p.auteurs);
   if (x.guide) {
     trouvees.push(...x.guide.auteurs);
+    if (x.guide.periodisation) trouvees.push(x.guide.periodisation);
     for (const plan of x.guide.plans) for (const p of plan.parties) for (const sp of p.sousParties) trouvees.push(...sp.exemples);
   }
   return trouvees;

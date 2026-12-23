@@ -1,0 +1,648 @@
+[
+ {
+  "id": "e-ca-pinagot",
+  "titre": "Louis-François Pinagot, sabotier",
+  "lieu": "Origny-le-Butin, forêt de Bellême, Orne",
+  "periode": "1798-1876",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Que permet Pinagot, un inconnu ?",
+  "attendus": [
+   "Sabotier analphabète, tiré au hasard par Corbin",
+   "Longtemps indigent, propriétaire tardif",
+   "Un fils conseiller municipal"
+  ],
+  "faits": "Corbin choisit ce nom au hasard en 1995. Sabotier, longtemps indigent, Pinagot possède une maison à 58 ans, et l'un de ses fils siège au conseil municipal.",
+  "usage": "Sortir du paysan type et incarner la vie d'un humble du XIXe siècle.",
+  "limite": "On connaît son monde, non ses pensées.",
+  "themes": [
+   "Vivre",
+   "Travail"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "tombs-corbin"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-nans",
+  "titre": "La ferme-atelier de Nans-sous-Sainte-Anne",
+  "lieu": "Doubs",
+  "periode": "XIXe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que prouve la ferme-atelier de Nans ?",
+  "attendus": [
+   "Taillanderie : fabriquer des outils",
+   "Terre et industrie dans une même maison",
+   "Étudiée par Brelot et Mayaud"
+  ],
+  "faits": "La taillanderie fabrique des outils tranchants tout en restant une ferme. Elle associe production agricole et industrielle.",
+  "usage": "Preuve matérielle de la pluriactivité et de l'industrie rurale.",
+  "limite": "Une entreprise reconnue, plus solide que beaucoup d'ateliers domestiques.",
+  "themes": [
+   "Travail",
+   "Industrie"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 47
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-morez",
+  "titre": "Clous et horloges de Morez",
+  "lieu": "Jura",
+  "periode": "1820-1880",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Pourquoi Morez illustre-t-il la proto-industrialisation ?",
+  "attendus": [
+   "Clous, horloges, montres",
+   "Travail d'hiver, à domicile",
+   "Recul avec l'usine, sans disparition"
+  ],
+  "faits": "Entre les années 1820 et 1880, les familles de la région fabriquent des clous, des horloges et des montres à la mauvaise saison.",
+  "usage": "Relier relief, saison et marché.",
+  "limite": "L'horlogerie comtoise résiste après 1880 : la chronologie n'est pas un simple déclin.",
+  "themes": [
+   "Travail",
+   "Industrie"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 47
+   },
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-ca-creuse",
+  "titre": "Martin Nadaud et les maçons de la Creuse",
+  "lieu": "Creuse et Paris",
+  "periode": "XIXe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Que montrent les migrations des maçons de la Creuse ?",
+  "attendus": [
+   "Départs en groupe, circuits anciens",
+   "Nadaud part avec son père",
+   "L'argent revient au village"
+  ],
+  "faits": "Des hommes partent chaque année travailler sur les chantiers, entre parents et voisins. Martin Nadaud, qui l'a raconté, part jeune avec son père pour Paris.",
+  "usage": "Prouver que les campagnes sont mobiles, et reliées à la ville avant le chemin de fer.",
+  "limite": "Un récit écrit après coup, par un homme sorti de sa condition.",
+  "themes": [
+   "Travail",
+   "Mobilités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 46
+   },
+   {
+    "id": "r26",
+    "page": 47
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-var",
+  "titre": "Les chambrées du Var",
+  "lieu": "Var",
+  "periode": "1815-1851",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Comment les chambrées du Var deviennent-elles politiques ?",
+  "attendus": [
+   "Cercles populaires de loisir",
+   "Contact avec bourgeois et artisans",
+   "Insurrection de décembre 1851"
+  ],
+  "faits": "Dans les gros villages du Var, les hommes se réunissent en chambrées. Conflits forestiers et idées républicaines y circulent. Le département, d'abord royaliste, se soulève en décembre 1851.",
+  "usage": "Dater la politisation avant la IIIe République et la relier à la sociabilité.",
+  "limite": "La sociabilité méridionale ne se retrouve pas partout.",
+  "themes": [
+   "Politique",
+   "Sociabilités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "leroyladurie-agulhon"
+   },
+   {
+    "id": "margadant-1974"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-demoiselles",
+  "titre": "Les Demoiselles d'Ariège",
+  "lieu": "Pyrénées ariégeoises",
+  "periode": "1829-1832",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que défendent les Demoiselles d'Ariège ?",
+  "attendus": [
+   "Usages de la forêt : bois, pâture",
+   "Contre gardes et forges",
+   "Hommes déguisés en femmes, la nuit"
+  ],
+  "faits": "Le nouveau Code forestier restreint les usages coutumiers. La nuit, des hommes déguisés en femmes attaquent gardes, gendarmes, grands propriétaires et maîtres de forges. Le mouvement culmine de 1829 à 1832 et resurgit par moments ensuite.",
+  "usage": "Analyser un conflit sur les communs, où l'État ignore les équilibres locaux.",
+  "limite": "Ne pas le réduire au folklore : l'interprétation carnavalesque est discutée.",
+  "themes": [
+   "Politique",
+   "Environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "clio-demoiselles"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-cloches",
+  "titre": "Les cloches au village",
+  "lieu": "Campagnes françaises",
+  "periode": "XIXe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Pourquoi se dispute-t-on pour des cloches ?",
+  "attendus": [
+   "Environ dix mille affaires de cloches étudiées",
+   "Rythmer le temps, annoncer, rassembler",
+   "Maîtriser la sonnerie : un enjeu de pouvoir"
+  ],
+  "faits": "Corbin étudie quelque dix mille affaires de cloches. La sonnerie règle le temps et l'espace, annonce feu, morts et fêtes. En avoir la maîtrise est un enjeu de pouvoir local.",
+  "usage": "Aborder les sensibilités, la religion et la politique par un objet.",
+  "limite": "Présentation de l'éditeur : chercher un cas localisé dans le livre.",
+  "themes": [
+   "Religion",
+   "Sensibilités",
+   "Politique"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "corbin-cloches"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-montbarrey",
+  "titre": "Charles Ernest Petit, épicier",
+  "lieu": "Montbarrey, Jura",
+  "periode": "Seconde moitié du XIXe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Que montre un épicier de village ?",
+  "attendus": [
+   "Commerce au cœur du village",
+   "Entrée dans la consommation",
+   "Lieu d'échanges et de sociabilité"
+  ],
+  "faits": "Les épiciers se multiplient dans la seconde moitié du siècle. Charles Ernest Petit, à Montbarrey, est l'exemple cité par le jury.",
+  "usage": "Montrer un rural qui n'est pas agriculteur, et l'ouverture au marché.",
+  "limite": "Le rapport ne donne pas plus de détails.",
+  "themes": [
+   "Travail",
+   "Consommation"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 48
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-ca-phylloxera",
+  "titre": "Le vignoble du Gard et du Midi après 1863",
+  "lieu": "Roquemaure, puis le Midi",
+  "periode": "À partir de 1863",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Comment les vignerons répondent-ils au phylloxéra ?",
+  "attendus": [
+   "Insecte repéré à Roquemaure",
+   "Porte-greffes américains",
+   "Savants, État, vignerons"
+  ],
+  "faits": "L'insecte apparaît à Roquemaure en 1863. La solution retenue est de greffer les cépages français sur des plants américains résistants.",
+  "usage": "Relier crise biologique, savoirs et coût de la replantation.",
+  "limite": "Les effets varient : certaines régions gagnent ce que d'autres perdent.",
+  "themes": [
+   "Agriculture",
+   "Environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "inrae-phylloxera"
+   },
+   {
+    "id": "r26",
+    "page": 49
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-ca-midi-1907",
+  "titre": "Les vignerons du Midi en colère",
+  "lieu": "Aude, Hérault",
+  "periode": "Mars-juin 1907",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "national"
+  ],
+  "question": "Que revendiquent les vignerons en 1907 ?",
+  "attendus": [
+   "Mévente, fraude",
+   "Montpellier, 9 juin : plus de 500 000 personnes",
+   "Mairies démissionnaires, mutinerie du 17e régiment"
+  ],
+  "faits": "Le mouvement part d'Argeliers avec Marcelin Albert. Il réunit plus de 500 000 personnes à Montpellier le 9 juin ; 442 municipalités ont démissionné au 14 juin. La troupe tire à Narbonne et le 17e régiment se mutine.",
+  "usage": "Montrer une mobilisation régionale de masse, au-delà des classes, qui s'adresse à l'État.",
+  "limite": "Éviter la lecture purement occitane : la demande est surtout une protection par la loi.",
+  "themes": [
+   "Politique",
+   "Agriculture"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sagnes-1907"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-picardie",
+  "titre": "Les étrangers dans les betteraves",
+  "lieu": "Picardie",
+  "periode": "Années 1880-1930",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "monde"
+  ],
+  "question": "Qui remplace les journaliers dans les grandes fermes ?",
+  "attendus": [
+   "Recul des journaliers français",
+   "Belges, Polonais, Italiens",
+   "Tâches dures et mal payées"
+  ],
+  "faits": "Les journaliers se raréfient. Les grandes exploitations de betteraves de Picardie, comme les Salins du Midi, recrutent des Belges, des Polonais et des Italiens.",
+  "usage": "Rappeler que les campagnes sont aussi des terres d'immigration.",
+  "limite": "Donnée d'ensemble : chercher un lieu et une année pour la copie.",
+  "themes": [
+   "Travail",
+   "Mobilités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 49
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-femmes-14",
+  "titre": "Les femmes à la tête des fermes",
+  "lieu": "France rurale",
+  "periode": "1914-1918",
+  "horsFrance": false,
+  "echelles": [
+   "national"
+  ],
+  "question": "La guerre émancipe-t-elle les paysannes ?",
+  "attendus": [
+   "Environ 850 000 à la tête d'exploitations",
+   "Labours, fauchage, négociation des prix",
+   "Maris présents par lettres, peu de reconnaissance"
+  ],
+  "faits": "Près de 850 000 femmes dirigent une exploitation. Elles prennent des tâches réservées aux hommes, mais ceux-ci suivent les affaires par lettres et permissions. La loi de 1918 les ramène aux tâches ménagères.",
+  "usage": "Nuancer l'émancipation par la guerre et faire une histoire du genre.",
+  "limite": "Chiffre national, à incarner par un témoignage.",
+  "themes": [
+   "Genre",
+   "Travail",
+   "Guerre"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-marche-noir",
+  "titre": "Le marché noir sous l'Occupation",
+  "lieu": "France rurale",
+  "periode": "1940-1944",
+  "horsFrance": false,
+  "echelles": [
+   "national"
+  ],
+  "question": "Que montre le marché noir sur les campagnes occupées ?",
+  "attendus": [
+   "Réquisitions et pénuries",
+   "Lait, beurre, œufs, viande",
+   "Prix multipliés par trois ou quatre"
+  ],
+  "faits": "Réquisitions et ravitaillement provoquent des pénuries. Une partie des agriculteurs adapte sa production à la demande clandestine. 700 000 agriculteurs sont prisonniers.",
+  "usage": "Penser ensemble contrainte, opportunité et ressentiment des villes.",
+  "limite": "Une partie des agriculteurs seulement : éviter l'accusation générale.",
+  "themes": [
+   "Guerre",
+   "Consommation"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-ca-farrebique",
+  "titre": "Farrebique, film de Georges Rouquier",
+  "lieu": "Aveyron",
+  "periode": "1946",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Quel usage faire de Farrebique ?",
+  "attendus": [
+   "Film de 1946",
+   "Le travail d'une famille de paysans",
+   "Image d'une France encore très traditionnelle"
+  ],
+  "faits": "Rouquier filme une famille de paysans dans sa ferme. Le jury s'en sert pour montrer une campagne encore traditionnelle en 1945.",
+  "usage": "Un point de départ visuel avant la modernisation.",
+  "limite": "Un film est une mise en scène : il choisit la lenteur et l'harmonie.",
+  "themes": [
+   "Vivre",
+   "Sensibilités"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 51
+   },
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-ca-tracteurs",
+  "titre": "Le tracteur, en vingt ans",
+  "lieu": "France",
+  "periode": "1945-1963",
+  "horsFrance": false,
+  "echelles": [
+   "national"
+  ],
+  "question": "À quel rythme le tracteur s'impose-t-il ?",
+  "attendus": [
+   "35 000 en 1945",
+   "140 000 en 1950",
+   "Près d'un million en 1963"
+  ],
+  "faits": "Le nombre de tracteurs passe d'environ 35 000 en 1945 à 107 000 en 1948, 140 000 en 1950 et près d'un million en 1963, souvent à crédit.",
+  "usage": "Donner la vitesse du changement en une phrase.",
+  "limite": "Un total national cache des écarts entre régions et la dette des familles.",
+  "themes": [
+   "Agriculture",
+   "Travail"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 51
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-mais",
+  "titre": "Le maïs hybride en Béarn",
+  "lieu": "Basses-Pyrénées",
+  "periode": "Après 1945",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que montre l'adoption du maïs hybride ?",
+  "attendus": [
+   "Une semence à racheter chaque année",
+   "Entrer dans le marché et le conseil technique",
+   "Exemple de Mendras"
+  ],
+  "faits": "Mendras étudie l'arrivée du maïs hybride. Accepter cette semence, c'est changer de techniques, de fournisseurs et de rapport au temps.",
+  "usage": "Relier un objet minuscule à la fin d'un genre de vie.",
+  "limite": "Mendras y lit un basculement de civilisation : d'autres y voient une adaptation de plus.",
+  "themes": [
+   "Agriculture",
+   "Vivre"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "lemonde-mendras"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-mayenne",
+  "titre": "Usines à la campagne en Mayenne et en Normandie",
+  "lieu": "Mayenne, Normandie",
+  "periode": "Années 1950-1970",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Pourquoi des usines s'installent-elles à la campagne ?",
+  "attendus": [
+   "Laiteries industrielles mayennaises",
+   "Moulinex en Normandie",
+   "Un salaire sans quitter la campagne"
+  ],
+  "faits": "L'agroalimentaire mayennais se lance dans les yaourts, et Moulinex emploie des ruraux en Normandie. Beaucoup de familles combinent ferme et salaire.",
+  "usage": "Prouver que la campagne s'industrialise encore pendant l'exode agricole.",
+  "limite": "Le rapport ne donne ni effectifs ni dates : les chercher avant de développer.",
+  "themes": [
+   "Industrie",
+   "Travail"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 53
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-ca-larzac",
+  "titre": "Les paysans du Larzac",
+  "lieu": "Aveyron",
+  "periode": "1971-1981",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Pourquoi le Larzac dépasse-t-il l'Aveyron ?",
+  "attendus": [
+   "Camp de 3 000 à 17 000 hectares",
+   "Alliances : syndicat, catholiques, gauche radicale",
+   "Tensions entre paysans et militants"
+  ],
+  "faits": "Le 28 octobre 1971, Michel Debré annonce l'extension du camp militaire. Plus de cent exploitations sont menacées. Syndicat, Église et militants venus d'ailleurs se rejoignent, non sans méfiance. Le projet est abandonné en 1981.",
+  "usage": "Montrer une campagne redevenue centre politique et lieu de projection des urbains.",
+  "limite": "Des agriculteurs modernisés autant que traditionnels : ne pas en faire un combat du passé.",
+  "themes": [
+   "Politique",
+   "Environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "swarthmore-larzac"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-ca-pnr",
+  "titre": "Les premiers parcs naturels régionaux",
+  "lieu": "France",
+  "periode": "À partir de 1967",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Que change l'idée de parc naturel régional ?",
+  "attendus": [
+   "Décret du 1er mars 1967",
+   "Protéger un espace habité",
+   "Un regard urbain sur la campagne ?"
+  ],
+  "faits": "Le décret du 1er mars 1967 crée une protection pour des territoires habités, en lien avec la DATAR.",
+  "usage": "Illustrer la fin de période : la campagne devient patrimoine et environnement.",
+  "limite": "Un décret ne dit rien de l'accueil des habitants.",
+  "themes": [
+   "Environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "culture-pnr"
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-ca-tambora",
+  "titre": "L'année sans été",
+  "lieu": "France, notamment les Alpes",
+  "periode": "1816-1817",
+  "horsFrance": false,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Comment un volcan indonésien affame-t-il des villages français ?",
+  "attendus": [
+   "Éruption de 1815",
+   "Récoltes gâtées en 1816",
+   "Prix multipliés par deux ou trois"
+  ],
+  "faits": "L'éruption du Tambora refroidit le climat. Les récoltes de 1816 sont mauvaises, les prix doublent ou triplent, la disette touche plusieurs régions.",
+  "usage": "Ouvrir le devoir à l'échelle du monde dès 1815.",
+  "limite": "Le climat aggrave une crise ; il n'explique pas seul la misère de l'après-guerre.",
+  "themes": [
+   "Environnement",
+   "Vivre"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "clio-tambora"
+   }
+  ],
+  "priorite": 1
+ }
+]

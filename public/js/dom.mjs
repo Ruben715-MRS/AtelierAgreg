@@ -38,7 +38,7 @@ export const lien = (texte, href, classe = '') => h('a', { href, class: classe }
 export function segments({ legende, options, valeur, surChoix, cache = true }) {
   const nom = `seg-${++suivant}`;
   return h('fieldset', { class: 'segments' }, h('legend', { class: cache ? 'invisible' : '' }, legende),
-    h('div', {}, options.map(([v, texte]) => h('label', {},
+    h('div', { class: options.length > 4 ? 'nombreux' : null }, options.map(([v, texte]) => h('label', {},
       h('input', { type: 'radio', name: nom, value: v, checked: v === valeur, onchange: () => surChoix(v) }), h('span', {}, texte)))));
 }
 

@@ -1,0 +1,166 @@
+[
+ {
+  "id": "a-white-r",
+  "nom": "Richard White",
+  "question": "Que montre Richard White dans The Middle Ground (1991) ?",
+  "attendus": [
+   "Un monde commun entre Européens et Autochtones",
+   "Accommodements, sens partagés, malentendus",
+   "Pays d'en haut, 1650-1815"
+  ],
+  "these": "Autour des Grands Lacs, ni les Européens ni les Autochtones ne peuvent imposer leur volonté. Ils inventent un monde commun, puis le perdent.",
+  "contexte": "Historien américain. The Middle Ground, Cambridge University Press, 1991.",
+  "limite": "La thèse porte sur une région et sur 1650-1815 : elle n'éclaire que la fin de votre période. Présentation de l'éditeur lue, non l'ouvrage.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "white-1991"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-havard",
+  "nom": "Gilles Havard",
+  "question": "Comment Gilles Havard discute-t-il le middle ground ?",
+  "attendus": [
+   "Empire et métissages, 2003",
+   "Pays d'en haut, 1660-1715",
+   "Le métissage coexiste avec un projet impérial"
+  ],
+  "these": "Dans le pays d'en haut, l'accommodement avec les Autochtones ne supprime pas l'empire : les Français cherchent aussi à étendre leur domination.",
+  "contexte": "Historien français. Empire et métissages, 2003.",
+  "limite": "Commence en 1660 : borne de fin de votre question. Connu ici par des notices et des résumés.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-docx"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-gruzinski",
+  "nom": "Serge Gruzinski",
+  "question": "Que propose Serge Gruzinski avec les « mondes mêlés » ?",
+  "attendus": [
+   "La Monarchie catholique relie quatre continents, 1580-1640",
+   "Le métissage a un contexte politique",
+   "Relier le local et le global"
+  ],
+  "these": "Entre 1580 et 1640, l'union des couronnes ibériques met en contact des mondes éloignés. Le métissage naît de cette domination planétaire : on ne le comprend qu'en reliant le local et le global.",
+  "contexte": "Historien français. « Les mondes mêlés de la Monarchie catholique », Annales, 2001 ; Les Quatre Parties du monde, 2004.",
+  "limite": "L'échelle impériale peut effacer les Autochtones restés hors de l'empire, et l'Amérique du Nord. Résumé de l'article lu.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "gruzinski-2001"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-elliott",
+  "nom": "John H. Elliott",
+  "question": "Que compare John Elliott dans Empires of the Atlantic World (2006) ?",
+  "attendus": [
+   "Les empires espagnol et britannique d'Amérique",
+   "Ressemblances autant que différences",
+   "Refus d'opposer simplement conquête et commerce"
+  ],
+  "these": "Comparer l'Amérique espagnole et l'Amérique britannique montre des ressemblances et des écarts qui tiennent au moment, au milieu et aux populations rencontrées, plus qu'à deux caractères nationaux.",
+  "contexte": "Historien britannique. Empires of the Atlantic World, 2006.",
+  "limite": "Les Portugais, les Hollandais et les Français en sont presque absents. Compte rendu lu, non l'ouvrage.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "elliott-cr"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-crosby",
+  "nom": "Alfred W. Crosby",
+  "question": "Quelle est la thèse de l'échange colombien ?",
+  "attendus": [
+   "The Columbian Exchange, 1972",
+   "Plantes, animaux, microbes passent d'un monde à l'autre",
+   "Une histoire écologique de la conquête"
+  ],
+  "these": "Le contact de 1492 est d'abord biologique : plantes, animaux et microbes passent d'un continent à l'autre et transforment les deux.",
+  "contexte": "Historien américain. The Columbian Exchange, 1972 ; article de 1976 sur les épidémies en « terre vierge ».",
+  "limite": "Sa thèse a été durcie par d'autres en explication purement immunologique. Lu à travers la critique de D. S. Jones.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "jones-2003"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-jones",
+  "nom": "David S. Jones",
+  "question": "Que reproche David S. Jones au schéma des « terres vierges » ?",
+  "attendus": [
+   "« Virgin Soils Revisited », 2003",
+   "Contre le déterminisme immunologique",
+   "Rôle des conditions sociales, de la guerre, de la faim"
+  ],
+  "these": "Dire que les Autochtones étaient sans défense biologique ne suffit pas. Les conditions sociales créées par la colonisation expliquent aussi l'ampleur des morts.",
+  "contexte": "Historien et médecin américain. Article du William and Mary Quarterly, 2003.",
+  "limite": "Il ne nie pas le rôle des maladies : il refuse une cause unique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "jones-2003"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-wachtel",
+  "nom": "Nathan Wachtel",
+  "question": "Que change La Vision des vaincus (1971) ?",
+  "attendus": [
+   "Lire la conquête du point de vue des Indiens du Pérou",
+   "Mémoire, déstructuration des sociétés",
+   "1530-1570"
+  ],
+  "these": "La conquête se lit aussi du côté des vaincus : leurs traditions en gardent la mémoire et leurs sociétés se désorganisent.",
+  "contexte": "Historien et anthropologue français. La Vision des vaincus, 1971.",
+  "limite": "Le mot « vaincus » insiste sur la défaite ; les travaux récents insistent davantage sur les capacités d'action. Ouvrage non lu ici.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-chaunu",
+  "nom": "Pierre Chaunu",
+  "question": "Qu'apporte Pierre Chaunu à l'étude de l'Atlantique espagnol ?",
+  "attendus": [
+   "Séville et l'Atlantique, avec Huguette Chaunu",
+   "Histoire quantitative",
+   "Trafics entre 1504 et 1650"
+  ],
+  "these": "Compter les navires et les tonnages permet de mesurer les rythmes du monopole sévillan et de l'Atlantique espagnol.",
+  "contexte": "Historien français. Séville et l'Atlantique, années 1950, avec Huguette Chaunu.",
+  "limite": "Les comptes officiels ignorent la contrebande. Ouvrage non lu ici.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 2
+ }
+]

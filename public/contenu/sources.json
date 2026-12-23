@@ -872,5 +872,402 @@
   "ref": "États-Unis, département de l'Intérieur, « Guam »",
   "url": "https://www.doi.gov/oia/islands/guam",
   "consulte": "2026-12-23"
+ },
+ {
+  "id": "prog-hist-2027",
+  "niveau": 1,
+  "ref": "Programme de l'agrégation externe d'histoire, session 2027, lettre de cadrage « Les Amériques »",
+  "detail": "Cadrage écrit pour l'agrégation d'histoire (années 1560 aux années 1660). Le programme de géographie garde les années 1550 et ne donne aucun cadrage",
+  "url": "https://www.devenirenseignant.gouv.fr/media/20305/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "sujet-hist-2026",
+  "niveau": 1,
+  "ref": "Rapport 2026, sujet de la composition d'histoire",
+  "detail": "Intitulé et corrigé lus dans le rapport",
+  "url": "https://www.devenirenseignant.gouv.fr/media/20596/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "loc-potosi",
+  "niveau": 3,
+  "ref": "Bibliothèque du Congrès, « A Short Story about Potosí », 2022",
+  "url": "https://blogs.loc.gov/international-collections/2022/08/a-short-story-about-potosi-the-largest-south-american-silver-mine-in-the-librarys-collections-part-2-loclr-blogint/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "spate-argent",
+  "niveau": 3,
+  "ref": "O. H. K. Spate, The Spanish Lake, ANU Press, chapitre 7",
+  "url": "https://press-files.anu.edu.au/downloads/press/p66561/html/ch07s04.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "robins-2012",
+  "niveau": 3,
+  "ref": "N. A. Robins et N. A. Hagan, « Mercury Production and Use in Colonial Andean Silver Production », Environmental Health Perspectives, 2012",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346781/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mccaa-encomienda",
+  "niveau": 3,
+  "ref": "R. McCaa, université du Minnesota, « Encomenderos to corregidores »",
+  "detail": "Page de cours, dates approximatives",
+  "url": "https://users.pop.umn.edu/~rmccaa/colonial/potosi/tsld002.htm",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "lois-nouvelles",
+  "niveau": 3,
+  "ref": "Lois nouvelles de 1542, texte et présentation, université d'État de Caroline du Nord",
+  "url": "https://faculty.chass.ncsu.edu/slatta/hi216/documents/newlaws.htm",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-galion",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Manila galleon »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/manila-galleon",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-bresil",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Dutch Wars in Brazil »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/dutch-wars-brazil",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-luanda",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Conquest of Luanda »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/conquest-luanda",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-palmares",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Slaves Resist Europeans at Palmares »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/slaves-resist-europeans-palmares",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-barbade",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Colonial Barbados »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/colonial-barbados",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-paraguay",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Jesuit Mission of Paraguay »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/jesuit-mission-paraguay/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-castor",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Beaver Wars »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/beaver-wars/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-eliot",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « John Eliot »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/john-eliot",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-puritains",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Great Puritan Migration »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/great-puritan-migration",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ebsco-barbares",
+  "niveau": 3,
+  "ref": "EBSCO Research Starters, « Guerra dos Bárbaros »",
+  "detail": "Notice encyclopédique",
+  "url": "https://www.ebsco.com/research-starters/history/guerra-dos-barbaros",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "memoria-arauco",
+  "niveau": 3,
+  "ref": "Bibliothèque nationale du Chili, Memoria Chilena, « La Guerra de Arauco (1550-1656) »",
+  "url": "https://www.memoriachilena.gob.cl/602/w3-article-691.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mch-expansion",
+  "niveau": 3,
+  "ref": "Musée canadien de l'histoire, « Colonial Expansion and Alliances »",
+  "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/colonial-expansion-and-alliances/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mch-immigration",
+  "niveau": 3,
+  "ref": "Musée canadien de l'histoire, L. Choquette, « Immigration »",
+  "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/population/immigration/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mch-peche",
+  "niveau": 3,
+  "ref": "Musée canadien de l'histoire, P. Pope, « Fisheries »",
+  "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/economic-activities/fisheries/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mch-traite",
+  "niveau": 3,
+  "ref": "Musée canadien de l'histoire, « Fur Trade »",
+  "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/economic-activities/fur-trade/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mch-seigneurs",
+  "niveau": 3,
+  "ref": "Musée canadien de l'histoire, « Social Groups »",
+  "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/population/social-groups/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mch-esclavage",
+  "niveau": 3,
+  "ref": "Musée canadien de l'histoire, « Slavery »",
+  "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/population/slavery/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ev-jamestown",
+  "niveau": 3,
+  "ref": "Encyclopedia Virginia, « Jamestown Settlement, Early »",
+  "url": "https://encyclopediavirginia.org/entries/jamestown-settlement-early/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ev-engages",
+  "niveau": 3,
+  "ref": "Encyclopedia Virginia, « Indentured Servants in Colonial Virginia »",
+  "url": "https://encyclopediavirginia.org/entries/indentured-servants-in-colonial-virginia/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ev-tabac",
+  "niveau": 3,
+  "ref": "Encyclopedia Virginia, « Tobacco in Colonial Virginia »",
+  "url": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "acte-1651",
+  "niveau": 1,
+  "ref": "Parlement d'Angleterre, acte d'octobre 1651 sur la navigation, British History Online",
+  "url": "https://www.british-history.ac.uk/no-series/acts-ordinances-interregnum/pp559-562",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "white-1991",
+  "niveau": 3,
+  "ref": "R. White, The Middle Ground, Cambridge University Press, 1991, réédition 2011",
+  "detail": "Présentation de l'éditeur lue, et non l'ouvrage",
+  "url": "https://assets.cambridge.org/97805211/83444/frontmatter/9780521183444_frontmatter.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "gruzinski-2001",
+  "niveau": 3,
+  "ref": "S. Gruzinski, « Les mondes mêlés de la Monarchie catholique et autres connected histories », Annales, 2001",
+  "detail": "Résumé lu",
+  "url": "https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales/article/les-mondes-meles-de-la-monarchie-catholique-et-autres-connected-histories/677280D39DB0769B66EBD2DA698CDE04",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "elliott-cr",
+  "niveau": 3,
+  "ref": "Hoover Institution, compte rendu de J. H. Elliott, Empires of the Atlantic World, 2006",
+  "detail": "Compte rendu lu, et non l'ouvrage",
+  "url": "https://www.hoover.org/node/38859",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "jones-2003",
+  "niveau": 3,
+  "ref": "D. S. Jones, « Virgin Soils Revisited », William and Mary Quarterly, 2003",
+  "url": "https://historycooperative.org/?p=47766",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "beyond-germs",
+  "niveau": 3,
+  "ref": "C. M. Cameron, P. Kelton et A. C. Swedlund (dir.), Beyond Germs, University of Arizona Press, 2015",
+  "detail": "Présentation de l'éditeur lue",
+  "url": "https://uapress.arizona.edu/book/beyond-germs",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "odt-rural",
+  "niveau": 1,
+  "ref": "Observatoire des territoires, « D'une France rurale à une France urbaine », 2021-2022",
+  "url": "https://www.observatoire-des-territoires.gouv.fr/kiosque/2021-2022-rapport-cahier-1-demo-chap-01-03-dune-france-rurale-une-france-urbaine-les",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "odt-seuil",
+  "niveau": 1,
+  "ref": "Observatoire des territoires, « Comment définir la population urbaine et rurale ? »",
+  "url": "https://www.observatoire-des-territoires.gouv.fr/methodes/methode-comment-definir-la-population-urbaine-et-rurale",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "clio-demoiselles",
+  "niveau": 3,
+  "ref": "Clio Prépas, « La guerre des Demoiselles »",
+  "detail": "Fiche de préparation",
+  "url": "https://clio-prepas.clionautes.org/la-guerre-des-demoiselles.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "clio-tambora",
+  "niveau": 3,
+  "ref": "Clio Prépas, « Une crise climatique d'origine volcanique en 1815 »",
+  "detail": "Fiche de préparation",
+  "url": "https://clio-prepas.clionautes.org/une-crise-climatique-dorigine-volcanique-en-1815-leruption-du-tambora-et-ses-consequences-sur-le-climat-en-france-et-en-suisse-1816-1818.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "clio-vigreux",
+  "niveau": 3,
+  "ref": "Clio Prépas, fiche sur J. Vigreux, « Les campagnes françaises et la politique (1830-1914) », Parlement(s), 2006",
+  "detail": "Fiche lue, et non l'article",
+  "url": "https://clio-prepas.clionautes.org/les-campagnes-francaises-et-la-politique-1830-1914.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "clio-marache",
+  "niveau": 3,
+  "ref": "Clio Prépas, fiche sur C. Marache, « La responsabilisation politique du monde paysan », Parlement(s), 2006",
+  "detail": "Fiche lue, et non l'article",
+  "url": "https://clio-prepas.clionautes.org/la-responsabilisation-politique-du-monde-paysan-dans-les-campagnes-francaises-1830-1930.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "clio-biblio",
+  "niveau": 3,
+  "ref": "Clio Prépas, bibliographie « Vivre à la campagne en France »",
+  "detail": "Recensions courtes",
+  "url": "https://clio-prepas.clionautes.org/recension-des-livres-et-articles-vivre-a-la-campagne-en-france-de-1815-aux-annees-1970.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "leroyladurie-agulhon",
+  "niveau": 3,
+  "ref": "E. Le Roy Ladurie, « Democracy and Modernity », London Review of Books, 1983, sur M. Agulhon",
+  "url": "https://www.lrb.co.uk/v05/n03/emmanuel-leroyladurie/democracy-and-modernity",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "margadant-1974",
+  "niveau": 3,
+  "ref": "T. W. Margadant, « Peasant Protest in the Second Republic », Journal of Interdisciplinary History, 1974, sur M. Agulhon",
+  "detail": "Début de la note lu",
+  "url": "https://1851.fr/wp-content/uploads/2025/01/Margadant-PeasantProtestSecond-1974.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "nyrb-weber",
+  "niveau": 3,
+  "ref": "« The Destruction of the Peasants », New York Review of Books, 1977, sur E. Weber",
+  "url": "https://www.nybooks.com/articles/1977/11/24/the-destruction-of-the-peasants/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "tombs-corbin",
+  "niveau": 3,
+  "ref": "R. Tombs, « Dolorism », London Review of Books, 1999, sur A. Corbin",
+  "url": "https://www.lrb.co.uk/v21/n21/robert-tombs/dolorism",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "corbin-cloches",
+  "niveau": 3,
+  "ref": "A. Corbin, Les Cloches de la terre, Albin Michel, 1994, présentation de l'éditeur",
+  "detail": "Présentation lue, et non l'ouvrage",
+  "url": "https://www.albin-michel.fr/sites/default/files/pages/node/1206/edit/CORBIN%20-%20Les%20cloches%20de%20la%20terre%20%28poche%29.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "lemonde-mendras",
+  "niveau": 3,
+  "ref": "Le Monde, articles de 2008 et 2015 sur H. Mendras, La Fin des paysans",
+  "detail": "Dossier de presse lu, et non l'ouvrage",
+  "url": "https://www.campus.resiliencealimentaire.org/wp-content/uploads/2024/02/080801-Henri-Mendras-La-fin-des-paysans-1967.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "proto-indus",
+  "niveau": 3,
+  "ref": "Encyclopedia.com, « Protoindustrialization », sur F. Mendels, 1972",
+  "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/protoindustrialization",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "inrae-phylloxera",
+  "niveau": 3,
+  "ref": "INRAE, « Phylloxéra », Agro Mots",
+  "url": "https://www.inrae.fr/sites/default/files/pdf/Extraits-AgroMots_PagesPhylloxera.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "sagnes-1907",
+  "niveau": 3,
+  "ref": "J. Sagnes, « À propos de la révolte des vignerons de 1907 », Études sur Pézenas et sa région, 1973",
+  "url": "https://www.etudesheraultaises.fr/wp-content/uploads/1973-1-03-a-propos-de-la-revolte-des-vignerons-de-1907.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "swarthmore-larzac",
+  "niveau": 3,
+  "ref": "Swarthmore College, Global Nonviolent Action Database, « Larzac peasants campaign », 1971-1981",
+  "url": "https://nvdatabase.swarthmore.edu/content/larzac-peasants-campaign-block-expansion-military-camp-battle-larzac-1971-1981",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "culture-pnr",
+  "niveau": 1,
+  "ref": "Ministère de la Culture, « Patrimoine culturel immatériel et Parcs naturels régionaux »",
+  "url": "https://www.culture.gouv.fr/Thematiques/Patrimoine-culturel-immateriel/Le-Patrimoine-culturel-immateriel/Les-acteurs-de-la-sauvegarde-du-Patrimoine-culturel-immateriel/Patrimoine-culturel-immateriel-et-Parcs-naturels-regionaux",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "winthrop-1630",
+  "niveau": 1,
+  "ref": "J. Winthrop, « A Modell of Christian Charity », 1630, Massachusetts Historical Society",
+  "detail": "Texte publié",
+  "url": "https://www.masshist.org/publications/winthrop/index.php/view/PWF02d270",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mch-gouvernement",
+  "niveau": 3,
+  "ref": "Musée canadien de l'histoire, « Governance and Sites of Power »",
+  "url": "https://www.historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/governance-and-sites-of-power/",
+  "consulte": "2026-12-23"
  }
 ]

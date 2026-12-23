@@ -1,0 +1,568 @@
+[
+ {
+  "id": "n-am-bornes",
+  "terme": "Bornes de la question",
+  "question": "Pourquoi commencer dans les années 1550 ou 1560, et finir dans les années 1660 ?",
+  "attendus": [
+   "Début : après la conquête, l'Amérique hispanique se stabilise",
+   "Fin : l'emprise est acquise là où les Européens ont pris pied",
+   "Années 1550 pour votre concours, 1560 pour l'agrégation d'histoire"
+  ],
+  "reponse": "Le programme de géographie dit « années 1550 » et ne donne aucun cadrage. Celui d'histoire dit « années 1560 » et justifie son choix : après le cataclysme de la conquête, l'Amérique hispanique se stabilise. Dans les années 1660, l'emprise est acquise à peu près partout où les Européens ont pris pied et les rivalités s'accentuent, comme le montre le traité anglo-franco-caraïbe de 1660.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1,
+  "piege": "Écrire 1560 comme borne officielle : dans votre programme, ce sont les années 1550."
+ },
+ {
+  "id": "n-am-synchronie",
+  "terme": "Synchronie inégale",
+  "question": "Que veut dire « des colonisations qui n'en sont pas au même stade » ?",
+  "attendus": [
+   "Les Ibériques ont commencé dès le tournant des XVe et XVIe siècles",
+   "1624 : Nouvelle-Amsterdam naît, Mexico est déjà une capitale",
+   "Comparer sans aligner les chronologies"
+  ],
+  "reponse": "À la même date, les colonisations n'ont pas le même âge. Quand quelques colons fondent la Nouvelle-Amsterdam sur l'île de Manhattan en 1624, Mexico est une capitale très peuplée, multiethnique et commerçante. La comparaison doit donc dire à quel moment de chaque colonisation elle se place.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1,
+  "piege": "Un plan par empire, qui empêche de comparer."
+ },
+ {
+  "id": "n-am-hemispherique",
+  "terme": "Amérique hémisphérique",
+  "question": "Quels phénomènes communs justifient l'expression « Amérique hémisphérique » ?",
+  "attendus": [
+   "Fait urbain, esclavage, métissage",
+   "Choc microbien, appropriation des terres et des ressources",
+   "Providentialisme, distance avec l'Europe, économie tournée vers le commerce"
+  ],
+  "reponse": "Malgré des institutions et des cultures politiques différentes, des phénomènes comparables se retrouvent partout : villes, esclavage, providentialisme, choc microbien, métissage, distance avec l'Europe, appropriation des terres et des ressources, économie tournée vers le commerce. L'expression invite à comparer et à relever les connexions.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-am-mondialisation",
+  "terme": "« Première mondialisation »",
+  "question": "Faut-il employer l'expression « première mondialisation » ?",
+  "attendus": [
+   "Une notion à discuter, dit la lettre de cadrage d'histoire",
+   "Pour : l'Amérique relie Atlantique et Pacifique",
+   "Contre : circulations encadrées, inégales, contraintes"
+  ],
+  "reponse": "La lettre de cadrage d'histoire cite l'expression avec des guillemets et demande de la discuter. Elle a pour elle la liaison de l'Europe, de l'Afrique et de l'Asie à travers l'Amérique, dont Potosí et le galion de Manille sont les preuves. Elle a contre elle des circulations surveillées, lentes, et en grande partie forcées.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 5
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'employer comme une évidence, sans guillemets ni acteurs."
+ },
+ {
+  "id": "n-am-encomienda",
+  "terme": "Encomienda",
+  "question": "Qu'est-ce qu'une encomienda ? En quoi diffère-t-elle d'une propriété foncière ?",
+  "attendus": [
+   "Des Indiens confiés à un Espagnol",
+   "Tribut ou travail contre protection et évangélisation",
+   "Porte sur des personnes, et non sur une terre"
+  ],
+  "reponse": "La Couronne confie à un Espagnol un groupe d'Indiens, qui lui doit un tribut ou du travail ; il doit en échange les protéger et les faire évangéliser. Elle porte sur des personnes, non sur un sol. Le service personnel est interdit en 1549, mais l'écart entre la loi et le terrain reste fort.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "mccaa-encomienda"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   },
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 1,
+  "piege": "La confondre avec l'hacienda, qui est un grand domaine."
+ },
+ {
+  "id": "n-am-mita",
+  "terme": "Mita et repartimiento",
+  "question": "Que désignent la mita et le repartimiento ?",
+  "attendus": [
+   "Travail obligatoire par roulement",
+   "Mita : Pérou, organisée par Toledo pour Potosí",
+   "Repartimiento : Nouvelle-Espagne"
+  ],
+  "reponse": "Ce sont des systèmes de travail obligatoire par roulement, imposés aux communautés autochtones. Dans les Andes, le vice-roi Toledo organise la mita de Potosí : 17 districts y envoient un septième de leurs hommes adultes. En Nouvelle-Espagne, on parle de repartimiento. Le travailleur reçoit un salaire, mais il n'a pas le choix.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "loc-potosi"
+   },
+   {
+    "id": "mccaa-encomienda"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1,
+  "piege": "Parler d'esclavage : juridiquement, le mitayo est libre et contraint."
+ },
+ {
+  "id": "n-am-reductions",
+  "terme": "Réduction",
+  "question": "Qu'est-ce qu'une réduction ?",
+  "attendus": [
+   "Regroupement d'autochtones dans un village",
+   "But : évangéliser, encadrer",
+   "Exemple : missions jésuites du Paraguay, à partir de 1609"
+  ],
+  "reponse": "Une réduction regroupe des autochtones dispersés dans un village au plan régulier, pour les évangéliser et les encadrer. Au Paraguay, les jésuites fondent Loreto en 1609, puis une trentaine de missions avant la fin du siècle. Des Guaranis s'y réfugient aussi pour échapper aux chasseurs d'esclaves.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-paraguay"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1,
+  "piege": "N'y voir qu'une contrainte, ou qu'une protection : elle est les deux."
+ },
+ {
+  "id": "n-am-patronage",
+  "terme": "Patronage royal",
+  "question": "Que permet le patronage royal, et avec quel effet politique ?",
+  "attendus": [
+   "Le roi intervient dans la vie de l'Église d'Amérique",
+   "L'Église encadre les populations",
+   "Elle compense la faible présence des agents royaux"
+  ],
+  "reponse": "Le patronage donne au souverain ibérique un rôle dans l'organisation de l'Église d'outre-mer, dont la nomination des évêques. L'Église devient un acteur politique de premier ordre, d'autant plus que les agents du pouvoir sont peu nombreux.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-am-regner",
+  "terme": "Régner sans gouverner",
+  "question": "Comment comprendre : « les monarques règnent, plus qu'ils ne gouvernent » ?",
+  "attendus": [
+   "Écart entre les lois faites en Europe et le terrain",
+   "Agents peu nombreux, distances longues",
+   "Relais locaux : villes, Église, caciques, compagnies"
+  ],
+  "reponse": "La formule est celle de la lettre de cadrage d'histoire. Les lois se décident en Europe mais s'appliquent mal : les agents sont rares, les distances longues. Le pouvoir passe donc par des relais, vice-rois, municipalités, évêques, caciques ou compagnies, qui négocient et adaptent.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1,
+  "piege": "En conclure à l'absence d'État : l'autorité du roi reste la source de toute légitimité."
+ },
+ {
+  "id": "n-am-casa",
+  "terme": "Casa de la Contratación",
+  "question": "Quel est le rôle de la Casa de la Contratación ?",
+  "attendus": [
+   "Installée à Séville",
+   "Organise la route des Indes et le passage des migrants",
+   "Contrôle à La Havane, puis Veracruz, Porto Belo, Carthagène"
+  ],
+  "reponse": "Cette institution installée à Séville organise la route vers les Indes espagnoles. Elle contrôle les départs, les marchandises et les migrants. Des agents vérifient à La Havane et aux ports d'arrivée : Veracruz, Porto Belo, Carthagène des Indes. Sa capacité de surveillance reste limitée.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1,
+  "piege": "Placer Cadix au centre du système dès cette période : c'est Séville."
+ },
+ {
+  "id": "n-am-asiento",
+  "terme": "Asiento",
+  "question": "Qu'est-ce que l'asiento ?",
+  "attendus": [
+   "Contrat passé par la Couronne d'Espagne",
+   "Fournir des Africains réduits en esclavage",
+   "D'abord avec des Portugais et des Génois"
+  ],
+  "reponse": "L'asiento est un contrat par lequel la Couronne espagnole confie à des particuliers la livraison d'esclaves africains en Amérique. Il est d'abord passé avec des Portugais et des Génois. Il montre un commerce structuré par la volonté de l'État.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-am-amalgame",
+  "terme": "Amalgame",
+  "question": "Que change l'amalgame à la production d'argent ?",
+  "attendus": [
+   "Le mercure extrait l'argent du minerai pauvre",
+   "Zacatecas dès 1554, Potosí à partir de 1572",
+   "Dépendance envers Huancavelica, ravages sanitaires"
+  ],
+  "reponse": "Le mercure se lie à l'argent et permet de traiter des minerais pauvres. Le procédé est employé au Mexique dès 1554 et à Potosí à partir de 1572. La production s'envole, atteint un pic en 1592, et dépend désormais du mercure de Huancavelica, au prix d'une lourde pollution.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "spate-argent"
+   },
+   {
+    "id": "loc-potosi"
+   },
+   {
+    "id": "robins-2012"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-am-engenho",
+  "terme": "Engenho et habitation",
+  "question": "Que désignent engenho et habitation ?",
+  "attendus": [
+   "Engenho : moulin à sucre, puis domaine sucrier, au Brésil",
+   "Habitation : exploitation coloniale, dans les Antilles françaises",
+   "Main-d'œuvre de plus en plus servile et africaine"
+  ],
+  "reponse": "L'engenho est le moulin à sucre et, par extension, le domaine sucrier du Brésil. L'habitation est l'exploitation agricole des Antilles françaises, de taille variable. Les deux mots disent un système : monoculture, défrichement, transformation sur place, esclavage.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   },
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Parler partout de « plantation » esclavagiste dès 1550 : le modèle se construit par étapes."
+ },
+ {
+  "id": "n-am-obraje",
+  "terme": "Hacienda et obraje",
+  "question": "Quelles économies locales désignent l'hacienda et l'obraje ?",
+  "attendus": [
+   "Hacienda : grand domaine",
+   "Obraje : atelier, surtout textile",
+   "Production pour les marchés américains aussi"
+  ],
+  "reponse": "L'hacienda est un grand domaine d'élevage ou de culture. L'obraje est un atelier, surtout textile. Ils approvisionnent les villes et les mines : l'économie des Amériques n'est pas seulement tournée vers l'exportation.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 2,
+  "piege": "Réduire l'économie coloniale à l'argent et au sucre."
+ },
+ {
+  "id": "n-am-engagisme",
+  "terme": "Engagisme",
+  "question": "Qu'est-ce qu'un engagé ?",
+  "attendus": [
+   "Contrat de travail contre le passage",
+   "Durée : 4 à 7 ans en Virginie, 3 ans en Nouvelle-France",
+   "Précède ou accompagne l'esclavage africain"
+  ],
+  "reponse": "L'engagé, Européen le plus souvent, paie sa traversée par quelques années de travail : 4 à 7 ans en Virginie, 3 ans en Nouvelle-France, d'où le surnom de « trente-six mois ». En Virginie, les esclaves africains remplacent les engagés à la fin du XVIIe siècle.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ev-engages"
+   },
+   {
+    "id": "mch-immigration"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1,
+  "piege": "Confondre servitude temporaire et esclavage à vie, transmis aux enfants."
+ },
+ {
+  "id": "n-am-compagnies",
+  "terme": "Compagnies à charte",
+  "question": "Pourquoi des monarques confient-ils une colonie à une compagnie ?",
+  "attendus": [
+   "Privilège contre peuplement et commerce",
+   "Le risque passe à des marchands",
+   "Virginia Company 1606, WIC 1621, Cent-Associés 1627"
+  ],
+  "reponse": "Le souverain accorde un privilège, commerce ou terres, contre l'obligation d'exploiter et de peupler. Il délègue ainsi le coût et le risque. Exemples : Virginia Company (1606), Compagnie néerlandaise des Indes occidentales (1621), Compagnie des Cent-Associés (1627). En 1663, le roi de France reprend la Nouvelle-France.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ev-jamestown"
+   },
+   {
+    "id": "ebsco-bresil"
+   },
+   {
+    "id": "mch-expansion"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-am-seigneurie",
+  "terme": "Seigneurie et capitainerie",
+  "question": "Comment la terre est-elle distribuée en Nouvelle-France et au Brésil ?",
+  "attendus": [
+   "Nouvelle-France : seigneuries concédées, censitaires",
+   "Brésil : capitaineries héréditaires confiées à des donataires",
+   "Transposer une institution européenne, en l'adaptant"
+  ],
+  "reponse": "En Nouvelle-France, la Compagnie puis le roi concèdent des seigneuries, que des seigneurs font exploiter par des censitaires. Au Brésil, la Couronne découpe d'abord le littoral en capitaineries confiées à des donataires. Dans les deux cas, une institution européenne est transposée et transformée.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "mch-seigneurs"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-am-middle-ground",
+  "terme": "Middle ground",
+  "question": "Que désigne le middle ground chez Richard White ?",
+  "attendus": [
+   "Région des Grands Lacs, pays d'en haut, 1650-1815",
+   "Recherche d'accommodements et de sens communs",
+   "Possible tant que nul ne peut imposer sa volonté"
+  ],
+  "reponse": "Dans la région des Grands Lacs, entre 1650 et 1815, Européens et Autochtones construisent un monde commun, fait d'accommodements et de sens partagés, parfois sur des malentendus. L'équilibre se rompt quand un camp peut se passer de l'autre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "white-1991"
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'appliquer à toute l'Amérique ou à tout le siècle : il commence en 1650, à la fin de votre période."
+ },
+ {
+  "id": "n-am-agentivite",
+  "terme": "Agentivité autochtone",
+  "question": "Comment montrer l'agentivité des Autochtones sans nier la domination ?",
+  "attendus": [
+   "Soumission, alliance, résistance : une diversité d'actions",
+   "Les placer sur le même plan que celles des Européens",
+   "Pas de colonisation sans alliances"
+  ],
+  "reponse": "La lettre de cadrage d'histoire demande de placer les actions autochtones sur le même plan que celles des Européens. Les nations pourvoient en castor et en nourriture, arbitrent des rivalités, négocient ou combattent. Dire cela ne nie pas la dépossession : la contrainte réduit les choix sans les supprimer.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1,
+  "piege": "Un sous-paragraphe « les résistances » en fin de devoir."
+ },
+ {
+  "id": "n-am-choc",
+  "terme": "Choc microbien",
+  "question": "Comment expliquer l'effondrement démographique autochtone ?",
+  "attendus": [
+   "Maladies venues d'Afro-Eurasie",
+   "Aggravées par guerre, travail forcé, déplacements, faim",
+   "Ampleur variable, chiffres discutés"
+  ],
+  "reponse": "Les maladies venues d'Afro-Eurasie jouent un rôle massif : des estimations vont jusqu'à 95 % de baisse sur le premier siècle. Mais l'absence d'immunité n'explique pas tout. Des historiens insistent sur l'esclavage, les déplacements, la guerre et la faim, qui aggravent les épidémies et freinent la reprise.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "jones-2003"
+   },
+   {
+    "id": "beyond-germs"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1,
+  "piege": "Le présenter comme un accident biologique, sans responsabilité coloniale."
+ },
+ {
+  "id": "n-am-marronage",
+  "terme": "Marronage et quilombo",
+  "question": "Que désignent marronage et quilombo ?",
+  "attendus": [
+   "Fuite d'esclaves",
+   "Quilombo : communauté de fugitifs au Brésil",
+   "Palmares, au XVIIe siècle"
+  ],
+  "reponse": "Le marronage est la fuite hors de l'esclavage. Au Brésil, les fugitifs forment des communautés, les quilombos. Palmares, dans le Nord-Est, résiste pendant près d'un siècle aux expéditions portugaises et hollandaises.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-palmares"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-am-bandeirantes",
+  "terme": "Bandeirantes",
+  "question": "Qui sont les bandeirantes ?",
+  "attendus": [
+   "Expéditions parties surtout de São Paulo",
+   "Capture d'Autochtones, recherche de métaux",
+   "Attaque des missions jésuites"
+  ],
+  "reponse": "Ce sont des hommes partis surtout de la région de São Paulo, qui s'enfoncent dans l'intérieur pour capturer des Autochtones et chercher des métaux. Ils attaquent les missions jésuites du Paraguay. En 1640, le conflit conduit à l'expulsion des jésuites de São Paulo.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   },
+   {
+    "id": "ebsco-paraguay"
+   },
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-am-praying",
+  "terme": "Praying towns",
+  "question": "Que sont les praying towns ?",
+  "attendus": [
+   "Villages d'Autochtones convertis",
+   "Massachusetts, John Eliot",
+   "Natick, au milieu du XVIIe siècle"
+  ],
+  "reponse": "Dans le Massachusetts, le pasteur John Eliot regroupe des Autochtones convertis dans des villages réglés sur des modèles bibliques. Natick est le premier. On peut les comparer aux réductions : regrouper pour convertir, mais avec beaucoup moins de moyens et plus tard.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-eliot"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-am-providentialisme",
+  "terme": "Providentialisme",
+  "question": "Qu'est-ce que le providentialisme, et où le trouve-t-on ?",
+  "attendus": [
+   "L'histoire suit un dessein de Dieu",
+   "Chez les puritains : une cité sur la colline",
+   "Aussi chez les catholiques ibériques"
+  ],
+  "reponse": "Le providentialisme lit l'expansion comme un dessein de Dieu. En 1630, John Winthrop voit la colonie puritaine comme une « cité sur une colline », exposée aux regards de tous. La lettre de cadrage d'histoire en fait un trait commun aux Amériques, catholiques comme protestantes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "winthrop-1630"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 2,
+  "piege": "En faire une singularité puritaine."
+ },
+ {
+  "id": "n-am-mediterranee",
+  "terme": "« Méditerranée caribéenne »",
+  "question": "Pourquoi parler d'une « Méditerranée caribéenne » ?",
+  "attendus": [
+   "Mer entourée de terres et d'îles",
+   "Toutes les puissances européennes s'y côtoient",
+   "Commerce, course, contrebande"
+  ],
+  "reponse": "Au XVIIe siècle, toutes les puissances européennes se côtoient dans la Caraïbe. L'image dit un espace de circulations denses, de concurrence et de contrebande. En 1660, les Petites Antilles y sont partagées par traité.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 2,
+  "piege": "Filer la comparaison avec la Méditerranée sans la justifier."
+ }
+]

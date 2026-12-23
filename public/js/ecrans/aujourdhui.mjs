@@ -21,7 +21,8 @@ export function aujourdhui() {
   const liste = h('ol', { class: 'programme' });
   const dessiner = () => {
     const j = jour();
-    const blocs = programme({ minutes: reglages().duree, dues: m.dues.length, nouvelles: m.nouvelles.length, sujets: contenu.sujets, travaux, duels: contenu.duels, duelsFaits: lister('duel'), dossiers: contenu.dossiers, travauxDossier: dossiers });
+    const blocs = programme({ minutes: reglages().duree, dues: m.dues.length, nouvelles: m.nouvelles.length, sujets: contenu.sujets, travaux, duels: contenu.duels, duelsFaits: lister('duel'), dossiers: contenu.dossiers, travauxDossier: dossiers,
+      periodisations: contenu.periodisations, periodisationsFaites: lister('periodisation'), chronologies: contenu.questions.filter(q => q.matiere === 'histoire'), chronologiesFaites: lister('chronologie') });
     remplacer(liste, blocs.map(b => {
       const fait = j.faits.includes(b.id);
       return h('li', { class: fait ? 'fait' : '' },

@@ -21,7 +21,8 @@ const FIN = n => [`${n}. Mes trois changements prioritaires, en disant pour chac
 export function texteCorrection({ travail: w, sujet, question, criteres, trouver, source, nommer, echelles }) {
   const L = [];
   const citer = citeur(source);
-  L.push("Tu corriges un entraînement à une composition de l'agrégation externe de géographie, session 2027 (épreuve de 7 heures, notée sur 20).");
+  const histoire = w.matiere === 'histoire', cesures = (w.periode?.cesures ?? []).filter(c => c.date?.trim() || c.raison?.trim());
+  L.push(`Tu corriges un entraînement à ${histoire ? "la composition d'histoire" : 'une composition'} de l'agrégation externe de géographie, session 2027 (épreuve de 7 heures, notée sur 20).`);
   L.push(`${TON} Ce travail est un plan détaillé, et non une copie rédigée : juge-le comme tel.`, '');
   L.push(...REGLES);
   L.push("- Signale toute erreur de fait dans mes exemples, y compris dans ceux que fournit l'application.", '');
@@ -30,28 +31,31 @@ export function texteCorrection({ travail: w, sujet, question, criteres, trouver
   L.push(question ? `Question au programme : ${question.titre}.` : 'Question au programme : non précisée.', '');
   L.push('ANALYSE DES TERMES', ou(w.termes), '');
   L.push('CONTEXTE ET ACCROCHE', ou(w.contexte), '');
+  if (histoire) L.push('PÉRIODISATION', `- Début : ${ou(w.periode?.debut)}`, ...(cesures.length ? cesures.map(c => `- Césure, ${ou(c.date)} : ${ou(c.raison)}`) : ['- Aucune césure proposée.']), `- Fin : ${ou(w.periode?.fin)}`, '');
   L.push('PROBLÉMATIQUE', ou(w.problematique), '');
+  if (histoire) L.push("DÉBAT D'HISTORIENS", ou(w.debat), '');
   L.push('PLAN DÉTAILLÉ');
   const utilises = new Map();
-  if (!(w.parties ?? []).some(p => p.titre?.trim())) L.push(vide);
+  const ecrite = p => p.titre?.trim() || p.dates?.trim() || p.sousParties?.some(s => s.titre?.trim() || s.exemples?.length);
+  if (!(w.parties ?? []).some(ecrite)) L.push(vide);
   (w.parties ?? []).forEach((p, i) => {
-    if (!p.titre?.trim() && !p.sousParties?.some(s => s.titre?.trim())) return;
-    L.push(`${['I', 'II', 'III', 'IV'][i]}. ${ou(p.titre)}`);
+    if (!ecrite(p)) return;
+    L.push(`${['I', 'II', 'III', 'IV'][i]}. ${ou(p.titre)}${p.dates?.trim() ? ` (${p.dates.trim()})` : ''}`);
     (p.sousParties ?? []).forEach((s, j) => {
       if (!s.titre?.trim() && !s.exemples?.length) return;
       L.push(`  ${'ABCDE'[j]}. ${ou(s.titre)}`);
       for (const e of s.exemples ?? []) {
         const x = e.ref && trouver(e.ref);
-        if (x) { utilises.set(x.id, x); L.push(`     - ${nommer(x)}${x.lieu ? ` (${x.lieu})` : ''}`); }
+        if (x) { utilises.set(x.id, x); L.push(`     - ${nommer(x)}${x.lieu ? ` (${[x.lieu, x.periode].filter(Boolean).join(', ')})` : ''}`); }
         else if (e.libre) L.push(`     - ${e.libre} (exemple personnel, à contrôler)`);
       }
     });
     if (p.transition?.trim()) L.push(`  Transition : ${p.transition.trim()}`);
   });
   L.push('', 'RÉPONSE À LA PROBLÉMATIQUE, POUR LA CONCLUSION', ou(w.conclusion), '');
-  L.push('CROQUIS PRÉVUS');
+  if (!histoire) L.push('CROQUIS PRÉVUS');
   const croquis = (w.croquis ?? []).filter(c => c.titre?.trim() || legendeTexte(c));
-  if (!croquis.length) L.push('Aucun.');
+  if (!croquis.length && !histoire) L.push('Aucun.');
   for (const c of croquis) L.push(...lignesCroquis(c));
   if (utilises.size) {
     L.push('', "FAITS FOURNIS PAR L'APPLICATION POUR CES EXEMPLES");
@@ -64,8 +68,8 @@ export function texteCorrection({ travail: w, sujet, question, criteres, trouver
   L.push('1. Une appréciation générale en cinq lignes, comme dans un rapport.');
   L.push("2. L'analyse du sujet et la problématique : ce qui tient, ce qui manque, les notions que je n'ai pas interrogées.");
   L.push("3. Le plan, partie par partie : progression, redites, risque de plan à tiroirs, titres à reformuler.");
-  L.push("4. Les exemples et les échelles : lesquels sont récités, mal placés ou manquants.");
-  L.push("5. Les croquis : utilité, légende, intégration.");
+  L.push(histoire ? "4. Les exemples : lesquels sont mal datés, récités, mal placés ou manquants. Où faut-il un contre-exemple ?" : '4. Les exemples et les échelles : lesquels sont récités, mal placés ou manquants.');
+  L.push(histoire ? "5. La périodisation et l'historiographie : bornes discutées pour ce sujet, césures justifiées, auteurs employés et non seulement cités." : '5. Les croquis : utilité, légende, intégration.');
   L.push("6. Les écarts entre mon auto-évaluation et ton jugement.");
   L.push(...FIN(7));
   return L.join('\n');

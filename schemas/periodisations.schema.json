@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "periodisations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "sujet",
+      "debut",
+      "fin",
+      "cesures",
+      "piege",
+      "avertissement",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^p-"
+      },
+      "sujet": {
+        "type": "string",
+        "minLength": 1
+      },
+      "debut": {
+        "type": "object",
+        "required": [
+          "date",
+          "argument"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "type": "string",
+            "minLength": 1
+          },
+          "argument": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "fin": {
+        "type": "object",
+        "required": [
+          "date",
+          "argument"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "type": "string",
+            "minLength": 1
+          },
+          "argument": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "cesures": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "date",
+            "titre",
+            "force",
+            "risque"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "date": {
+              "type": "string",
+              "minLength": 1
+            },
+            "titre": {
+              "type": "string",
+              "minLength": 1
+            },
+            "force": {
+              "type": "string",
+              "minLength": 1
+            },
+            "risque": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "minItems": 2
+      },
+      "piege": {
+        "type": "string",
+        "minLength": 1
+      },
+      "avertissement": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      }
+    }
+  },
+  "minItems": 1
+}

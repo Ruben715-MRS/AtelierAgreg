@@ -1,0 +1,690 @@
+[
+ {
+  "id": "e-am-potosi",
+  "titre": "Potosí, montagne d'argent",
+  "lieu": "Vice-royauté du Pérou, actuelle Bolivie",
+  "periode": "1545-1592, puis déclin",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "monde"
+  ],
+  "question": "Comment Potosí relie-t-il un village andin à l'économie du monde ?",
+  "attendus": [
+   "Mita : 17 districts, un septième des hommes",
+   "Amalgame à partir de 1572",
+   "Pic de production en 1592"
+  ],
+  "faits": "Gisement connu en 1545. Après une baisse, la production repart en 1572 avec la mita organisée par Toledo et l'amalgame au mercure ; elle culmine en 1592.",
+  "usage": "Prouver que l'argent repose sur une relation de travail, et non sur la seule richesse du sous-sol.",
+  "limite": "Ne représente pas toutes les mines : à Zacatecas, le travail et le peuplement sont organisés autrement.",
+  "themes": [
+   "Travail",
+   "Ressources",
+   "Circulations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "loc-potosi"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-huancavelica",
+  "titre": "Huancavelica, la mine de mercure",
+  "lieu": "Pérou",
+  "periode": "À partir de 1564",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que montre Huancavelica sur le coût humain de l'argent ?",
+  "attendus": [
+   "Mercure nécessaire à l'amalgame",
+   "Mita de deux mois",
+   "1604 : la « maladie de Huancavelica » est décrite"
+  ],
+  "faits": "Le cinabre y est exploité dès 1564. Des hommes de 18 à 50 ans y servent deux mois, contre douze à Potosí. En 1604, Damián de Jeria décrit la maladie des mineurs.",
+  "usage": "Écrire une histoire environnementale et sanitaire de l'exploitation.",
+  "limite": "Les tonnages de mercure rejeté sont des estimations modernes, sur 1564-1810.",
+  "themes": [
+   "Travail",
+   "Environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "robins-2012"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-zacatecas",
+  "titre": "Zacatecas, l'argent du Nord",
+  "lieu": "Nouvelle-Espagne, actuel Mexique",
+  "periode": "1546-1560",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Pourquoi Zacatecas nuance-t-il le modèle de Potosí ?",
+  "attendus": [
+   "Découverte en 1546, exploitation en 1548",
+   "Amalgame dès 1554",
+   "Une avancée vers le nord"
+  ],
+  "faits": "Le gisement est découvert en 1546 et exploité à partir de 1548. L'amalgame y est employé dès 1554, près de vingt ans avant Potosí.",
+  "usage": "Montrer que l'innovation technique circule à l'intérieur des Amériques, du Mexique vers le Pérou.",
+  "limite": "La source porte sur l'argent, peu sur les travailleurs.",
+  "themes": [
+   "Ressources",
+   "Circulations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "spate-argent"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-am-manille",
+  "titre": "Le galion de Manille",
+  "lieu": "Manille et Acapulco",
+  "periode": "1565-1815",
+  "horsFrance": false,
+  "echelles": [
+   "monde"
+  ],
+  "question": "Que prouve le galion de Manille sur la place de l'Amérique ?",
+  "attendus": [
+   "Liaison régulière entre Manille et Acapulco",
+   "Argent contre soieries et porcelaines",
+   "La Nouvelle-Espagne relie deux océans"
+  ],
+  "faits": "À partir de 1565, des navires relient Manille à Acapulco. Les soieries et porcelaines sont vendues en Amérique ou repartent vers l'Europe ; l'argent va vers l'Asie.",
+  "usage": "Discuter l'idée de première mondialisation, avec l'Amérique au centre et non en périphérie.",
+  "limite": "Une ligne ne fait pas un monde intégré : peu de navires, long voyage, clientèle étroite.",
+  "themes": [
+   "Circulations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-galion"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-seville",
+  "titre": "Séville et les ports des Indes",
+  "lieu": "Séville, La Havane, Veracruz, Porto Belo, Carthagène",
+  "periode": "XVIe-XVIIe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "monde"
+  ],
+  "question": "Comment la Monarchie espagnole contrôle-t-elle la route des Indes ?",
+  "attendus": [
+   "Casa de la Contratación",
+   "Un départ unique, quelques ports autorisés",
+   "Surveillance limitée, contrebande"
+  ],
+  "faits": "Les départs se font de Séville. Les agents contrôlent à La Havane et aux ports d'arrivée, Veracruz, Porto Belo et Carthagène. Séville enregistre près de 17 000 tonnes d'argent entre 1503 et 1660.",
+  "usage": "Montrer un empire de points et de lignes, plus que de surfaces.",
+  "limite": "Les registres mesurent l'argent déclaré, pas la fraude.",
+  "themes": [
+   "Circulations",
+   "Pouvoirs"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   },
+   {
+    "id": "spate-argent"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-mexico",
+  "titre": "Mexico, capitale multiethnique",
+  "lieu": "Nouvelle-Espagne",
+  "periode": "Vers 1624",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "À quoi sert Mexico dans une comparaison des Amériques ?",
+  "attendus": [
+   "Capitale très peuplée et multiethnique",
+   "Commerce florissant",
+   "Contraste avec Nouvelle-Amsterdam en 1624"
+  ],
+  "faits": "En 1624, Mexico est une capitale très peuplée, multiethnique et commerçante, quand la Nouvelle-Amsterdam ne compte que quelques colons.",
+  "usage": "Installer dès l'introduction la synchronie inégale des colonisations.",
+  "limite": "La lettre de cadrage ne donne pas de chiffre : ne pas en inventer.",
+  "themes": [
+   "Villes",
+   "Sociétés"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-nouvelle-amsterdam",
+  "titre": "Nouvelle-Amsterdam",
+  "lieu": "Île de Manhattan",
+  "periode": "À partir de 1624",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "monde"
+  ],
+  "question": "Que montre la naissance de la Nouvelle-Amsterdam ?",
+  "attendus": [
+   "Quelques colons, 1624",
+   "Compagnie des Indes occidentales",
+   "Fourrures et commerce avant peuplement"
+  ],
+  "faits": "Quelques colons s'installent en 1624 sur l'île de Manhattan, dans le cadre de la Compagnie des Indes occidentales, active aussi au Brésil et en Afrique.",
+  "usage": "Relier une petite implantation du Nord à une stratégie à l'échelle de l'Atlantique.",
+  "limite": "Les Anglais prennent la ville en 1664 : c'est presque la borne de fin.",
+  "themes": [
+   "Villes",
+   "Circulations"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 6
+   },
+   {
+    "id": "ebsco-bresil"
+   },
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-am-recife",
+  "titre": "Recife hollandais",
+  "lieu": "Pernambouc, Brésil",
+  "periode": "1630-1654",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "monde"
+  ],
+  "question": "Que montre l'occupation hollandaise de Recife ?",
+  "attendus": [
+   "Sucre convoité",
+   "Nassau, 1637-1644",
+   "Reconquête portugaise en 1654"
+  ],
+  "faits": "La Compagnie des Indes occidentales prend Olinda et Recife en 1630. Jean-Maurice de Nassau gouverne de 1637 à 1644. Recife tombe en 1654.",
+  "usage": "Montrer que les empires se disputent un système productif, avec ses moulins et ses captifs.",
+  "limite": "Ne pas confondre les dates de Nassau et celles de l'occupation.",
+  "themes": [
+   "Ressources",
+   "Rivalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-bresil"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-luanda",
+  "titre": "Luanda, rive africaine du Brésil",
+  "lieu": "Angola",
+  "periode": "1575-1648",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "monde"
+  ],
+  "question": "Pourquoi Luanda appartient-il à l'histoire des Amériques ?",
+  "attendus": [
+   "Occupée par les Portugais en 1575",
+   "Prise par les Hollandais en 1641, reprise en 1648",
+   "Relations directes avec le Brésil"
+  ],
+  "faits": "Port majeur de la traite, Luanda alimente l'asiento et le Brésil. Les Hollandais s'en emparent en 1641, avec l'alliance de la reine Njinga. Une expédition partie du Brésil reprend la ville en 1648.",
+  "usage": "Sortir du triangle centré sur l'Europe et donner un rôle à des acteurs africains.",
+  "limite": "Risque de quitter le sujet : revenir vite aux Amériques.",
+  "themes": [
+   "Circulations",
+   "Esclavage",
+   "Rivalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-luanda"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-palmares",
+  "titre": "Palmares, communauté de fugitifs",
+  "lieu": "Nord-Est du Brésil",
+  "periode": "XVIIe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Que montre Palmares sur l'esclavage au Brésil ?",
+  "attendus": [
+   "Fugitifs des domaines sucriers",
+   "Plusieurs villages, une organisation politique",
+   "Résiste près d'un siècle"
+  ],
+  "faits": "Des esclaves en fuite y forment un ensemble de villages, avec des chefs élus. Portugais et Hollandais l'attaquent sans le réduire pendant une grande partie du siècle.",
+  "usage": "Donner aux Africains un rôle d'acteurs politiques, et non de seule main-d'œuvre.",
+  "limite": "Population discutée : la notice avance 20 000 à 30 000 personnes. Destruction à la fin du XVIIe siècle, après la période.",
+  "themes": [
+   "Esclavage",
+   "Résistances"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-palmares"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-paraguay",
+  "titre": "Les missions jésuites du Paraguay",
+  "lieu": "Guaranis, région du Paraná",
+  "periode": "À partir de 1609",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Pourquoi des Guaranis rejoignent-ils les missions ?",
+  "attendus": [
+   "Loreto, 1609 ; onze autres missions avant 1630",
+   "Évangéliser et encadrer",
+   "Se protéger des chasseurs d'esclaves"
+  ],
+  "faits": "Loreto est fondée en 1609. En 1630, onze autres missions existent. Beaucoup de Guaranis y cherchent une protection contre les colons espagnols et les chasseurs d'esclaves.",
+  "usage": "Montrer une institution où contrainte et protection vont ensemble.",
+  "limite": "Le point de vue des Guaranis passe surtout par des sources jésuites.",
+  "themes": [
+   "Religion",
+   "Travail",
+   "Autochtones"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-paraguay"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-arauco",
+  "titre": "La frontière du Bío-Bío",
+  "lieu": "Chili, pays mapuche",
+  "periode": "1550-1656",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Que prouve la guerre d'Arauco sur les limites de la conquête ?",
+  "attendus": [
+   "1598 : Curalaba, mort du gouverneur",
+   "Repli au nord du Bío-Bío",
+   "Frontière de guerre et d'échanges"
+  ],
+  "faits": "Après la défaite de 1598, les Espagnols abandonnent leurs villes du Sud. Une armée payée par le Pérou tient la frontière à partir de 1603. À partir des années 1620, les échanges prennent le pas sur la guerre.",
+  "usage": "Placer des Autochtones au même rang que les Européens : ils fixent une frontière.",
+  "limite": "Éviter la « guerre de trois cents ans » : l'historiographie distingue un siècle de guerre, puis des relations de frontière.",
+  "themes": [
+   "Résistances",
+   "Pouvoirs",
+   "Autochtones"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "memoria-arauco"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-quebec",
+  "titre": "Québec et l'alliance franco-autochtone",
+  "lieu": "Vallée du Saint-Laurent",
+  "periode": "1608-1649",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "De quoi dépend la survie de Québec ?",
+  "attendus": [
+   "Traite des fourrures",
+   "Alliances montagnaise, algonquine, huronne",
+   "À peine cent habitants en 1627"
+  ],
+  "faits": "Fondée en 1608, la colonie compte à peine cent habitants en 1627. Elle vit des fourrures livrées par ses alliés, qu'elle doit aider contre les Iroquois.",
+  "usage": "Prouver qu'il n'y a pas de colonisation sans alliance.",
+  "limite": "Ne pas généraliser : la Nouvelle-Angleterre reçoit beaucoup plus de colons et prend des terres.",
+  "themes": [
+   "Autochtones",
+   "Ressources",
+   "Rivalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mch-expansion"
+   },
+   {
+    "id": "mch-traite"
+   },
+   {
+    "id": "mch-gouvernement"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-huronie",
+  "titre": "La Huronie, 1649",
+  "lieu": "Région du lac Huron",
+  "periode": "1649",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "Que change la destruction de la Huronie ?",
+  "attendus": [
+   "Offensive iroquoise de mars 1649",
+   "Hurons dispersés, certains adoptés par les Iroquois",
+   "Armes et castor pèsent sur la guerre"
+  ],
+  "faits": "Un millier d'Iroquois attaquent en mars 1649. Les Hurons brûlent leurs villages et se dispersent ; plusieurs milliers sont adoptés par les nations iroquoises.",
+  "usage": "Montrer une géopolitique autochtone qui échappe aux Européens tout en étant liée à leur commerce.",
+  "limite": "L'explication par le seul castor est discutée : la guerre sert aussi à capturer et à adopter.",
+  "themes": [
+   "Autochtones",
+   "Rivalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-castor"
+   },
+   {
+    "id": "mch-expansion"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-terre-neuve",
+  "titre": "Les pêcheries de Terre-Neuve",
+  "lieu": "Atlantique nord-ouest",
+  "periode": "Milieu du XVIe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "monde"
+  ],
+  "question": "Que montrent les pêcheries sur la présence européenne ?",
+  "attendus": [
+   "Vers 1550, quelque 500 navires partis de France",
+   "Morue, huile de baleine, Basques",
+   "Présence saisonnière, sans colonie"
+  ],
+  "faits": "Vers 1550, quelque 500 navires de France vont chaque année à Terre-Neuve. Les Basques y chassent la baleine. Les marins repartent à la fin de la saison.",
+  "usage": "Rappeler que l'exploitation précède la colonisation et peut s'en passer.",
+  "limite": "Le chiffre est un ordre de grandeur.",
+  "themes": [
+   "Ressources",
+   "Circulations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mch-peche"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-am-jamestown",
+  "titre": "Jamestown affamée",
+  "lieu": "Virginie",
+  "periode": "1607-1610",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Que montrent les premiers hivers de Jamestown ?",
+  "attendus": [
+   "104 colons en 1607",
+   "Hiver 1609-1610 : siège et famine",
+   "Une minorité de survivants au printemps 1610"
+  ],
+  "faits": "La Virginia Company envoie 104 colons en 1607. Les Powhatans, dont l'aide les faisait vivre, assiègent le fort en novembre 1609 : c'est l'hiver de la famine.",
+  "usage": "Montrer la fragilité des implantations et le pouvoir des Autochtones sur leur survie.",
+  "limite": "Ne pas en faire l'origine des États-Unis : lecture téléologique.",
+  "themes": [
+   "Pouvoirs",
+   "Autochtones"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ev-jamestown"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-tabac",
+  "titre": "Le tabac de Virginie",
+  "lieu": "Baie de Chesapeake",
+  "periode": "1612-1622",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "monde"
+  ],
+  "question": "Comment le tabac transforme-t-il la Virginie ?",
+  "attendus": [
+   "Rolfe, 1612",
+   "20 000 livres exportées en 1617",
+   "Terres, engagés, puis esclaves"
+  ],
+  "faits": "John Rolfe plante des graines venues des colonies espagnoles vers 1612. La Virginie exporte 20 000 livres en 1617 et 60 000 en 1622, malgré le soulèvement powhatan de cette année-là. La culture épuise les sols et réclame des terres.",
+  "usage": "Relier une plante, un marché, une main-d'œuvre et une dépossession.",
+  "limite": "Le passage massif à l'esclavage africain date de la fin du XVIIe siècle, après votre période.",
+  "themes": [
+   "Ressources",
+   "Travail",
+   "Environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ev-tabac"
+   },
+   {
+    "id": "ev-engages"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-barbade",
+  "titre": "La Barbade, du tabac au sucre",
+  "lieu": "Petites Antilles anglaises",
+  "periode": "1627-1660",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional"
+  ],
+  "question": "Pourquoi la Barbade est-elle un laboratoire ?",
+  "attendus": [
+   "Colonie en 1627 : 80 colons, 10 esclaves africains",
+   "Arawaks réduits en esclavage",
+   "Tabac et coton, puis sucre"
+  ],
+  "faits": "En 1627 arrivent 80 colons anglais et 10 esclaves africains. 32 Arawaks, venus de Guyane pour enseigner leurs cultures, sont réduits en esclavage. Le tabac et le coton cèdent la place au sucre dans les années 1630 ou 1640, selon les sources.",
+  "usage": "Montrer la construction progressive de la société de plantation, en une génération.",
+  "limite": "Une petite île : les Grandes Antilles espagnoles suivent un autre rythme.",
+  "themes": [
+   "Travail",
+   "Esclavage",
+   "Ressources"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-barbade"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-nouvelle-angleterre",
+  "titre": "La grande migration puritaine",
+  "lieu": "Massachusetts",
+  "periode": "1630-1643",
+  "horsFrance": false,
+  "echelles": [
+   "regional"
+  ],
+  "question": "En quoi la Nouvelle-Angleterre est-elle un cas à part ?",
+  "attendus": [
+   "Environ 20 000 migrants",
+   "Départ en familles, motif religieux",
+   "« Cité sur une colline »"
+  ],
+  "faits": "Entre 1630 et 1643, une vingtaine de milliers de personnes gagnent le Massachusetts, surtout en familles. Winthrop leur assigne une mission exemplaire.",
+  "usage": "Opposer une colonie de peuplement familial à une colonie de compagnie ou de plantation.",
+  "limite": "Le motif religieux n'exclut ni la terre ni le commerce.",
+  "themes": [
+   "Migrations",
+   "Religion"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-puritains"
+   },
+   {
+    "id": "winthrop-1630"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-am-natick",
+  "titre": "Natick, village d'Indiens convertis",
+  "lieu": "Massachusetts",
+  "periode": "Milieu du XVIIe siècle",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "À quoi comparer Natick ?",
+  "attendus": [
+   "John Eliot",
+   "Règles tirées de l'Ancien Testament",
+   "Comparable aux réductions, à petite échelle"
+  ],
+  "faits": "Le pasteur John Eliot y installe des Autochtones convertis, organisés selon des modèles bibliques. Il traduit la Bible dans une langue algonquienne.",
+  "usage": "Comparer deux projets missionnaires, catholique et protestant.",
+  "limite": "Date discutée, 1650 ou 1651. Beaucoup d'habitants meurent de maladie.",
+  "themes": [
+   "Religion",
+   "Autochtones"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-eliot"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-am-le-jeune",
+  "titre": "Olivier Le Jeune",
+  "lieu": "Québec",
+  "periode": "1629",
+  "horsFrance": false,
+  "echelles": [
+   "local"
+  ],
+  "question": "Pourquoi citer un seul enfant esclave à Québec ?",
+  "attendus": [
+   "Enfant africain vendu à Québec",
+   "1629",
+   "L'esclavage existe hors des plantations"
+  ],
+  "faits": "En 1629, les frères Kirke amènent un enfant africain à Québec, où il est vendu 50 écus trois ans plus tard. Il reçoit le nom d'Olivier Le Jeune. À sa mort, en 1654, il est désigné comme domestique.",
+  "usage": "Incarner l'esclavage par une vie, et le montrer au nord.",
+  "limite": "Un cas isolé : il ne fait pas de Québec une société esclavagiste.",
+  "themes": [
+   "Esclavage",
+   "Sociétés"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mch-esclavage"
+   }
+  ],
+  "priorite": 2
+ }
+]

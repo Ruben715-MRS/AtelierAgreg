@@ -4,19 +4,36 @@
    "id": "sante",
    "titre": "Géographies de la santé",
    "court": "Santé",
-   "dossier": "sante"
+   "dossier": "sante",
+   "matiere": "geographie"
   },
   {
    "id": "etat",
    "titre": "L'État",
    "court": "État",
-   "dossier": "etat"
+   "dossier": "etat",
+   "matiere": "geographie"
   },
   {
    "id": "pacifique",
    "titre": "Le Pacifique",
    "court": "Pacifique",
-   "dossier": "pacifique"
+   "dossier": "pacifique",
+   "matiere": "geographie"
+  },
+  {
+   "id": "ameriques",
+   "titre": "Les Amériques des années 1550 aux années 1660",
+   "court": "Amériques",
+   "dossier": "ameriques",
+   "matiere": "histoire"
+  },
+  {
+   "id": "campagne",
+   "titre": "Vivre à la campagne en France, de 1815 aux années 1970",
+   "court": "Campagne",
+   "dossier": "campagne",
+   "matiere": "histoire"
   }
  ],
  "communs": [
@@ -31,5 +48,8 @@
   "exemples",
   "sujets",
   "duels"
+ ],
+ "histoire": [
+  "periodisations"
  ]
 }

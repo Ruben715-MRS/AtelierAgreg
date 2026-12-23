@@ -144,7 +144,7 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
     assert.deepEqual(cartes.map(c => c.boite).sort(), [1, 2]);
 
     // Duel
-    await page.locator('#onglets a', { hasText: 'Duels' }).click();
+    await page.locator('#onglets a', { hasText: 'Exercices' }).click();
     await page.locator('.liste a').first().click();
     await page.getByLabel('Maximilien Sorre').check(); await page.getByLabel('Gérard Salem').check();
     assert.ok(await page.getByLabel('Abdel Omran').isDisabled());
@@ -152,16 +152,64 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
     await page.getByRole('button', { name: 'Comparer mon choix' }).click();
     await page.getByRole('heading', { name: /Votre choix/ }).waitFor();
 
+    // Histoire : dater, périodiser, composer
+    await page.locator('#onglets a', { hasText: 'Exercices' }).click();
+    await page.getByLabel('Chronologie', { exact: true }).check();
+    await page.locator('.liste a', { hasText: 'Les Amériques' }).click();
+    const comparer = page.getByRole('button', { name: 'Comparer mes dates' });
+    assert.ok(await comparer.isDisabled());
+    const connues = await page.evaluate(async () => Object.fromEntries((await (await fetch('contenu/ameriques/dates.json')).json()).map(d => [d.fait, d.annee])));
+    const faits = (await page.locator('.datation span').allInnerTexts()).map(f => f.replace(/’/g, "'").replace(/\u00a0/g, ' ')), saisie = page.locator('.datation input');
+    const [tot, tard] = faits.map((f, i) => ({ i, annee: connues[f] })).sort((a, b) => a.annee - b.annee).filter((x, i, l) => i === 0 || i === l.length - 1);
+    await saisie.nth(tard.i).fill('160'); assert.ok(await comparer.isDisabled());
+    await saisie.nth(tard.i).fill(String(tard.annee)); await saisie.nth(tot.i).fill('1700');
+    await comparer.click();
+    await page.getByRole('heading', { name: '1 date juste sur 6' }).waitFor();
+    await page.getByText(/Vous aviez 1700, soit \d+ ans d’écart/).waitFor(); await page.getByText(/Ordre à revoir/).waitFor();
+    await page.getByLabel(/fait césure/).fill('1572, pour un sujet sur le travail.');
+    await sansDebordement(page);
+    await page.getByRole('link', { name: 'Terminer' }).click();
+    await page.getByText('Travaillée 1 fois, 16 dates').waitFor();
+    await page.getByLabel('Périodisation', { exact: true }).check();
+    await page.locator('.liste a', { hasText: 'Travailler dans les campagnes' }).click();
+    const cesures = page.getByText('Comparer avec des césures défendables', { exact: true });
+    assert.equal(await cesures.count(), 0);
+    await page.getByLabel('Césure 1', { exact: true }).fill('1945'); await page.getByLabel('Ce qui change à la césure 1').fill('La pénurie donne au pays une raison de changer de modèle agricole.');
+    await cesures.click(); await page.getByText('Crise agricole, recul de la pluriactivité', { exact: false }).waitFor();
+    await sansDebordement(page);
+    await page.locator('#onglets a', { hasText: 'Composer' }).click();
+    await page.getByRole('radio', { name: 'Campagne' }).check();
+    await page.locator('.liste a', { hasText: 'Travailler dans les campagnes' }).click();
+    await page.getByRole('button', { name: 'Commencer' }).click();
+    assert.equal(await page.locator('.etapes a', { hasText: 'Croquis' }).count(), 0, 'pas de croquis en histoire');
+    await page.locator('.etapes a', { hasText: 'Périodisation' }).click();
+    await page.getByLabel('Césure 1', { exact: true }).fill('Années 1880'); await page.getByLabel('Ce qui change à la césure 1').fill('La crise');
+    await page.locator('.etapes a', { hasText: 'Problématique' }).click();
+    await page.getByLabel('Le débat d’historiens').fill('Mayaud montre une petite exploitation pluriactive et ouverte au marché.');
+    await page.getByText('Comparer avec des auteurs utiles ici', { exact: true }).click();
+    await page.locator('.etapes a', { hasText: 'Plan' }).click();
+    await page.getByText('Vos césures : Années 1880').waitFor();
+    await partie(0).getByLabel('Dates de la partie').fill('1815-1880');
+    await page.getByRole('button', { name: 'Ajouter un exemple en I A' }).click();
+    await page.getByRole('button', { name: /^Placer La ferme-atelier de Nans/ }).click();
+    await page.reload(); await page.waitForSelector('html[data-pret]');
+    assert.equal(await partie(0).getByLabel('Dates de la partie').inputValue(), '1815-1880');
+    await sansDebordement(page);
+    await page.locator('.etapes a', { hasText: 'Correction' }).click();
+    const texteHistoire = await page.getByLabel('Texte à coller dans Claude').inputValue();
+    for (const m of ['composition d\'histoire', 'Césure, Années 1880 : La crise', '(1815-1880)', 'Mayaud']) assert.ok(texteHistoire.includes(m), m);
+
     // Toutes les fiches et pages s'ouvrent, sans débordement
     const routes = await page.evaluate(async () => {
       const lire = async f => (await fetch(`contenu/${f}.json`)).json(), r = [];
-      for (const { dossier } of (await lire('index')).questions) {
+      for (const { id, dossier, matiere } of (await lire('index')).questions) {
+        if (matiere === 'histoire') r.push(`#/chronologie/${id}`, ...(await lire(`${dossier}/periodisations`)).map(x => `#/periodisation/${x.id}`));
         for (const f of ['notions', 'auteurs', 'dates', 'exemples']) for (const x of await lire(`${dossier}/${f}`)) r.push(`#/fiche/${x.id}`);
         for (const x of await lire(`${dossier}/sujets`)) r.push(`#/sujet/${x.id}`);
         for (const x of await lire(`${dossier}/duels`)) r.push(`#/duels/${x.id}`);
       }
       for (const x of await lire('dossiers')) r.push(...['corpus', 'presentation', 'questions/1', 'questions/2', 'questions/3', 'questions/4', 'graphique', 'evaluation', 'correction'].map(e => `#/dossier/${x.id}/${e}`));
-      return [...r, '#/', '#/composer', '#/memoire', '#/duels', '#/fiches', '#/reglages', '#/inconnue'];
+      return [...r, '#/', '#/composer', '#/memoire', '#/duels', '#/exercices/chronologies', '#/exercices/periodisations', '#/fiches', '#/reglages', '#/inconnue'];
     });
     for (const r of routes) {
       await page.evaluate(h => { location.hash = h; }, r);
@@ -181,7 +229,7 @@ test('export, import sur un autre appareil, cartes Anki', async () => {
   await a.page.getByRole('button', { name: /répondu de tête/ }).click();
   await a.page.getByRole('button', { name: 'Partiel' }).click();
   await a.page.evaluate(() => { location.hash = '#/reglages'; });
-  await a.page.locator('input[accept^=".txt"]').setInputFiles({ name: 'anki.txt', mimeType: 'text/plain', buffer: Buffer.from('#separator:tab\n#html:true\n#deck column:1\n#tags column:4\nAgreg::1-Santé\tQ1\tR1\t\nAgreg::3-Ameriques\tQ2\t<img src=x onerror="window.pirate=1"><b>R2</b>\t\n') });
+  await a.page.locator('input[accept^=".txt"]').setInputFiles({ name: 'anki.txt', mimeType: 'text/plain', buffer: Buffer.from('#separator:tab\n#html:true\n#deck column:1\n#tags column:4\nAgreg::1-Santé\tQ1\tR1\t\nAgreg::5-France\tQ2\t<img src=x onerror="window.pirate=1"><b>R2</b>\t\n') });
   assert.equal(await a.page.getByLabel(/1-Santé/).isChecked(), false);
   await a.page.getByRole('button', { name: 'Importer ces paquets' }).click();
   await a.page.getByText('1 carte importée.').waitFor();
@@ -197,7 +245,7 @@ test('export, import sur un autre appareil, cartes Anki', async () => {
   await b.page.getByText(/repris/).waitFor();
   const types = (await lireDonnees(b.page)).map(e => e.type);
   assert.ok(types.includes('carte') && types.includes('anki'));
-  await b.page.evaluate(() => { location.hash = '#/memoire/seance/10/Anki%203-Ameriques'; });
+  await b.page.evaluate(() => { location.hash = '#/memoire/seance/10/Anki%205-France'; });
   await b.page.getByRole('button', { name: /répondu de tête/ }).click();
   assert.equal(await b.page.locator('.reponse-anki p').innerText(), 'R2');
   assert.equal(await b.page.evaluate(() => window.pirate), undefined);

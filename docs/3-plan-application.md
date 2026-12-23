@@ -17,7 +17,7 @@ demandera un stockage durable et rappellera d'exporter chaque semaine.
 contenu/
   sources.json            une entrée par source : référence, niveau (1 à 4), lien, date de consultation
   jury/                   critères d'évaluation, avec session et page du rapport
-  sante/                  notions, auteurs, exemples, dates, sujets, croquis
+  sante/                  notions, auteurs, exemples, dates, sujets, duels (et périodisations en histoire)
   etat/ france/ pacifique/ ameriques/ campagne/
 schemas/                  un schéma par type
 ```

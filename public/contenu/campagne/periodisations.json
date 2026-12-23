@@ -1,0 +1,197 @@
+[
+ {
+  "id": "p-ca-travailler",
+  "sujet": "Travailler dans les campagnes françaises (1815-années 1970)",
+  "debut": {
+   "date": "1815",
+   "argument": "Travailler reste l'affaire de tous, avec des outils anciens. La borne se discute par le travail, et non par la politique seule."
+  },
+  "fin": {
+   "date": "Années 1970",
+   "argument": "2,6 millions d'actifs agricoles en 1979 : travailler à la campagne n'est plus, d'abord, travailler la terre."
+  },
+  "cesures": [
+   {
+    "date": "Années 1880",
+    "titre": "Crise agricole, recul de la pluriactivité, organisation des producteurs",
+    "force": "Choix du corrigé du jury : syndicats, machines et école changent le travail.",
+    "risque": "Des changements commencent dès 1860 : dire que la césure est une pente."
+   },
+   {
+    "date": "1914",
+    "titre": "Mobilisation",
+    "force": "Variante admise par le jury si elle est justifiée : la guerre retire deux millions d'agriculteurs.",
+    "risque": "Donne une première partie d'un siècle, difficile à tenir."
+   },
+   {
+    "date": "1945",
+    "titre": "Pénurie, motorisation, nouveau projet agricole",
+    "force": "« Paraît inévitable », selon le rapport.",
+    "risque": "Vichy a déjà lancé certaines réformes : signaler la continuité."
+   }
+  ],
+  "piege": "Découper selon les régimes politiques, sans rapport avec le travail.",
+  "avertissement": "Césures discutées dans le rapport du jury. Une autre convient si votre problématique la justifie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 45
+   },
+   {
+    "id": "r26",
+    "page": 46
+   },
+   {
+    "id": "r26",
+    "page": 48
+   },
+   {
+    "id": "r26",
+    "page": 51
+   }
+  ]
+ },
+ {
+  "id": "p-ca-politique",
+  "sujet": "Les campagnes et la politique en France (1815-années 1970)",
+  "debut": {
+   "date": "1815",
+   "argument": "Le retour des Bourbons rouvre la question des acquis de la Révolution : terre, droits, usages."
+  },
+  "fin": {
+   "date": "1981, ou la décennie 1970",
+   "argument": "Le Larzac montre une paysannerie devenue minoritaire, mais capable de mobiliser le pays."
+  },
+  "cesures": [
+   {
+    "date": "1848-1851",
+    "titre": "Suffrage masculin, puis insurrection",
+    "force": "Avec Agulhon : la politique nationale entre au village.",
+    "risque": "Vaut surtout pour des régions précises, dont le Var."
+   },
+   {
+    "date": "Années 1870-1880",
+    "titre": "École, armée, mairies républicaines",
+    "force": "Avec Weber : l'intégration nationale s'accélère.",
+    "risque": "Suppose qu'il n'y avait rien avant, ce qu'Agulhon conteste."
+   },
+   {
+    "date": "Années 1930-1945",
+    "titre": "Crise, organisations agraires, Corporation paysanne",
+    "force": "Les agriculteurs deviennent un groupe organisé face à l'État.",
+    "risque": "Moins classique : préparer des exemples solides."
+   }
+  ],
+  "piege": "Confondre vote et politique : une révolte forestière ou une coopérative sont aussi politiques.",
+  "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "clio-vigreux"
+   },
+   {
+    "id": "leroyladurie-agulhon"
+   },
+   {
+    "id": "swarthmore-larzac"
+   },
+   {
+    "id": "r26",
+    "page": 51
+   }
+  ]
+ },
+ {
+  "id": "p-ca-ouverture",
+  "sujet": "L'ouverture des campagnes françaises (1815-années 1970)",
+  "debut": {
+   "date": "1815",
+   "argument": "Des campagnes déjà ouvertes : migrations, foires, industrie à domicile. Il n'y a pas de point zéro."
+  },
+  "fin": {
+   "date": "Années 1970",
+   "argument": "La déprise ralentit, la petite exploitation familiale s'efface, la campagne devient aussi un cadre de vie."
+  },
+  "cesures": [
+   {
+    "date": "Années 1860-1880",
+    "titre": "Chemin de fer, marché national, école",
+    "force": "L'échelle des échanges change et les prix se jouent plus loin.",
+    "risque": "Weber retarde ce tournant, Mayaud l'avance : choisir et dire pourquoi."
+   },
+   {
+    "date": "1914-1918",
+    "titre": "La guerre",
+    "force": "Des millions de ruraux découvrent d'autres horizons ; le retour change les villages.",
+    "risque": "Mesurer les effets par des exemples, au-delà du monument aux morts."
+   },
+   {
+    "date": "Années 1950",
+    "titre": "Automobile, télévision, marché commun, tracteur",
+    "force": "La consommation de masse atteint les villages.",
+    "risque": "Équipement inégal selon les régions et les revenus."
+   }
+  ],
+  "piege": "Un récit du désenclavement, où la ville apporte la lumière.",
+  "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   },
+   {
+    "id": "r26",
+    "page": 47
+   },
+   {
+    "id": "r26",
+    "page": 51
+   }
+  ]
+ },
+ {
+  "id": "p-ca-femmes",
+  "sujet": "Les femmes dans les campagnes françaises (1815-années 1970)",
+  "debut": {
+   "date": "1815",
+   "argument": "Un travail indispensable et peu reconnu, dans une société où l'homme représente la maison."
+  },
+  "fin": {
+   "date": "Années 1970",
+   "argument": "Beaucoup de jeunes femmes ont quitté la terre pour l'école, l'usine et les services."
+  },
+  "cesures": [
+   {
+    "date": "1914",
+    "titre": "Mobilisation",
+    "force": "Environ 850 000 femmes dirigent une exploitation.",
+    "risque": "Ne pas en faire une émancipation durable : le jury y insiste."
+   },
+   {
+    "date": "Années 1950",
+    "titre": "Traite mécanique, salariat, instruction",
+    "force": "La machine masculinise la traite, les filles partent.",
+    "risque": "Des mouvements différents selon les régions d'élevage et les niveaux d'aisance."
+   }
+  ],
+  "piege": "Un paragraphe « femmes » détaché du reste. Ici, le sujet impose sa propre chronologie.",
+  "avertissement": "Césures défendables, et non un corrigé. Une autre convient si votre problématique la justifie.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 46
+   },
+   {
+    "id": "r26",
+    "page": 50
+   },
+   {
+    "id": "r26",
+    "page": 52
+   }
+  ]
+ }
+]

@@ -1,0 +1,344 @@
+[
+ {
+  "id": "d-am-lois-nouvelles",
+  "date": "1542",
+  "annee": 1542,
+  "fait": "Lois nouvelles",
+  "question": "Que cherchent les Lois nouvelles de 1542, et avec quel succès ?",
+  "attendus": [
+   "Limiter l'encomienda et l'esclavage des Indiens",
+   "Résistances des colons",
+   "« J'obéis mais je n'exécute pas »"
+  ],
+  "portee": "Avant la période, mais indispensable : le roi tente de reprendre la main sur les encomenderos. L'application est partielle, ce que résume la formule « j'obéis mais je n'exécute pas ».",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "lois-nouvelles"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-huancavelica",
+  "date": "1564",
+  "annee": 1564,
+  "fait": "Mercure à Huancavelica",
+  "question": "Pourquoi le gisement de Huancavelica compte-t-il ?",
+  "attendus": [
+   "Pérou",
+   "Fournit le mercure",
+   "Rend possible l'amalgame à Potosí"
+  ],
+  "portee": "Le cinabre de Huancavelica fournit sur place le mercure nécessaire à l'amalgame. Mine de mercure et mine d'argent forment désormais un seul système.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "robins-2012"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-am-manille",
+  "date": "1565",
+  "annee": 1565,
+  "fait": "Première traversée de retour de Manille vers l'Amérique",
+  "question": "Que rend possible la route de retour trouvée en 1565 ?",
+  "attendus": [
+   "Andrés de Urdaneta",
+   "Liaison régulière Manille-Acapulco",
+   "Argent contre soieries et porcelaines"
+  ],
+  "portee": "En trouvant une route de retour, Urdaneta permet une liaison qui durera jusqu'en 1815. L'Amérique relie désormais l'Atlantique et le Pacifique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-galion"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-floride",
+  "date": "1564-1565",
+  "annee": 1565,
+  "fait": "Échec français de Fort Caroline, en Floride",
+  "question": "Que montre l'échec de Fort Caroline ?",
+  "attendus": [
+   "Floride, 1564-1565",
+   "Après l'échec du Brésil, en 1555 et dans les années suivantes",
+   "Les Ibériques écartent encore leurs rivaux"
+  ],
+  "portee": "Au XVIe siècle, les Français échouent au Canada, au Brésil puis en Floride. Les autres puissances ne s'implantent durablement qu'au XVIIe siècle.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mch-expansion"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-am-potosi",
+  "date": "1572",
+  "annee": 1572,
+  "fait": "Mita et amalgame à Potosí",
+  "question": "Que change l'année 1572 à Potosí ?",
+  "attendus": [
+   "Vice-roi Toledo",
+   "Travail obligatoire de 17 districts",
+   "Production en hausse, pic en 1592"
+  ],
+  "portee": "La combinaison du travail forcé et du mercure relance une production qui baissait depuis 1550. Potosí entre dans son âge d'or.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "loc-potosi"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-union",
+  "date": "1580-1640",
+  "annee": 1580,
+  "fait": "Union des couronnes d'Espagne et de Portugal",
+  "question": "Que change l'union des couronnes ibériques pour les Amériques ?",
+  "attendus": [
+   "Un même roi, deux empires",
+   "Quatre continents reliés",
+   "Le Brésil devient une cible des Hollandais"
+  ],
+  "portee": "Gruzinski y voit le cadre politique d'une première globalisation. L'union expose aussi le Brésil portugais aux ennemis de l'Espagne.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "gruzinski-2001"
+   },
+   {
+    "id": "ebsco-bresil"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-curalaba",
+  "date": "1598",
+  "annee": 1598,
+  "fait": "Bataille de Curalaba, au Chili",
+  "question": "Quelle est la portée de la bataille de Curalaba ?",
+  "attendus": [
+   "Le gouverneur est tué par les Mapuches",
+   "Repli espagnol au nord du Bío-Bío",
+   "Une frontière durable"
+  ],
+  "portee": "Des Autochtones fixent une limite à l'empire. Les villes fondées au sud sont abandonnées. En 1641, des paix sont négociées entre Espagnols et Mapuches.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "memoria-arauco"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-jamestown",
+  "date": "1607",
+  "annee": 1607,
+  "fait": "Fondation de Jamestown",
+  "question": "Que montrent les débuts de Jamestown ?",
+  "attendus": [
+   "Virginia Company",
+   "Une centaine de colons, puis la famine de 1609-1610",
+   "Survie incertaine, dépendance envers les Powhatans"
+  ],
+  "portee": "Première implantation anglaise durable en Amérique. Elle manque d'échouer : au printemps 1610, il reste moins de cent survivants.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ev-jamestown"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-quebec",
+  "date": "1608",
+  "annee": 1608,
+  "fait": "Fondation de Québec",
+  "question": "Sur quoi repose la fondation de Québec ?",
+  "attendus": [
+   "Champlain",
+   "Traite des fourrures",
+   "Alliance avec Montagnais, Algonquins et Hurons"
+  ],
+  "portee": "Québec tient par le commerce et par les alliances. Dès 1609, Champlain combat les Iroquois aux côtés de ses alliés.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mch-expansion"
+   },
+   {
+    "id": "mch-traite"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-wic",
+  "date": "1621",
+  "annee": 1621,
+  "fait": "Compagnie néerlandaise des Indes occidentales",
+  "question": "Que change la création de la WIC ?",
+  "attendus": [
+   "Compagnie privilégiée",
+   "Attaque l'empire ibérique",
+   "Brésil, Caraïbe, Nouvelle-Amsterdam, traite"
+  ],
+  "portee": "Un outil à la fois marchand et militaire. La WIC prend Salvador en 1624, puis Olinda et Recife en 1630.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-bresil"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-bresil-hollandais",
+  "date": "1630-1654",
+  "annee": 1630,
+  "fait": "Présence hollandaise au Brésil",
+  "question": "Quelles sont les grandes dates du Brésil hollandais ?",
+  "attendus": [
+   "1630 : Olinda et Recife",
+   "1637-1644 : gouvernement de Nassau",
+   "1654 : chute de Recife"
+  ],
+  "portee": "L'épisode montre la valeur du sucre et la fragilité des empires. Nassau n'en gouverne qu'une partie, de 1637 à 1644.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-bresil"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-luanda",
+  "date": "1641-1648",
+  "annee": 1641,
+  "fait": "Les Hollandais occupent Luanda",
+  "question": "Pourquoi se battre pour Luanda quand on veut le Brésil ?",
+  "attendus": [
+   "Port africain de la traite",
+   "Sans captifs, pas de sucre",
+   "Reprise par les Portugais en 1648"
+  ],
+  "portee": "Luanda, centre névralgique de la traite, est pris en 1641 et repris en 1648. L'économie du Brésil se joue des deux côtés de l'Atlantique Sud.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ebsco-luanda"
+   },
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-huronie",
+  "date": "1649",
+  "annee": 1649,
+  "fait": "Destruction de la Huronie",
+  "question": "Que révèle la destruction de la Huronie ?",
+  "attendus": [
+   "Offensive iroquoise, mars 1649",
+   "Survivants dispersés ou adoptés",
+   "La politique autochtone commande la géographie coloniale"
+  ],
+  "portee": "Les Français perdent leurs principaux partenaires commerciaux. Une guerre entre nations autochtones redessine l'intérieur du continent.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mch-expansion"
+   },
+   {
+    "id": "ebsco-castor"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-navigation",
+  "date": "1651",
+  "annee": 1651,
+  "fait": "Premier Acte de navigation anglais",
+  "question": "Que décide l'Acte de navigation de 1651 ?",
+  "attendus": [
+   "Parlement anglais, octobre 1651",
+   "Produits d'Asie, d'Afrique et d'Amérique : navires anglais seulement",
+   "Visés : les intermédiaires hollandais"
+  ],
+  "portee": "L'Angleterre affirme un empire commercial fermé, complété par d'autres actes après 1660.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "acte-1651"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-am-traite-1660",
+  "date": "1660",
+  "annee": 1660,
+  "fait": "Traité entre Anglais, Français et Caraïbes",
+  "question": "Que règle le traité de 1660 aux Petites Antilles ?",
+  "attendus": [
+   "Partage des Petites Antilles",
+   "Dominique et Saint-Vincent laissées aux Caraïbes",
+   "Un traité avec des Autochtones, non seulement sur eux"
+  ],
+  "portee": "Pour la lettre de cadrage d'histoire, il illustre des rivalités qui s'accentuent quand l'emprise est acquise. La réserve de la Dominique et de Saint-Vincent aux Caraïbes est à vérifier dans un ouvrage.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-hist-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-am-nf-royale",
+  "date": "1663",
+  "annee": 1663,
+  "fait": "La Nouvelle-France passe sous l'autorité directe du roi",
+  "question": "Que marque l'année 1663 en Nouvelle-France ?",
+  "attendus": [
+   "Fin de la Compagnie des Cent-Associés",
+   "Gouvernement royal",
+   "Bonne borne de fin"
+  ],
+  "portee": "La délégation à une compagnie a montré ses limites. L'État reprend la main : c'est un argument pour arrêter la question dans les années 1660.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mch-expansion"
+   }
+  ],
+  "priorite": 1
+ }
+]

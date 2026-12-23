@@ -1,0 +1,415 @@
+[
+ {
+  "id": "s-am-travailler",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Travailler dans les Amériques des années 1550 aux années 1660",
+  "pourquoi": "La lettre de cadrage d'histoire fait du travail « un des principes organisateurs de la société ». Le jury de 2026 a posé « travailler » pour les campagnes.",
+  "termes": [
+   "Travailler : un verbe, donc des acteurs, des gestes, des contraintes",
+   "Dans : mine, plantation, pêcherie, atelier, maison",
+   "Les Amériques, au pluriel : comparer sans juxtaposer"
+  ],
+  "piege": "Traiter l'économie et oublier les travailleurs. Réduire le travail à l'esclavage.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Une accroche datée : en 1604, Damián de Jeria décrit la « maladie de Huancavelica », qui frappe les mineurs du mercure.",
+    "Le travail n'est pas seulement une activité : c'est une relation de subordination, qui range les hommes et les femmes.",
+    "Une période où la population autochtone s'est effondrée : qui fera travailler qui ?"
+   ],
+   "problematiques": [
+    {
+     "texte": "Comment les colonisateurs résolvent-ils le manque de bras, et quelles sociétés naissent de ces solutions ?",
+     "force": "Relie démographie, contrainte et société. Permet une évolution.",
+     "risque": "Peut faire oublier ceux qui travaillent pour eux-mêmes."
+    },
+    {
+     "texte": "Le travail forcé est-il un reste de la conquête ou une invention coloniale ?",
+     "force": "Question d'historien, qui oblige à dater.",
+     "risque": "Réclame de bien distinguer encomienda, mita et esclavage."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Un plan chronologique, en trois temps",
+     "parties": [
+      {
+       "titre": "Contraindre des sujets libres, 1550 - années 1570",
+       "idee": "L'encomienda recule, le travail autochtone reste la base.",
+       "sousParties": [
+        {
+         "titre": "Des corvées réorganisées par l'État",
+         "exemples": [
+          "e-am-potosi",
+          "e-am-huancavelica"
+         ]
+        },
+        {
+         "titre": "Des techniques et des hommes en mouvement",
+         "exemples": [
+          "e-am-zacatecas"
+         ]
+        }
+       ],
+       "transition": "La population autochtone ne suffit plus, ou s'échappe."
+      },
+      {
+       "titre": "Déplacer des travailleurs, années 1570 - années 1620",
+       "idee": "Captifs africains, engagés européens, Autochtones regroupés.",
+       "sousParties": [
+        {
+         "titre": "L'Atlantique sud des captifs",
+         "exemples": [
+          "e-am-luanda",
+          "e-am-recife"
+         ]
+        },
+        {
+         "titre": "Regrouper et protéger, donc disposer de bras",
+         "exemples": [
+          "e-am-paraguay"
+         ]
+        },
+        {
+         "titre": "Des engagés pour le tabac",
+         "exemples": [
+          "e-am-tabac"
+         ]
+        }
+       ],
+       "transition": "Ces formes coexistent. L'une d'elles devient un modèle."
+      },
+      {
+       "titre": "Faire du travail un ordre social, années 1620 - années 1660",
+       "idee": "L'esclavage africain s'étend, sans être partout.",
+       "sousParties": [
+        {
+         "titre": "La Barbade, une société refaite en une génération",
+         "exemples": [
+          "e-am-barbade"
+         ]
+        },
+        {
+         "titre": "Fuir et refaire société",
+         "exemples": [
+          "e-am-palmares"
+         ]
+        },
+        {
+         "titre": "Un esclavage dispersé, jusqu'au nord",
+         "exemples": [
+          "e-am-le-jeune"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "periodisation": "p-am-travail",
+   "auteurs": [
+    "a-wachtel",
+    "a-jones",
+    "a-elliott"
+   ]
+  }
+ },
+ {
+  "id": "s-am-autochtones",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Les Autochtones face à la colonisation dans les Amériques, années 1550 – années 1660",
+  "pourquoi": "La lettre de cadrage d'histoire demande de placer les actions autochtones « sur le même plan » que celles des Européens.",
+  "termes": [
+   "Autochtones : des nations diverses, jamais un bloc",
+   "Face à : contre, avec, à côté",
+   "Colonisation : un processus long, et non un événement"
+  ],
+  "piege": "Un plan victimes, puis résistances. Parler « des Indiens » en général.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Une accroche datée : en 1598, à Curalaba, le gouverneur du Chili est tué par les Mapuches et l'empire recule.",
+    "« Face à » ouvre plusieurs attitudes : combattre, s'allier, négocier, se convertir, partir.",
+    "Les colonisations n'ont pas le même âge : le face-à-face n'a pas lieu au même moment partout."
+   ],
+   "problematiques": [
+    {
+     "texte": "Dans quelles conditions les Autochtones gardent-ils une prise sur la colonisation ?",
+     "force": "Refuse d'opposer victimes et héros. Fait comparer.",
+     "risque": "Réclame de dire aussi où cette prise disparaît."
+    },
+    {
+     "texte": "La colonisation dépend-elle des Autochtones autant qu'elle les domine ?",
+     "force": "Renverse le regard et mobilise les alliances.",
+     "risque": "Risque de minimiser la violence et les morts."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Un plan chronologique, en trois temps",
+     "parties": [
+      {
+       "titre": "Survivre à la conquête, années 1550 - années 1590",
+       "idee": "Des sociétés meurtries, encadrées, qui comptent encore.",
+       "sousParties": [
+        {
+         "titre": "Le poids du travail et des maladies",
+         "exemples": [
+          "e-am-potosi",
+          "e-am-huancavelica"
+         ]
+        },
+        {
+         "titre": "La limite militaire de l'empire",
+         "exemples": [
+          "e-am-arauco"
+         ]
+        }
+       ],
+       "transition": "Au tournant du siècle, de nouveaux Européens arrivent, faibles et dépendants."
+      },
+      {
+       "titre": "Rendre la colonisation possible, années 1600 - années 1630",
+       "idee": "Alliances, commerce, missions.",
+       "sousParties": [
+        {
+         "titre": "Nourrir, ou laisser mourir de faim",
+         "exemples": [
+          "e-am-jamestown"
+         ]
+        },
+        {
+         "titre": "S'allier et commercer",
+         "exemples": [
+          "e-am-quebec"
+         ]
+        },
+        {
+         "titre": "Se regrouper pour se protéger",
+         "exemples": [
+          "e-am-paraguay"
+         ]
+        }
+       ],
+       "transition": "Mais la marge se réduit là où les colons deviennent nombreux."
+      },
+      {
+       "titre": "Recomposer ou perdre, années 1630 - années 1660",
+       "idee": "Des trajectoires opposées selon les régions.",
+       "sousParties": [
+        {
+         "titre": "Une guerre autochtone redessine le continent",
+         "exemples": [
+          "e-am-huronie"
+         ]
+        },
+        {
+         "titre": "Des terres perdues, des convertis encadrés",
+         "exemples": [
+          "e-am-nouvelle-angleterre",
+          "e-am-natick"
+         ]
+        },
+        {
+         "titre": "Une frontière négociée",
+         "exemples": [
+          "e-am-arauco"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "periodisation": "p-am-autochtones",
+   "auteurs": [
+    "a-white-r",
+    "a-jones",
+    "a-wachtel"
+   ]
+  }
+ },
+ {
+  "id": "s-am-villes",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Les villes dans les Amériques, années 1550 – années 1660",
+  "pourquoi": "Le fait urbain est le premier trait commun cité par la lettre de cadrage d'histoire.",
+  "termes": [
+   "Villes : capitale, port, ville minière, bourgade",
+   "Dans : la ville commande-t-elle son espace ?",
+   "Comparer Mexico et Nouvelle-Amsterdam à la même date"
+  ],
+  "piege": "Décrire des plans en damier sans sociétés urbaines.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-am-ressources",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Exploiter les ressources des Amériques, années 1550 – années 1660",
+  "pourquoi": "C'est le « premier aspect central » du cadrage d'histoire.",
+  "termes": [
+   "Exploiter : prélever, transformer, vendre, épuiser",
+   "Ressources : une plante ou un minerai ne le devient que par un usage et un marché",
+   "Des mines aux pêcheries"
+  ],
+  "piege": "Un catalogue de produits. Oublier l'environnement et les travailleurs.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-am-eglises",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Églises et sociétés dans les Amériques, années 1550 – années 1660",
+  "pourquoi": "Le patronage royal, les missions et les puritains permettent une vraie comparaison.",
+  "termes": [
+   "Églises, au pluriel : catholiques et protestantes",
+   "Et : encadrer, protéger, contester",
+   "Sociétés : autochtones, coloniales, métissées"
+  ],
+  "piege": "Faire une histoire des missions sans les fidèles ni les refus.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-am-circuler",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Circuler dans les Amériques et vers elles, années 1550 – années 1660",
+  "pourquoi": "Troisième thème du cadrage d'histoire : circulations et échanges au sens large.",
+  "termes": [
+   "Circuler : volontairement, sous contrat, enchaîné",
+   "Dans et vers : fleuves et pistes comptent autant que l'océan",
+   "Qui contrôle les circulations, et qui s'y soustrait ?"
+  ],
+  "piege": "Le seul commerce triangulaire, anachronique pour une bonne part de la période.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-am-gouverner",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Gouverner les Amériques, années 1550 – années 1660",
+  "pourquoi": "« Les monarques règnent, plus qu'ils ne gouvernent » : la formule du cadrage est presque un sujet.",
+  "termes": [
+   "Gouverner : décider, faire appliquer, négocier",
+   "Vice-rois, assemblées, compagnies, villes, Églises, caciques",
+   "L'écart entre la loi et le terrain"
+  ],
+  "piege": "Décrire des institutions empire par empire.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-am-frontieres",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Frontières et marges des Amériques, années 1550 – années 1660",
+  "pourquoi": "Croise votre culture de géographe et le deuxième thème du cadrage d'histoire.",
+  "termes": [
+   "Frontière : une ligne, ou une zone de contacts ?",
+   "Marge : pour qui ? Le Bío-Bío est un centre pour les Mapuches",
+   "Arauco, Grands Lacs, Paraguay, Caraïbe"
+  ],
+  "piege": "Plaquer la frontière linéaire des États actuels.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-am-monde",
+  "epreuve": "histoire",
+  "nature": "propose",
+  "intitule": "Les Amériques, une première mondialisation ? (années 1550 – années 1660)",
+  "pourquoi": "La lettre de cadrage d'histoire cite la notion et demande de la discuter.",
+  "termes": [
+   "Première : par rapport à quoi ?",
+   "Mondialisation : échanges, conscience du monde, dépendances",
+   "Le point d'interrogation commande une réponse"
+  ],
+  "piege": "Répondre oui en récitant des routes, sans mesurer ce qui n'est pas relié.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-hist-2027"
+   }
+  ]
+ }
+]

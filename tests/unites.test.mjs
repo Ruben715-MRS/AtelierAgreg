@@ -9,9 +9,10 @@ import { noter, echeance, estDue, file, proposer } from '../public/js/repetition
 import { depuisCle, ajouterJours, joursEntre } from '../public/js/dates.mjs';
 import { lireAnki, enTexte } from '../public/js/anki.mjs';
 import { exporter, lireExport, fusionner } from '../public/js/sauvegarde.mjs';
-import { programme, choisirSujet, avancement, avancementDossier, estFiniDossier } from '../public/js/programme.mjs';
+import { programme, choisirSujet, choisirExercice, etapeSuivante, avancement, avancementDossier, estFiniDossier } from '../public/js/programme.mjs';
 import { nouveauCroquis, legendeTexte, remarques, croquisPret } from '../public/js/croquis.mjs';
 import { texteCorrection, texteDossier } from '../public/js/correction.mjs';
+import { etendue, ecart, lireAnnee, tirerDates, corrigerChronologie } from '../public/js/histoire.mjs';
 import { typo } from '../public/js/dom.mjs';
 
 const j = cle => depuisCle(cle) + 10 * 3600000;
@@ -33,6 +34,9 @@ test('le validateur refuse les entorses à la fiabilité', () => {
     [c => { c.dossiers[0].graphique.documents.push('99'); }, /document 99 absent/],
     [c => { c.dossiers[1].groupes[0].documents.pop(); }, /sans groupe/],
     [c => { c.dossiers[2].graphique.remplace = 5; }, /quatre questions/],
+    [c => { delete c.sujets.find(s => s.epreuve === 'histoire' && s.guide).guide.periodisation; }, /pas de periodisation/],
+    [c => { delete c.sujets.find(s => s.epreuve === 'composition' && s.guide).guide.croquis; }, /pas de croquis/],
+    [c => { delete c.exemples.find(e => e.id === 'e-am-potosi').periode; }, /e-am-potosi n'est pas daté/],
     [c => { c.exemples[1].id = c.exemples[0].id; }, /en double/],
     [c => { c.notions[0].invente = 1; }, /n'est pas prévu/],
   ];
@@ -41,17 +45,24 @@ test('le validateur refuse les entorses à la fiabilité', () => {
 });
 
 test('chaque question a le contenu promis', () => {
-  assert.deepEqual(index.questions.map(q => q.id), ['sante', 'etat', 'pacifique']);
-  for (const { id } of index.questions) {
+  assert.deepEqual(index.questions.map(q => q.id), ['sante', 'etat', 'pacifique', 'ameriques', 'campagne']);
+  for (const { id, matiere } of index.questions) {
     const ex = parQuestion(id, 'exemples').filter(e => e.statut === 'verifie'), sujets = parQuestion(id, 'sujets');
     assert.ok(ex.length >= 15, `${id} : ${ex.length} exemples vérifiés`);
-    assert.ok(ex.filter(e => e.horsFrance).length * 2 >= ex.length, id);
-    assert.equal(new Set(ex.flatMap(e => e.echelles)).size, 5, `${id} : cinq échelles`);
+    if (matiere === 'histoire') {
+      assert.ok(parQuestion(id, 'dates').length >= 12 && parQuestion(id, 'dates').every(d => d.annee && d.date.includes(String(d.annee))), `${id} : dates triables`);
+      assert.ok(parQuestion(id, 'exemples').every(e => e.periode), `${id} : exemples datés`);
+      assert.ok(parQuestion(id, 'periodisations').length >= 4 && sujets.every(s => s.epreuve === 'histoire'), id);
+    } else {
+      assert.ok(ex.filter(e => e.horsFrance).length * 2 >= ex.length, id);
+      assert.equal(new Set(ex.flatMap(e => e.echelles)).size, 5, `${id} : cinq échelles`);
+    }
     assert.ok(parQuestion(id, 'duels').length >= 3 && sujets.length >= 8, id);
     assert.ok(sujets.filter(s => s.guide).length >= 2, id);
   }
   const c = charger();
   assert.deepEqual(c.dossiers.map(d => d.option), ['A', 'B', 'C']);
+  assert.ok(['analyse', 'periode', 'historiographie', 'plan', 'exemples', 'conclusion'].every(e => c.jury.some(x => x.epreuve === 'histoire' && x.etape === e)));
   assert.ok(c.jury.every(x => x.sources.every(s => s.page)));
   assert.ok(['corpus', 'reponse', 'organisation', 'graphique'].every(e => c.jury.some(x => x.epreuve === 'dossier' && x.etape === e)));
 });
@@ -131,6 +142,30 @@ test('programme : tient dans le temps annoncé et varie les sujets', () => {
   assert.equal(b.at(-1).lien, '#/dossier/s-esd-b-2024/presentation');
 });
 
+test('programme : les exercices courts alternent', () => {
+  const p = t => index.questions.filter(q => q.matiere === 'histoire').flatMap(q => t === 'q' ? [q] : parQuestion(q.id, t));
+  const donnees = { duels: index.questions.flatMap(q => parQuestion(q.id, 'duels')), duelsFaits: [], periodisations: p('periodisations'), chronologies: p('q') };
+  assert.match(choisirExercice(donnees).lien, /^#\/duels\//);
+  donnees.duelsFaits = [{ duelId: donnees.duels[0].id }];
+  assert.equal(choisirExercice(donnees).lien, '#/chronologie/ameriques');
+  donnees.chronologiesFaites = [{ questionId: 'ameriques' }];
+  assert.match(choisirExercice(donnees).lien, /^#\/periodisation\/p-am-/);
+  donnees.periodisationsFaites = [{ exerciceId: 'p-am-travail' }]; donnees.duelsFaits.push(donnees.duelsFaits[0]);
+  assert.equal(choisirExercice(donnees).lien, '#/chronologie/campagne');
+  assert.equal(choisirExercice({ duels: [], duelsFaits: [] }), null);
+});
+
+test('chronologie : écarts, ordre, choix des dates', () => {
+  const D = [{ id: 'a', annee: 1580, date: '1580-1640', priorite: 1 }, { id: 'b', annee: 1598, date: '1598', priorite: 1 }, { id: 'c', annee: 1607, date: '1607', priorite: 2 }, { id: 'e', annee: 1851, date: 'Décembre 1851', priorite: 1 }];
+  assert.deepEqual(etendue(D[0]), [1580, 1640]); assert.equal(ecart(D[0], 1600), 0); assert.equal(ecart(D[0], 1650), 10); assert.equal(ecart(D[3], 1848), 3);
+  assert.equal(lireAnnee(' 1607 '), 1607); assert.equal(lireAnnee('160'), null); assert.equal(lireAnnee('vers 1607'), null);
+  const r = corrigerChronologie(D, { a: 1630, b: 1610, c: 1605 });
+  assert.deepEqual(r.lignes.map(l => l.d.id), ['a', 'b', 'c', 'e']); assert.equal(r.justes, 1); assert.equal(r.lignes[3].ecart, null);
+  assert.deepEqual(r.inversions.map(([x, y]) => x.id + y.id), ['bc'], 'une période qui recouvre un fait ne compte pas comme inversion');
+  assert.deepEqual(tirerDates(D, [], 3).map(d => d.id).sort(), ['a', 'b', 'e'], 'les dates essentielles d\'abord');
+  assert.deepEqual(tirerDates(D, [{ vues: ['a', 'b', 'e'], reponses: { a: 1590, b: 1700 } }], 3).map(d => d.id).sort(), ['b', 'c', 'e'], 'les dates manquées reviennent avant les dates sues');
+});
+
 test('croquis : légende composée, anciens croquis lisibles, constats utiles', () => {
   const ancien = { titre: 'T', echelle: '', legende: '1. Foyers', place: '' };
   assert.ok(croquisPret(ancien)); assert.equal(legendeTexte(ancien), '1. Foyers');
@@ -162,6 +197,17 @@ test('texte de correction : travail, statuts, sources et interdits', () => {
   const t = texteCorrection({ travail: w, sujet: c.sujets[1], question: index.questions[0], criteres: c.jury.filter(x => x.epreuve === 'composition'), trouver: id => tous.find(x => x.id === id), source: id => c.sources.find(s => s.id === id), nommer: x => x.titre ?? x.nom, echelles: { local: 'Local', national: 'National' } });
   for (const m of [/N'invente ni auteur/, /MES TERMES/, /PROBLÉMATIQUE\nNon rédigé/, /non tombé au concours/, /Question au programme : Géographies de la santé/, /source consultée/, /NON VÉRIFIÉ/, /Mon cas \(exemple personnel/, /p\. \d+ du PDF/, /Mon avis : partiel/, /trois changements prioritaires/]) assert.match(t, m);
   assert.doesNotMatch(t, /undefined|null|\[object/);
+});
+
+test('composition d\'histoire : étapes et texte de correction', () => {
+  const c = charger(), tous = [...c.exemples, ...c.auteurs], sujet = c.sujets.find(s => s.id === 's-ca-travailler');
+  const w = { matiere: 'histoire', intitule: sujet.intitule, termes: 'Travailler est un verbe.', debat: 'MON DÉBAT', evaluation: { 'j-h-bornes': 0 }, croquis: [],
+    periode: { debut: 'POURQUOI 1815', fin: '', cesures: [{ date: '1945', raison: 'Pénurie' }, { date: '', raison: '' }] },
+    parties: [{ titre: '', sousParties: [{ titre: '', exemples: [{ libre: 'Exemple sans titre' }] }] }, { titre: 'Travailler ensemble', dates: '1815-1880', sousParties: [{ titre: 'A', exemples: [{ ref: 'e-ca-nans' }] }] }] };
+  assert.equal(etapeSuivante({ ...w, periode: undefined }), 'periode'); assert.equal(etapeSuivante(w), 'problematique');
+  const t = texteCorrection({ travail: w, sujet, question: index.questions[4], criteres: c.jury.filter(x => x.epreuve === 'histoire'), trouver: id => tous.find(x => x.id === id), source: id => c.sources.find(s => s.id === id), nommer: x => x.titre ?? x.nom, echelles: { local: 'Local', regional: 'Régional' } });
+  for (const m of [/la composition d'histoire/, /tombé au concours, session 2026/, /POURQUOI 1815/, /Césure, 1945 : Pénurie/, /MON DÉBAT/, /II\. Travailler ensemble \(1815-1880\)/, /Exemple sans titre/, /\(Doubs, XIXe siècle\)/, /Mon avis : absent/, /historiographie/]) assert.match(t, m);
+  assert.doesNotMatch(t, /undefined|null|\[object|CROQUIS|croquis/);
 });
 
 test('typographie française', () => assert.equal(typo("Qu'est-ce : « l'État » ?"), 'Qu’est-ce\u00a0: «\u00a0l’État\u00a0»\u00a0?'));

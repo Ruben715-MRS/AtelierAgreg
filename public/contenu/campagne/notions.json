@@ -1,0 +1,525 @@
+[
+ {
+  "id": "n-ca-rural",
+  "terme": "Rural n'est pas agricole",
+  "question": "Pourquoi distinguer rural et agricole ?",
+  "attendus": [
+   "L'agriculture n'est qu'une composante de la vie rurale",
+   "Artisans, commerçants, ouvriers, fonctionnaires, médecins",
+   "À partir de 1962, les agriculteurs sont minoritaires dans les campagnes"
+  ],
+  "reponse": "Le programme refuse de réduire la question à une histoire agricole. Le monde rural se caractérise par la pluriactivité, l'artisanat, le commerce, l'industrie et les services. Selon le rapport 2026, la population agricole active n'est plus majoritaire à la campagne à partir de 1962.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "prog-2027",
+    "page": 19
+   },
+   {
+    "id": "r26",
+    "page": 52
+   }
+  ],
+  "priorite": 1,
+  "piege": "Un devoir peuplé seulement de paysans."
+ },
+ {
+  "id": "n-ca-totale",
+  "terme": "Histoire rurale totale",
+  "question": "Qu'attend le programme d'une « histoire rurale totale » ?",
+  "attendus": [
+   "Du matériel à l'intime",
+   "Plusieurs échelles, diversité des territoires",
+   "Vivre : manger, apprendre, prier, lutter, aimer, mourir"
+  ],
+  "reponse": "C'est une histoire sociale, culturelle, économique, technique, environnementale, politique et religieuse, à plusieurs échelles et attentive aux vécus. Le programme décline « vivre » en une vingtaine de verbes, liste ni fermée ni hiérarchisée.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   }
+  ],
+  "priorite": 1,
+  "piege": "Oublier « vivre » et raconter la modernisation de l'agriculture."
+ },
+ {
+  "id": "n-ca-bornes",
+  "terme": "Bornes 1815 et années 1970",
+  "question": "Comment justifier 1815 et les années 1970 ?",
+  "attendus": [
+   "1815 : après la Révolution et l'Empire, retour des émigrés et des soldats, Tambora",
+   "Années 1970 : la déprise s'infléchit, la petite exploitation s'efface",
+   "Néo-ruraux, tourisme vert, parcs naturels, ministère de l'environnement"
+  ],
+  "reponse": "En 1815, la société rurale sort transformée de la Révolution et de l'Empire, et l'éruption du Tambora ouvre une crise agricole. Dans les années 1970, la déprise ralentit, la petite exploitation familiale disparaît et le regard sur la campagne change.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ],
+  "priorite": 1,
+  "piege": "Garder ces arguments généraux : le jury veut des bornes discutées pour le sujet donné."
+ },
+ {
+  "id": "n-ca-seuil",
+  "terme": "Seuil des 2 000 habitants",
+  "question": "Que vaut le seuil des 2 000 habitants ?",
+  "attendus": [
+   "1846 : commune de plus de 2 000 habitants agglomérés au chef-lieu = urbaine",
+   "Critère statistique",
+   "La ruralité dépend aussi des perceptions"
+  ],
+  "reponse": "Depuis 1846, une commune est urbaine si plus de 2 000 habitants sont agglomérés à son chef-lieu ; l'Insee raisonne ensuite par unités urbaines. Le programme rappelle que la ruralité déborde ce cadre démographique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "odt-seuil"
+   },
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ],
+  "priorite": 2,
+  "piege": "Prendre la catégorie statistique pour une réalité vécue."
+ },
+ {
+  "id": "n-ca-pluriactivite",
+  "terme": "Pluriactivité",
+  "question": "Pourquoi la pluriactivité est-elle centrale ?",
+  "attendus": [
+   "Plusieurs activités dans une même famille",
+   "Compléter des revenus insuffisants",
+   "Recul à partir de 1860-1880, sans disparition"
+  ],
+  "reponse": "Une famille cultive, tisse, forge, vend ou part travailler ailleurs. Ces revenus complémentaires permettent de survivre sur de petites terres. Le jury situe un recul à partir des années 1860-1880, avec l'usine et la mécanisation, mais signale des résistances, comme l'horlogerie comtoise.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   },
+   {
+    "id": "r26",
+    "page": 47
+   },
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ],
+  "priorite": 1,
+  "piege": "En faire un archaïsme : elle peut être un choix rationnel."
+ },
+ {
+  "id": "n-ca-proto",
+  "terme": "Proto-industrialisation",
+  "question": "Que désigne Franklin Mendels en 1972 ?",
+  "attendus": [
+   "Industrie rurale à domicile",
+   "Production pour un marché lointain",
+   "« Première phase » de l'industrialisation : lien discuté"
+  ],
+  "reponse": "Le mot désigne l'essor d'une industrie rurale dispersée, à domicile, tournée vers des marchés extérieurs. Mendels y voit la première phase de l'industrialisation. Ce lien de cause à effet a été contesté : des régions se sont désindustrialisées ensuite.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "proto-indus"
+   },
+   {
+    "id": "r26",
+    "page": 47
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'employer pour tout artisanat de village."
+ },
+ {
+  "id": "n-ca-communaux",
+  "terme": "Communaux et droits d'usage",
+  "question": "Que sont les communs dans les campagnes ?",
+  "attendus": [
+   "Terres ou forêts à usage collectif",
+   "Pâture, bois, glanage",
+   "Mis à l'épreuve par l'État et la propriété privée"
+  ],
+  "reponse": "Les communaux et les droits d'usage donnent aux habitants un accès collectif à la pâture ou au bois. Le programme parle de leur « mise à l'épreuve ». Le Code forestier, dans les Pyrénées ariégeoises, montre le conflit entre droit de l'État et coutumes locales.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 18
+   },
+   {
+    "id": "clio-demoiselles"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Les idéaliser : l'accès aux communs est lui aussi inégal."
+ },
+ {
+  "id": "n-ca-notables",
+  "terme": "Notables",
+  "question": "Sur quoi repose le pouvoir des notables ruraux ?",
+  "attendus": [
+   "Terre, savoir, relations",
+   "Grands propriétaires, puis médecins, vétérinaires, notaires",
+   "Encadrement concurrencé par l'État et les organisations agricoles"
+  ],
+  "reponse": "Le notable tire son influence de la terre, du savoir et de ses relations. Le jury montre l'ascension de « petits notables » : vétérinaires étudiés par Hubscher, médecins de campagne, instituteurs.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 48
+   },
+   {
+    "id": "prog-2027",
+    "page": 19
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-ca-comices",
+  "terme": "Comices agricoles",
+  "question": "À quoi servent les comices agricoles ?",
+  "attendus": [
+   "Concours, primes, expériences",
+   "Diffuser des techniques",
+   "Sociabilité et politique sous couvert d'agriculture"
+  ],
+  "reponse": "Un comice réunit propriétaires et cultivateurs autour de concours et de primes. Il diffuse des techniques et professionnalise. C'est aussi un lieu où notables et élus se montrent, donc un lieu d'apprentissage politique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 47
+   },
+   {
+    "id": "clio-marache"
+   },
+   {
+    "id": "prog-2027",
+    "page": 18
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-ca-fairevaloir",
+  "terme": "Fermage, métayage, faire-valoir direct",
+  "question": "Comment distinguer fermage, métayage et faire-valoir direct ?",
+  "attendus": [
+   "Fermage : loyer fixe",
+   "Métayage : partage de la récolte",
+   "Faire-valoir direct : le propriétaire exploite"
+  ],
+  "reponse": "Le fermier paie un loyer fixe, le métayer partage la récolte avec le propriétaire, le propriétaire exploitant travaille sa terre. En 1946, le statut du fermage protège le fermier par un bail de neuf ans.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 53
+   },
+   {
+    "id": "notes-historiaxe"
+   }
+  ],
+  "priorite": 2,
+  "piege": "Croire que le métayage est toujours une misère et le fermage toujours une aisance."
+ },
+ {
+  "id": "n-ca-exode",
+  "terme": "Exode rural",
+  "question": "Comment employer l'expression « exode rural » avec précision ?",
+  "attendus": [
+   "1846 : 75,6 % de ruraux, 26,4 millions",
+   "1911 : 55,8 % ; urbains majoritaires entre 1921 et 1936",
+   "Départs inégaux selon régions et métiers"
+  ],
+  "reponse": "La population rurale culmine en part et en nombre au milieu du XIXe siècle : 26,4 millions, soit 75,6 %, en 1846. Elle reste majoritaire en 1911. Le basculement se fait entre les recensements de 1921 et de 1936. Les journaliers et artisans partent davantage, et le nombre d'agriculteurs augmente encore entre 1880 et 1945.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "odt-rural"
+   },
+   {
+    "id": "r26",
+    "page": 49
+   }
+  ],
+  "priorite": 1,
+  "piege": "Une fuite générale et continue des paysans vers la ville."
+ },
+ {
+  "id": "n-ca-politisation",
+  "terme": "Politisation des campagnes",
+  "question": "Autour de quelles hypothèses débat-on de la politisation ?",
+  "attendus": [
+   "Par le haut : diffusion depuis les villes et les notables",
+   "Par le bas : conflits et pratiques des villageois",
+   "Quand : Révolution, IIe République ou IIIe République"
+  ],
+  "reponse": "Vigreux distingue trois moments proposés par les historiens : la Révolution, la IIe République avec Agulhon, les années 1870-1914 avec Weber. Un autre débat oppose une politisation venue d'en haut à une politisation née des luttes locales.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "clio-vigreux"
+   },
+   {
+    "id": "clio-marache"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Faire des paysans des conservateurs passifs que l'école éveille."
+ },
+ {
+  "id": "n-ca-sociabilite",
+  "terme": "Sociabilité",
+  "question": "Pourquoi la notion de sociabilité est-elle utile ?",
+  "attendus": [
+   "Manières de se retrouver : cercle, café, veillée, foire",
+   "Agulhon l'emploie pour le Var",
+   "Loisirs, travail et politique s'y mêlent"
+  ],
+  "reponse": "La sociabilité désigne les façons de se réunir. Chez Agulhon, les chambrées du Var, d'abord lieux de loisir, deviennent des relais républicains. Le programme cite forge, lavoir, café, bal, veillée et terrain de sport.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "margadant-1974"
+   },
+   {
+    "id": "prog-2027",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-ca-veillee",
+  "terme": "Veillée",
+  "question": "Que montre la disparition des veillées ?",
+  "attendus": [
+   "Travail et loisir mêlés",
+   "Recul entre 1880 et 1945",
+   "Vers des loisirs plus individuels et urbains"
+  ],
+  "reponse": "À la veillée, on répare des outils, on casse des noix et on parle. Pour le jury, son recul est révélateur : le travail devient moins collectif et le loisir s'en sépare, avec le café, la radio et le cinéma.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 46
+   },
+   {
+    "id": "r26",
+    "page": 50
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-ca-syndicats",
+  "terme": "Syndicats, coopératives, mutuelles",
+  "question": "Comment les campagnes s'organisent-elles après 1880 ?",
+  "attendus": [
+   "Loi de 1884 sur les syndicats",
+   "Coopératives, crédit, mutuelles",
+   "JAC 1929, FNSEA 1946"
+  ],
+  "reponse": "Les crises agricoles poussent à s'organiser. La loi de 1884 permet les syndicats ; coopératives et crédit suivent. La Jeunesse agricole catholique forme de jeunes agriculteurs à partir de 1929. La FNSEA, créée en 1946, porte la modernisation d'après-guerre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 49
+   },
+   {
+    "id": "r26",
+    "page": 51
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-ca-corporation",
+  "terme": "Corporation paysanne",
+  "question": "Pourquoi la Corporation paysanne compte-t-elle après 1945 ?",
+  "attendus": [
+   "Organisation du régime de Vichy",
+   "Idéologie du retour à la terre",
+   "Annonce des réformes d'après-guerre"
+  ],
+  "reponse": "Le régime de Vichy encadre les agriculteurs dans la Corporation paysanne. Le jury souligne une continuité : remembrement, sélection et insecticides y sont déjà promus. La Confédération générale de l'agriculture la remplace en 1945.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 51
+   }
+  ],
+  "priorite": 2,
+  "piege": "Ne voir que la propagande, ou effacer le caractère du régime."
+ },
+ {
+  "id": "n-ca-revolution",
+  "terme": "« Révolution silencieuse »",
+  "question": "Que nomme Michel Debatisse en 1963 ?",
+  "attendus": [
+   "Mouvement de modernisation, à partir des années 1950",
+   "Progrès technique, niveau de vie, liberté individuelle",
+   "Une expression d'acteur, à mettre à distance"
+  ],
+  "reponse": "Debatisse nomme ainsi la transformation des campagnes à partir des années 1950 : technique, efficacité, niveau de vie, liberté individuelle. C'est la formule d'un responsable syndical : elle décrit et elle défend un projet.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 51
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'employer comme une description neutre."
+ },
+ {
+  "id": "n-ca-remembrement",
+  "terme": "Remembrement, SAFER, GAEC",
+  "question": "À quoi servent remembrement, SAFER et GAEC ?",
+  "attendus": [
+   "Remembrement : regrouper les parcelles",
+   "SAFER : intervenir sur le marché des terres",
+   "GAEC : exploiter en commun, 1962"
+  ],
+  "reponse": "Le remembrement regroupe des parcelles dispersées : près de 500 000 hectares par an dans les années 1960. Les SAFER, issues des lois de 1960-1962, interviennent sur le marché foncier. Le groupement agricole d'exploitation en commun permet de s'associer.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 52
+   }
+  ],
+  "priorite": 1,
+  "piege": "Dater le remembrement de 1960 : il existe avant, notamment sous Vichy."
+ },
+ {
+  "id": "n-ca-telos",
+  "terme": "Le piège du récit de modernisation",
+  "question": "Quel piège tend le mot « modernisation » ?",
+  "attendus": [
+   "Un récit à sens unique",
+   "Diffusion inégale, méfiances, rythmes régionaux",
+   "Gagnants et perdants"
+  ],
+  "reponse": "Raconter la modernisation comme une marche naturelle fait de l'issue une cause. Le jury rappelle que la mécanisation n'est ni uniforme ni linéaire : machines coûteuses, méfiance devant la perte d'emplois, traction animale dominante jusque dans les années 1930.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 47
+   },
+   {
+    "id": "r26",
+    "page": 49
+   }
+  ],
+  "priorite": 1,
+  "piege": "Un plan « archaïsme, transition, modernité »."
+ },
+ {
+  "id": "n-ca-patries",
+  "terme": "Petites patries et grande patrie",
+  "question": "Comment articuler petites patries et grande patrie ?",
+  "attendus": [
+   "Attachement local et sentiment national",
+   "École, conscription, guerres",
+   "Adhésion ou rejet : pas de remplacement mécanique"
+  ],
+  "reponse": "Le programme parle d'un « réagencement » entre petites patries et grande patrie. École, conscription et guerres participent à l'intégration nationale sans effacer langues, cuisines ou accents. L'un peut nourrir l'autre.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 19
+   }
+  ],
+  "priorite": 1,
+  "piege": "Une nation qui efface les régions."
+ },
+ {
+  "id": "n-ca-phylloxera",
+  "terme": "Phylloxéra",
+  "question": "Quelles sont les conséquences du phylloxéra ?",
+  "attendus": [
+   "Insecte repéré en 1863 dans le Gard",
+   "Vignoble détruit puis replanté sur porte-greffes américains",
+   "Départs, crédit, nouvelle géographie du vin"
+  ],
+  "reponse": "L'insecte, repéré à Roquemaure en 1863, détruit une grande partie du vignoble. On replante des plants greffés sur des porte-greffes américains. La crise pousse au départ et change durablement les manières de produire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "inrae-phylloxera"
+   },
+   {
+    "id": "r26",
+    "page": 49
+   },
+   {
+    "id": "odt-rural"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-ca-neoruraux",
+  "terme": "Néo-ruraux",
+  "question": "Que changent les néo-ruraux ?",
+  "attendus": [
+   "Installations venues de la ville, années 1970",
+   "Un autre regard sur la campagne",
+   "Vivre à la campagne sans en être issu"
+  ],
+  "reponse": "Dans les années 1970, des urbains s'installent à la campagne. Avec le tourisme vert et les parcs naturels, ils signalent un nouveau regard : la campagne devient un cadre de vie et un environnement à protéger, et non plus seulement un lieu de production.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 20
+   }
+  ],
+  "priorite": 2,
+  "piege": "Leur donner un poids démographique exagéré : la question s'arrête à leurs débuts."
+ },
+ {
+  "id": "n-ca-sources",
+  "terme": "Sources et témoignages",
+  "question": "Comment employer un témoignage rural ?",
+  "attendus": [
+   "Dire qui parle, quand, pour qui",
+   "Croiser avec statistiques et archives",
+   "Nadaud, Grenadou, Émilie Carles, Hélias"
+  ],
+  "reponse": "Un récit de vie donne accès aux gestes et aux émotions, mais il est écrit après coup, souvent par ceux qui ont quitté leur condition. Le jury valorise Nadaud, Grenadou, Émilie Carles, Mémé Santerre ou Hélias à condition de les commenter.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 45
+   },
+   {
+    "id": "prog-2027",
+    "page": 18
+   }
+  ],
+  "priorite": 1,
+  "piege": "Citer Zola ou Hélias comme des photographies de la réalité."
+ }
+]
