@@ -158,9 +158,9 @@ progress::-moz-progress-bar { background: var(--encre); }
 .etapes [aria-current] { background: var(--eau); border-color: var(--eau); color: var(--sur-eau); font-weight: 620; }
 details > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 summary::-webkit-details-marker { display: none; }
-.guide > summary::before, .rappel > summary::before, .provenance > summary::before { content: ""; width: .45rem; height: .45rem; border: solid var(--eau); border-width: 0 2px 2px 0; transform: rotate(-45deg); margin: 0 .25rem; }
+.guide > summary::before, .rappel > summary::before, .provenance > summary::before { content: ""; flex: none; width: .45rem; height: .45rem; border: solid var(--eau); border-width: 0 2px 2px 0; transform: rotate(-45deg); margin: 0 .25rem; }
 details[open] > summary::before { transform: rotate(45deg); }
-.guide > summary, .rappel > summary { color: var(--eau); font-weight: 620; }
+.guide > summary, .rappel > summary { flex-wrap: nowrap; color: var(--eau); font-weight: 620; }
 .guide[open], .rappel[open] { border-left: 0; padding-bottom: .8rem; border-bottom: 1px solid var(--filet); display: block; }
 .guide > * + *, .rappel > * + * { margin-top: .6rem; }
 .proposition { display: grid; gap: .5rem; padding: .9rem 0; }
@@ -181,6 +181,42 @@ details[open] > summary::before { transform: rotate(45deg); }
 .criteres fieldset { display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; }
 .criteres .sources li { margin-left: 0; }
 .question-dossier { border-top: 1px solid var(--filet); padding-top: 1.2rem; }
+
+
+/* Dossier et croquis */
+.bloc-liste { display: grid; gap: .9rem; }
+.etiquette { font-weight: 620; }
+.avance { display: grid; gap: .35rem; padding-top: .4rem; }
+.documents { list-style: none; padding: 0; border-top: 1px solid var(--filet); }
+.documents li { margin: 0; display: grid; gap: .5rem; padding: .8rem 0; border-bottom: 1px solid var(--filet); }
+.documents strong { margin-right: .6rem; }
+.documents p { font-size: .98rem; line-height: 1.45; }
+.numeros { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: .4rem; margin: .5rem 0; }
+.numeros label { position: relative; }
+.numeros input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.numeros span { display: grid; place-items: center; min-height: 44px; border: 1px solid var(--filet); border-radius: 8px; background: var(--page); font-variant-numeric: tabular-nums; }
+.numeros .ailleurs::after { content: ""; position: absolute; bottom: 6px; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.numeros input:checked + span { background: var(--eau); border-color: var(--eau); color: var(--sur-eau); font-weight: 650; }
+.numeros input:focus-visible + span { outline: 3px solid var(--eau); outline-offset: 2px; }
+.sous-etapes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 1rem; border-bottom: 1px solid var(--filet); }
+.sous-etapes a { display: flex; align-items: center; min-height: 44px; color: var(--gris); text-decoration: none; border-bottom: 3px solid transparent; }
+.sous-etapes [aria-current] { color: var(--eau); font-weight: 650; border-bottom-color: var(--eau); }
+.outil-croquis h3 { margin-top: .8rem; font-family: var(--titre); font-size: 1.12rem; }
+.infos, .parties-legende, .apercu { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+.info { display: grid; gap: .4rem; border-bottom: 1px solid var(--filet); padding-bottom: .8rem; }
+.info-tete { display: flex; gap: .4rem; align-items: center; }
+.info-tete input { flex: 1; min-width: 0; }
+.info-choix { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .5rem; }
+.info-choix .coche { grid-column: 1 / -1; padding-bottom: 0; }
+.partie-legende { display: grid; gap: .2rem; }
+.legende { border: 1px solid var(--encre); padding: .9rem 1rem; display: grid; gap: .7rem; }
+.legende-titre { font-family: var(--titre); font-weight: 600; font-size: 1.1rem; line-height: 1.3; }
+.legende ul { list-style: none; padding: 0; margin-top: .35rem; }
+.legende li { display: flex; gap: .7rem; align-items: center; margin: 0; min-height: 30px; }
+.figure { flex: none; width: 32px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.figure .plein { fill: currentColor; }
+.figure .hachure { fill: var(--creux); }
+.figure .attente { stroke-dasharray: 3 3; }
 
 /* Dialogues et avis */
 dialog { border: 0; border-radius: 14px; padding: 1.2rem; background: var(--page); color: inherit; width: min(42rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 3rem - env(safe-area-inset-top)); overscroll-behavior: contain; }
@@ -203,7 +239,11 @@ dialog::backdrop { background: rgb(8 18 24 / .5); }
 
 @media (min-width: 600px) {
   .etapes { grid-template-columns: repeat(6, 1fr); }
-  .filtres { grid-template-columns: 1fr auto; }
+  .filtres { grid-template-columns: 1fr auto auto; }
+  .documents li:has(select) { grid-template-columns: 1fr 10rem; align-items: start; }
+  .info-choix { grid-template-columns: 11rem 11rem auto; }
+  .info-choix .coche { grid-column: auto; padding: .4rem 0 0; }
+  .sous-etapes { grid-template-columns: repeat(4, 1fr); }
   .filtres select { width: auto; }
 }
 @media (min-width: 820px) {

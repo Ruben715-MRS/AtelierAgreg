@@ -27,6 +27,8 @@ async function sauver() {
   return true;
 }
 
+const couvert = p => /sant[ée]|[ée]tat|pacifique/i.test(p);
+
 export function ecranReglages() {
   const r = reglages(), zoneAnki = h('div', {}), derniere = h('p', { class: 'aide' });
   const dater = () => { const d = reglages().dernierExport; derniere.textContent = d ? `Dernière sauvegarde le ${enClair(d)}.` : 'Aucune sauvegarde pour le moment.'; };
@@ -41,10 +43,10 @@ export function ecranReglages() {
     const { cartes, ignorees } = lireAnki(brut);
     if (!cartes.length) throw new Error("Aucune carte lisible. Dans Anki, exportez en « Notes en texte brut (.txt) ».");
     const connues = new Set(lister('anki').map(c => c.id)), paquets = Map.groupBy ? Map.groupBy(cartes, c => c.paquet) : cartes.reduce((m, c) => m.set(c.paquet, [...(m.get(c.paquet) ?? []), c]), new Map());
-    const choisis = new Set([...paquets.keys()].filter(p => !/sant[ée]/i.test(p)));
+    const choisis = new Set([...paquets.keys()].filter(p => !couvert(p)));
     remplacer(zoneAnki, h('fieldset', { class: 'attendus' }, h('legend', {}, 'Paquets à importer'), [...paquets].map(([p, l]) => h('label', { class: 'coche' },
       h('input', { type: 'checkbox', checked: choisis.has(p), onchange: e => e.target.checked ? choisis.add(p) : choisis.delete(p) }),
-      h('span', {}, `${p} (${l.length} cartes)`, /sant[ée]/i.test(p) && h('span', { class: 'discret' }, ", déjà fusionné dans l'application"))))),
+      h('span', {}, `${p} (${l.length} cartes)`, couvert(p) && h('span', { class: 'discret' }, ", question déjà couverte par des cartes vérifiées"))))),
       ignorees > 0 && h('p', { class: 'aide' }, `${ignorees} ligne(s) sans question ou sans réponse, ou en double, ignorée(s).`),
       h('div', { class: 'actions' }, bouton('Importer ces paquets', () => {
         const lot = cartes.filter(c => choisis.has(c.paquet)), neuves = lot.filter(c => !connues.has(c.id));

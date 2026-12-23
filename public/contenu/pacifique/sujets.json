@@ -1,0 +1,454 @@
+[
+ {
+  "id": "s-pa-insulaire-2026",
+  "epreuve": "composition",
+  "nature": "tombe",
+  "intitule": "Le Pacifique insulaire",
+  "pourquoi": "Composition de géographie des territoires, session 2026. Moyenne : 8,06 sur 20.",
+  "termes": [
+   "Pacifique insulaire : petits États et territoires, à distinguer des « îles du Pacifique »",
+   "Insulaire : un milieu, une condition, une représentation",
+   "L'article défini : un seul Pacifique insulaire, ou plusieurs ?"
+  ],
+  "piege": "Accrocher avec Hau'ofa puis l'oublier. Finir par une partie « environnement » sans lien avec les précédentes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sujet-terr-2026"
+   },
+   {
+    "id": "r26",
+    "page": 15
+   },
+   {
+    "id": "r26",
+    "page": 17
+   }
+  ],
+  "session": 2026,
+  "lien": "https://devenirenseignant.gouv.fr/media/19204/download",
+  "guide": {
+   "avertissement": "Construit à partir des pistes du corrigé 2026 (p. 15 à 20). Le plan est une proposition de l'application, pas un corrigé.",
+   "contexte": [
+    "Longtemps « trou dans la carte » (Claval, cité par le corrigé), l'espace est aujourd'hui convoité.",
+    "Le jury attendait une démarche à plusieurs échelles : île, archipel, Pacifique, monde.",
+    "Actualité depuis le corrigé : refus de l'indépendance de Bougainville et traité entre l'Australie et les îles Salomon, fin 2026."
+   ],
+   "problematiques": [
+    {
+     "texte": "Comment l'insularité façonne-t-elle à la fois la vulnérabilité et la singularité du Pacifique insulaire ?",
+     "force": "Formulation du corrigé 2026 (p. 18).",
+     "risque": "La recopier sans l'avoir tirée de votre propre analyse."
+    },
+    {
+     "texte": "Le Pacifique insulaire subit-il sa position de marge, ou en fait-il une ressource ?",
+     "force": "Place les acteurs insulaires au centre.",
+     "risque": "Oublier ceux qui n'en tirent rien."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "D'une marge subie à une centralité négociée",
+     "parties": [
+      {
+       "titre": "Un espace dispersé, produit comme une marge",
+       "idee": "Fragmentation physique et politique, héritages coloniaux.",
+       "sousParties": [
+        {
+         "titre": "Fragmentation des terres et des statuts",
+         "exemples": [
+          "e-pa-wallis-futuna",
+          "e-pa-cook"
+         ]
+        },
+        {
+         "titre": "Un espace dit vide, donc utilisable",
+         "exemples": [
+          "e-pa-bikini",
+          "e-pa-ebeye"
+         ]
+        },
+        {
+         "titre": "Des dépendances durables",
+         "exemples": [
+          "e-pa-tonga-remises"
+         ]
+        }
+       ],
+       "transition": "Cette marge est pourtant convoitée, et ses habitants le savent."
+      },
+      {
+       "titre": "Une centralité que les insulaires négocient",
+       "idee": "Entrer par les acteurs insulaires, pas par les puissances.",
+       "sousParties": [
+        {
+         "titre": "Arbitrer entre les puissances",
+         "exemples": [
+          "e-pa-salomon",
+          "e-pa-taiwan-allies"
+         ]
+        },
+        {
+         "titre": "Faire de la mer une ressource",
+         "exemples": [
+          "e-pa-kiribati-peche",
+          "e-pa-nauru-mines"
+         ]
+        },
+        {
+         "titre": "Peser par l'image et le droit",
+         "exemples": [
+          "e-pa-tuvalu-kofe",
+          "e-pa-cij"
+         ]
+        }
+       ],
+       "transition": "Cette capacité est inégale : que devient l'unité du Pacifique insulaire ?"
+      },
+      {
+       "titre": "Des trajectoires différenciées",
+       "idee": "Typologie à plusieurs échelles, suggérée par le corrigé.",
+       "sousParties": [
+        {
+         "titre": "Des États et des statuts en suspens",
+         "exemples": [
+          "e-pa-nouvelle-caledonie",
+          "e-pa-bougainville"
+         ]
+        },
+        {
+         "titre": "Rester, partir, se déplacer",
+         "exemples": [
+          "e-pa-vunidogoloa",
+          "e-pa-kiribati-fidji",
+          "e-pa-tuvalu"
+         ]
+        },
+        {
+         "titre": "Des inégalités jusque dans la ville",
+         "exemples": [
+          "e-pa-villes-fragmentees"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Le Pacifique insulaire, une marge convoitée et négociée",
+     "echelle": "Océan Pacifique, de l'Asie aux Amériques",
+     "legende": [
+      {
+       "partie": "1. Un espace dispersé",
+       "items": [
+        "Archipels, en trois ensembles hérités",
+        "Statuts : souverain, associé, rattaché"
+       ]
+      },
+      {
+       "partie": "2. Un espace convoité",
+       "items": [
+        "Bases et points d'appui",
+        "Influence chinoise et australienne"
+       ]
+      },
+      {
+       "partie": "3. Des acteurs insulaires",
+       "items": [
+        "Siège du Forum à Suva",
+        "Accord de Nauru : pêche en commun",
+        "Territoire au statut contesté"
+       ]
+      }
+     ],
+     "conseil": "Simplifier les côtes. Donner au croquis une page entière : le jury a critiqué des cadres de 5 à 6 cm."
+    },
+    {
+     "titre": "Kwajalein, un atoll au service d'une puissance mondiale",
+     "echelle": "Atoll",
+     "legende": [
+      {
+       "partie": "1. Un site stratégique",
+       "items": [
+        "Base américaine",
+        "Aire de lancement"
+       ]
+      },
+      {
+       "partie": "2. Une ségrégation",
+       "items": [
+        "Ebeye, île très dense",
+        "Trajet quotidien des travailleurs"
+       ]
+      }
+     ],
+     "conseil": "Dessiner l'anneau de l'atoll suffit. Noter la distance : environ cinq kilomètres."
+    }
+   ],
+   "auteurs": [
+    "a-hauofa",
+    "a-bonnemaison",
+    "a-duvat",
+    "a-gay"
+   ]
+  }
+ },
+ {
+  "id": "s-pa-ocean-relie",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Le Pacifique, un océan qui sépare ou qui relie ?",
+  "pourquoi": "Le programme dit que l'océan « sépare et relie à la fois ». Le sujet oblige à préciser qui relie, et qui est séparé.",
+  "termes": [
+   "Océan : étendue, route, ressource, territoire",
+   "Sépare : distance, coût, statut, langue",
+   "Relie : navigation, câbles, parentés, commerce",
+   "Ou : une alternative à dépasser"
+  ],
+  "piege": "Répondre « les deux » dès l'introduction. Faire de Hau'ofa une réponse toute faite.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Bonnemaison (1990) et Hau'ofa (1993) renversent le regard continental.",
+    "Discipline : de la distance mesurée à la mise en réseau et aux représentations.",
+    "Actualité : rupture du câble de Tonga en 2022, nouveaux traités de sécurité."
+   ],
+   "problematiques": [
+    {
+     "texte": "Pour qui le Pacifique relie-t-il, et pour qui sépare-t-il ?",
+     "force": "Déplace la question vers les acteurs et leurs moyens.",
+     "risque": "Aligner des acteurs sans hiérarchie."
+    },
+    {
+     "texte": "L'océan n'est ni une barrière ni un lien : des réseaux inégaux en font l'un ou l'autre.",
+     "force": "Thèse claire, qui ouvre sur les inégalités.",
+     "risque": "Négliger la dimension vécue et culturelle."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Regards, réseaux, inégalités",
+     "parties": [
+      {
+       "titre": "Une séparation vue des continents",
+       "idee": "Déconstruire l'isolement.",
+       "sousParties": [
+        {
+         "titre": "Un vide pour les puissances",
+         "exemples": [
+          "e-pa-bikini"
+         ]
+        },
+        {
+         "titre": "Une rupture qui fait rêver",
+         "exemples": [
+          "e-pa-palaos",
+          "e-pa-rapa-nui"
+         ]
+        }
+       ],
+       "transition": "Vu des îles, l'océan se parcourt."
+      },
+      {
+       "titre": "Des liens construits par les sociétés",
+       "idee": "Familles, pêche, institutions.",
+       "sousParties": [
+        {
+         "titre": "Des familles à l'échelle de l'océan",
+         "exemples": [
+          "e-pa-tonga-remises",
+          "e-pa-wallis-futuna"
+         ]
+        },
+        {
+         "titre": "Des coopérations entre îles",
+         "exemples": [
+          "e-pa-kiribati-peche",
+          "e-pa-strategie-2050"
+         ]
+        }
+       ],
+       "transition": "Ces liens ont un coût et ne profitent pas à tous."
+      },
+      {
+       "titre": "Des liens inégaux et fragiles",
+       "idee": "Dépendance, rupture, contrôle.",
+       "sousParties": [
+        {
+         "titre": "Un câble rompt, l'archipel se tait",
+         "exemples": [
+          "e-pa-tonga-cable"
+         ]
+        },
+        {
+         "titre": "La mobilité dépend du statut",
+         "exemples": [
+          "e-pa-cook",
+          "e-pa-tuvalu"
+         ]
+        },
+        {
+         "titre": "Le lien peut être une emprise",
+         "exemples": [
+          "e-pa-ebeye",
+          "e-pa-salomon"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Tonga, un archipel relié par des liens inégaux",
+     "echelle": "Pacifique Sud",
+     "legende": [
+      {
+       "partie": "1. Des liens vitaux",
+       "items": [
+        "Câble vers Fidji",
+        "Envois de fonds de la diaspora"
+       ]
+      },
+      {
+       "partie": "2. Des liens fragiles",
+       "items": [
+        "Volcan sous-marin, rupture de 2022",
+        "Relais par satellite"
+       ]
+      }
+     ],
+     "conseil": "Orienter les flèches : les personnes partent, l'argent revient."
+    }
+   ],
+   "auteurs": [
+    "a-hauofa",
+    "a-bonnemaison",
+    "a-antheaume"
+   ]
+  }
+ },
+ {
+  "id": "s-pa-puissances",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Le Pacifique, espace de rivalités",
+  "pourquoi": "Le programme intitule une partie « Le Pacifique entre Washington et Pékin ».",
+  "termes": [
+   "Espace : théâtre, enjeu, ou acteur ?",
+   "Rivalités : militaires, commerciales, numériques, symboliques",
+   "Échelles : de la base à l'océan"
+  ],
+  "piege": "Écrire une dissertation de géopolitique où les îles ne sont que des cases. Parler d'Indopacifique : hors sujet.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-pa-environnement",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Environnement et sociétés dans le Pacifique",
+  "pourquoi": "Le programme relie climat, ressources, risques et conflits socio-environnementaux.",
+  "termes": [
+   "Environnement : milieu, ressource, risque, argument politique",
+   "Et sociétés : lesquelles, avec quels droits fonciers ?",
+   "Pacifique : ne pas oublier les rives"
+  ],
+  "piege": "Annoncer la disparition des atolls : 88,6 % des îles étudiées par Duvat étaient stables ou plus étendues.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-pa-tourisme",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Tourisme et imaginaires dans le Pacifique",
+  "pourquoi": "Le programme oppose le poids infime des flux et l'importance des imaginaires.",
+  "termes": [
+   "Tourisme : flux, lieux, pratiques",
+   "Imaginaires : ceux de qui ? Produits où ?",
+   "Et : l'image précède-t-elle le voyage ?"
+  ],
+  "piege": "Décrire des plages. Employer Gauguin comme simple illustration.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-pa-francais",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "La France dans le Pacifique",
+  "pourquoi": "Le programme en fait « un sujet de géographie du territoire français ».",
+  "termes": [
+   "Dans : présence, appartenance ou voisinage ?",
+   "Trois territoires, trois statuts",
+   "Échelles : Nouméa, archipels, région, Paris"
+  ],
+  "piege": "Ne parler que de la Nouvelle-Calédonie, ou que de puissance maritime.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-pa-mobilites",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Mobilités et peuplement dans le Pacifique",
+  "pourquoi": "Le programme demande peuplement, migrations, autochtonie et mobilités.",
+  "termes": [
+   "Mobilités : choisies, contraintes, forcées",
+   "Peuplement : vagues, dépeuplement, concentration urbaine",
+   "Temps long : navigation, traite, diasporas"
+  ],
+  "piege": "Tout expliquer par le climat.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-pa-developpement",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Des modèles de développement dans le Pacifique insulaire ?",
+  "pourquoi": "Le programme demande de s'interroger sur les modèles de développement de territoires marqués par la distance.",
+  "termes": [
+   "Modèles : à imiter, ou grilles de lecture ?",
+   "Développement : au profit de qui ?",
+   "Le point d'interrogation appelle une réponse"
+  ],
+  "piege": "Appliquer MIRAB partout.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]

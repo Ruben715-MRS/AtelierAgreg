@@ -3,12 +3,26 @@
   {
    "id": "sante",
    "titre": "Géographies de la santé",
+   "court": "Santé",
    "dossier": "sante"
+  },
+  {
+   "id": "etat",
+   "titre": "L'État",
+   "court": "État",
+   "dossier": "etat"
+  },
+  {
+   "id": "pacifique",
+   "titre": "Le Pacifique",
+   "court": "Pacifique",
+   "dossier": "pacifique"
   }
  ],
  "communs": [
   "sources",
-  "jury"
+  "jury",
+  "dossiers"
  ],
  "parQuestion": [
   "notions",

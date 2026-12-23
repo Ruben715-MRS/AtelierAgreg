@@ -21,10 +21,11 @@ export async function chargerContenu() {
     contenu[t] = lots.flat();
   }));
   for (const s of contenu.sources) sources.set(s.id, s);
-  for (const t of [...index.parQuestion, 'jury']) for (const x of contenu[t]) parId.set(x.id, { ...x, famille: t });
+  for (const t of [...index.parQuestion, 'jury', 'dossiers']) for (const x of contenu[t]) parId.set(x.id, { ...x, famille: t });
 }
 
 export const trouver = id => parId.get(id);
+export const question = id => contenu.questions.find(q => q.id === id);
 export const source = id => sources.get(id);
 export const nommer = x => x.terme ?? x.nom ?? (x.famille === 'dates' || x.fait ? `${x.date} : ${x.fait}` : x.titre ?? x.intitule ?? x.sujet);
 export const fiches = () => Object.keys(TYPES).flatMap(t => contenu[t].map(x => parId.get(x.id)));
@@ -38,7 +39,7 @@ export const corps = x => ({
 
 export function cartes(ankiImportees, { masquerAVerifier }) {
   const officielles = fiches().filter(x => !(masquerAVerifier && x.statut !== 'verifie'))
-    .map(x => ({ id: x.id, priorite: x.priorite, paquet: 'Santé', genre: TYPES[x.famille], question: x.question, attendus: x.attendus, fiche: x, statut: x.statut }));
+    .map(x => ({ id: x.id, priorite: x.priorite, paquet: question(x.questionId).court, genre: TYPES[x.famille], question: x.question, attendus: x.attendus, fiche: x, statut: x.statut }));
   const anki = masquerAVerifier ? [] : ankiImportees
     .map(c => ({ id: c.id, priorite: 1.5, paquet: `Anki ${c.paquet}`, genre: 'Votre carte Anki', question: c.question, reponse: c.reponse, statut: 'a-verifier' }));
   return [...officielles, ...anki];

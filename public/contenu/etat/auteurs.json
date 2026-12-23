@@ -1,0 +1,247 @@
+[
+ {
+  "id": "a-levy",
+  "nom": "Jacques Lévy",
+  "question": "Que reproche Lévy à la géographie de l'État, et quelle notion propose-t-il ?",
+  "attendus": [
+   "« Acteur spatial peu pensé »",
+   "Dispositif de puissance",
+   "Dictionnaire de la géographie et de l'espace des sociétés, 2003, 2013"
+  ],
+  "these": "L'État est un acteur spatial que la géographie mobilise sans le penser. Il se caractérise par un dispositif de puissance : des moyens spécifiques d'imposer des décisions.",
+  "contexte": "Article « État » du dictionnaire dirigé avec Michel Lussault. Il participe d'une géographie des acteurs et de l'espace des sociétés.",
+  "limite": "Entrer par les moyens d'imposer peut laisser au second plan l'adhésion, les symboles et le quotidien de l'État.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 3
+   },
+   {
+    "id": "prog-2027",
+    "page": 4
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-weber",
+  "nom": "Max Weber",
+  "question": "À quoi sert Weber dans une copie sur l'État ?",
+  "attendus": [
+   "Monopole de la violence légitime",
+   "Sociologue, pas géographe",
+   "Formule parfois contestée"
+  ],
+  "these": "L'État se reconnaît au monopole de la violence légitime sur un territoire.",
+  "contexte": "Sociologue. Le programme l'emploie pour la dimension juridique, administrative et militaire du contrôle.",
+  "limite": "La formule décrit une prétention plus qu'un fait : quasi-États, zones grises et sociétés privées la mettent à l'épreuve.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "prog-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-retaille",
+  "nom": "Denis Retaillé",
+  "question": "Quelle formule de Retaillé le programme reprend-il, et pour défendre quoi ?",
+  "attendus": [
+   "« La signification géographique de l'État », 1995",
+   "L'État possède une spatialité propre"
+  ],
+  "these": "Il existe une signification géographique de l'État : ses frontières, ses aménagements et ses conflits se lisent dans l'espace.",
+  "contexte": "Texte de 1995, issu de l'université d'été d'Annonay, dans Géographes associés.",
+  "limite": "Texte non lu ici : ne lui attribuez que la formule reprise par le programme.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-raffestin",
+  "nom": "Claude Raffestin",
+  "question": "Quelle alternative Raffestin pose-t-il à propos des capitales ?",
+  "attendus": [
+   "Expression d'une sémiosphère nationale",
+   "Ou lieu de mise en scène du pouvoir",
+   "Article de 1993"
+  ],
+  "these": "La capitale peut se lire comme l'expression d'un univers de signes partagé par la nation, ou comme la scène que le pouvoir se donne. Son titre pose la question sans la fermer.",
+  "contexte": "Géographe du pouvoir et de la territorialité. L'article paraît dans un ouvrage collectif sur les capitales, à Ottawa.",
+  "limite": "Article non lu ici, seul le titre est cité par le programme. Le résumé ci-contre explique ce titre : à vérifier dans le texte.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 6
+   },
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-laporte",
+  "nom": "Antoine Laporte",
+  "question": "Quel transfert de capitale Laporte a-t-il étudié ?",
+  "attendus": [
+   "De Bonn à Berlin, 1990-2010",
+   "Ouvrage de 2016"
+  ],
+  "these": "Un transfert de capitale est un processus long, qui recompose les lieux et les symboles de l'État.",
+  "contexte": "Géographe. De Bonn à Berlin. Le transfert d'une capitale (1990-2010), Presses universitaires du Midi, 2016.",
+  "limite": "Ouvrage non lu ici : la thèse résumée est à vérifier. Le partage durable entre les deux villes, lui, est établi.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-foucher",
+  "nom": "Michel Foucher",
+  "question": "Pourquoi convoquer Foucher contre l'idée d'un monde sans frontières ?",
+  "attendus": [
+   "Ampleur et formes de la production de frontières",
+   "Liée à la multiplication des États",
+   "Dyade : frontière commune à deux États"
+  ],
+  "these": "La multiplication des États s'accompagne d'une intense production de frontières internationales, dont il étudie l'ampleur et les formes.",
+  "contexte": "Géographe et diplomate. Il travaille à partir de cas mondiaux et propose un vocabulaire : dyade, horogenèse.",
+  "limite": "L'entrée par la ligne d'État à État montre moins les frontières immatérielles ou en réseau dont parle le programme.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-brenner",
+  "nom": "Neil Brenner",
+  "question": "Que soutient Brenner sur l'État et les villes ?",
+  "attendus": [
+   "New State Spaces, 2004",
+   "La gouvernance urbaine et l'État se transforment ensemble",
+   "Recomposition, pas déclin"
+  ],
+  "these": "La restructuration du gouvernement des villes et la transformation des États nationaux vont ensemble dans la mondialisation du capitalisme.",
+  "contexte": "New State Spaces. Urban Governance and the Rescaling of Statehood, Oxford University Press, 2004.",
+  "limite": "Analyse construite sur l'Europe occidentale : elle se transpose mal sans adaptation. Non cité par le programme, qui n'emploie que la notion.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "brenner-2004"
+   },
+   {
+    "id": "prog-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-guermond",
+  "nom": "Yves Guermond",
+  "question": "Quelle limite de l'État la citoyenneté permet-elle d'interroger, avec Guermond ?",
+  "attendus": [
+   "La citoyenneté à travers la géographie, 2020",
+   "Vote des expatriés",
+   "Citoyenneté locale et citoyenneté nationale"
+  ],
+  "these": "La citoyenneté ne coïncide plus exactement avec le territoire de l'État : elle se recompose avec les flux.",
+  "contexte": "Géographe. Le programme s'appuie sur son livre de 2020.",
+  "limite": "Livre non lu ici : ne lui attribuez que les questions reprises par le programme.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-le-bras",
+  "nom": "Hervé Le Bras",
+  "question": "Que dit Le Bras de l'État et de la nation en France ?",
+  "attendus": [
+   "« C'est l'État qui a “fait” la nation »",
+   "La France, exception",
+   "Historien et démographe"
+  ],
+  "these": "En France, l'État précède la nation et la fonde.",
+  "contexte": "Historien et démographe, cité par le programme avec la date de 2015.",
+  "limite": "Vaut pour la France : dans la plupart des cas, le programme retient l'ordre inverse.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-depraz",
+  "nom": "Samuel Depraz",
+  "question": "Comment Depraz évite-t-il une vision seulement négative de la marge ?",
+  "attendus": [
+   "Une « ambivalence parfois fertile »",
+   "Un espace des possibles",
+   "Marges pionnières"
+  ],
+  "these": "La marge est un espace d'exclusion, mais aussi un espace des possibles, comme le blanc autour d'un texte.",
+  "contexte": "Géographe des marges, cité par le corrigé 2026 du sujet « État et territoires de marge ».",
+  "limite": "L'image ne doit pas faire oublier les marges subies.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 11
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-agnew",
+  "nom": "John Agnew",
+  "question": "Que critique Agnew en 1994 ?",
+  "attendus": [
+   "Le « piège territorial »",
+   "L'État comme contenant de la société",
+   "Géographie politique critique"
+  ],
+  "these": "Les relations internationales raisonnent comme si l'État était un contenant fixe et évident de la vie sociale. C'est un piège : cette territorialité a une histoire.",
+  "contexte": "Géographe politique. Article de 1994 dans la Review of International Political Economy.",
+  "limite": "Non cité par le programme : apport personnel, à employer en une phrase. Article lu à travers une étude de 2024.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "agnew-2024"
+   }
+  ],
+  "priorite": 2
+ }
+]

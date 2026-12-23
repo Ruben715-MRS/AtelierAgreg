@@ -71,7 +71,16 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
     await page.locator('.etapes a', { hasText: 'Croquis' }).click();
     await page.getByRole('button', { name: 'Prévoir un croquis' }).click();
     await page.getByLabel(/^Titre/).fill('Une diffusion');
-    await page.getByLabel('Légende organisée').fill('1. Foyers\n2. Flux');
+    for (const [i, [texte, figure, partie_]] of [['Foyers', 'point', '0'], ['Vols', 'fleche', '1']].entries()) {
+      await page.getByRole('button', { name: 'Ajouter une information' }).click();
+      await page.getByLabel(`Information ${i + 1}`, { exact: true }).fill(texte);
+      await page.getByLabel(`Figuré de l'information ${i + 1}`).selectOption(figure);
+      await page.getByLabel(`Partie de l'information ${i + 1}`).selectOption(partie_);
+    }
+    await page.getByLabel('Partie 1 de la légende').fill('Une origine locale');
+    assert.match(await page.locator('.apercu').innerText(), /1\. Une origine locale\s+Foyers[\s\S]*Vols[\s\S]*n.a pas de titre/);
+    await page.getByLabel('Un titre qui énonce une idée').check();
+    await sansDebordement(page);
     await page.locator('.etapes a', { hasText: 'Évaluation' }).click();
     await page.locator('.criteres .trois').first().getByRole('radio', { name: 'Partiel' }).check();
     assert.match(await page.locator('.note').innerText(), /1 critère évalué/);
@@ -83,7 +92,38 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
     await page.getByRole('button', { name: 'Copier le texte' }).click();
     await page.getByText('Texte copié').waitFor();
     const copie = await page.evaluate(() => navigator.clipboard.readText());
-    for (const m of ['Santé et mobilités', 'capacité inégale', 'Meliandou', 'Une diffusion', 'Mon avis : partiel']) assert.ok(copie.includes(m), m);
+    for (const m of ['Santé et mobilités', 'capacité inégale', 'Meliandou', 'Une diffusion', 'Foyers [point]', 'Mon avis : partiel']) assert.ok(copie.includes(m), m);
+
+    // Dossier : corpus, question, production graphique, correction
+    await page.locator('#onglets a', { hasText: 'Composer' }).click();
+    await page.locator('.liste a', { hasText: 'Les sécheresses dans le monde' }).click();
+    await page.getByLabel('Groupe A', { exact: true }).fill('Définir'); await page.getByLabel('Groupe B', { exact: true }).fill('S’adapter');
+    const guideCorpus = page.getByText('Comparer avec un classement possible', { exact: true });
+    assert.equal(await guideCorpus.count(), 0);
+    for (const n of [1, 2, 4, 6, 7, 9]) await page.getByLabel(`Groupe du document ${n}`, { exact: true }).selectOption(n === 9 ? '1' : '0');
+    await guideCorpus.click(); await page.getByText('Aucune étude de cas ne porte').waitFor();
+    await sansDebordement(page);
+    await page.locator('.etapes a', { hasText: 'Questions' }).click();
+    await page.getByLabel('Document 4,').check(); await page.getByLabel('Document 1,').check();
+    const attendus = page.getByRole('button', { name: 'Voir les attendus du jury' });
+    assert.ok(await attendus.isDisabled());
+    await page.getByLabel('Votre réponse, en plan').fill('Les documents 1 et 4 ne prennent pas la même référence pour mesurer le manque d’eau.');
+    await attendus.click(); await page.getByText('Sécheresse structurelle et sécheresse accidentelle').waitFor();
+    await sansDebordement(page);
+    await page.locator('.sous-etapes a', { hasText: '3, graphique' }).click();
+    await page.getByRole('link', { name: 'Préparer la production graphique' }).click();
+    await page.getByLabel(/^Plus-value/).fill('Elle relie trois cas que les documents séparent, et montre une boucle.');
+    await page.getByLabel(/^Titre/).fill('Du manque d’eau à la crise');
+    await page.getByRole('button', { name: 'Ajouter une information' }).click();
+    await page.getByLabel('Information 1', { exact: true }).fill('Endettement');
+    await page.getByLabel('Partie de l\'information 1').selectOption('0');
+    await page.getByText('Comparer avec ce qui est attendu', { exact: true }).click();
+    await page.getByText(/Une boucle de rétroaction/).waitFor();
+    await page.reload(); await page.waitForSelector('html[data-pret]');
+    assert.equal(await page.getByLabel('Information 1', { exact: true }).inputValue(), 'Endettement');
+    await page.locator('.etapes a', { hasText: 'Correction' }).click();
+    const texteDossier = await page.getByLabel('Texte à coller dans Claude').inputValue();
+    for (const m of ['option B', 'Documents employés : 1, 4', 'Endettement', 'Définir : documents 1, 2, 4, 6, 7']) assert.ok(texteDossier.includes(m), m);
 
     // Mémoire : les deux façons de répondre
     await page.locator('#onglets a', { hasText: 'Mémoire' }).click();
@@ -114,10 +154,13 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
 
     // Toutes les fiches et pages s'ouvrent, sans débordement
     const routes = await page.evaluate(async () => {
-      const lire = async f => (await fetch(`contenu/sante/${f}.json`)).json(), r = [];
-      for (const f of ['notions', 'auteurs', 'dates', 'exemples']) for (const x of await lire(f)) r.push(`#/fiche/${x.id}`);
-      for (const x of await lire('sujets')) r.push(x.epreuve === 'dossier' ? `#/dossier/${x.id}` : `#/sujet/${x.id}`);
-      for (const x of await lire('duels')) r.push(`#/duels/${x.id}`);
+      const lire = async f => (await fetch(`contenu/${f}.json`)).json(), r = [];
+      for (const { dossier } of (await lire('index')).questions) {
+        for (const f of ['notions', 'auteurs', 'dates', 'exemples']) for (const x of await lire(`${dossier}/${f}`)) r.push(`#/fiche/${x.id}`);
+        for (const x of await lire(`${dossier}/sujets`)) r.push(`#/sujet/${x.id}`);
+        for (const x of await lire(`${dossier}/duels`)) r.push(`#/duels/${x.id}`);
+      }
+      for (const x of await lire('dossiers')) r.push(...['corpus', 'presentation', 'questions/1', 'questions/2', 'questions/3', 'questions/4', 'graphique', 'evaluation', 'correction'].map(e => `#/dossier/${x.id}/${e}`));
       return [...r, '#/', '#/composer', '#/memoire', '#/duels', '#/fiches', '#/reglages', '#/inconnue'];
     });
     for (const r of routes) {
@@ -138,7 +181,7 @@ test('export, import sur un autre appareil, cartes Anki', async () => {
   await a.page.getByRole('button', { name: /répondu de tête/ }).click();
   await a.page.getByRole('button', { name: 'Partiel' }).click();
   await a.page.evaluate(() => { location.hash = '#/reglages'; });
-  await a.page.locator('input[accept^=".txt"]').setInputFiles({ name: 'anki.txt', mimeType: 'text/plain', buffer: Buffer.from('#separator:tab\n#html:true\n#deck column:1\n#tags column:4\nAgreg::1-Santé\tQ1\tR1\t\nAgreg::2-Etat\tQ2\t<img src=x onerror="window.pirate=1"><b>R2</b>\t\n') });
+  await a.page.locator('input[accept^=".txt"]').setInputFiles({ name: 'anki.txt', mimeType: 'text/plain', buffer: Buffer.from('#separator:tab\n#html:true\n#deck column:1\n#tags column:4\nAgreg::1-Santé\tQ1\tR1\t\nAgreg::3-Ameriques\tQ2\t<img src=x onerror="window.pirate=1"><b>R2</b>\t\n') });
   assert.equal(await a.page.getByLabel(/1-Santé/).isChecked(), false);
   await a.page.getByRole('button', { name: 'Importer ces paquets' }).click();
   await a.page.getByText('1 carte importée.').waitFor();
@@ -154,7 +197,7 @@ test('export, import sur un autre appareil, cartes Anki', async () => {
   await b.page.getByText(/repris/).waitFor();
   const types = (await lireDonnees(b.page)).map(e => e.type);
   assert.ok(types.includes('carte') && types.includes('anki'));
-  await b.page.evaluate(() => { location.hash = '#/memoire/seance/10/Anki%202-Etat'; });
+  await b.page.evaluate(() => { location.hash = '#/memoire/seance/10/Anki%203-Ameriques'; });
   await b.page.getByRole('button', { name: /répondu de tête/ }).click();
   assert.equal(await b.page.locator('.reponse-anki p').innerText(), 'R2');
   assert.equal(await b.page.evaluate(() => window.pirate), undefined);

@@ -1,0 +1,655 @@
+[
+ {
+  "id": "n-pa-delimitation",
+  "terme": "Délimiter le Pacifique",
+  "question": "Comment le programme délimite-t-il le Pacifique ? Que faut-il exclure ?",
+  "attendus": [
+   "Océan : de l'Asie aux Amériques, de Béring au 60e parallèle sud",
+   "Îles et archipels d'Océanie",
+   "Façades d'Asie et d'Amérique, dans leur rapport au Pacifique",
+   "L'Indopacifique est hors sujet"
+  ],
+  "reponse": "Le programme part de l'océan, d'un détroit (Béring) à un parallèle (60e sud), puis inclut les îles et les archipels. Les façades d'Asie et d'Amérique entrent seulement par leur rapport au Pacifique. La notion d'Indopacifique « n'est pas insérée dans le sujet ».",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 1,
+  "piege": "Traiter la géographie intérieure des États-Unis, de la Chine ou du Japon."
+ },
+ {
+  "id": "n-pa-immensite",
+  "terme": "L'immensité du Pacifique",
+  "question": "Quel ordre de grandeur donner pour l'océan Pacifique ?",
+  "attendus": [
+   "Près d'un tiers du globe",
+   "Plus que toutes les terres émergées réunies",
+   "Environ 63 millions de milles carrés, soit 163 millions de km²"
+  ],
+  "reponse": "Le Pacifique couvre près d'un tiers du globe, plus que l'ensemble des terres émergées. L'agence océanique américaine donne environ 63 millions de milles carrés, soit à peu près 163 millions de km². Les chiffres varient selon la limite sud et les mers bordières retenues.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "noaa-pacifique"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Donner un chiffre au million près sans dire quelle limite on retient."
+ },
+ {
+  "id": "n-pa-insulaire",
+  "terme": "Pacifique insulaire",
+  "question": "Que recouvre le « Pacifique insulaire » selon le jury 2026 ?",
+  "attendus": [
+   "Petits États et territoires insulaires",
+   "Mélanésie, Micronésie, Polynésie",
+   "Sans l'Australie, la Nouvelle-Zélande ni le Japon",
+   "20 000 à 30 000 îles"
+  ],
+  "reponse": "Le corrigé 2026 y range l'ensemble des petits États et territoires insulaires, à l'exclusion des grandes îles et des masses continentales. À distinguer de « îles du Pacifique ». Un autre choix était accepté s'il était justifié.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 15
+   },
+   {
+    "id": "r26",
+    "page": 17
+   }
+  ],
+  "priorite": 1,
+  "piege": "Y mettre Singapour ou les Maldives : le jury l'a relevé dans des copies."
+ },
+ {
+  "id": "n-pa-espace-gigogne",
+  "terme": "Espace gigogne",
+  "question": "Quels sont les quatre emboîtements du Pacifique ?",
+  "attendus": [
+   "Bassin pacifique",
+   "Asie-Pacifique",
+   "Océanie",
+   "Pacifique insulaire"
+  ],
+  "reponse": "Antheaume et Bonnemaison présentent le Pacifique comme un espace gigogne : le bassin et ses deux puissances, l'Asie-Pacifique, l'Océanie comme espace de coopération, enfin le Pacifique insulaire. Chaque emboîtement appelle ses propres problèmes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-rim",
+  "terme": "Pacific Rim",
+  "question": "À quoi sert la notion de Pacific Rim, et que risque-t-elle de cacher ?",
+  "attendus": [
+   "Territoires riverains reliés par leurs échanges",
+   "Notion anglophone (Johnston)",
+   "Risque : un océan vide entre deux rives"
+  ],
+  "reponse": "Le Pacific Rim désigne les territoires riverains, et certaines îles, associés par leurs échanges et des enjeux géopolitiques. La notion met en valeur ports et façades. Prise seule, elle réduit les îles à un vide à traverser, ce que critique Hau'ofa.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 12
+   },
+   {
+    "id": "prog-2027",
+    "page": 11
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-mer-iles",
+  "terme": "« Mer d'îles »",
+  "question": "Que renverse l'expression « mer d'îles » ?",
+  "attendus": [
+   "Non pas des îles isolées dans une mer lointaine",
+   "Des îles et des littoraux en relation",
+   "L'océan relie",
+   "Epeli Hau'ofa, 1993"
+  ],
+  "reponse": "Epeli Hau'ofa invite à voir non des îles perdues dans une mer lointaine, mais une mer d'îles en relation. La question du programme s'ouvre sur ce renversement.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "r26",
+    "page": 20
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'employer en accroche automatique : un tiers à la moitié des copies de 2026 l'ont fait. Si vous le citez, réemployez-le."
+ },
+ {
+  "id": "n-pa-insularite",
+  "terme": "Insularité",
+  "question": "Comment Bonnemaison définit-il l'insularité ?",
+  "attendus": [
+   "L'isolement",
+   "Une contrainte que vivent les habitants",
+   "À ne pas associer d'emblée à la fermeture"
+  ],
+  "reponse": "Bonnemaison écrit en 1990 : « L'insularité, c'est l'isolement. » Les habitants la vivent parfois comme un malheur, et la dépassent par une organisation en réseau. Le programme demande de ne pas associer a priori insularité et fermeture.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "bonnemaison-1990"
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-ileite",
+  "terme": "Iléité",
+  "question": "Que désigne l'îléité chez Bonnemaison ? En quoi la définition courante est-elle piégeuse ?",
+  "attendus": [
+   "La rupture : un lien rompu avec le reste du monde",
+   "Ce qui fait rêver ceux qui n'y vivent pas",
+   "Les îliens répondent par le réseau et le parcours",
+   "Ni centre ni périphérie : l'élément d'un parcours"
+  ],
+  "reponse": "« L'îléité, c'est la rupture » : un espace hors de l'espace, d'autant plus fort que la rupture est ressentie. Ceux qui vivent dans l'île sont rarement ceux qui en rêvent. Pour l'habiter, les Océaniens en font l'élément d'un parcours qui la réunit au monde.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "bonnemaison-1990"
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 1,
+  "piege": "Définir l'îléité comme une simple ouverture : le texte de 1990 part de la rupture, puis montre comment le réseau la surmonte."
+ },
+ {
+  "id": "n-pa-decoupages",
+  "terme": "Mélanésie, Micronésie, Polynésie",
+  "question": "Pourquoi ces trois mots ne vont-ils pas de soi ?",
+  "attendus": [
+   "Une invention européenne du XIXe siècle",
+   "Un découpage discuté (Tcherkézoff, Grataloup, Capdepuy)",
+   "Réemployé aujourd'hui par des organisations régionales"
+  ],
+  "reponse": "Le programme parle d'invention européenne du découpage et de ses divisions. Ces noms sont pourtant repris par des acteurs océaniens : Groupe fer de lance mélanésien, Groupe des dirigeants polynésiens, Forum des îles micronésiennes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 12
+   },
+   {
+    "id": "prog-2027",
+    "page": 13
+   },
+   {
+    "id": "prog-2027",
+    "page": 14
+   }
+  ],
+  "priorite": 1,
+  "piege": "Les employer comme des régions naturelles."
+ },
+ {
+  "id": "n-pa-oceanie",
+  "terme": "Océanie",
+  "question": "Pourquoi le programme dit-il l'Océanie « européocentrée » ?",
+  "attendus": [
+   "Cinquième partie du monde",
+   "Inventée par des géographes français du XIXe siècle",
+   "Notion jugée un peu désuète (Laux)"
+  ],
+  "reponse": "L'Océanie est une cinquième partie du monde inventée par les géographes français du XIXe siècle. Le programme la garde comme repère, tout en débordant vers les façades d'Asie et d'Amérique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-moana",
+  "terme": "Moana, Te Moana Nui a Hiva",
+  "question": "Que signifie nommer l'océan « Te Moana Nui a Hiva » ?",
+  "attendus": [
+   "Nom polynésien de l'océan",
+   "Réappropriation symbolique",
+   "Référence : Saura"
+  ],
+  "reponse": "C'est une forme de réappropriation symbolique de l'océan que les Occidentaux ont nommé Pacifique. Le nom fait partie de l'enjeu : qui nomme, et d'où ?",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-pa-imaginaires",
+  "terme": "Autres imaginaires régionaux",
+  "question": "Quels récits concurrents du Pacifique le programme cite-t-il ?",
+  "attendus": [
+   "Récit sinocentré de Pékin",
+   "Diplomatie austronésienne de Taïwan",
+   "Enfants ultramarins de l'Inde",
+   "Tricontinentalidad chilienne"
+  ],
+  "reponse": "Des États construisent leur propre Pacifique : récit régional de Pékin, parenté austronésienne pour Taïwan, diaspora indienne, triple dimension continentale du Chili. L'Europe n'est pas la seule à inventer des régions.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-exotisme",
+  "terme": "Exotisme",
+  "question": "Pourquoi l'exotisme est-il un objet de géographie dans le Pacifique ?",
+  "attendus": [
+   "Un regard qui met à distance",
+   "Surf, cocotier, collier de fleurs, hula",
+   "Un poids immense dans l'imaginaire, infime dans les flux"
+  ],
+  "reponse": "L'exotisme dit d'abord celui qui regarde. Le programme demande de comprendre ce qu'il implique (Staszak, Bensa) avant d'employer Gauguin ou les récits de voyage. Les îles pèsent moins d'un millième du tourisme mondial, mais lui ont donné beaucoup d'images et de pratiques.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 15
+   }
+  ],
+  "priorite": 1,
+  "piege": "Écrire soi-même une copie exotique : « paradis », « bout du monde », sans guillemets."
+ },
+ {
+  "id": "n-pa-statuts",
+  "terme": "Diversité des statuts",
+  "question": "Comment classer les statuts politiques du Pacifique insulaire ?",
+  "attendus": [
+   "États souverains : Fidji, Samoa, Tonga",
+   "Libre association : îles Cook et Niue avec la Nouvelle-Zélande",
+   "Territoires rattachés : Nouvelle-Calédonie, Polynésie française, Guam",
+   "Un dégradé plus que deux cases"
+  ],
+  "reponse": "Le corrigé 2026 oppose États souverains, territoires sous tutelle et États en libre association. Une même personne peut ainsi être habitante des îles Cook et citoyenne néo-zélandaise.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 18
+   },
+   {
+    "id": "mfat-cook"
+   },
+   {
+    "id": "prog-2027",
+    "page": 13
+   }
+  ],
+  "priorite": 1,
+  "piege": "Croire la décolonisation achevée ou, à l'inverse, tous les territoires en attente d'indépendance."
+ },
+ {
+  "id": "n-pa-libre-association",
+  "terme": "Libre association",
+  "question": "Que garde et que délègue un État en libre association ?",
+  "attendus": [
+   "Il conduit ses propres affaires",
+   "Le partenaire aide pour la défense et les affaires étrangères",
+   "Citoyenneté néo-zélandaise pour les îles Cook"
+  ],
+  "reponse": "Les îles Cook s'administrent elles-mêmes. La Nouvelle-Zélande doit répondre à leurs demandes d'aide en matière d'affaires étrangères, de catastrophes et de défense. Les habitants ont la citoyenneté néo-zélandaise.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mfat-cook"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-territoires-francais",
+  "terme": "Territoires français du Pacifique",
+  "question": "Distinguez les trois territoires français du Pacifique par leurs institutions.",
+  "attendus": [
+   "Nouvelle-Calédonie : compétences étendues du Congrès",
+   "Polynésie française : autonomie",
+   "Wallis-et-Futuna : rois coutumiers reconnus par la République"
+  ],
+  "reponse": "Trois territoires, trois statuts. Le Congrès de Nouvelle-Calédonie a des compétences étendues. La Polynésie française est autonome. À Wallis-et-Futuna, la République reconnaît l'autorité des rois coutumiers : trois circonscriptions, chacune un royaume (Uvéa, Alo, Sigave).",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 15
+   },
+   {
+    "id": "insee-2021"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Tout ranger sous « outre-mer » sans distinguer les statuts."
+ },
+ {
+  "id": "n-pa-mirab",
+  "terme": "Modèle MIRAB",
+  "question": "Que signifie MIRAB, et quelle précaution prendre ?",
+  "attendus": [
+   "Migration, remises, aide, bureaucratie",
+   "Bertram et Watters, années 1980",
+   "Une économie de relations, pas d'autarcie",
+   "Ne convient pas à tous les territoires"
+  ],
+  "reponse": "Bertram et Watters décrivent des micro-économies insulaires fondées sur l'émigration, les remises des migrants, l'aide internationale et l'emploi public. Le modèle éclaire des dépendances, mais aussi une stratégie familiale à distance. Il s'applique mal à des économies minières ou halieutiques.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 18
+   }
+  ],
+  "priorite": 1,
+  "piege": "L'appliquer partout. Tonga n'est pas Nauru."
+ },
+ {
+  "id": "n-pa-zee",
+  "terme": "Zone économique exclusive et « grands États océaniques »",
+  "question": "Que change la zone économique exclusive pour une petite île ?",
+  "attendus": [
+   "Droits sur les ressources jusqu'à 200 milles marins",
+   "Convention de Montego Bay, 1982, en vigueur en 1994",
+   "Petits par les terres, grands par la mer",
+   "Des moyens de surveillance limités"
+  ],
+  "reponse": "La convention de 1982 donne aux États côtiers des droits sur les ressources de vastes espaces marins. Des dirigeants océaniens se disent pour cela « large ocean states ». Gérer ces espaces avec peu de moyens reste difficile, comme le note le jury.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "onu-cnudm"
+   },
+   {
+    "id": "e360-palau"
+   },
+   {
+    "id": "r26",
+    "page": 18
+   }
+  ],
+  "priorite": 1,
+  "piege": "Parler de souveraineté pleine : dans cette zone, l'État a des droits sur les ressources, pas un territoire."
+ },
+ {
+  "id": "n-pa-vulnerabilite",
+  "terme": "Vulnérabilité des atolls",
+  "question": "Pourquoi dire « les atolls disparaissent » est-il inexact ?",
+  "attendus": [
+   "709 îles étudiées sur 30 atolls",
+   "88,6 % stables ou plus étendues",
+   "Aucune île de plus de 10 hectares n'a rétréci",
+   "L'habitabilité est une autre question que la surface"
+  ],
+  "reponse": "Virginie Duvat réanalyse 709 îles d'atolls du Pacifique et de l'océan Indien : 88,6 % sont stables ou se sont étendues, 11,4 % ont rétréci. La menace existe pourtant : submersions, sel dans l'eau douce, coraux affaiblis, aménagements qui bloquent l'ajustement naturel.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "duvat-2019"
+   },
+   {
+    "id": "duvat-magnan-2019"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Passer du catastrophisme au déni : une île stable en surface peut devenir inhabitable."
+ },
+ {
+  "id": "n-pa-adaptation",
+  "terme": "Adaptation, relocalisation, migration",
+  "question": "Distinguez relocalisation, mobilité et « réfugié climatique ».",
+  "attendus": [
+   "Relocalisation : déplacer un village, souvent à courte distance",
+   "Mobilité : partir en gardant le choix",
+   "« Réfugié climatique » : expression entre guillemets dans le programme"
+  ],
+  "reponse": "Déplacer un village de deux kilomètres n'est pas organiser l'exode d'un pays. Le programme met « réfugiés climatiques » entre guillemets. Beaucoup d'habitants refusent l'expression, qui les réduit à des victimes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 15
+   },
+   {
+    "id": "mcnamara-2015"
+   },
+   {
+    "id": "devpolicy-kiribati"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-regionalisme",
+  "terme": "Régionalisme océanien",
+  "question": "Quelles organisations distinguer dans le Pacifique insulaire ?",
+  "attendus": [
+   "Communauté du Pacifique (CPS), 1947, 27 membres",
+   "Forum des îles du Pacifique, 1971, 18 membres",
+   "Groupes mélanésien, polynésien, micronésien",
+   "AOSIS, au-delà du Pacifique : 39 membres"
+  ],
+  "reponse": "La CPS, fondée en 1947 par les puissances coloniales, est technique et compte 27 membres. Le Forum, créé en 1971, est politique et en compte 18, dont l'Australie, la Nouvelle-Zélande, la Nouvelle-Calédonie et la Polynésie française. L'AOSIS réunit 39 petits États insulaires et côtiers du monde, dont 14 du Pacifique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 14
+   },
+   {
+    "id": "cps-histoire"
+   },
+   {
+    "id": "fip-membres"
+   },
+   {
+    "id": "aosis-membres"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Confondre le Forum et la CPS."
+ },
+ {
+  "id": "n-pa-libre-echange",
+  "terme": "Accords de libre-échange",
+  "question": "Distinguez APEC, CPTPP et RCEP.",
+  "attendus": [
+   "APEC : forum de coopération",
+   "CPTPP et RCEP : accords commerciaux",
+   "RCEP : autour de l'ASEAN, en vigueur le 1er janvier 2022",
+   "Les petites îles restent en marge du commerce mondial"
+  ],
+  "reponse": "Le programme cite ces accords comme signe de l'importance du libre-échange. Le RCEP est entré en vigueur le 1er janvier 2022. Les petits États insulaires participent surtout à d'autres accords, comme PACER Plus.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 14
+   },
+   {
+    "id": "asean-rcep"
+   },
+   {
+    "id": "r26",
+    "page": 20
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-pa-lac-americain",
+  "terme": "« Lac américain » et pivot",
+  "question": "Que désignent « lac américain » et « pivot » ?",
+  "attendus": [
+   "Domination navale des États-Unis après 1945",
+   "Rééquilibrage vers l'Asie et le Pacifique",
+   "Flotte du Pacifique, Guam, Hawaï",
+   "Un ordre contesté par la Chine"
+  ],
+  "reponse": "L'océan a pu être considéré comme un « lac américain ». Le pivot désigne le rééquilibrage de la stratégie des États-Unis vers le Pacifique. Le programme évoque les 3e et 7e flottes, près des deux tiers des forces navales du pays, et des points d'appui comme Guam et Hawaï.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 14
+   }
+  ],
+  "priorite": 1,
+  "piege": "Réduire le Pacifique à un duel Chine-États-Unis où les îles n'agissent pas."
+ },
+ {
+  "id": "n-pa-carnet-cheques",
+  "terme": "Diplomatie du carnet de chèques",
+  "question": "Qu'est-ce que la diplomatie du carnet de chèques ? Les îles en sont-elles seulement l'objet ?",
+  "attendus": [
+   "Aide et investissements contre un soutien diplomatique",
+   "Rivalité entre la Chine et Taïwan",
+   "Mesures de rétorsion : Palaos",
+   "Les États insulaires négocient aussi"
+  ],
+  "reponse": "Des puissances financent des États insulaires contre leur soutien ou leur reconnaissance. Le jury cite aussi la sanction : la Chine a réduit le tourisme vers Palaos, resté allié de Taïwan. Mais ces États arbitrent, retardent, changent de partenaire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-pa-blackbirding",
+  "terme": "Blackbirding",
+  "question": "Qu'est-ce que le blackbirding, et quelle trace en reste-t-il ?",
+  "attendus": [
+   "Traite de travailleurs océaniens au XIXe siècle",
+   "Plantations",
+   "Descendants aujourd'hui, par exemple à Fidji"
+  ],
+  "reponse": "Le blackbirding est la traite de travailleurs océaniens, notamment pour les plantations. Il laisse des communautés : au village de Naviavia, à Fidji, vivent quelque 500 descendants de Salomonais déportés à la fin du XIXe siècle.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 15
+   },
+   {
+    "id": "devpolicy-kiribati"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-pa-mort-importee",
+  "terme": "« Mort importée »",
+  "question": "Que désigne la « mort importée » ?",
+  "attendus": [
+   "Maladies apportées par les Européens",
+   "Effondrement démographique au XIXe siècle",
+   "Fragilise durablement des territoires"
+  ],
+  "reponse": "Le corrigé 2026 emploie l'expression pour l'effacement de populations dû aux Européens au XIXe siècle. Elle relie l'histoire coloniale à la géographie de la santé et au peuplement actuel.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 18
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-pa-grands-fonds",
+  "terme": "Grands fonds marins",
+  "question": "Qui décide de l'exploitation des grands fonds en haute mer ?",
+  "attendus": [
+   "L'Autorité internationale des fonds marins",
+   "Des contrats d'exploration parrainés par des États",
+   "Nodules entre 4 000 et 6 000 mètres",
+   "Zone de Clarion-Clipperton"
+  ],
+  "reponse": "Au-delà des juridictions nationales, l'Autorité internationale des fonds marins délivre des contrats d'exploration. Les nodules d'intérêt économique se trouvent surtout entre 4 000 et 6 000 mètres, notamment dans la zone de Clarion-Clipperton. En juillet 2026, le règlement d'exploitation n'était toujours pas adopté.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "aifm-nodules"
+   },
+   {
+    "id": "pina-2026"
+   },
+   {
+    "id": "prog-2027",
+    "page": 15
+   }
+  ],
+  "priorite": 1,
+  "piege": "Confondre exploration, autorisée par contrat, et exploitation."
+ },
+ {
+  "id": "n-pa-hautes-basses",
+  "terme": "Îles hautes et îles basses",
+  "question": "Que permet l'opposition entre îles hautes et îles basses ? Sa limite ?",
+  "attendus": [
+   "Origine souvent volcanique",
+   "Eau, relief et sols inégaux",
+   "Atolls : terres étroites et basses",
+   "Ne pas en déduire mécaniquement le développement"
+  ],
+  "reponse": "L'île haute, souvent volcanique, offre relief, eau et sols. L'île basse, corallienne, manque d'eau et de terres. Le jury suggère aussi des contrastes plus fins : côte au vent et sous le vent, littoral et intérieur, îlot principal et secondaires.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 18
+   },
+   {
+    "id": "r26",
+    "page": 20
+   }
+  ],
+  "priorite": 1,
+  "piege": "Faire du milieu la cause unique des inégalités."
+ }
+]

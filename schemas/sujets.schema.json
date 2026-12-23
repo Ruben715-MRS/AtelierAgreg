@@ -24,8 +24,7 @@
       "epreuve": {
         "type": "string",
         "enum": [
-          "composition",
-          "dossier"
+          "composition"
         ]
       },
       "nature": {
@@ -273,36 +272,6 @@
             "minItems": 1
           }
         }
-      },
-      "questions": {
-        "type": "array",
-        "items": {
-          "type": "object",
-          "required": [
-            "intitule",
-            "page",
-            "attendus"
-          ],
-          "additionalProperties": false,
-          "properties": {
-            "intitule": {
-              "type": "string",
-              "minLength": 1
-            },
-            "page": {
-              "type": "integer"
-            },
-            "attendus": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "minLength": 1
-              },
-              "minItems": 1
-            }
-          }
-        },
-        "minItems": 1
       }
     }
   },

@@ -248,5 +248,273 @@
     "page": 16
    }
   ]
+ },
+ {
+  "id": "j-d-corpus",
+  "epreuve": "dossier",
+  "etape": "corpus",
+  "critere": "Le corpus est présenté en quelques groupes thématiques, qui révèlent la logique du dossier.",
+  "erreur": "Énumérer les documents un par un, ou dresser un tableau de plus de deux pages.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 24
+   },
+   {
+    "id": "r24",
+    "page": 36
+   }
+  ]
+ },
+ {
+  "id": "j-d-manques",
+  "epreuve": "dossier",
+  "etape": "corpus",
+  "critere": "Les choix du dossier sont explicités : natures, dates, auteurs, échelles, manques assumés.",
+  "erreur": "Prendre le dossier pour un tour complet du sujet.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 23
+   },
+   {
+    "id": "r24",
+    "page": 36
+   }
+  ]
+ },
+ {
+  "id": "j-d-fil",
+  "epreuve": "dossier",
+  "etape": "corpus",
+  "critere": "Les termes sont définis par leurs liens. Un fil directeur relie les quatre questions.",
+  "erreur": "Remettre les quatre questions bout à bout sous forme interrogative.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 25
+   }
+  ]
+ },
+ {
+  "id": "j-d-depart",
+  "epreuve": "dossier",
+  "etape": "reponse",
+  "critere": "Chaque réponse part des documents, nommés, décrits et analysés.",
+  "erreur": "Écrire une dissertation dont les documents ne sont que l'illustration.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 22
+   },
+   {
+    "id": "r26",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "j-d-croiser",
+  "epreuve": "dossier",
+  "etape": "reponse",
+  "critere": "Les documents sont confrontés : ils se complètent, se nuancent ou se contredisent.",
+  "erreur": "Paraphraser, ou prélever une information par document.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 22
+   },
+   {
+    "id": "r26",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "j-d-critique",
+  "epreuve": "dossier",
+  "etape": "reponse",
+  "critere": "La critique porte sur la source, la méthode, l'échelle et les indicateurs.",
+  "erreur": "S'arrêter à l'auteur et à la date.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 22
+   },
+   {
+    "id": "r25",
+    "page": 34
+   }
+  ]
+ },
+ {
+  "id": "j-d-apports",
+  "epreuve": "dossier",
+  "etape": "reponse",
+  "critere": "Des connaissances extérieures, choisies et expliquées, éclairent les documents.",
+  "erreur": "Citer un nom entre parenthèses, ou glisser vers un sujet mieux connu.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "j-d-echelles",
+  "epreuve": "dossier",
+  "etape": "reponse",
+  "critere": "Le raisonnement change d'échelle et explique les différences entre lieux.",
+  "erreur": "Décrire un phénomène comme s'il était le même partout.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 41
+   },
+   {
+    "id": "r26",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "j-d-progression",
+  "epreuve": "dossier",
+  "etape": "organisation",
+  "critere": "Chaque question est un jalon. Des transitions montrent la progression.",
+  "erreur": "Juxtaposer quatre réponses, avec des redites.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 24
+   }
+  ]
+ },
+ {
+  "id": "j-d-repartir",
+  "epreuve": "dossier",
+  "etape": "organisation",
+  "critere": "Arguments et documents sont répartis entre les questions avant de rédiger.",
+  "erreur": "Tout dire dans la première question.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 41
+   },
+   {
+    "id": "r25",
+    "page": 33
+   }
+  ]
+ },
+ {
+  "id": "j-d-temps",
+  "epreuve": "dossier",
+  "etape": "organisation",
+  "critere": "Les quatre questions sont traitées, dans l'ordre et sans les fusionner.",
+  "erreur": "S'épuiser sur les deux premières et bâcler les dernières.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r24",
+    "page": 35
+   },
+   {
+    "id": "r25",
+    "page": 32
+   }
+  ]
+ },
+ {
+  "id": "j-d-g-question",
+  "epreuve": "dossier",
+  "etape": "graphique",
+  "critere": "La production graphique répond à la question dédiée, à partir des documents désignés.",
+  "erreur": "La traiter ailleurs, ou l'oublier : son absence est sanctionnée.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 25
+   },
+   {
+    "id": "r26",
+    "page": 26
+   }
+  ]
+ },
+ {
+  "id": "j-d-g-plus",
+  "epreuve": "dossier",
+  "etape": "graphique",
+  "critere": "Elle apporte une plus-value par la confrontation : mise en relation, échelles, explication.",
+  "erreur": "Recopier un document, ou compiler des éléments.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 26
+   }
+  ]
+ },
+ {
+  "id": "j-d-g-forme",
+  "epreuve": "dossier",
+  "etape": "graphique",
+  "critere": "La légende est ordonnée et problématisée. Localisations, orientation et figurés sont rigoureux.",
+  "erreur": "Un organigramme indigent ou un croquis difficile à lire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 25
+   },
+   {
+    "id": "r24",
+    "page": 36
+   }
+  ]
+ },
+ {
+  "id": "j-d-g-place",
+  "epreuve": "dossier",
+  "etape": "graphique",
+  "critere": "Une transition l'introduit et une autre en tire la conclusion.",
+  "erreur": "La poser sans un mot dans la copie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 26
+   }
+  ]
+ },
+ {
+  "id": "j-d-langue",
+  "epreuve": "dossier",
+  "etape": "redaction",
+  "critere": "Langue sobre et précise, faits établis, relecture prévue.",
+  "erreur": "Jugements de valeur, verbiage, copie militante.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 23
+   },
+   {
+    "id": "r26",
+    "page": 24
+   }
+  ]
  }
 ]

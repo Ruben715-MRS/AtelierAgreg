@@ -1,0 +1,132 @@
+[
+ {
+  "id": "du-etat-declin",
+  "sujet": "L'État décline-t-il ?",
+  "auteurs": [
+   "a-levy",
+   "a-brenner",
+   "a-foucher",
+   "a-agnew"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-brenner",
+     "a-foucher"
+    ],
+    "tension": "L'État change d'échelle, ou continue de tracer des lignes.",
+    "arguments": [
+     "Brenner montre des États qui se recomposent avec le gouvernement des villes.",
+     "Foucher montre une production intense de frontières internationales, liée à la multiplication des États."
+    ],
+    "depassement": "L'État se redéploie par le haut et par le bas tout en durcissant certaines limites."
+   },
+   {
+    "auteurs": [
+     "a-levy",
+     "a-agnew"
+    ],
+    "tension": "Penser enfin l'État, ou cesser de tout penser à travers lui.",
+    "arguments": [
+     "Lévy reproche à la géographie d'avoir peu pensé l'État comme acteur spatial.",
+     "Agnew critique la tendance à faire de l'État le contenant naturel des sociétés."
+    ],
+    "depassement": "Étudier l'État comme un acteur parmi d'autres, situé et daté."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-etat-capitale",
+  "sujet": "La capitale exprime-t-elle la nation ou le pouvoir ?",
+  "auteurs": [
+   "a-raffestin",
+   "a-laporte",
+   "a-le-bras",
+   "a-weber"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-raffestin",
+     "a-le-bras"
+    ],
+    "tension": "Un univers de signes, ou une construction venue d'en haut.",
+    "arguments": [
+     "Raffestin demande si la capitale exprime une sémiosphère nationale ou met le pouvoir en scène.",
+     "Le Bras rappelle qu'en France l'État a fait la nation : le signe peut précéder la communauté."
+    ],
+    "depassement": "La capitale fabrique le sentiment qu'elle prétend exprimer."
+   },
+   {
+    "auteurs": [
+     "a-raffestin",
+     "a-laporte"
+    ],
+    "tension": "La signification d'un lieu, ou le processus d'un transfert.",
+    "arguments": [
+     "Raffestin interroge ce que dit la capitale.",
+     "Laporte suit un déplacement concret, de Bonn à Berlin, entre 1990 et 2010."
+    ],
+    "depassement": "Un symbole se construit aussi par des décisions, des bureaux et des compromis."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-etat-definition",
+  "sujet": "Qu'est-ce qui fait un État ?",
+  "auteurs": [
+   "a-weber",
+   "a-levy",
+   "a-retaille",
+   "a-guermond",
+   "a-le-bras"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-weber",
+     "a-guermond"
+    ],
+    "tension": "Le monopole de la force, ou la communauté des citoyens.",
+    "arguments": [
+     "Pour Weber, l'État se reconnaît au monopole de la violence légitime.",
+     "Guermond invite à partir de la citoyenneté, qui déborde ou divise le territoire."
+    ],
+    "depassement": "Un quasi-État peut avoir l'une sans l'autre : comparer Somaliland et Porto Rico."
+   },
+   {
+    "auteurs": [
+     "a-weber",
+     "a-retaille"
+    ],
+    "tension": "Un pouvoir, ou une spatialité.",
+    "arguments": [
+     "Weber définit l'État par un moyen, la coercition.",
+     "Retaillé affirme une signification géographique de l'État."
+    ],
+    "depassement": "La coercition s'exerce par des lieux : frontière, capitale, préfecture."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]

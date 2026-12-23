@@ -9,12 +9,15 @@ import { noter, echeance, estDue, file, proposer } from '../public/js/repetition
 import { depuisCle, ajouterJours, joursEntre } from '../public/js/dates.mjs';
 import { lireAnki, enTexte } from '../public/js/anki.mjs';
 import { exporter, lireExport, fusionner } from '../public/js/sauvegarde.mjs';
-import { programme, choisirSujet, avancement } from '../public/js/programme.mjs';
-import { texteCorrection } from '../public/js/correction.mjs';
+import { programme, choisirSujet, avancement, avancementDossier, estFiniDossier } from '../public/js/programme.mjs';
+import { nouveauCroquis, legendeTexte, remarques, croquisPret } from '../public/js/croquis.mjs';
+import { texteCorrection, texteDossier } from '../public/js/correction.mjs';
 import { typo } from '../public/js/dom.mjs';
 
 const j = cle => depuisCle(cle) + 10 * 3600000;
 const copie = () => structuredClone(charger());
+const index = JSON.parse(readFileSync(new URL('../public/contenu/index.json', import.meta.url), 'utf8'));
+const parQuestion = (q, type) => JSON.parse(readFileSync(new URL(`../public/contenu/${q}/${type}.json`, import.meta.url), 'utf8')).map(x => ({ ...x, questionId: q }));
 
 test('le contenu livré est valide', () => assert.deepEqual(valider(), []));
 
@@ -27,6 +30,9 @@ test('le validateur refuse les entorses à la fiabilité', () => {
     [c => { c.sujets.find(s => s.nature === 'propose').session = 2024; }, /ne peut ni porter/],
     [c => { delete c.sujets.find(s => s.nature === 'tombe').session; }, /exige une session/],
     [c => { c.sujets[0].guide.plans[0].parties[0].sousParties[0].exemples = ['e-fantome']; }, /renvoi inconnu/],
+    [c => { c.dossiers[0].graphique.documents.push('99'); }, /document 99 absent/],
+    [c => { c.dossiers[1].groupes[0].documents.pop(); }, /sans groupe/],
+    [c => { c.dossiers[2].graphique.remplace = 5; }, /quatre questions/],
     [c => { c.exemples[1].id = c.exemples[0].id; }, /en double/],
     [c => { c.notions[0].invente = 1; }, /n'est pas prévu/],
   ];
@@ -34,14 +40,20 @@ test('le validateur refuse les entorses à la fiabilité', () => {
   assert.throws(() => controler('x', { format: 'date' }), /non géré/);
 });
 
-test('le contenu promis pour le lot 1 est là', () => {
-  const c = charger(), ex = c.exemples.filter(e => e.statut === 'verifie');
-  assert.ok(ex.length >= 15);
-  assert.ok(ex.filter(e => e.horsFrance).length * 2 >= ex.length);
-  assert.equal(new Set(ex.flatMap(e => e.echelles)).size, 5);
-  assert.equal(c.duels.length, 4);
-  assert.equal(c.sujets.filter(s => s.guide).length, 2);
+test('chaque question a le contenu promis', () => {
+  assert.deepEqual(index.questions.map(q => q.id), ['sante', 'etat', 'pacifique']);
+  for (const { id } of index.questions) {
+    const ex = parQuestion(id, 'exemples').filter(e => e.statut === 'verifie'), sujets = parQuestion(id, 'sujets');
+    assert.ok(ex.length >= 15, `${id} : ${ex.length} exemples vérifiés`);
+    assert.ok(ex.filter(e => e.horsFrance).length * 2 >= ex.length, id);
+    assert.equal(new Set(ex.flatMap(e => e.echelles)).size, 5, `${id} : cinq échelles`);
+    assert.ok(parQuestion(id, 'duels').length >= 3 && sujets.length >= 8, id);
+    assert.ok(sujets.filter(s => s.guide).length >= 2, id);
+  }
+  const c = charger();
+  assert.deepEqual(c.dossiers.map(d => d.option), ['A', 'B', 'C']);
   assert.ok(c.jury.every(x => x.sources.every(s => s.page)));
+  assert.ok(['corpus', 'reponse', 'organisation', 'graphique'].every(e => c.jury.some(x => x.epreuve === 'dossier' && x.etape === e)));
 });
 
 test('sources/ n\'est ni dans Git ni dans le site', () => {
@@ -102,24 +114,53 @@ test('sauvegarde : aller-retour, fusion, refus', () => {
 });
 
 test('programme : tient dans le temps annoncé et varie les sujets', () => {
-  const { sujets, duels } = charger();
+  const { dossiers } = charger(), sujets = index.questions.flatMap(q => parQuestion(q.id, 'sujets')), duels = index.questions.flatMap(q => parQuestion(q.id, 'duels'));
   for (const minutes of [20, 45, 90]) {
-    const b = programme({ minutes, dues: 3, nouvelles: 10, sujets, travaux: [], duels, duelsFaits: [] });
+    const b = programme({ minutes, dues: 3, nouvelles: 10, sujets, travaux: [], duels, duelsFaits: [], dossiers, travauxDossier: [] });
     assert.equal(b.reduce((s, x) => s + x.minutes, 0), minutes);
     assert.equal(b[0].id, 'cartes');
   }
   const fini = { id: 't', sujetId: 's-inegalites', maj: 1, evaluation: { a: 1 }, parties: [1, 2].map(() => ({ titre: 'x', sousParties: [{ titre: 'a' }, { titre: 'b' }] })) };
   assert.ok(avancement(fini).plan);
-  assert.equal(choisirSujet(sujets, [fini]).sujet.id, 's-mobilites');
+  assert.equal(choisirSujet(sujets, [fini]).sujet.questionId, 'etat', 'la question la moins travaillée passe devant');
   assert.equal(choisirSujet(sujets, [{ ...fini, evaluation: {} }]).travail.id, 't');
+  const deux = [fini, { ...fini, id: 'u', sujetId: 's-et-capitales' }];
+  assert.equal(choisirSujet(sujets, deux, dossiers, []).dossier.option, 'A', 'un dossier après deux compositions');
+  const commence = { id: 'dossier-s-esd-b-2024', type: 'dossier', maj: 9, groupes: ['a', 'b'], classement: { 1: 0, 2: 1 } };
+  const b = programme({ minutes: 20, dues: 0, nouvelles: 0, sujets, travaux: deux, duels, duelsFaits: [], dossiers, travauxDossier: [commence] });
+  assert.equal(b.at(-1).lien, '#/dossier/s-esd-b-2024/presentation');
+});
+
+test('croquis : légende composée, anciens croquis lisibles, constats utiles', () => {
+  const ancien = { titre: 'T', echelle: '', legende: '1. Foyers', place: '' };
+  assert.ok(croquisPret(ancien)); assert.equal(legendeTexte(ancien), '1. Foyers');
+  assert.ok(!croquisPret(nouveauCroquis())); assert.deepEqual(remarques(nouveauCroquis()), []);
+  const c = { ...nouveauCroquis(), titre: 'Une marge convoitée', parties: ['Un espace dispersé', ''], elements: [
+    { texte: 'Archipels', figure: 'surface', partie: 0 }, { texte: 'Base', figure: 'point', partie: 0, majeur: true }, { texte: 'Flux', figure: '', partie: null }] };
+  assert.match(legendeTexte(c), /1\. Un espace dispersé\n   - Base \[point, essentiel\]\n   - Archipels \[surface\]\nÀ classer :\n   - Flux/);
+  const r = remarques(c).join(' ');
+  assert.match(r, /1 information sans partie/); assert.match(r, /au moins deux/); assert.match(r, /figuré/);
+  c.elements = Array.from({ length: 13 }, (_, i) => ({ texte: `x${i}`, figure: 'surface', partie: i % 2 })); c.parties = ['a', 'b'];
+  assert.match(remarques(c).join(' '), /13 informations.*essentiel.*Un seul type/);
+});
+
+test('dossier : avancement et texte de correction', () => {
+  const { dossiers, jury, sources } = charger(), d = dossiers[1], r = 'Une réponse qui part des documents et qui les confronte vraiment.';
+  assert.ok(!Object.values(avancementDossier({ id: 'x', reponses: {}, coches: {} })).some(Boolean), 'un ancien enregistrement reste lisible');
+  const w = { id: 'dossier-s-esd-b-2024', groupes: ['DÉFINIR', 'S’ADAPTER', ''], classement: { 1: 0, 9: 1 }, fil: 'MON FIL', reponses: { 0: r, 1: r, 3: r }, mobilises: { 0: ['1', '4'] },
+    croquis: { ...nouveauCroquis(), titre: 'Le cercle de la crise', elements: [{ texte: 'Migration', figure: 'fleche', partie: 0 }], parties: ['Causes', ''] }, plusValue: 'Je relie les trois cas.', evaluation: { 'j-d-fil': 2 } };
+  assert.ok(estFiniDossier(w));
+  const t = texteDossier({ travail: w, dossier: d, criteres: jury.filter(c => c.epreuve === 'dossier'), source: id => sources.find(s => s.id === id) });
+  for (const m of [/option B/, /pas les documents/, /adaptation de mon application/, /DÉFINIR : documents 1/, /QUESTION 3, GRAPHIQUE/, /Migration \[flèche\]/, /Documents employés : 1, 4/, /Mon avis : réussi/, /p\. 42 du PDF/]) assert.match(t, m);
+  assert.doesNotMatch(t, /undefined|null|\[object/);
 });
 
 test('texte de correction : travail, statuts, sources et interdits', () => {
   const c = charger(), tous = [...c.exemples, ...c.auteurs];
   const w = { intitule: 'Santé et mobilités', termes: 'MES TERMES', problematique: '', evaluation: { 'j-plan': 1 }, croquis: [],
     parties: [{ titre: 'Idée', sousParties: [{ titre: 'A', exemples: [{ ref: 'e-mulhouse' }, { ref: 'e-a7-lyon' }, { libre: 'Mon cas' }] }] }] };
-  const t = texteCorrection({ travail: w, sujet: c.sujets[1], criteres: c.jury, trouver: id => tous.find(x => x.id === id), source: id => c.sources.find(s => s.id === id), nommer: x => x.titre ?? x.nom, echelles: { local: 'Local', national: 'National' } });
-  for (const m of [/N'invente ni auteur/, /MES TERMES/, /PROBLÉMATIQUE\nNon rédigé/, /non tombé au concours/, /source consultée/, /NON VÉRIFIÉ/, /Mon cas \(exemple personnel/, /p\. \d+ du PDF/, /Mon avis : partiel/, /trois changements prioritaires/]) assert.match(t, m);
+  const t = texteCorrection({ travail: w, sujet: c.sujets[1], question: index.questions[0], criteres: c.jury.filter(x => x.epreuve === 'composition'), trouver: id => tous.find(x => x.id === id), source: id => c.sources.find(s => s.id === id), nommer: x => x.titre ?? x.nom, echelles: { local: 'Local', national: 'National' } });
+  for (const m of [/N'invente ni auteur/, /MES TERMES/, /PROBLÉMATIQUE\nNon rédigé/, /non tombé au concours/, /Question au programme : Géographies de la santé/, /source consultée/, /NON VÉRIFIÉ/, /Mon cas \(exemple personnel/, /p\. \d+ du PDF/, /Mon avis : partiel/, /trois changements prioritaires/]) assert.match(t, m);
   assert.doesNotMatch(t, /undefined|null|\[object/);
 });
 

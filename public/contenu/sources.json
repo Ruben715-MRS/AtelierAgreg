@@ -3,7 +3,7 @@
   "id": "prog-2027",
   "niveau": 1,
   "ref": "Programme de l'agrégation externe de géographie, session 2027",
-  "detail": "Lettre de cadrage « Géographies de la santé »",
+  "detail": "Lettres de cadrage des questions au programme",
   "url": "https://www.devenirenseignant.gouv.fr/media/20180/download",
   "consulte": "2026-12-23"
  },
@@ -11,7 +11,7 @@
   "id": "sujet-esd-2024",
   "niveau": 1,
   "ref": "Sujets officiels de l'épreuve sur dossier, session 2024",
-  "detail": "Option A, « Géographie de la santé », quatorze documents",
+  "detail": "Options A, B et C : questions, liste des documents, documents",
   "url": "https://devenirenseignant.gouv.fr/media/12417/download",
   "consulte": "2026-12-23"
  },
@@ -431,16 +431,446 @@
  {
   "id": "notes-anki",
   "niveau": 4,
-  "ref": "Vos cartes Anki, paquet « 1-Santé »"
+  "ref": "Vos cartes Anki"
  },
  {
   "id": "notes-historiaxe",
   "niveau": 4,
-  "ref": "HistoriAxe, dictionnaire, domaine Santé"
+  "ref": "HistoriAxe, dictionnaire"
  },
  {
   "id": "notes-thesagreg",
   "niveau": 4,
-  "ref": "ThesAgreg, fiches Santé"
+  "ref": "ThesAgreg, fiches d'auteurs"
+ },
+ {
+  "id": "notes-docx",
+  "niveau": 4,
+  "ref": "Vos notes de préparation (documents Word)"
+ },
+ {
+  "id": "sujet-ct-2026",
+  "niveau": 1,
+  "ref": "Sujet officiel, composition de géographie thématique, session 2026",
+  "url": "https://devenirenseignant.gouv.fr/media/19201/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "sujet-terr-2026",
+  "niveau": 1,
+  "ref": "Sujet officiel, composition de géographie des territoires, session 2026",
+  "url": "https://devenirenseignant.gouv.fr/media/19204/download",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "onu-membres",
+  "niveau": 1,
+  "ref": "Nations unies, « Growth in United Nations membership »",
+  "url": "https://www.un.org/en/about-us/growth-in-un-membership",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "un-c24-2026",
+  "niveau": 1,
+  "ref": "ONU Info, « UN chief urges renewed push to complete decolonization as 17 territories remain », février 2026",
+  "url": "https://news.un.org/en/story/2026/02/1166971",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "amcham-2026",
+  "niveau": 3,
+  "ref": "Taiwan Business TOPICS, « Taiwan Leans Into Latin America Ties », avril 2026",
+  "url": "https://topics.amcham.com.tw/2026/04/taiwan-leans-into-latin-america-ties/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "taipei-times-2026",
+  "niveau": 3,
+  "ref": "Taipei Times, « Honduras signals warmer ties with friendship group », 18 décembre 2026",
+  "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869670",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "aj-karabakh",
+  "niveau": 3,
+  "ref": "Al Jazeera, « Nagorno-Karabakh will cease to exist as separate state on January 1 », 28 septembre 2023",
+  "url": "https://www.aljazeera.com/news/2023/9/28/nagorno-karabakh-will-cease-to-exist-as-separate-state-on-january-1",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "aj-somaliland",
+  "niveau": 3,
+  "ref": "Al Jazeera, « Israel becomes first country to recognise Somaliland », 26 décembre 2025",
+  "url": "https://aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "allemagne-gouv",
+  "niveau": 1,
+  "ref": "Allemagne, portail d'information officiel, « Federal Government »",
+  "url": "https://tatsachen-ueber-deutschland.de/en/politics-germany/federal-government",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "star-nusantara",
+  "niveau": 3,
+  "ref": "The Star, « Indonesia's Ibu Kota Nusantara expected to be functionally ready by 2028 », 17 décembre 2026",
+  "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/indonesia039s-ibu-kota-nusantara-expected-to-be-functionally-ready-by-2028",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mpa-tuas",
+  "niveau": 1,
+  "ref": "Autorité maritime et portuaire de Singapour, « Port of the Future »",
+  "url": "https://www.mpa.gov.sg/maritime-singapore/port-of-the-future",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "jafza",
+  "niveau": 3,
+  "ref": "Jafza, présentation de la zone franche de Jebel Ali",
+  "detail": "Site de l'exploitant",
+  "url": "https://www.jafza.ae/about/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "e-residency",
+  "niveau": 1,
+  "ref": "République d'Estonie, programme e-Residency",
+  "url": "https://www.e-resident.gov.ee/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "urgenda",
+  "niveau": 3,
+  "ref": "Fondation Urgenda, « Climate Case »",
+  "detail": "Site de la partie requérante",
+  "url": "https://www.urgenda.nl/en/themas/climate-case/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ta-paris-2021",
+  "niveau": 1,
+  "ref": "Tribunal administratif de Paris, « L'Affaire du Siècle », 3 février 2021",
+  "url": "https://paris.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/l-affaire-du-siecle",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "uk-rwanda-2024",
+  "niveau": 1,
+  "ref": "Royaume-Uni, Safety of Rwanda (Asylum and Immigration) Act 2024, abrogé",
+  "url": "https://www.legislation.gov.uk/ukpga/2024/8/contents",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "uk-asile-2025",
+  "niveau": 1,
+  "ref": "Royaume-Uni, Border Security, Asylum and Immigration Act 2025",
+  "url": "https://www.legislation.gov.uk/ukpga/2025/31/contents",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "dutchnews-baarle",
+  "niveau": 3,
+  "ref": "DutchNews, « Untangle the history of Baarle-Nassau/Baarle-Hertog », août 2021",
+  "url": "https://www.dutchnews.nl/features/2021/08/dutch-destinations-untangle-the-history-of-baarle-nassau-baarle-hertog/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "senat-notre",
+  "niveau": 1,
+  "ref": "Sénat, dossier législatif de la loi du 7 août 2015 portant nouvelle organisation territoriale de la République",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl13-636.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "brenner-2004",
+  "niveau": 3,
+  "ref": "N. Brenner, New State Spaces. Urban Governance and the Rescaling of Statehood, Oxford University Press, 2004",
+  "detail": "Présentation courte lue",
+  "url": "https://econpapers.repec.org/RePEc:oxp:obooks:9780199270064",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "agnew-2024",
+  "niveau": 3,
+  "ref": "« Explaining the territorial trap », Review of International Studies, 2024, à propos de J. Agnew, « The Territorial Trap », 1994",
+  "url": "https://www.cambridge.org/core/journals/review-of-international-studies/article/abs/explaining-the-territorial-trap-revisiting-the-geographical-assumptions-of-international-relations-theory/4B5D9D6FFB1BD0680D6056258E6A3BE6",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pm-falepili",
+  "niveau": 1,
+  "ref": "Premier ministre d'Australie, « Entry into force of historic Australia-Tuvalu Falepili Union », 28 août 2024",
+  "url": "https://www.pm.gov.au/media/entry-force-historic-australia-tuvalu-falepili-union",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "noaa-pacifique",
+  "niveau": 1,
+  "ref": "NOAA, « What is the largest ocean basin on Earth? »",
+  "url": "https://oceanservice.noaa.gov/facts/biggestocean.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "bonnemaison-1990",
+  "niveau": 3,
+  "ref": "J. Bonnemaison, « Vivre dans l'île. Une approche de l'îléité océanienne », L'Espace géographique, 1990, 19-20 (2), p. 119-125",
+  "detail": "Résumé lu",
+  "url": "https://www.persee.fr/doc/spgeo_0046-2497_1990_num_19_2_2961",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "gay-1990",
+  "niveau": 3,
+  "ref": "J.-C. Gay, « La distance et la promotion d'un produit touristique insulaire : Tahiti et ses îles », L'Espace géographique, 1990, 19-20 (2), p. 149-157",
+  "detail": "Référence lue dans le sommaire du numéro ; article non lu",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "insee-2021",
+  "niveau": 3,
+  "ref": "Insee Première, n° 2021, octobre 2024, Wallis-et-Futuna",
+  "url": "https://www.insee.fr/fr/statistiques/8272934",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "lcp-nc-2026",
+  "niveau": 3,
+  "ref": "LCP, « Nouvelle-Calédonie : l'Assemblée nationale rejette le projet de loi constitutionnelle », 2 avril 2026",
+  "url": "https://lcp.fr/actualites/nouvelle-caledonie-l-assemblee-nationale-rejette-le-projet-de-loi-constitutionnelle",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "la1ere-2026",
+  "niveau": 3,
+  "ref": "Outre-mer la 1ère, « Provinciales en Nouvelle-Calédonie », juin 2026",
+  "url": "https://la1ere.franceinfo.fr/polynesie/provinciales-en-nouvelle-caledonie-les-loyalistes-gagnent-du-terrain-mais-sans-majorite-au-congres-1714975.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "senat-nc-2026",
+  "niveau": 1,
+  "ref": "Sénat, rapport n° 409 (2025-2026) sur le projet de loi constitutionnelle relatif à la Nouvelle-Calédonie",
+  "url": "https://www.senat.fr/rap/l25-409/l25-409_mono.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "sbs-kofe",
+  "niveau": 3,
+  "ref": "SBS News, « Tuvalu's 'underwater' COP26 speech », 17 novembre 2021",
+  "url": "https://www.sbs.com.au/news/dateline/article/tuvalus-underwater-cop26-speech-caught-everyone-by-surprise-even-the-countrys-pm/me03bfuyj",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mcnamara-2015",
+  "niveau": 3,
+  "ref": "K. McNamara et H. Jacot Des Combes, « Planning for Community Relocations Due to Climate Change in Fiji », International Journal of Disaster Risk Science, 6, 2015, p. 315-319",
+  "url": "https://link.springer.com/article/10.1007/s13753-015-0065-2",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "duvat-2019",
+  "niveau": 3,
+  "ref": "V. Duvat, « A global assessment of atoll island planform changes over the past decades », WIREs Climate Change, 10 (1), 2019",
+  "detail": "Résumé lu",
+  "url": "https://ideas.repec.org/a/wly/wirecc/v10y2019i1ne557.html",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "duvat-magnan-2019",
+  "niveau": 3,
+  "ref": "V. Duvat et A. Magnan, « Rapid human-driven undermining of atoll island capacity to adjust », 2019",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805953",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "kiribati-finances",
+  "niveau": 1,
+  "ref": "Kiribati, ministère des Finances, recettes des licences de pêche 2018-2022",
+  "url": "https://mfed.gov.ki/node/87",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pna-vds",
+  "niveau": 1,
+  "ref": "Parties à l'accord de Nauru, « Vessel Day Scheme »",
+  "url": "https://www.pnatuna.com/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "devpolicy-kiribati",
+  "niveau": 3,
+  "ref": "Devpolicy, université nationale australienne, « Kiribati's land purchase in Fiji: does it make sense? », janvier 2016",
+  "url": "https://devpolicy.org/kitibatis-land-purchase-in-fiji-does-it-make-sense-20160111/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "rnz-kiribati-2014",
+  "niveau": 3,
+  "ref": "RNZ, « Kiribati completes Fiji land purchase », 2014",
+  "url": "https://www.rnz.co.nz/international/pacific-news/245690/kiribati-completes-fiji-land-purchase",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "rnz-ebeye",
+  "niveau": 3,
+  "ref": "RNZ, « Marshalls' Ebeye Island has no more space to bury its dead », 2010",
+  "url": "https://www.rnz.co.nz/international/pacific-news/191426/marshalls'-ebeye-island-has-no-more-space-to-bury-its-dead",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "ahf-marshall",
+  "niveau": 3,
+  "ref": "Atomic Heritage Foundation, musée national du nucléaire (États-Unis), « Marshall Islands »",
+  "url": "https://ahf.nuclearmuseum.org/ahf/location/marshall-islands/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "itnews-tonga",
+  "niveau": 3,
+  "ref": "iTnews, « Digicel lights up repaired Tonga cable », 23 février 2022",
+  "url": "https://www.itnews.com.au/news/digicel-lights-up-repaired-tonga-cable-576409",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "aj-salomon-2022",
+  "niveau": 3,
+  "ref": "Al Jazeera, « China says it has signed security pact with Solomon Islands », 19 avril 2022",
+  "url": "https://www.aljazeera.com/news/2022/4/19/china-says-it-has-signed-security-pact-with-solomon-islands",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "abc-salomon-2026",
+  "niveau": 3,
+  "ref": "ABC (Australie), « Solomon Islands scraps China security pact », 24 novembre 2026",
+  "url": "https://www.abc.net.au/news/2026-11-24/china-solomon-islands-security-pact-australia/107421976",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cnn-salomon-2026",
+  "niveau": 3,
+  "ref": "CNN, traité de sécurité entre les îles Salomon et l'Australie, novembre 2026",
+  "url": "https://www.cnn.com/2026/11/24/australia/solomon-islands-australia-security-pact-intl-hnk",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "manila-cook-2026",
+  "niveau": 3,
+  "ref": "The Manila Times, « New Zealand, Cook Islands agree defense pact », 3 avril 2026",
+  "url": "https://www.manilatimes.net/2026/04/03/world/asia-oceania/new-zealand-cook-islands-agree-defense-pact-ending-china-tension/2313273",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "mfat-cook",
+  "niveau": 1,
+  "ref": "Nouvelle-Zélande, ministère des Affaires étrangères et du Commerce, « Cook Islands »",
+  "url": "https://www.mfat.govt.nz/en/countries-and-regions/australia-and-pacific/cook-islands",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "rnz-nauru-2025",
+  "niveau": 3,
+  "ref": "RNZ, « Trump's push on deep sea mining imperils Nauru's commercial ambitions », 2025",
+  "url": "https://www.rnz.co.nz/news/pacific/559710/trump-s-push-on-deep-sea-mining-imperils-nauru-s-commercial-ambitions",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "pina-2026",
+  "niveau": 3,
+  "ref": "PINA, « Deep-sea mining talks end without a framework… again », 28 juillet 2026",
+  "url": "https://pina.com.fj/2026/07/28/deep-sea-mining-talks-end-without-a-framework-again/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "aifm-nodules",
+  "niveau": 1,
+  "ref": "Autorité internationale des fonds marins, « Polymetallic Nodules »",
+  "url": "https://www.isa.org.jm/exploration-contracts/polymetallic-nodules/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "rnz-bougainville",
+  "niveau": 3,
+  "ref": "RNZ, « PNG MPs reject ratification of Bougainville independence vote », décembre 2026",
+  "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "e360-palau",
+  "niveau": 3,
+  "ref": "Yale Environment 360, « Tourists Must Now Sign an Environmental Pledge to Enter Palau », décembre 2017",
+  "url": "https://e360.yale.edu/digest/tourists-must-now-sign-an-environmental-pledge-to-enter-palau",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "afp-rapanui-2018",
+  "niveau": 3,
+  "ref": "AFP, « Chile to restrict tourists and non-locals on Easter Island », juillet 2018",
+  "url": "https://phys.org/news/2018-07-chile-restrict-tourists-non-locals-easter.pdf",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "bm-remises-2024",
+  "niveau": 3,
+  "ref": "Banque mondiale, « Remittances Slowed in 2023, Expected to Grow Faster in 2024 », juin 2024",
+  "url": "https://www.worldbank.org/en/news/press-release/2024/06/26/remittances-slowed-in-2023-expected-to-grow-faster-in-2024",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "fip-2050",
+  "niveau": 1,
+  "ref": "Forum des îles du Pacifique, « 2050 Strategy for the Blue Pacific Continent »",
+  "url": "https://forumsec.org/2050",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "fip-membres",
+  "niveau": 1,
+  "ref": "Forum des îles du Pacifique, présentation et membres",
+  "url": "https://forumsec.org/pacific-islands-forum",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cij-climat",
+  "niveau": 1,
+  "ref": "Cour internationale de justice, « Obligations des États en matière de changement climatique »",
+  "url": "https://www.icj-cij.org/case/187",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "cps-histoire",
+  "niveau": 1,
+  "ref": "Communauté du Pacifique, « History »",
+  "url": "https://www.spc.int/about-us/history",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "aosis-membres",
+  "niveau": 1,
+  "ref": "Alliance des petits États insulaires, « Member States »",
+  "url": "https://www.aosis.org/about/member-states/",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "onu-cnudm",
+  "niveau": 1,
+  "ref": "Nations unies, vue d'ensemble de la convention sur le droit de la mer",
+  "url": "https://www.un.org/depts/los/convention_agreements/convention_overview_convention.htm",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "asean-rcep",
+  "niveau": 1,
+  "ref": "ASEAN, entrée en vigueur du RCEP au 1er janvier 2022",
+  "detail": "Communiqué lu sur asean.org",
+  "consulte": "2026-12-23"
+ },
+ {
+  "id": "doi-guam",
+  "niveau": 1,
+  "ref": "États-Unis, département de l'Intérieur, « Guam »",
+  "url": "https://www.doi.gov/oia/islands/guam",
+  "consulte": "2026-12-23"
  }
 ]

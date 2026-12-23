@@ -1,0 +1,163 @@
+[
+ {
+  "id": "d-westphalie",
+  "date": "1648",
+  "fait": "Traités de Westphalie",
+  "question": "Que marque 1648 dans une copie sur l'État ?",
+  "attendus": [
+   "Repère de l'ordre géopolitique fondé sur les États",
+   "Souveraineté interne et reconnaissance réciproque"
+  ],
+  "portee": "Point de repère d'un ordre où l'État devient la forme privilégiée d'organisation politique. C'est une convention commode : d'autres formes ont coexisté.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-porto-rico",
+  "date": "1917",
+  "fait": "Les habitants de Porto Rico deviennent citoyens des États-Unis",
+  "question": "Que montre Porto Rico sur les confins de l'État ?",
+  "attendus": [
+   "État libre associé aux États-Unis",
+   "Citoyens américains depuis 1917",
+   "Pas tous les droits, notamment électoraux"
+  ],
+  "portee": "Le mot « État » peut désigner une entité qui n'en a pas tous les caractères, et la citoyenneté être incomplète selon le lieu de résidence.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-onu",
+  "date": "1945 et 2011",
+  "fait": "L'ONU passe de 51 à 193 membres",
+  "question": "Combien de membres l'ONU compte-t-elle en 1945 et depuis 2011 ? Pourquoi ?",
+  "attendus": [
+   "51 en 1945",
+   "193 depuis 2011, avec le Soudan du Sud",
+   "Décolonisation, URSS, Yougoslavie, micro-États"
+  ],
+  "portee": "La mondialisation a multiplié les États au lieu de les effacer. La dernière adhésion est celle du Soudan du Sud.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "onu-membres"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-onu-1960",
+  "date": "1960",
+  "fait": "99 États membres à l'ONU et déclaration sur la décolonisation",
+  "question": "Pourquoi 1960 est-elle une date charnière du fait étatique ?",
+  "attendus": [
+   "99 membres",
+   "Déclaration sur l'octroi de l'indépendance",
+   "Comité spécial créé en 1961"
+  ],
+  "portee": "La décolonisation devient une norme internationale. Le comité spécial suit encore 17 territoires.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "un-c24-2026"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "d-notre",
+  "date": "7 août 2015",
+  "fait": "Loi portant nouvelle organisation territoriale de la République (NOTRe)",
+  "question": "De quand date la loi NOTRe, et que montre-t-elle de l'État ?",
+  "attendus": [
+   "7 août 2015",
+   "Loi n° 2015-991",
+   "L'État redessine lui-même ses niveaux"
+  ],
+  "portee": "Exemple français de recomposition des niveaux décidée par l'État : décentraliser reste un acte de l'État.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "senat-notre"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-urgenda",
+  "date": "20 décembre 2019",
+  "fait": "La Cour suprême des Pays-Bas confirme l'arrêt Urgenda",
+  "question": "Que décide la Cour suprême des Pays-Bas le 20 décembre 2019 ?",
+  "attendus": [
+   "L'État doit réduire ses émissions",
+   "Obligation fondée sur les droits humains",
+   "Première affaire de ce type gagnée par des citoyens"
+  ],
+  "portee": "L'État est rappelé à ses obligations par des citoyens et par ses propres juges.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "urgenda"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-karabakh",
+  "date": "1er janvier 2024",
+  "fait": "Date fixée pour la dissolution de la république du Haut-Karabakh",
+  "question": "Que devient le quasi-État du Haut-Karabakh à la fin de 2023 ?",
+  "attendus": [
+   "Opération militaire de l'Azerbaïdjan, septembre 2023",
+   "Décret de dissolution",
+   "Fuite de la majorité des Arméniens"
+  ],
+  "portee": "Un quasi-État peut disparaître quand l'État-parent reprend le contrôle du territoire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "aj-karabakh"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-somaliland",
+  "date": "26 décembre 2025",
+  "fait": "Israël reconnaît le Somaliland",
+  "question": "Quel État reconnaît le premier le Somaliland, et quand ?",
+  "attendus": [
+   "Israël",
+   "26 décembre 2025",
+   "Indépendance proclamée en 1991"
+  ],
+  "portee": "Trente-quatre ans de fonctionnement sans reconnaissance, puis une reconnaissance liée à des intérêts stratégiques : elle est un acte politique, pas un constat.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "aj-somaliland"
+   }
+  ],
+  "priorite": 1
+ }
+]

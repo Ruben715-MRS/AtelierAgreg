@@ -24,7 +24,7 @@ export function memoire() {
     h('section', {}, h('h2', {}, 'Par paquet'), h('ul', { class: 'liste' }, paquets.map(p => {
       const c = m.toutes.filter(x => x.paquet === p), vues = c.filter(x => m.etats.has(x.id)).length;
       return h('li', {}, h('a', { href: `#/memoire/seance/10/${encodeURIComponent(p)}` }, h('strong', {}, p), h('span', { class: 'discret' }, `${vues} vues sur ${c.length}`)));
-    })), paquets.length === 1 && h('p', { class: 'aide' }, 'Vos cartes Anki des autres questions s\'importent depuis les ', lien('réglages', '#/reglages'), '.')),
+    })), !paquets.some(p => p.startsWith('Anki')) && h('p', { class: 'aide' }, 'Vos cartes Anki s\'importent depuis les ', lien('réglages', '#/reglages'), '.')),
     m.etats.size > 0 && h('section', {}, h('h2', {}, 'Révisions à venir'), h('table', { class: 'semaine' },
       h('thead', {}, h('tr', {}, semaine.map((s, i) => h('th', { scope: 'col' }, i ? enClair(s.debut, { weekday: 'short' }) : 'Auj.')))),
       h('tbody', {}, h('tr', {}, semaine.map(s => h('td', {}, String(s.n))))))),
@@ -96,7 +96,7 @@ export function seance(max, paquet) {
     remplacer(page,
       h('div', { class: 'seance-tete' }, h('p', { class: 'discret' }, `Carte ${i + 1} sur ${queue.length}`), h('a', { href: '#/memoire' }, 'Arrêter')),
       h('progress', { value: String(i), max: String(queue.length), 'aria-label': `${i} cartes faites sur ${queue.length}` }),
-      h('p', { class: 'genre' }, c.paquet === 'Santé' ? c.genre : c.paquet),
+      h('p', { class: 'genre' }, c.fiche ? `${c.paquet}, ${c.genre.toLowerCase()}` : c.paquet),
       h('h1', { class: 'question', tabindex: '-1' }, c.question), saisie, avant, suite);
   }
   montrer();

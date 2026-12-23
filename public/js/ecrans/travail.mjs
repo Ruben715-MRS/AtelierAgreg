@@ -1,13 +1,18 @@
-import { h, bouton, champ, remplacer, lien, avis, confirmer } from '../dom.mjs';
-import { contenu, trouver, source, nommer, ECHELLES } from '../contenu.mjs';
-import { lire, garder, supprimer, vider } from '../magasin.mjs';
+import { h, bouton, champ, remplacer, lien, confirmer } from '../dom.mjs';
+import { contenu, trouver, source, nommer, question, ECHELLES } from '../contenu.mjs';
+import { lire, supprimer, garder, vider } from '../magasin.mjs';
 import { ETAPES, avancement } from '../programme.mjs';
 import { texteCorrection } from '../correction.mjs';
+import { nouveauCroquis } from '../croquis.mjs';
 import { chrono } from '../chrono.mjs';
-import { statut, provenance, barreEchelles, sources, textes } from '../morceaux.mjs';
+import { statut, barreEchelles, sources, textes } from '../morceaux.mjs';
+import { long, criteres, rappel as rappeler, comparer as comparaison, navEtapes, evaluer, copierTexte } from './etapes.mjs';
+import { outilCroquis } from './croquis.mjs';
 
 const ROMAINS = ['I', 'II', 'III', 'IV'], LETTRES = 'ABCDE';
-const NOTES = [[0, 'Absent'], [1, 'Partiel'], [2, 'Réussi']];
+const rappel = etapes => rappeler('composition', etapes);
+const comparer = (ctx, titre, pret, corps) => ctx.guide ? comparaison(titre, ctx.guide.avertissement, pret, corps) : null;
+export const questionDe = w => question(w.questionId ?? trouver(w.sujetId)?.questionId);
 
 export function travail(id, etape = 'analyse') {
   let w = lire(id);
@@ -19,11 +24,9 @@ export function travail(id, etape = 'analyse') {
   const ctx = { get w() { return w; }, maj, sujet, guide };
   return h('div', { class: 'page large' },
     lien('Composer', '#/composer', 'retour'),
-    h('header', { class: 'titre' }, h('p', { class: 'discret' }, sujet ? 'Sujet proposé' : 'Votre sujet'), h('h1', { class: 'sujet' }, w.intitule)),
+    h('header', { class: 'titre' }, h('p', { class: 'discret' }, [sujet ? (sujet.nature === 'tombe' ? `Tombé en ${sujet.session}` : 'Sujet proposé') : 'Votre sujet', questionDe(w)?.titre].filter(Boolean).join(', ')), h('h1', { class: 'sujet' }, w.intitule)),
     chrono(),
-    h('nav', { class: 'etapes', 'aria-label': 'Étapes' }, ETAPES.map((e, i) => h('a', {
-      href: `#/travail/${id}/${e.id}`, 'aria-current': e.id === etape ? 'step' : null, class: faites[e.id] ? 'faite' : '',
-    }, h('span', { class: 'rang' }, String(i + 1)), h('span', {}, e.titre), faites[e.id] && h('span', { class: 'invisible' }, ', commencée')))),
+    navEtapes(ETAPES, etape, faites, e => `#/travail/${id}/${e}`),
     ({ analyse, problematique, plan, croquis, evaluation, correction })[etape](ctx),
     h('div', { class: 'actions pied' },
       suivante && h('a', { class: 'bouton', href: `#/travail/${id}/${suivante.id}` }, `Continuer : ${suivante.titre.toLowerCase()}`),
@@ -32,19 +35,6 @@ export function travail(id, etape = 'analyse') {
         await vider(); supprimer(w); location.hash = '#/composer';
       }, 'texte')));
 }
-
-// Le guide ne s'ouvre qu'une fois la réponse personnelle commencée.
-function comparer(ctx, titre, pret, contenuGuide) {
-  if (!ctx.guide) return null;
-  const zone = h('details', { class: 'guide' }, h('summary', {}, titre), h('p', { class: 'aide' }, ctx.guide.avertissement), contenuGuide);
-  const attente = h('p', { class: 'aide' }, `${titre} : disponible quand vous aurez écrit votre propre version.`);
-  const el = h('div', {}, pret() ? zone : attente);
-  el.actualiser = () => { const voulu = pret() ? zone : attente; if (el.firstChild !== voulu) remplacer(el, voulu); };
-  return el;
-}
-const long = t => (t ?? '').trim().length >= 40;
-const rappel = (etapes) => h('details', { class: 'rappel' }, h('summary', {}, 'Ce que le jury sanctionne ici'),
-  h('ul', {}, contenu.jury.filter(c => etapes.includes(c.etape)).map(c => h('li', {}, h('p', {}, c.critere), h('p', { class: 'discret' }, `À éviter : ${c.erreur}`), sources(c.sources)))));
 
 function analyse(ctx) {
   const { w, sujet, guide, maj } = ctx;
@@ -94,7 +84,7 @@ function plan(ctx) {
           const nom = x ? (x.lieu ?? nommer(x)) : e.libre;
           return h('li', {}, h('span', {}, nom, x?.statut === 'a-verifier' && [' ', statut(x.statut)]), bouton('Retirer', () => changer(ps => ps[i].sousParties[j].exemples.splice(k, 1)), 'texte', { 'aria-label': `Retirer ${nom}` }));
         })),
-        h('div', { class: 'actions serrees' }, bouton('Ajouter un exemple', () => bibliotheque(e => changer(ps => ps[i].sousParties[j].exemples.push(e)), new Set(ctx.w.parties.flatMap(q => q.sousParties.flatMap(t => t.exemples.map(e => e.ref))))), 'clair', { 'aria-label': `Ajouter un exemple en ${ROMAINS[i]} ${LETTRES[j]}` }),
+        h('div', { class: 'actions serrees' }, bouton('Ajouter un exemple', () => bibliotheque(e => changer(ps => ps[i].sousParties[j].exemples.push(e)), new Set(ctx.w.parties.flatMap(q => q.sousParties.flatMap(t => t.exemples.map(e => e.ref)))), questionDe(ctx.w)?.id), 'clair', { 'aria-label': `Ajouter un exemple en ${ROMAINS[i]} ${LETTRES[j]}` }),
           p.sousParties.length > 2 && bouton('Retirer la sous-partie', () => changer(ps => ps[i].sousParties.splice(j, 1)), 'texte')))),
       p.sousParties.length < 4 && bouton('Ajouter une sous-partie', () => changer(ps => ps[i].sousParties.push({ titre: '', exemples: [] })), 'texte'),
       i < parties.length - 1 && champ({ label: `Transition vers la partie ${ROMAINS[i + 1]}`, lignes: 2, valeur: p.transition, surSaisie: v => changer(ps => { ps[i].transition = v; }, false) }))));
@@ -108,12 +98,12 @@ function plan(ctx) {
     cmp, rappel(['plan', 'exemples', 'conclusion']));
 }
 
-function bibliotheque(choisir, dejaLa) {
-  let filtre = 'tous', cherche = '', libre = '';
+function bibliotheque(choisir, dejaLa, questionId) {
+  let filtre = 'tous', quelle = questionId ?? 'toutes', cherche = '', libre = '';
   const liste = h('ul', { class: 'liste choix' });
   const tous = [...contenu.exemples, ...contenu.auteurs].map(x => trouver(x.id));
   const plat = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const passe = x => (filtre === 'tous' || (filtre === 'hors' ? x.horsFrance : filtre === 'auteurs' ? x.famille === 'auteurs' : x.echelles?.includes(filtre)))
+  const passe = x => (quelle === 'toutes' || x.questionId === quelle) && (filtre === 'tous' || (filtre === 'hors' ? x.horsFrance : filtre === 'auteurs' ? x.famille === 'auteurs' : x.echelles?.includes(filtre)))
     && (!cherche || plat([x.titre, x.lieu, x.nom, x.faits, x.these, ...(x.themes ?? [])].join(' ')).includes(plat(cherche)));
   const prendre = e => { choisir(e); d.close(); };
   const dessiner = () => {
@@ -126,52 +116,31 @@ function bibliotheque(choisir, dejaLa) {
     h('div', { class: 'dialogue-tete' }, h('h2', {}, 'Choisir un exemple'), bouton('Fermer', () => d.close(), 'texte')),
     h('div', { class: 'filtres' },
       h('input', { type: 'search', placeholder: 'Lieu, thème, auteur', 'aria-label': 'Rechercher', oninput: e => { cherche = e.target.value; dessiner(); } }),
-      h('select', { 'aria-label': 'Filtrer', onchange: e => { filtre = e.target.value; dessiner(); } }, [['tous', 'Tout'], ...Object.entries(ECHELLES).map(([v, t]) => [v, `Échelle : ${t.toLowerCase()}`]), ['hors', 'Hors de France'], ['auteurs', 'Auteurs']].map(([v, t]) => h('option', { value: v }, t)))),
+      h('select', { 'aria-label': 'Filtrer', onchange: e => { filtre = e.target.value; dessiner(); } }, [['tous', 'Tout'], ...Object.entries(ECHELLES).map(([v, t]) => [v, `Échelle : ${t.toLowerCase()}`]), ['hors', 'Hors de France'], ['auteurs', 'Auteurs']].map(([v, t]) => h('option', { value: v }, t))),
+      h('select', { 'aria-label': 'Question au programme', onchange: e => { quelle = e.target.value; dessiner(); } }, [...contenu.questions.map(q => [q.id, q.court]), ['toutes', 'Toutes les questions']].map(([v, t]) => h('option', { value: v, selected: v === quelle }, t)))),
     liste,
     h('div', { class: 'libre' }, champ({ label: 'Mon propre exemple', unLigne: true, surSaisie: v => { libre = v; ok.disabled = !v.trim(); } }), ok));
   dessiner(); document.body.append(d); d.showModal();
 }
 
 function croquis(ctx) {
-  const zone = h('div', {});
-  const changer = (fn, redessiner) => { const c = structuredClone(ctx.w.croquis); fn(c); ctx.maj({ croquis: c }, !redessiner); if (redessiner) dessiner(); cmp?.actualiser(); };
-  const cmp = comparer(ctx, 'Comparer avec deux croquis possibles', () => avancement(ctx.w).croquis, ctx.guide?.croquis.map(c => h('div', { class: 'proposition' }, h('p', { class: 'citation' }, c.titre), h('p', { class: 'discret' }, c.echelle), c.legende.map(l => [h('p', {}, h('strong', {}, l.partie)), h('ul', {}, l.items.map(i => h('li', {}, i)))]), h('p', {}, h('strong', {}, 'Conseil : '), c.conseil))));
-  const dessiner = () => remplacer(zone, ctx.w.croquis.map((c, i) => h('section', { class: 'partie' },
-    h('div', { class: 'partie-tete' }, h('h2', {}, `Croquis ${i + 1}`), bouton('Retirer', () => changer(cs => cs.splice(i, 1), true), 'texte', { 'aria-label': `Retirer le croquis ${i + 1}` })),
-    champ({ label: 'Titre, qui énonce une idée', lignes: 1, valeur: c.titre, surSaisie: v => changer(cs => { cs[i].titre = v; }) }),
-    champ({ label: 'Espace et échelle', unLigne: true, valeur: c.echelle, surSaisie: v => changer(cs => { cs[i].echelle = v; }) }),
-    champ({ label: 'Légende organisée', aide: 'Au moins deux parties. Notez le figuré choisi pour chaque élément.', lignes: 5, valeur: c.legende, surSaisie: v => changer(cs => { cs[i].legende = v; }) }),
-    champ({ label: 'Où le citer dans la copie, et pour prouver quoi ?', lignes: 2, valeur: c.place, surSaisie: v => changer(cs => { cs[i].place = v; }) }))),
-    bouton(ctx.w.croquis.length ? 'Prévoir un autre croquis' : 'Prévoir un croquis', () => changer(cs => cs.push({ titre: '', echelle: '', legende: '', place: '' }), true), 'clair'));
+  const zone = h('div', { class: 'plan' });
+  const liste = fn => { const c = structuredClone(ctx.w.croquis); fn(c); ctx.maj({ croquis: c }); cmp?.actualiser(); };
+  const cmp = comparer(ctx, 'Comparer avec un croquis possible', () => avancement(ctx.w).croquis, ctx.guide?.croquis.map(c => h('div', { class: 'proposition' }, h('p', { class: 'citation' }, c.titre), h('p', { class: 'discret' }, c.echelle), c.legende.map(l => [h('p', {}, h('strong', {}, l.partie)), h('ul', {}, l.items.map(i => h('li', {}, i)))]), h('p', {}, h('strong', {}, 'Conseil : '), c.conseil))));
+  const dessiner = () => remplacer(zone, ctx.w.croquis.map((c, i) => outilCroquis({
+    numero: i + 1, valeur: () => ctx.w.croquis[i], changer: fn => liste(cs => fn(cs[i])),
+    retirer: async () => {
+      if ((c.titre.trim() || c.elements?.length || c.legende) && !await confirmer({ titre: `Retirer le croquis ${i + 1} ?`, texte: 'Son titre, ses informations et sa légende seront effacés.', action: 'Retirer le croquis' })) return;
+      liste(cs => cs.splice(i, 1)); dessiner();
+    },
+  })), bouton(ctx.w.croquis.length ? 'Prévoir un autre croquis' : 'Prévoir un croquis', () => { liste(cs => cs.push(nouveauCroquis())); dessiner(); }, 'clair'));
   dessiner();
   return h('section', {}, h('p', {}, 'Préparez ici la logique du croquis, puis dessinez-le sur papier. Aux territoires 2024, aucune copie sans croquis n\'a dépassé 8 sur 20.'), sources([{ id: 'r24', page: 28 }]), zone, cmp, rappel(['croquis']));
 }
 
-function evaluation(ctx) {
-  const bilan = h('div', { class: 'note', 'aria-live': 'polite' });
-  const dessiner = () => {
-    const e = ctx.w.evaluation, n = Object.keys(e).length, faibles = contenu.jury.filter(c => e[c.id] === 0 || e[c.id] === 1).sort((a, b) => e[a.id] - e[b.id]).slice(0, 3);
-    remplacer(bilan, h('p', {}, `${n} critère${n > 1 ? 's' : ''} évalué${n > 1 ? 's' : ''} sur ${contenu.jury.length}.`), faibles.length > 0 && [h('p', {}, h('strong', {}, 'À reprendre en premier')), h('ul', {}, faibles.map(c => h('li', {}, c.critere)))]);
-  };
-  dessiner();
-  return h('section', {}, h('p', {}, 'Jugez votre plan comme un correcteur. Chaque critère vient d\'un rapport du jury, dont la page est indiquée.'),
-    h('ol', { class: 'criteres' }, contenu.jury.map(c => h('li', {}, h('fieldset', {}, h('legend', {}, c.critere),
-      h('p', { class: 'discret' }, `À éviter : ${c.erreur}`),
-      h('div', { class: 'trois' }, NOTES.map(([v, t]) => h('label', {}, h('input', { type: 'radio', name: c.id, checked: ctx.w.evaluation[c.id] === v, onchange: () => { ctx.maj({ evaluation: { ...ctx.w.evaluation, [c.id]: v } }); dessiner(); } }), h('span', {}, t)))),
-      provenance(c))))), bilan);
-}
+const evaluation = ctx => evaluer({ epreuve: 'composition', objet: 'plan', valeurs: () => ctx.w.evaluation, noter: (id, v) => ctx.maj({ evaluation: { ...ctx.w.evaluation, [id]: v } }) });
 
-function correction(ctx) {
-  const texte = texteCorrection({ travail: ctx.w, sujet: ctx.sujet, criteres: contenu.jury, trouver, source, nommer, echelles: ECHELLES });
-  const zone = h('textarea', { readonly: true, rows: 12, 'aria-label': 'Texte à coller dans Claude', value: texte });
-  const copier = async () => {
-    let ok = false;
-    try { await navigator.clipboard.writeText(texte); ok = true; } catch { zone.focus(); zone.select(); zone.setSelectionRange(0, texte.length); try { ok = document.execCommand('copy'); } catch { ok = false; } }
-    if (ok) { ctx.maj({ copieLe: Date.now() }, false); avis('Texte copié. Collez-le dans une conversation avec Claude.'); }
-    else avis('La copie automatique est bloquée. Le texte est sélectionné : copiez-le à la main.');
-  };
-  return h('section', {}, h('p', {}, "Ce texte réunit votre travail, vos exemples avec leurs sources et les critères du jury. Collez-le dans Claude : l'application n'envoie rien d'elle-même."),
-    bouton('Copier le texte de correction', copier), zone,
-    h('p', { class: 'aide' }, 'La réponse de Claude reste un avis à vérifier, et non celui d\'un jury.'),
-    champ({ label: 'Ce que je retiens de la correction', lignes: 4, valeur: ctx.w.retour, surSaisie: v => ctx.maj({ retour: v }) }));
-}
+const correction = ctx => copierTexte({
+  texte: texteCorrection({ travail: ctx.w, sujet: ctx.sujet, question: questionDe(ctx.w), criteres: criteres('composition'), trouver, source, nommer, echelles: ECHELLES }),
+  retour: ctx.w.retour, surCopie: () => ctx.maj({ copieLe: Date.now() }, false), surRetour: v => ctx.maj({ retour: v }),
+});

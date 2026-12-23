@@ -1,0 +1,572 @@
+[
+ {
+  "id": "n-etat-trois-dimensions",
+  "terme": "L'État, objet géographique",
+  "question": "Par quelles trois dimensions le programme propose-t-il d'aborder l'État ?",
+  "attendus": [
+   "Institutionnelle",
+   "Territoriale",
+   "Actorielle"
+  ],
+  "reponse": "L'État est une institution, un territoire et un acteur. Il n'est donc pas qu'un territoire : c'est aussi un pouvoir et une administration, qui s'exercent dans ses frontières et au-delà.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 3
+   }
+  ],
+  "priorite": 1,
+  "piege": "Réduire l'État à son territoire, ou à une couleur sur la carte politique."
+ },
+ {
+  "id": "n-etat-impense",
+  "terme": "« Acteur spatial peu pensé »",
+  "question": "Pourquoi le programme parle-t-il d'un impensé à propos de l'État ?",
+  "attendus": [
+   "Omniprésent dans les analyses géographiques",
+   "Rarement étudié pour lui-même",
+   "Acquis en géopolitique et en science politique, moins ailleurs en géographie"
+  ],
+  "reponse": "L'expression « acteur spatial peu pensé » vient de l'article « État » de Jacques Lévy. Les géographes invoquent sans cesse l'État mais lui consacrent peu d'études, d'où des contours flous. Le programme fait de cette absence un axe fort de la question.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 3
+   },
+   {
+    "id": "prog-2027",
+    "page": 4
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-souverainete",
+  "terme": "Souveraineté",
+  "question": "Que recouvre la souveraineté de l'État dans la définition du programme ?",
+  "attendus": [
+   "Elle s'exerce sur un territoire",
+   "Elle s'impose à ceux qui l'occupent",
+   "L'État en est le gardien, notamment par le contrôle des frontières"
+  ],
+  "reponse": "La souveraineté s'exerce sur un territoire et s'impose à ses occupants. L'État la garde en contrôlant ses frontières, que le programme dit linéaires, réticulaires ou immatérielles. L'ordre westphalien y ajoute la reconnaissance réciproque entre États.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   }
+  ],
+  "priorite": 1,
+  "piege": "Confondre souveraineté reconnue et contrôle effectif : l'une peut exister sans l'autre."
+ },
+ {
+  "id": "n-etat-violence-legitime",
+  "terme": "Monopole de la violence légitime",
+  "question": "Que désigne la formule de Weber, et comment la discuter ?",
+  "attendus": [
+   "Un contrôle juridique, administratif et militaire",
+   "Formule de Max Weber",
+   "Parfois contestée : on parle aussi de « coercition légitime »"
+  ],
+  "reponse": "Selon la formule de Max Weber, l'État possède le monopole de la violence légitime. Le programme signale qu'elle est parfois contestée et cite la variante « coercition légitime ». Il ajoute que des sociétés privées assurent désormais des tâches régaliennes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "prog-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-dispositif",
+  "terme": "Dispositif de puissance",
+  "question": "Que nomme Lévy « dispositif de puissance » ?",
+  "attendus": [
+   "Un ensemble spécifique de moyens",
+   "Imposer des décisions",
+   "Ce qui caractérise les États"
+  ],
+  "reponse": "Jacques Lévy désigne ainsi l'ensemble spécifique de moyens d'imposer des décisions qui caractérise les États. La notion permet de comparer des États inégalement équipés pour agir.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-puissance",
+  "terme": "Puissance",
+  "question": "Par quelles quatre capacités définir la puissance, selon Serge Sur ?",
+  "attendus": [
+   "Faire",
+   "Faire faire",
+   "Empêcher de faire",
+   "Refuser de faire"
+  ],
+  "reponse": "Le programme reprend Serge Sur : la puissance est la capacité de faire, de faire faire, d'empêcher de faire et de refuser de faire. Elle est relationnelle : un petit État peut manquer des trois premières et garder la quatrième.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 3
+   }
+  ],
+  "priorite": 1,
+  "piege": "Dresser une liste d'attributs (armée, produit intérieur brut) sans relation à d'autres acteurs."
+ },
+ {
+  "id": "n-etat-westphalien",
+  "terme": "Ordre westphalien",
+  "question": "Que désigne-t-on par État westphalien, et quelle limite donner à ce repère ?",
+  "attendus": [
+   "Traités de Westphalie, 1648",
+   "Souveraineté interne",
+   "Reconnaissance réciproque",
+   "D'autres formes ont existé, comme la Hanse"
+  ],
+  "reponse": "Les traités de Westphalie servent de repère à un ordre fondé sur la souveraineté interne et la reconnaissance réciproque. Le programme rappelle qu'il n'est ni naturel ni éternel : les villes de la Hanse formaient une autorité économique en réseau capable de dominer des États.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-quasi",
+  "terme": "Quasi-État",
+  "question": "Qu'est-ce qu'un quasi-État ? Quels deux autres États faut-il faire entrer dans l'analyse ?",
+  "attendus": [
+   "Exerce des fonctions étatiques",
+   "N'a pas tous les attributs, surtout la reconnaissance",
+   "État-parent et État-protecteur"
+  ],
+  "reponse": "Un quasi-État exerce des fonctions étatiques sans en posséder tous les attributs, notamment la reconnaissance internationale. Le programme demande de l'étudier avec son État-parent, dont il se sépare, et son État-protecteur. Le rapport 2026 cite le Sahara occidental, Chypre Nord et la Transnistrie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "r26",
+    "page": 12
+   }
+  ],
+  "priorite": 1,
+  "piege": "Le confondre avec un territoire autonome : le Groenland ou la Polynésie française relèvent d'un État souverain."
+ },
+ {
+  "id": "n-etat-non-autonomes",
+  "terme": "Territoire non autonome",
+  "question": "Qu'est-ce qu'un territoire non autonome ? Combien en compte l'ONU ?",
+  "attendus": [
+   "Souveraineté assurée par une puissance administrante",
+   "17 territoires sur la liste de l'ONU",
+   "Sahara occidental, Bermudes, îles des Caraïbes et du Pacifique"
+  ],
+  "reponse": "L'ONU inscrit sur sa liste 17 territoires qui ne s'administrent pas encore complètement eux-mêmes, soit près de deux millions d'habitants. Le programme parle de « puissances administrantes ». La liste est politique : y figurer ne dit pas que la population veut l'indépendance.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "un-c24-2026"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-micro",
+  "terme": "Micro-État",
+  "question": "Pourquoi le micro-État interroge-t-il la définition de l'État ?",
+  "attendus": [
+   "Petite taille",
+   "Souveraineté entière en droit",
+   "Capacités limitées",
+   "Adhésions récentes à l'ONU, surtout dans le Pacifique"
+  ],
+  "reponse": "Le micro-État est souverain et reconnu, mais petit par la superficie ou la population. Il dissocie l'égalité juridique des États de l'inégalité de leurs moyens. Le programme lui attribue une part de la hausse du nombre de membres de l'ONU. Aucun seuil officiel ne le définit.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 4
+   },
+   {
+    "id": "prog-2027",
+    "page": 5
+   }
+  ],
+  "priorite": 1,
+  "piege": "Donner un seuil de population comme s'il faisait consensus."
+ },
+ {
+  "id": "n-etat-archipelagique",
+  "terme": "État archipélagique",
+  "question": "Que change un territoire discontinu pour l'État ?",
+  "attendus": [
+   "Territoire réticulé, en réseau d'îles",
+   "Continuité à construire",
+   "Espaces maritimes immenses au regard des terres"
+  ],
+  "reponse": "Beaucoup d'États s'appuient sur une étendue continue, d'autres sur des territoires dispersés, parfois « éminemment réticulés ». La continuité territoriale devient alors une politique : liaisons, câbles, surveillance des eaux.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "n-etat-fusion-scission",
+  "terme": "État-fusion et État-scission",
+  "question": "Distinguez État-fusion et État-scission, avec un exemple chacun.",
+  "attendus": [
+   "Fusion : unifications italienne et allemande au XIXe siècle",
+   "Scission : Timor oriental, Soudan du Sud",
+   "Un État peut changer de catégorie"
+  ],
+  "reponse": "L'État-fusion naît d'un sentiment national qui réunit des territoires. L'État-scission naît de la désagrégation d'un empire colonial ou d'un mouvement séparatiste. Le programme précise que des États passent d'une catégorie à l'autre au cours de leur histoire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-nation",
+  "terme": "État et nation",
+  "question": "La nation précède-t-elle l'État ?",
+  "attendus": [
+   "Souvent, la nation préfigure l'État",
+   "En France, l'État précède et fonde la nation",
+   "Des États-nations peinent à le rester"
+  ],
+  "reponse": "Dans la plupart des cas, la nation préfigure l'État. La France fait figure d'exception : Hervé Le Bras écrit que « c'est l'État qui a “fait” la nation ». Le rapport entre les deux n'est jamais acquis.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   }
+  ],
+  "priorite": 1,
+  "piege": "Employer « État » et « nation » comme synonymes."
+ },
+ {
+  "id": "n-etat-failli",
+  "terme": "États faillis, fragiles, tampons",
+  "question": "Que faut-il questionner dans l'expression « État failli » ?",
+  "attendus": [
+   "Une multiplication de qualificatifs",
+   "Le lien entre État et territoire",
+   "Une norme implicite de l'État efficace"
+  ],
+  "reponse": "Le programme cite les États émergents, faillis, fragiles et tampons. Ces mots décrivent un lien distendu entre État et territoire, visible dans les zones grises. Ils supposent aussi une norme de ce qu'un État devrait être : il faut dire qui classe, et avec quels critères.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Reprendre un classement international sans discuter ses critères."
+ },
+ {
+  "id": "n-etat-zone-grise",
+  "terme": "Zone grise",
+  "question": "Qu'est-ce qu'une zone grise, et à quelle échelle la chercher ?",
+  "attendus": [
+   "Espace où le contrôle de l'État est contesté ou absent",
+   "Le Sahel central, cité par le jury",
+   "Aussi à l'échelle d'un quartier"
+  ],
+  "reponse": "La zone grise est un espace que l'État revendique sans le contrôler pleinement. Le rapport 2026 cite la partie centrale du Sahel, face à la pression djihadiste, et invite à descendre jusqu'aux quartiers urbains.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "r26",
+    "page": 11
+   },
+   {
+    "id": "r26",
+    "page": 14
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-marge",
+  "terme": "Territoire de marge",
+  "question": "En quoi une marge diffère-t-elle d'une périphérie ?",
+  "attendus": [
+   "La périphérie est reliée et subordonnée au centre",
+   "La marge fonctionne autrement : elle est « autre »",
+   "La distance suffit rarement à la définir",
+   "Marge pionnière : un espace des possibles (Depraz)"
+  ],
+  "reponse": "Le rapport 2026 définit la marge comme un territoire qui ne fonctionne pas comme la majorité des autres, affranchi de la logique centre-périphérie. Avec Samuel Depraz, il insiste sur son ambivalence : exclusion, mais aussi espace des possibles. On étudie donc des processus de marginalisation et de démarginalisation.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 11
+   },
+   {
+    "id": "r26",
+    "page": 12
+   }
+  ],
+  "priorite": 1,
+  "piege": "Traiter toute frontière, toute exclave ou tout outre-mer comme une marge en soi."
+ },
+ {
+  "id": "n-etat-developpeur",
+  "terme": "État développeur, régulateur, providence",
+  "question": "Quels rôles économiques et sociaux le programme distingue-t-il ?",
+  "attendus": [
+   "Développeur : politiques développementistes en Amérique latine",
+   "Régulateur",
+   "Réparateur, ou providence",
+   "Stratège : compétitivité et attractivité"
+  ],
+  "reponse": "L'État développeur transforme le territoire, par exemple en Amérique latine, souvent par un extractivisme contesté. L'État régulateur fixe des règles. L'État-providence répare. L'État stratège vise la compétitivité. Un même État combine ces rôles selon les lieux et les moments.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 6
+   },
+   {
+    "id": "prog-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1,
+  "piege": "Les présenter comme des étapes successives."
+ },
+ {
+  "id": "n-etat-capitale",
+  "terme": "Capitale",
+  "question": "Que lire dans une capitale, au-delà de la fonction administrative ?",
+  "attendus": [
+   "Mise en scène du pouvoir",
+   "Centralité politique : palais, parlement, places",
+   "Capitales héritées, nouvelles ou relocalisées",
+   "Une volonté « quasiment performative »"
+  ],
+  "reponse": "La capitale concentre et met en scène le pouvoir. Le programme oppose les capitales héritées aux capitales créées ou déplacées, qui cherchent de nouvelles significations spatiales. Leur aménagement traduit la trajectoire du pays et la volonté « quasiment performative » du pouvoir central.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1,
+  "piege": "Citer un transfert de capitale sans rapport avec le sujet : le jury l'a reproché en 2026 pour l'Égypte."
+ },
+ {
+  "id": "n-etat-hors-frontieres",
+  "terme": "L'État hors de ses frontières",
+  "question": "Par quels lieux l'État agit-il hors de son territoire ?",
+  "attendus": [
+   "Ambassades et consulats",
+   "Instituts culturels",
+   "Cimetières étrangers",
+   "Vote des expatriés"
+  ],
+  "reponse": "Ambassades, consulats, instituts et cimetières traduisent l'influence présente ou passée d'un État. Le vote électronique des expatriés repousse aussi les limites de la communauté politique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-carte",
+  "terme": "La carte, outil de l'État",
+  "question": "Quel usage l'État fait-il de la carte ?",
+  "attendus": [
+   "Un usage stratégique",
+   "Inscrire sa légitimité comme si elle allait de soi",
+   "Des cartes concurrentes d'un même espace"
+  ],
+  "reponse": "Le programme fait de la carte un outil essentiel pour inscrire « naturellement » la légitimité de l'État sur un territoire. Une carte officielle affirme donc autant qu'elle décrit.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1,
+  "piege": "Utiliser un fond de carte sans interroger ses frontières contestées."
+ },
+ {
+  "id": "n-etat-rescaling",
+  "terme": "Rescaling",
+  "question": "Que désigne le rescaling, et que ne désigne-t-il pas ?",
+  "attendus": [
+   "Une recomposition des niveaux",
+   "Vers le haut : intégration globale et européenne",
+   "Vers le bas : acteurs infranationaux",
+   "Pas une disparition de l'État"
+  ],
+  "reponse": "Apparue dans la recherche anglophone des années 1990, la notion désigne la remise en question des niveaux à partir desquels se concevaient les politiques publiques. L'État est concurrencé par le haut et par le bas, mais il se repositionne plus qu'il ne disparaît.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 7
+   },
+   {
+    "id": "prog-2027",
+    "page": 8
+   },
+   {
+    "id": "brenner-2004"
+   }
+  ],
+  "priorite": 1,
+  "piege": "Placer le mot sans le maîtriser : le rapport 2026 (p. 14) dit qu'il n'apporte alors rien."
+ },
+ {
+  "id": "n-etat-niveau-echelle",
+  "terme": "Niveau et échelle",
+  "question": "Quelle différence entre niveau et échelle, à propos de l'État ?",
+  "attendus": [
+   "Niveau : étage de l'organisation politique",
+   "Échelle : grandeur et rapport entre espaces",
+   "Politique des échelles : jouer sur les échelles face aux partenaires"
+  ],
+  "reponse": "Le programme demande de les distinguer. Le niveau renvoie aux étages de gouvernement (local, régional, national, supranational). L'échelle est un outil d'analyse et un enjeu : l'État mène une « politique des échelles » avec ses partenaires et dans son territoire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 7
+   },
+   {
+    "id": "prog-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-transnational",
+  "terme": "International et transnational",
+  "question": "Que révèle le choix entre « international » et « transnational » ?",
+  "attendus": [
+   "International : relations entre États",
+   "Transnational : liens qui traversent les États, portés par d'autres acteurs",
+   "Le mot choisi dit la place donnée à l'État"
+  ],
+  "reponse": "L'international suppose des États en relation. Le transnational décrit des liens qui les traversent : firmes, organisations non gouvernementales, diasporas. Le programme invite à voir dans ce choix un positionnement épistémologique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-stratege",
+  "terme": "État stratège et zones à fiscalité dérogatoire",
+  "question": "En quoi une zone franche montre-t-elle un État qui agit, et non qui s'efface ?",
+  "attendus": [
+   "Exonérations décidées par l'État",
+   "Lieux délimités",
+   "Attirer des investisseurs étrangers",
+   "Repositionnement, pas disparition"
+  ],
+  "reponse": "Une zone à fiscalité dérogatoire est une dérogation que l'État découpe et accorde lui-même. Le programme conclut que « la dérégulation ne signifie donc pas la disparition de l'État, mais son repositionnement ».",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-condamne",
+  "terme": "État condamné",
+  "question": "Que révèle la condamnation d'un État pour carence climatique ?",
+  "attendus": [
+   "Des juges nationaux",
+   "Des associations et des citoyens requérants",
+   "Une défiance et une attente fortes à la fois"
+  ],
+  "reponse": "Des États sont condamnés pour carence dans la lutte contre le changement climatique : les Pays-Bas dans l'affaire Urgenda, la France dans l'Affaire du Siècle. Le programme y lit à la fois une défiance de la société civile et une attente très forte envers l'État.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 7
+   },
+   {
+    "id": "urgenda"
+   },
+   {
+    "id": "ta-paris-2021"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "n-etat-piege",
+  "terme": "Piège territorial",
+  "question": "Quelles trois hypothèses John Agnew réunit-il sous l'expression « piège territorial » ?",
+  "attendus": [
+   "L'État, unité fixe d'espace souverain",
+   "L'opposition intérieur / extérieur",
+   "L'État, contenant de la société"
+  ],
+  "reponse": "Dans un article de 1994, Agnew critique trois hypothèses des relations internationales : l'État comme unité fixe d'espace souverain, l'opposition entre intérieur et étranger, l'État comme contenant de la société. Utile pour nommer ce qu'il faut éviter.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "agnew-2024"
+   }
+  ],
+  "priorite": 2,
+  "piege": "Auteur absent du programme : le présenter comme un apport, sans le réciter."
+ }
+]

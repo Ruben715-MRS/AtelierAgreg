@@ -24,6 +24,14 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 7. Exporter une sauvegarde dans Fichiers, puis l'importer sur l'autre appareil.
 8. Tourner l'iPad, puis essayer en mode sombre.
 
+### Ajouts du lot 2, dix minutes
+
+1. Composer, « Les sécheresses dans le monde » : ouvrir le PDF officiel. Revient-on facilement à l'application ?
+2. Classer cinq documents, puis fermer et rouvrir : le classement est-il là ?
+3. Étape Graphique : ajouter quatre informations et deux titres de légende. Les listes déroulantes sont-elles commodes au doigt ?
+4. Si vous aviez commencé le lot 1, vérifier que vos travaux et vos croquis sont toujours là.
+5. Si vous aviez déjà importé votre fichier Anki : Réglages, « Retirer les cartes importées », puis importer de nouveau. Les paquets Santé, État et Pacifique seront décochés, car l'application les couvre déjà. Vos résultats sont gardés.
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.

@@ -1,0 +1,571 @@
+[
+ {
+  "id": "s-et-disparait",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "L'État est-il dépassé par la mondialisation ?",
+  "pourquoi": "Le programme affirme que la mondialisation s'est produite « avec les États » et que l'idée d'un déclin est largement remise en question.",
+  "termes": [
+   "État : institution, territoire et acteur, à ne pas réduire à l'un des trois",
+   "Dépassé : en taille, en vitesse, en pouvoir ? Par qui ?",
+   "Mondialisation : un processus que des États ont aussi organisé"
+  ],
+  "piege": "Répondre oui puis non, ou réciter firmes, ONG et Union européenne sans jamais regarder l'espace.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Du nombre : 51 États à l'ONU en 1945, 193 depuis 2011. La mondialisation a accompagné la multiplication des États.",
+    "Discipline : débat sur le rescaling depuis les années 1990, critique du « piège territorial » (Agnew, 1994).",
+    "Actualité : reconnaissance du Somaliland par Israël fin 2025, concurrence des puissances dans le Pacifique."
+   ],
+   "problematiques": [
+    {
+     "texte": "La mondialisation affaiblit-elle l'État, ou l'oblige-t-elle à changer d'échelles et de manières d'agir ?",
+     "force": "Pose une vraie alternative et place l'échelle au centre.",
+     "risque": "Répondre « les deux » sans hiérarchiser les situations."
+    },
+    {
+     "texte": "Loin de disparaître, l'État se repositionne dans la mondialisation, mais tous n'en ont pas les moyens.",
+     "force": "Suit le programme et ajoute la différenciation entre États.",
+     "risque": "Annonce le plan : il faut garder une progression."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Du contournement au repositionnement inégal",
+     "parties": [
+      {
+       "titre": "Des flux et des acteurs qui débordent le maillage des États",
+       "idee": "Partir de ce qui échappe aux États, sans conclure à leur fin.",
+       "sousParties": [
+        {
+         "titre": "Des frontières traversées, contournées, projetées",
+         "exemples": [
+          "e-et-rwanda",
+          "e-et-baarle"
+         ]
+        },
+        {
+         "titre": "Des acteurs et des liens sans territoire",
+         "exemples": [
+          "e-et-estonie"
+         ]
+        },
+        {
+         "titre": "Des autorités qui jugent l'État",
+         "exemples": [
+          "e-et-urgenda",
+          "e-et-affaire-siecle"
+         ]
+        }
+       ],
+       "transition": "Débordé n'est pas dépassé : ces mêmes flux passent par des lieux que des États ont construits."
+      },
+      {
+       "titre": "Des États qui fabriquent la mondialisation",
+       "idee": "Montrer l'État stratège à l'œuvre dans des lieux précis.",
+       "sousParties": [
+        {
+         "titre": "Produire le sol et le port",
+         "exemples": [
+          "e-et-tuas"
+         ]
+        },
+        {
+         "titre": "Déroger pour attirer",
+         "exemples": [
+          "e-et-jebel-ali"
+         ]
+        },
+        {
+         "titre": "Recomposer ses niveaux pour rester maître du jeu",
+         "exemples": [
+          "e-et-loi-notre",
+          "e-et-bonn-berlin"
+         ]
+        }
+       ],
+       "transition": "Ces exemples supposent des moyens. Que devient l'État qui en manque ?"
+      },
+      {
+       "titre": "Une capacité d'État très inégale",
+       "idee": "Différencier : reconnaissance, ressources, protecteurs.",
+       "sousParties": [
+        {
+         "titre": "Exister sans être reconnu",
+         "exemples": [
+          "e-et-somaliland",
+          "e-et-taiwan"
+         ]
+        },
+        {
+         "titre": "Disparaître quand l'État-parent reprend le contrôle",
+         "exemples": [
+          "e-et-karabakh"
+         ]
+        },
+        {
+         "titre": "Négocier sa petitesse",
+         "exemples": [
+          "e-et-tuvalu",
+          "e-pa-kiribati-peche"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Singapour, une cité-État qui produit son espace pour rester un nœud mondial",
+     "echelle": "Cité-État et détroit",
+     "legende": [
+      {
+       "partie": "1. Un nœud des flux mondiaux",
+       "items": [
+        "Route maritime du détroit",
+        "Terminaux actuels à regrouper",
+        "Aéroport"
+       ]
+      },
+      {
+       "partie": "2. Un espace produit par l'État",
+       "items": [
+        "Port de Tuas",
+        "Terrains gagnés sur la mer",
+        "Zone industrielle voisine"
+       ]
+      },
+      {
+       "partie": "3. Des limites à dépasser",
+       "items": [
+        "Territoire exigu",
+        "Frontière avec la Malaisie"
+       ]
+      }
+     ],
+     "conseil": "Situer Tuas à l'ouest de l'île. Une flèche épaisse suffit pour le détroit."
+    },
+    {
+     "titre": "Quatre manières d'être un État dans la mondialisation",
+     "echelle": "Schéma, sans fond de carte",
+     "legende": [
+      {
+       "partie": "1. Reconnaissance",
+       "items": [
+        "Reconnu par tous",
+        "Reconnu par quelques-uns",
+        "Non reconnu"
+       ]
+      },
+      {
+       "partie": "2. Capacité d'agir",
+       "items": [
+        "Forte",
+        "Dépendante d'un protecteur"
+       ]
+      }
+     ],
+     "conseil": "Un tableau à double entrée dessiné : placer Singapour, Taïwan, Tuvalu et le Somaliland."
+    }
+   ],
+   "auteurs": [
+    "a-levy",
+    "a-brenner",
+    "a-agnew",
+    "a-foucher"
+   ]
+  }
+ },
+ {
+  "id": "s-et-capitales",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "Capitales et pouvoir de l'État",
+  "pourquoi": "Le programme consacre un passage entier aux capitales, avec Raffestin et Laporte.",
+  "termes": [
+   "Capitale : une ville, une fonction, un symbole",
+   "Pouvoir : celui qui décide et celui qui se montre",
+   "Et : la capitale exprime-t-elle l'État, ou contribue-t-elle à le faire ?"
+  ],
+  "piege": "Aligner des monographies de capitales, ou citer un transfert sans lien avec l'argument.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ],
+  "guide": {
+   "avertissement": "Proposition de l'application, et non un corrigé du jury.",
+   "contexte": [
+    "Alternative de Raffestin (1993) : expression d'une sémiosphère nationale, ou mise en scène du pouvoir.",
+    "Discipline : des fonctions de la ville à la fabrique des symboles et à l'habiter.",
+    "Actualité : Nusantara, dont le transfert officiel dépend encore d'une décision du président indonésien."
+   ],
+   "problematiques": [
+    {
+     "texte": "La capitale est-elle le reflet d'un État déjà constitué, ou un instrument pour le constituer ?",
+     "force": "Reprend l'alternative de Raffestin et permet un dépassement.",
+     "risque": "Rester dans le symbole et oublier les habitants."
+    },
+    {
+     "texte": "En choisissant, en déplaçant ou en aménageant sa capitale, l'État écrit dans l'espace un récit qu'il ne maîtrise jamais entièrement.",
+     "force": "Introduit les limites du pouvoir.",
+     "risque": "Demande des exemples de contestation bien situés."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Exprimer, instituer, être débordé",
+     "parties": [
+      {
+       "titre": "La capitale donne un lieu à l'État",
+       "idee": "Centralité, fonctions et décor.",
+       "sousParties": [
+        {
+         "titre": "Des fonctions concentrées, mais séparables",
+         "exemples": [
+          "e-et-bonn-berlin"
+         ]
+        },
+        {
+         "titre": "Une scène : palais, parlement, places",
+         "exemples": [
+          "e-et-nusantara"
+         ]
+        }
+       ],
+       "transition": "Si les fonctions se partagent et se déplacent, la capitale est un choix politique."
+      },
+      {
+       "titre": "Choisir une capitale pour refaire l'État",
+       "idee": "Le transfert comme acte.",
+       "sousParties": [
+        {
+         "titre": "Réunifier et rééquilibrer",
+         "exemples": [
+          "e-et-bonn-berlin"
+         ]
+        },
+        {
+         "titre": "Construire le lieu pour faire exister le projet",
+         "exemples": [
+          "e-et-nusantara"
+         ]
+        }
+       ],
+       "transition": "Ce récit rencontre des habitants, des coûts et d'autres pouvoirs."
+      },
+      {
+       "titre": "Une centralité discutée",
+       "idee": "Limites, contestations, villes fragmentées.",
+       "sousParties": [
+        {
+         "titre": "Des capitales inégalitaires",
+         "exemples": [
+          "e-pa-villes-fragmentees"
+         ]
+        },
+        {
+         "titre": "Des capitales qu'un autre État conteste",
+         "exemples": [
+          "e-et-taiwan",
+          "e-et-somaliland"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Bonn et Berlin, une capitale partagée",
+     "echelle": "Allemagne",
+     "legende": [
+      {
+       "partie": "1. Un choix de 1991",
+       "items": [
+        "Berlin, siège du parlement et du gouvernement",
+        "Bonn, ville fédérale"
+       ]
+      },
+      {
+       "partie": "2. Un partage durable",
+       "items": [
+        "Six ministères au siège à Bonn",
+        "Relations quotidiennes entre les deux villes"
+       ]
+      }
+     ],
+     "conseil": "Deux points et une flèche double suffisent. Figurer l'ancienne frontière interne."
+    }
+   ],
+   "auteurs": [
+    "a-raffestin",
+    "a-laporte",
+    "a-levy"
+   ]
+  }
+ },
+ {
+  "id": "s-et-marge",
+  "epreuve": "composition",
+  "nature": "tombe",
+  "intitule": "État et territoires de marge",
+  "pourquoi": "Composition thématique, session 2026. Moyenne : 8,02 sur 20.",
+  "termes": [
+   "État : institution, territoire, acteur ; il peut être lui-même en marge",
+   "Territoires, au pluriel : du quartier à l'arc de crise",
+   "Marge : ce qui fonctionne autrement, et non ce qui est loin",
+   "Et : l'État subit, produit, corrige ou exploite la marge"
+  ],
+  "piege": "Confondre marge et périphérie. Rester à une seule échelle. Présenter Ceuta ou Kaliningrad comme des marges en soi, sans discuter.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sujet-ct-2026"
+   },
+   {
+    "id": "r26",
+    "page": 11
+   },
+   {
+    "id": "r26",
+    "page": 14
+   }
+  ],
+  "session": 2026,
+  "lien": "https://devenirenseignant.gouv.fr/media/19201/download",
+  "guide": {
+   "avertissement": "Construit à partir des pistes du corrigé 2026 (p. 11 à 15). Le plan est une proposition de l'application, pas un corrigé.",
+   "contexte": [
+    "Le jury attendait une contextualisation : tensions internationales, pression aux frontières, recul de la démocratie libérale (rapport 2026, p. 13).",
+    "Discipline : distinguer centre, périphérie et marge ; citer Reynaud seulement si sa proposition est bien comprise.",
+    "Le corrigé propose une typologie : marges politiques et géopolitiques, marges sociales, marges économiques (p. 12)."
+   ],
+   "problematiques": [
+    {
+     "texte": "Les territoires de marge échappent-ils à l'État, ou est-ce l'État qui les fait exister comme marges ?",
+     "force": "Fait de l'État un acteur et de la marge un processus.",
+     "risque": "Oublier que des États entiers peuvent être en marge."
+    },
+    {
+     "texte": "Entre abandon, contrôle et mise en valeur, que révèlent les territoires de marge du pouvoir réel de l'État ?",
+     "force": "La marge devient un révélateur.",
+     "risque": "Glisser vers trois tiroirs."
+    }
+   ],
+   "plans": [
+    {
+     "titre": "Échapper, produire, réintégrer",
+     "parties": [
+      {
+       "titre": "Des territoires où l'État est mis en défaut",
+       "idee": "Marges politiques, à plusieurs échelles.",
+       "sousParties": [
+        {
+         "titre": "Des États eux-mêmes en marge du système mondial",
+         "exemples": [
+          "e-et-somaliland",
+          "e-et-karabakh"
+         ]
+        },
+        {
+         "titre": "Des marges disputées entre États",
+         "exemples": [
+          "e-et-donbass"
+         ]
+        }
+       ],
+       "transition": "Ces marges semblent échapper à l'État. Elles résultent pourtant de décisions politiques."
+      },
+      {
+       "titre": "Des marges produites par des États",
+       "idee": "Guerre, statut, abandon.",
+       "sousParties": [
+        {
+         "titre": "Produire la marge par la guerre",
+         "exemples": [
+          "e-et-donbass"
+         ]
+        },
+        {
+         "titre": "Produire la marge par le statut",
+         "exemples": [
+          "e-et-porto-rico"
+         ]
+        },
+        {
+         "titre": "Produire la marge par l'usage militaire",
+         "exemples": [
+          "e-pa-ebeye"
+         ]
+        }
+       ],
+       "transition": "Un État qui produit la marge peut aussi vouloir la réduire, ou en tirer parti."
+      },
+      {
+       "titre": "Réintégrer, préserver ou exploiter",
+       "idee": "Entrer par les acteurs et leurs conflits.",
+       "sousParties": [
+        {
+         "titre": "Négocier un statut",
+         "exemples": [
+          "e-pa-nouvelle-caledonie",
+          "e-pa-bougainville"
+         ]
+        },
+        {
+         "titre": "Une marge pionnière et convoitée : la mer",
+         "exemples": [
+          "e-pa-nauru-mines",
+          "e-pa-kiribati-peche"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "croquis": [
+    {
+     "titre": "Le rôle de l'État face à la marge",
+     "echelle": "Schéma de synthèse",
+     "legende": [
+      {
+       "partie": "1. L'État met en marge",
+       "items": [
+        "Front de guerre",
+        "Statut particulier",
+        "Retrait des services"
+       ]
+      },
+      {
+       "partie": "2. L'État réintègre",
+       "items": [
+        "Aménagement",
+        "Délégation à une région"
+       ]
+      },
+      {
+       "partie": "3. La marge répond",
+       "items": [
+        "Sécession",
+        "Innovation, marge pionnière"
+       ]
+      }
+     ],
+     "conseil": "Schéma fléché autour d'un centre. Ajouter un exemple situé sur chaque flèche."
+    }
+   ],
+   "auteurs": [
+    "a-depraz",
+    "a-levy",
+    "a-foucher"
+   ]
+  }
+ },
+ {
+  "id": "s-et-frontieres",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "L'État et ses frontières",
+  "pourquoi": "Le programme parle de frontières linéaires, réticulaires ou immatérielles.",
+  "termes": [
+   "Ses : l'État possède-t-il ses frontières, ou les partage-t-il ?",
+   "Frontières : ligne, réseau de points, dispositif numérique",
+   "Échelles : de la maison de Baarle à l'externalisation de l'asile"
+  ],
+  "piege": "Faire un sujet sur les frontières en oubliant l'État. « Les effets-frontières sur les territoires » est tombé en 2022.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-et-territoire",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "L'État a-t-il besoin d'un territoire ?",
+  "pourquoi": "Le programme dit l'État « indissociable » de son territoire, tout en étudiant ses prolongements au-dehors.",
+  "termes": [
+   "Besoin : condition d'existence, ou simple support ?",
+   "Territoire : terres, mer, réseau, espace numérique",
+   "Cas limite : Tuvalu"
+  ],
+  "piege": "Répondre en juriste sans montrer d'espace.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-et-citoyens",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "L'État dans la vie quotidienne",
+  "pourquoi": "Le programme demande de lire l'État jusque dans les « socles culturels et intimes ».",
+  "termes": [
+   "Vie quotidienne : gestes, papiers, guichets, école, soin",
+   "Dans : l'État est-il présent, pesant, attendu, absent ?",
+   "Échelle : partir du quartier, sans s'y enfermer"
+  ],
+  "piege": "Rester à grande échelle sans relier aux politiques nationales.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-et-environnement",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "L'État face aux enjeux environnementaux",
+  "pourquoi": "Le programme cite les États condamnés pour carence climatique.",
+  "termes": [
+   "Face à : responsable, garant, victime ou recours ?",
+   "Enjeux : conflits, normes, ressources",
+   "Emboîter : tribunal national, Union européenne, accords mondiaux"
+  ],
+  "piege": "Traiter l'environnement et oublier l'État comme objet.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "s-et-iles",
+  "epreuve": "composition",
+  "nature": "propose",
+  "intitule": "États et îles",
+  "pourquoi": "Croise les deux questions du programme et invite au Pacifique, sans s'y réduire.",
+  "termes": [
+   "États, au pluriel : insulaires, archipélagiques, ou possédant des îles",
+   "Îles : support, ressource, avant-poste",
+   "Et : l'insularité change-t-elle la nature de l'État ?"
+  ],
+  "piege": "Se limiter au Pacifique, ou réciter l'insularité comme un handicap.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]

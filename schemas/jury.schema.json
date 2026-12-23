@@ -35,7 +35,11 @@
           "exemples",
           "croquis",
           "conclusion",
-          "redaction"
+          "redaction",
+          "corpus",
+          "reponse",
+          "organisation",
+          "graphique"
         ]
       },
       "critere": {

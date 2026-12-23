@@ -10,7 +10,7 @@ export function duels() {
   const faits = lister('duel');
   return h('div', { class: 'page' }, h('header', { class: 'titre' }, h('h1', {}, 'Duels'),
     h('p', {}, 'Face à une question, choisissez deux auteurs en tension et justifiez votre choix. Le jury refuse les noms accumulés : chacun doit servir l\'argument.')),
-    h('ul', { class: 'liste' }, contenu.duels.map(d => { const n = faits.filter(f => f.duelId === d.id).length; return h('li', {}, h('a', { href: `#/duels/${d.id}` }, h('strong', {}, d.sujet), h('span', { class: 'discret' }, n ? `Travaillé ${n} fois` : 'Pas encore travaillé'))); })));
+    contenu.questions.map(q => h('section', {}, h('h2', {}, q.titre), h('ul', { class: 'liste' }, contenu.duels.filter(d => d.questionId === q.id).map(d => { const n = faits.filter(f => f.duelId === d.id).length; return h('li', {}, h('a', { href: `#/duels/${d.id}` }, h('strong', {}, d.sujet), h('span', { class: 'discret' }, n ? `Travaillé ${n} fois` : 'Pas encore travaillé'))); })))));
 }
 
 export function duel(id) {

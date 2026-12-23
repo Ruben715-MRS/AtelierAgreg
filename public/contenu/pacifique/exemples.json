@@ -1,0 +1,724 @@
+[
+ {
+  "id": "e-pa-wallis-futuna",
+  "titre": "Un territoire qui se vide vers un autre",
+  "lieu": "Wallis-et-Futuna",
+  "horsFrance": false,
+  "echelles": [
+   "local",
+   "regional",
+   "national"
+  ],
+  "question": "Quel territoire a perdu un quart de sa population en vingt ans, et pourquoi ?",
+  "attendus": [
+   "11 151 habitants en 2023",
+   "25,4 % de moins qu'en 2003",
+   "Départ des jeunes et baisse des naissances",
+   "Trois circonscriptions, trois royaumes"
+  ],
+  "faits": "Entre 2003 et 2023, Wallis-et-Futuna perd 25,4 % de ses habitants : 19,7 % à Wallis, 37,1 % à Futuna. L'émigration des jeunes et la baisse de la natalité l'expliquent. Le jury rappelle que plus de la moitié des Wallisiens et Futuniens vivent en Nouvelle-Calédonie.",
+  "usage": "Montrer une migration à l'intérieur du Pacifique, entre territoires français, et l'écart entre îles d'un même archipel.",
+  "limite": "Distinguer les habitants du territoire et la communauté wallisienne et futunienne, bien plus large.",
+  "themes": [
+   "population",
+   "mobilités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "insee-2021"
+   },
+   {
+    "id": "r26",
+    "page": 18
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-tuvalu",
+  "titre": "Partir en gardant un pays",
+  "lieu": "Tuvalu et Australie",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "regional",
+   "monde"
+  ],
+  "question": "Que prévoit l'Union Falepili pour les habitants de Tuvalu ?",
+  "attendus": [
+   "Jusqu'à 280 personnes par an",
+   "Vivre, travailler ou étudier en Australie",
+   "En vigueur le 28 août 2024",
+   "Rester possible, partir choisi"
+  ],
+  "faits": "L'accord entre en vigueur le 28 août 2024. Il ouvre à 280 citoyens de Tuvalu par an, au plus, la possibilité de vivre, de travailler ou d'étudier en Australie. Les deux gouvernements disent vouloir aussi que les habitants puissent rester chez eux.",
+  "usage": "Nuancer le « réfugié climatique » : une mobilité négociée, contre un engagement de sécurité.",
+  "limite": "Le rapport 2026 parle de « relocalisation de la population » : le texte officiel parle d'une mobilité choisie et plafonnée.",
+  "themes": [
+   "climat",
+   "mobilités",
+   "géopolitique"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "pm-falepili"
+   },
+   {
+    "id": "r26",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-tuvalu-kofe",
+  "titre": "Mettre en scène sa vulnérabilité pour peser",
+  "lieu": "Tuvalu",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "monde"
+  ],
+  "question": "Quelle image Tuvalu a-t-il diffusée pour la COP26 ?",
+  "attendus": [
+   "Simon Kofe, ministre des Affaires étrangères",
+   "Discours filmé dans l'eau, novembre 2021",
+   "Diplomatie climatique"
+  ],
+  "faits": "Pour la conférence de Glasgow (COP26, 2021), le ministre des Affaires étrangères de Tuvalu enregistre la fin de son discours debout dans l'eau, là où se trouvait autrefois la terre ferme. Les images circulent dans le monde entier.",
+  "usage": "Montrer un petit État qui agit par les images : la vulnérabilité devient une ressource diplomatique.",
+  "limite": "Le rapport 2026 date ce discours de 2022 : il s'agit de la COP26, en novembre 2021.",
+  "themes": [
+   "climat",
+   "représentations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sbs-kofe"
+   },
+   {
+    "id": "r26",
+    "page": 20
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-vunidogoloa",
+  "titre": "Déplacer un village de deux kilomètres",
+  "lieu": "Vunidogoloa, Vanua Levu, Fidji",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Quel village fidjien a été relocalisé en 2014 ?",
+  "attendus": [
+   "Vunidogoloa, début 2014",
+   "Inondations et eau salée dans les jardins",
+   "Digue insuffisante",
+   "Sur les terres coutumières de la communauté"
+  ],
+  "faits": "Vunidogoloa, 26 maisons au bord de la mer, était régulièrement inondé et ses jardins salés. Après l'échec d'une digue, le village est déplacé début 2014 sur ses propres terres coutumières. L'État prend en charge le terrassement, les habitants fournissent du bois.",
+  "usage": "Montrer une relocalisation à grande échelle, avec la question du foncier au centre.",
+  "limite": "L'étude s'appuie sur des responsables, pas sur les habitants : ses auteures le disent.",
+  "themes": [
+   "climat",
+   "foncier"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mcnamara-2015"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-kiribati-fidji",
+  "titre": "La terre achetée n'était pas vide",
+  "lieu": "Natoavatu, Vanua Levu, Fidji",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national",
+   "regional"
+  ],
+  "question": "Que révèle l'achat par Kiribati d'un domaine à Fidji ?",
+  "attendus": [
+   "Domaine de Natoavatu, 2014",
+   "Environ 2 210 hectares, 8,77 millions de dollars",
+   "Village de Naviavia, environ 500 habitants",
+   "Pente, mangrove, pêche réservée"
+  ],
+  "faits": "En 2014, Kiribati achète un domaine à Fidji. Son président évoque tour à tour un refuge, une réserve alimentaire, un placement. Le domaine abrite pourtant le village de Naviavia, où vivent des descendants de Salomonais déportés, et ses terres se prêtent mal à une installation massive.",
+  "usage": "Corriger le récit d'un peuple qui déménage : entre deux îles, il y a des habitants, des droits fonciers et une mémoire.",
+  "limite": "Le rapport 2026 parle d'une « relocalisation prévue » : l'achat ne crée aucun droit d'installation collective.",
+  "themes": [
+   "climat",
+   "foncier",
+   "mémoire"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "devpolicy-kiribati"
+   },
+   {
+    "id": "rnz-kiribati-2014"
+   },
+   {
+    "id": "r26",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-kiribati-peche",
+  "titre": "Vivre de la mer que d'autres pêchent",
+  "lieu": "Kiribati",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "regional",
+   "monde"
+  ],
+  "question": "D'où vient l'essentiel des recettes de l'État à Kiribati ?",
+  "attendus": [
+   "Licences de pêche vendues à des navires étrangers",
+   "Plus de 70 % des recettes entre 2018 et 2022",
+   "Accord de Nauru : jours de pêche"
+  ],
+  "faits": "Entre 2018 et 2022, les licences de pêche ont fourni plus de 70 % des recettes de l'État. Kiribati appartient aux Parties à l'accord de Nauru, huit États qui limitent et répartissent des jours de pêche au thon : 44 033 jours pour 2021.",
+  "usage": "Montrer la mer comme ressource et la coopération comme moyen de peser face à des flottes puissantes.",
+  "limite": "Une rente dépendante des thons, qui se déplacent avec le climat, et des prix.",
+  "themes": [
+   "ressources",
+   "mer"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "kiribati-finances"
+   },
+   {
+    "id": "pna-vds"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-ebeye",
+  "titre": "Une base, une île dortoir",
+  "lieu": "Ebeye, atoll de Kwajalein, îles Marshall",
+  "horsFrance": true,
+  "echelles": [
+   "quartier",
+   "local",
+   "monde"
+  ],
+  "question": "Quel exemple relie une base mondiale à un quartier surpeuplé ?",
+  "attendus": [
+   "Ebeye, 31 hectares, plus de 10 000 habitants (estimation de 2010)",
+   "Un millier de travailleurs pour la base des États-Unis",
+   "Kwajalein, utilisée par SpaceX dès 2006"
+  ],
+  "faits": "À cinq kilomètres de la base américaine de Kwajalein, Ebeye concentre selon une estimation de 2010 plus de 10 000 habitants sur 31 hectares, dont un millier travaillent à la base. L'atoll sert aussi aux essais spatiaux, avec SpaceX à partir de 2006.",
+  "usage": "Emboîter les échelles : la puissance mondiale produit une ségrégation à l'échelle d'un atoll.",
+  "limite": "Donnée ancienne : les recensements donnent des chiffres plus bas. Toujours la dater.",
+  "themes": [
+   "géopolitique",
+   "ville",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "rnz-ebeye"
+   },
+   {
+    "id": "r26",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-bikini",
+  "titre": "Un « bien de l'humanité » imposé aux habitants",
+  "lieu": "Bikini et Enewetak, îles Marshall",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national",
+   "monde"
+  ],
+  "question": "Combien d'essais nucléaires les États-Unis ont-ils menés aux îles Marshall ?",
+  "attendus": [
+   "67 essais, de 1946 à 1958",
+   "23 à Bikini, 44 près d'Enewetak",
+   "167 habitants de Bikini déplacés"
+  ],
+  "faits": "En 1946, les 167 habitants de Bikini sont priés de quitter leur atoll « pour le bien de l'humanité ». Les États-Unis mènent 67 essais nucléaires dans l'archipel entre 1946 et 1958.",
+  "usage": "Montrer comment l'idée d'un espace vide autorise une violence bien située.",
+  "limite": "La France et le Royaume-Uni ont aussi mené des essais dans le Pacifique : comparer, sans mélanger les chiffres.",
+  "themes": [
+   "géopolitique",
+   "environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ahf-marshall"
+   },
+   {
+    "id": "r26",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-tonga-cable",
+  "titre": "Un archipel débranché",
+  "lieu": "Tonga",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "regional"
+  ],
+  "question": "Quel évènement montre la dépendance des îles à un seul câble ?",
+  "attendus": [
+   "Éruption du 15 janvier 2022",
+   "Câble vers Fidji rompu en plusieurs endroits",
+   "Rétabli le 22 février 2022",
+   "Satellite pour le téléphone"
+  ],
+  "faits": "L'éruption du Hunga Tonga-Hunga Ha'apai rompt en plusieurs endroits le câble qui relie Tonga à Fidji. Le téléphone repasse par satellite, mais le haut débit attend le navire réparateur, plus de cinq semaines.",
+  "usage": "Relier risque naturel et réseaux : l'isolement est aussi une question d'infrastructure.",
+  "limite": "Cas extrême ; la redondance par satellite progresse.",
+  "themes": [
+   "risques",
+   "réseaux"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "itnews-tonga"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-salomon",
+  "titre": "Changer de partenaire de sécurité",
+  "lieu": "Honiara, îles Salomon",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "regional",
+   "monde"
+  ],
+  "question": "Comment les îles Salomon ont-elles arbitré entre la Chine et l'Australie de 2022 à 2026 ?",
+  "attendus": [
+   "Accord de sécurité avec la Chine, avril 2022",
+   "Nouveau Premier ministre en mai 2026",
+   "Traité avec l'Australie, 25 novembre 2026",
+   "Refus de toute base étrangère"
+  ],
+  "faits": "En avril 2022, les îles Salomon signent un accord de sécurité avec la Chine. Le 25 novembre 2026, elles en signent un avec l'Australie, qui devient leur partenaire privilégié, et s'engagent à refuser toute base étrangère. La presse australienne annonce l'abandon de l'accord chinois.",
+  "usage": "Montrer qu'un État insulaire arbitre entre les puissances et que ses choix changent avec ses gouvernements.",
+  "limite": "Très récent. Le Premier ministre n'a pas commenté publiquement la fin de l'accord avec la Chine : écrire « selon la presse ».",
+  "themes": [
+   "géopolitique"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "aj-salomon-2022"
+   },
+   {
+    "id": "cnn-salomon-2026"
+   },
+   {
+    "id": "abc-salomon-2026"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-cook",
+  "titre": "Jusqu'où va la libre association ?",
+  "lieu": "Îles Cook",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "regional"
+  ],
+  "question": "Quelle crise a opposé les îles Cook et la Nouvelle-Zélande en 2025 ?",
+  "attendus": [
+   "Accords avec la Chine, février 2025",
+   "Aide néo-zélandaise suspendue",
+   "Déclaration de défense, avril 2026"
+  ],
+  "faits": "En février 2025, les îles Cook signent des accords avec la Chine, notamment sur les fonds marins. La Nouvelle-Zélande dénonce un défaut de consultation et suspend des millions de dollars d'aide. Une déclaration de défense et de sécurité clôt la crise en avril 2026.",
+  "usage": "Montrer que la souveraineté se négocie : statut, citoyenneté, budget, partenaires.",
+  "limite": "Article d'agence : les montants varient selon les sources, ne pas en donner.",
+  "themes": [
+   "statuts",
+   "géopolitique"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "manila-cook-2026"
+   },
+   {
+    "id": "mfat-cook"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-nauru-mines",
+  "titre": "Les grands fonds, rente ou menace",
+  "lieu": "Nauru et zone de Clarion-Clipperton",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quel petit État parraine un projet minier en haute mer ?",
+  "attendus": [
+   "Nauru, avec The Metals Company, depuis 2011",
+   "Zone de Clarion-Clipperton, entre Hawaï, Kiribati et le Mexique",
+   "Contrat d'exploration prolongé en juillet 2026",
+   "Pas de règlement d'exploitation"
+  ],
+  "faits": "Depuis 2011, Nauru parraine l'exploration de nodules dans la zone de Clarion-Clipperton. En juillet 2026, l'Autorité internationale prolonge le contrat, les États précisant que ce n'est pas un signe d'approbation, et ne parvient pas à adopter de règlement d'exploitation.",
+  "usage": "Montrer un désaccord entre États insulaires : ils ne forment pas un bloc écologiste.",
+  "limite": "Sources proches des opposants à l'exploitation. Dossier mouvant.",
+  "themes": [
+   "ressources",
+   "mer",
+   "environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "rnz-nauru-2025"
+   },
+   {
+    "id": "pina-2026"
+   },
+   {
+    "id": "aifm-nodules"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-nouvelle-caledonie",
+  "titre": "Une décolonisation sans issue arrêtée",
+  "lieu": "Nouvelle-Calédonie",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Où en est l'avenir institutionnel de la Nouvelle-Calédonie fin 2026 ?",
+  "attendus": [
+   "Violences de mai 2024",
+   "Accord de Bougival, 12 juillet 2025",
+   "Révision rejetée à l'Assemblée, 2 avril 2026",
+   "Élections provinciales, 28 juin 2026",
+   "Aucune majorité seule au Congrès"
+  ],
+  "faits": "Après les violences de mai 2024, l'accord de Bougival prévoit un État de la Nouvelle-Calédonie. Il exige une révision de la Constitution : adoptée par le Sénat le 24 février 2026, elle est rejetée à l'Assemblée nationale le 2 avril (190 voix contre 107). Les élections provinciales se tiennent le 28 juin 2026 : 26 sièges pour les indépendantistes, 24 pour la liste d'union loyaliste, sur 54.",
+  "usage": "Un cas de souveraineté partagée, à toutes les échelles : Nouméa, provinces, Paris, Pacifique.",
+  "limite": "Dossier à relire en janvier 2027. Ne pas présenter l'accord de Bougival comme appliqué.",
+  "themes": [
+   "statuts",
+   "conflits"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "la1ere-2026"
+   },
+   {
+    "id": "senat-nc-2026"
+   },
+   {
+    "id": "lcp-nc-2026"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-bougainville",
+  "titre": "Voter l'indépendance ne suffit pas",
+  "lieu": "Bougainville, Papouasie-Nouvelle-Guinée",
+  "horsFrance": true,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Que s'est-il passé pour Bougainville entre 2019 et 2026 ?",
+  "attendus": [
+   "Référendum de 2019 : 97,7 % pour l'indépendance",
+   "Accord de paix de 2001",
+   "Ratification refusée le 2 décembre 2026, 81 voix contre 25"
+  ],
+  "faits": "Après une guerre civile, l'accord de paix de 2001 prévoit un référendum. En 2019, 97,7 % des votants choisissent l'indépendance. Le 2 décembre 2026, le Parlement papou refuse la ratification par 81 voix contre 25. Le président de Bougainville dit que ce vote n'est pas la réponse finale.",
+  "usage": "Montrer un État-scission en suspens : légitimité du vote, pouvoir du Parlement.",
+  "limite": "Le rapport 2026 écrit « actée pour 2027 » : l'évènement est postérieur. Suivre l'actualité jusqu'à l'écrit.",
+  "themes": [
+   "statuts",
+   "conflits"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "rnz-bougainville"
+   },
+   {
+    "id": "r26",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-palaos",
+  "titre": "Un tampon sur le passeport",
+  "lieu": "Palaos",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Qu'est-ce que le Palau Pledge ?",
+  "attendus": [
+   "Engagement écologique tamponné sur le passeport",
+   "Depuis décembre 2017",
+   "Adressé aux enfants de Palaos",
+   "Premier dispositif de ce type"
+  ],
+  "faits": "Depuis décembre 2017, chaque visiteur de Palaos signe sur son passeport un engagement envers les enfants du pays à protéger l'île. Le président se dit alors à la tête d'un « grand État océanique ».",
+  "usage": "Montrer un petit État qui fixe ses règles au tourisme mondial, avec un outil de frontière.",
+  "limite": "Un engagement symbolique : son effet réel sur les milieux n'est pas démontré ici. Autre dépendance : le tourisme chinois, réduit par Pékin.",
+  "themes": [
+   "tourisme",
+   "environnement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "e360-palau"
+   },
+   {
+    "id": "r26",
+    "page": 19
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-rapa-nui",
+  "titre": "Limiter les séjours pour protéger l'île",
+  "lieu": "Rapa Nui (île de Pâques), Chili",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Quelle mesure le Chili prend-il en 2018 à Rapa Nui ?",
+  "attendus": [
+   "Séjour touristique ramené de 90 à 30 jours",
+   "7 750 habitants en 2017",
+   "Annexion par le Chili en 1888"
+  ],
+  "faits": "À 3 500 kilomètres du Chili continental, l'île compte 7 750 habitants en 2017, près du double de quelques décennies plus tôt. En août 2018, la durée de séjour des touristes et des Chiliens non rapanui passe de 90 à 30 jours.",
+  "usage": "Relier tourisme, migration depuis le continent et revendication autochtone.",
+  "limite": "Chiffres de 2017 et 2018 : chercher le recensement chilien le plus récent.",
+  "themes": [
+   "tourisme",
+   "autochtonie"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "afp-rapanui-2018"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-tonga-remises",
+  "titre": "L'archipel vit aussi ailleurs",
+  "lieu": "Tonga",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "regional",
+   "monde"
+  ],
+  "question": "Quel pays dépendait le plus au monde des envois de fonds en 2023 ?",
+  "attendus": [
+   "Tonga",
+   "41 % du produit intérieur brut",
+   "Diasporas"
+  ],
+  "faits": "En 2023, les envois de fonds représentent 41 % du produit intérieur brut de Tonga, la part la plus élevée du monde selon la Banque mondiale.",
+  "usage": "Illustrer le M et le R de MIRAB par un chiffre récent, et l'espace de vie transnational des familles.",
+  "limite": "Part du produit intérieur brut, pas montant total. Le classement change d'une année à l'autre.",
+  "themes": [
+   "mobilités",
+   "économie"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "bm-remises-2024"
+   },
+   {
+    "id": "r26",
+    "page": 18
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-strategie-2050",
+  "titre": "Dire « continent bleu »",
+  "lieu": "Forum des îles du Pacifique",
+  "horsFrance": true,
+  "echelles": [
+   "regional",
+   "monde"
+  ],
+  "question": "Quel nom le Forum se donne-t-il dans sa stratégie 2050 ?",
+  "attendus": [
+   "« Blue Pacific Continent »",
+   "Près de 20 % de la surface de la Terre",
+   "« Large oceanic countries »"
+  ],
+  "faits": "Dans sa stratégie 2050, le Forum parle d'un « continent bleu du Pacifique » et de grands pays océaniques, gardiens de près de 20 % de la surface de la Terre.",
+  "usage": "Montrer la portée politique du renversement de Hau'ofa : une représentation devient une stratégie.",
+  "limite": "Document programmatique : il affirme une unité que les choix des États démentent parfois.",
+  "themes": [
+   "représentations",
+   "régionalisme"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "fip-2050"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-cij",
+  "titre": "Porter le climat devant la justice mondiale",
+  "lieu": "Vanuatu et La Haye",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quelle décision internationale illustre la diplomatie climatique océanienne ?",
+  "attendus": [
+   "Avis de la Cour internationale de justice, 23 juillet 2025",
+   "Vanuatu très présent dans la procédure",
+   "Obligations des États en matière climatique"
+  ],
+  "faits": "Le 23 juillet 2025, la Cour internationale de justice rend un avis sur les obligations des États en matière de changement climatique. Vanuatu et le Groupe fer de lance mélanésien figurent parmi les participants à la procédure.",
+  "usage": "Montrer de petits États qui changent d'échelle en saisissant le droit international.",
+  "limite": "C'est un avis consultatif, pas une condamnation. Contenu à lire avant d'en citer le détail.",
+  "themes": [
+   "climat",
+   "géopolitique"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "cij-climat"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-villes-fragmentees",
+  "titre": "Des capitales insulaires fragmentées",
+  "lieu": "Port-Moresby, Nouméa, Papeete",
+  "horsFrance": false,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "À quelle échelle montrer les inégalités dans le Pacifique insulaire ?",
+  "attendus": [
+   "Port-Moresby, Nouméa, Papeete",
+   "Échelle infra-urbaine",
+   "Suggestion du corrigé 2026"
+  ],
+  "faits": "Le corrigé 2026 suggère de descendre à l'échelle infra-urbaine pour montrer de fortes inégalités et une fragmentation à Port-Moresby, Nouméa ou Papeete.",
+  "usage": "Sortir de l'image de l'île rurale et du seul échelon national.",
+  "limite": "Exemple de cadrage : il faut y ajouter un quartier précis et une source. C'est une lacune à combler.",
+  "themes": [
+   "ville",
+   "inégalités"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 20
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-pa-taiwan-allies",
+  "titre": "Trois alliés qui comptent",
+  "lieu": "Palaos, îles Marshall, Tuvalu",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "regional",
+   "monde"
+  ],
+  "question": "Quels États du Pacifique reconnaissent encore Taïwan ?",
+  "attendus": [
+   "Palaos, îles Marshall, Tuvalu",
+   "12 alliés dans le monde en 2026",
+   "Sanction touristique contre Palaos"
+  ],
+  "faits": "En 2026, 12 États entretiennent des relations diplomatiques avec Taïwan. Vos cartes et la presse y rangent trois États du Pacifique : Palaos, les îles Marshall et Tuvalu. Le jury rappelle que Palaos l'a payé d'une chute du tourisme chinois.",
+  "usage": "Montrer la valeur diplomatique d'un très petit État.",
+  "limite": "Le total est vérifié ; la liste des trois États vient de résumés de presse, à confirmer sur le site du ministère taïwanais.",
+  "themes": [
+   "géopolitique"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "amcham-2026"
+   },
+   {
+    "id": "r26",
+    "page": 19
+   },
+   {
+    "id": "notes-anki"
+   }
+  ],
+  "priorite": 1
+ }
+]

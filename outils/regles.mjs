@@ -28,6 +28,12 @@ export function controlerFiabilite(contenu) {
       }
     }
     for (const ref of references(x)) if (!ids.has(ref)) erreurs.push(`${ici} : renvoi inconnu « ${ref} »`);
+    if (type === 'dossiers') {
+      const numeros = new Set(x.documents.map(d => d.numero)), classes = new Set(x.groupes.flatMap(g => g.documents));
+      for (const n of [...classes, ...x.graphique.documents]) if (!numeros.has(n)) erreurs.push(`${ici} : document ${n} absent de la liste`);
+      for (const n of numeros) if (!classes.has(n)) erreurs.push(`${ici} : document ${n} sans groupe`);
+      if (x.questions.length !== 4 || !x.questions[x.graphique.remplace - 1]) erreurs.push(`${ici} : quatre questions, dont une remplacée par la production graphique`);
+    }
     if (type === 'duels') {
       for (const p of x.paires) for (const a of p.auteurs) {
         if (!x.auteurs.includes(a)) erreurs.push(`${ici} : ${a} n'est pas proposé au choix`);

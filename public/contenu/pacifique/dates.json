@@ -1,0 +1,166 @@
+[
+ {
+  "id": "d-pa-waitangi",
+  "date": "1840",
+  "fait": "Traité de Waitangi, Nouvelle-Zélande",
+  "question": "Quel repère ouvre la principale période de prise de possession des îles ?",
+  "attendus": [
+   "Traité de Waitangi, 1840",
+   "Jusqu'à la Première Guerre mondiale"
+  ],
+  "portee": "Le programme en fait le début de la principale période d'appropriation coloniale du Pacifique insulaire, après l'Australie en 1788.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-pa-1898",
+  "date": "1898",
+  "fait": "Les États-Unis annexent les Philippines ; Guam devient américaine",
+  "question": "Que se passe-t-il en 1898 dans le Pacifique ?",
+  "attendus": [
+   "Annexion des Philippines",
+   "Guam devient territoire des États-Unis"
+  ],
+  "portee": "Les États-Unis deviennent une puissance du Pacifique occidental. Guam reste aujourd'hui un point d'appui militaire.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   },
+   {
+    "id": "prog-2027",
+    "page": 14
+   },
+   {
+    "id": "doi-guam"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-pa-cps",
+  "date": "1947",
+  "fait": "Création de la Commission du Pacifique Sud, future CPS",
+  "question": "Qui fonde la Commission du Pacifique Sud en 1947 ?",
+  "attendus": [
+   "Six puissances administrantes",
+   "Accord de Canberra",
+   "Aujourd'hui, Communauté du Pacifique"
+  ],
+  "portee": "Le régionalisme commence comme une affaire de puissances coloniales, avant d'être repris par les États insulaires.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "cps-histoire"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-pa-samoa",
+  "date": "1962",
+  "fait": "Indépendance du Samoa",
+  "question": "Quel est le premier État insulaire indépendant de la région ?",
+  "attendus": [
+   "Samoa, 1962",
+   "Membre de plein droit de la CPS en 1965"
+  ],
+  "portee": "Début d'une vague d'indépendances que le programme situe des années 1960 aux années 1990.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "cps-histoire"
+   },
+   {
+    "id": "prog-2027",
+    "page": 13
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-pa-montego",
+  "date": "10 décembre 1982",
+  "fait": "Convention des Nations unies sur le droit de la mer",
+  "question": "Quand la convention de Montego Bay est-elle signée, puis en vigueur ?",
+  "attendus": [
+   "10 décembre 1982",
+   "16 novembre 1994"
+  ],
+  "portee": "Elle fait de la mer une ressource pour de petits États insulaires et recompose la carte politique du Pacifique.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "onu-cnudm"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-pa-hunga",
+  "date": "15 janvier 2022",
+  "fait": "Éruption du Hunga Tonga-Hunga Ha'apai",
+  "question": "Que révèle l'éruption du 15 janvier 2022 ?",
+  "attendus": [
+   "Câble sous-marin rompu",
+   "Haut débit rétabli après plus de cinq semaines",
+   "Dépendance aux réseaux"
+  ],
+  "portee": "Le risque naturel devient une crise de connexion.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "itnews-tonga"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-pa-provinciales",
+  "date": "28 juin 2026",
+  "fait": "Élections provinciales en Nouvelle-Calédonie",
+  "question": "Quel Congrès sort des élections provinciales du 28 juin 2026 ?",
+  "attendus": [
+   "26 sièges indépendantistes, 24 pour la liste loyaliste",
+   "54 sièges, majorité à 28",
+   "Aucune majorité seule"
+  ],
+  "portee": "Après les violences de 2024 et le rejet à l'Assemblée nationale, en avril 2026, du texte issu de Bougival, l'avenir institutionnel reste ouvert.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "la1ere-2026"
+   },
+   {
+    "id": "lcp-nc-2026"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "d-pa-bougainville",
+  "date": "2 décembre 2026",
+  "fait": "Le Parlement papou refuse de ratifier l'indépendance de Bougainville",
+  "question": "Que décide le Parlement de Papouasie-Nouvelle-Guinée le 2 décembre 2026 ?",
+  "attendus": [
+   "81 voix contre 25",
+   "Référendum de 2019 : 97,7 % pour l'indépendance",
+   "Ratification exigée aux trois quarts"
+  ],
+  "portee": "Un vote massif ne suffit pas à faire un État. Le rapport 2026 disait cette indépendance « actée pour 2027 » : l'actualité l'a démenti.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "rnz-bougainville"
+   }
+  ],
+  "priorite": 1
+ }
+]

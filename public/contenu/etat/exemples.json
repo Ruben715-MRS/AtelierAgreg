@@ -1,0 +1,520 @@
+[
+ {
+  "id": "e-et-karabakh",
+  "titre": "Un quasi-État qui disparaît",
+  "lieu": "Haut-Karabakh, Azerbaïdjan",
+  "horsFrance": true,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Quel exemple récent montre qu'un quasi-État peut cesser d'exister ?",
+  "attendus": [
+   "Haut-Karabakh",
+   "Décret de septembre 2023, effet au 1er janvier 2024",
+   "Plus de la moitié des 120 000 Arméniens déjà partis à la date du décret"
+  ],
+  "faits": "Après une opération militaire de l'Azerbaïdjan en septembre 2023, le président séparatiste signe un décret qui dissout toutes les institutions au 1er janvier 2024. À cette date du décret, plus de la moitié des 120 000 habitants arméniens ont déjà fui vers l'Arménie.",
+  "usage": "Montrer que des fonctions étatiques ne suffisent pas : sans reconnaissance, l'État de fait est réversible.",
+  "limite": "Article de presse daté du décret : le nombre final de départs demande une autre source.",
+  "themes": [
+   "quasi-État",
+   "frontières"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "aj-karabakh"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-somaliland",
+  "titre": "Fonctionner sans être reconnu",
+  "lieu": "Somaliland, Corne de l'Afrique",
+  "horsFrance": true,
+  "echelles": [
+   "regional",
+   "national",
+   "monde"
+  ],
+  "question": "Quel territoire a fonctionné plus de trente ans sans reconnaissance internationale ?",
+  "attendus": [
+   "Somaliland",
+   "Indépendance proclamée en 1991",
+   "Première reconnaissance : Israël, 26 décembre 2025",
+   "Refus de la Somalie"
+  ],
+  "faits": "Le Somaliland proclame son indépendance de la Somalie en 1991. Aucun État membre de l'ONU ne le reconnaît avant Israël, le 26 décembre 2025. La Somalie y voit une atteinte à sa souveraineté.",
+  "usage": "Opposer contrôle effectif et reconnaissance ; montrer la reconnaissance comme instrument géopolitique.",
+  "limite": "Situation mouvante : vérifier qu'aucune autre reconnaissance n'est intervenue avant l'écrit.",
+  "themes": [
+   "quasi-État",
+   "reconnaissance"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "aj-somaliland"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-taiwan",
+  "titre": "Un État complet, peu reconnu",
+  "lieu": "Taïwan",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quel cas possède tous les attributs d'un État mais très peu de reconnaissances ?",
+  "attendus": [
+   "Taïwan",
+   "Une douzaine d'États",
+   "Dont trois dans le Pacifique : Palaos, îles Marshall, Tuvalu"
+  ],
+  "faits": "Taïwan possède l'intégralité des attributs étatiques classiques, mais seule une douzaine d'États la reconnaît (12 en avril 2026, contre plus de 20 dix ans plus tôt).",
+  "usage": "Discuter la définition de l'État : la reconnaissance fait-elle l'État, ou le constate-t-elle ?",
+  "limite": "Le nombre d'alliés change : au 18 décembre 2026, un rapprochement avec le Honduras était discuté sans rétablissement annoncé.",
+  "themes": [
+   "reconnaissance",
+   "puissance"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   },
+   {
+    "id": "amcham-2026"
+   },
+   {
+    "id": "taipei-times-2026"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-bonn-berlin",
+  "titre": "Une capitale qui ne se déplace pas d'un bloc",
+  "lieu": "Bonn et Berlin, Allemagne",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Que reste-t-il à Bonn après le transfert de la capitale allemande ?",
+  "attendus": [
+   "Décision du Bundestag, juin 1991",
+   "Six ministères ont gardé leur siège à Bonn",
+   "Tous ont des bureaux dans les deux villes"
+  ],
+  "faits": "En juin 1991, le Bundestag choisit Berlin comme siège du parlement et du gouvernement. Six ministères fédéraux gardent leur siège principal à Bonn, qui porte le titre de ville fédérale.",
+  "usage": "Montrer que la capitale est un ensemble de fonctions séparables, et que le fédéralisme négocie sa géographie.",
+  "limite": "La part de Berlin augmente : ne pas présenter le partage comme figé.",
+  "themes": [
+   "capitales",
+   "lieux du pouvoir"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "allemagne-gouv"
+   },
+   {
+    "id": "prog-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-nusantara",
+  "titre": "Une capitale nouvelle, encore suspendue à une décision",
+  "lieu": "Nusantara, Bornéo, Indonésie",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national"
+  ],
+  "question": "Où en est le transfert de la capitale indonésienne fin 2026 ?",
+  "attendus": [
+   "Bâtiments de l'exécutif achevés",
+   "Fonctionnement visé en 2028",
+   "Transfert officiel soumis à une décision du président"
+  ],
+  "faits": "En décembre 2026, une commission du Parlement indonésien annonce que la nouvelle capitale devrait être prête à fonctionner en 2028. Le déplacement officiel dépend encore d'une décision présidentielle.",
+  "usage": "Illustrer la volonté « quasiment performative » du pouvoir : construire le lieu pour faire exister le projet national.",
+  "limite": "Source officielle, donc optimiste. Ne pas écrire que Nusantara est déjà la capitale.",
+  "themes": [
+   "capitales",
+   "aménagement"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "star-nusantara"
+   },
+   {
+    "id": "prog-2027",
+    "page": 6
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-tuas",
+  "titre": "Un État stratège construit son port",
+  "lieu": "Tuas, Singapour",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "national",
+   "monde"
+  ],
+  "question": "Quel port montre un État stratège à l'œuvre ?",
+  "attendus": [
+   "Tuas, ouvert le 1er septembre 2022",
+   "1 337 hectares",
+   "65 millions d'EVP visés dans les années 2040",
+   "Quatre phases, terrains gagnés sur la mer"
+  ],
+  "faits": "L'autorité maritime de Singapour regroupe à Tuas les terminaux de la cité-État. Le port, ouvert en 2022, doit atteindre 65 millions de conteneurs EVP par an dans les années 2040, contre 37,5 millions traités en 2021, sur 1 337 hectares en partie gagnés sur la mer.",
+  "usage": "Relier l'échelle du terre-plein à celle de la mondialisation : l'État produit du sol pour rester un nœud mondial.",
+  "limite": "Chiffres de projet, donnés par l'autorité elle-même.",
+  "themes": [
+   "État stratège",
+   "mondialisation"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "mpa-tuas"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-jebel-ali",
+  "titre": "Une dérogation tracée par l'État",
+  "lieu": "Zone franche de Jebel Ali, Dubaï",
+  "horsFrance": true,
+  "echelles": [
+   "local",
+   "monde"
+  ],
+  "question": "Quel exemple montre qu'une zone franche est un acte d'État ?",
+  "attendus": [
+   "Jebel Ali, 1985",
+   "Créée par décret du souverain de Dubaï",
+   "19 entreprises en 1985, plus de 11 000 aujourd'hui"
+  ],
+  "faits": "La zone franche de Jebel Ali naît en 1985 d'un décret du souverain de Dubaï, à côté du port. Elle passe de 19 entreprises à plus de 11 000, selon son exploitant.",
+  "usage": "Illustrer la phrase du programme : la dérégulation est un repositionnement de l'État, pas sa disparition.",
+  "limite": "Chiffres de communication de l'exploitant. Dubaï est un émirat d'une fédération, pas un État souverain.",
+  "themes": [
+   "État stratège",
+   "mondialisation"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "jafza"
+   },
+   {
+    "id": "prog-2027",
+    "page": 8
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-estonie",
+  "titre": "Un lien administratif sans territoire",
+  "lieu": "Estonie",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quel programme permet d'être administré en partie par un État où l'on ne vit pas ?",
+  "attendus": [
+   "e-Residency, Estonie, 2014",
+   "Identité numérique pour des non-résidents",
+   "Plus de 180 pays"
+  ],
+  "faits": "Depuis 2014, l'Estonie propose à des étrangers une résidence électronique qui leur permet notamment de créer une entreprise. Le programme annonce des participants venus de plus de 180 pays.",
+  "usage": "Discuter l'État hors de ses frontières et la citoyenneté recomposée.",
+  "limite": "Ce n'est ni une citoyenneté ni un droit de séjour. Source : le programme lui-même.",
+  "themes": [
+   "citoyenneté",
+   "numérique"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "e-residency"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-et-urgenda",
+  "titre": "L'État jugé par ses citoyens",
+  "lieu": "La Haye, Pays-Bas",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quelle affaire a ouvert la voie aux condamnations climatiques d'États ?",
+  "attendus": [
+   "Urgenda, 886 citoyens",
+   "Première décision le 24 juin 2015",
+   "Confirmée par la Cour suprême le 20 décembre 2019",
+   "Au moins 25 % de baisse d'ici 2020, par rapport à 1990"
+  ],
+  "faits": "Le 24 juin 2015, un tribunal de La Haye ordonne à l'État néerlandais de réduire ses émissions d'au moins 25 % d'ici la fin de 2020 par rapport à 1990. La Cour suprême confirme le 20 décembre 2019.",
+  "usage": "Montrer la légitimité de l'État discutée par l'entrée environnementale, et un modèle juridique qui circule entre pays.",
+  "limite": "Récit de l'association requérante : les faits sont exacts, le ton est militant.",
+  "themes": [
+   "environnement",
+   "légitimité"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "urgenda"
+   },
+   {
+    "id": "prog-2027",
+    "page": 7
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-affaire-siecle",
+  "titre": "L'Affaire du Siècle",
+  "lieu": "Paris, France",
+  "horsFrance": false,
+  "echelles": [
+   "national"
+  ],
+  "question": "Que juge le tribunal administratif de Paris le 3 février 2021 ?",
+  "attendus": [
+   "Une carence partielle de l'État",
+   "Un préjudice écologique",
+   "Quatre associations requérantes"
+  ],
+  "faits": "Le 3 février 2021, le tribunal administratif de Paris reconnaît un préjudice écologique lié au changement climatique. Il juge que la carence partielle de l'État à respecter ses propres objectifs engage sa responsabilité.",
+  "usage": "Relier la demande d'État et la défiance envers lui.",
+  "limite": "L'État est jugé sur les objectifs qu'il s'est lui-même fixés, pas sur le climat en général.",
+  "themes": [
+   "environnement",
+   "légitimité"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "ta-paris-2021"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-rwanda",
+  "titre": "Déplacer la frontière hors du territoire, puis renoncer",
+  "lieu": "Royaume-Uni et Rwanda",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quelle loi britannique visait à traiter l'asile hors du territoire, et qu'est-elle devenue ?",
+  "attendus": [
+   "Safety of Rwanda Act, 2024",
+   "Abrogée par une loi de 2025"
+  ],
+  "faits": "La loi britannique de 2024 déclarait le Rwanda pays sûr afin d'y envoyer des demandeurs d'asile. Elle est abrogée par l'article 40 du Border Security, Asylum and Immigration Act 2025.",
+  "usage": "Montrer une frontière projetée au loin, et les limites de cette stratégie.",
+  "limite": "Beaucoup de fiches s'arrêtent à 2024 : l'abrogation change l'argument.",
+  "themes": [
+   "frontières",
+   "migrations"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "uk-rwanda-2024"
+   },
+   {
+    "id": "uk-asile-2025"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-baarle",
+  "titre": "La frontière passe par la porte d'entrée",
+  "lieu": "Baarle, Belgique et Pays-Bas",
+  "horsFrance": true,
+  "echelles": [
+   "quartier",
+   "local"
+  ],
+  "question": "Quel exemple très local montre une frontière d'États enchevêtrée ?",
+  "attendus": [
+   "Baarle-Hertog et Baarle-Nassau",
+   "Enclaves dans des enclaves",
+   "L'adresse fiscale dépend de la porte d'entrée"
+  ],
+  "faits": "À Baarle, des enclaves belges et néerlandaises s'imbriquent, certaines contenant elles-mêmes des enclaves. Le traité de Maastricht de 1843 en fixe une grande partie. Pour une maison traversée, l'impôt dépend du côté où donne la porte d'entrée.",
+  "usage": "Descendre à l'échelle de la maison : la frontière est une convention, qui produit des effets concrets.",
+  "limite": "Cas curieux et pacifié par l'intégration européenne : à employer brièvement, jamais comme modèle.",
+  "themes": [
+   "frontières"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "dutchnews-baarle"
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "e-et-donbass",
+  "titre": "Un État voisin produit une marge",
+  "lieu": "Donbass, Ukraine",
+  "horsFrance": true,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Quel exemple le jury donne-t-il d'un État producteur de marginalité par la guerre ?",
+  "attendus": [
+   "Le Donbass",
+   "Ouverture d'un front avec un État voisin",
+   "Marge produite, et non héritée"
+  ],
+  "faits": "Le corrigé 2026 cite le Donbass comme l'exemple actuel le plus parlant d'une marginalité produite par la guerre russo-ukrainienne.",
+  "usage": "Montrer que la marge est un processus politique.",
+  "limite": "Exemple du jury, donc attendu : il doit être daté et situé, avec une source récente.",
+  "themes": [
+   "marges",
+   "conflits"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "r26",
+    "page": 12
+   },
+   {
+    "id": "r26",
+    "page": 13
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-porto-rico",
+  "titre": "Un État qui n'en est pas un",
+  "lieu": "Porto Rico",
+  "horsFrance": true,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Quel territoire porte le nom d'État sans en avoir tous les caractères ?",
+  "attendus": [
+   "Porto Rico, État libre associé",
+   "Citoyenneté américaine depuis 1917",
+   "Droits électoraux incomplets"
+  ],
+  "faits": "Les Portoricains sont citoyens des États-Unis depuis 1917 et y circulent sans passeport. Ils ne bénéficient pas de tous les droits américains, notamment électoraux.",
+  "usage": "Distinguer le mot et la chose ; montrer une citoyenneté variable selon le lieu.",
+  "limite": "Ne pas le ranger parmi les quasi-États : il relève de la souveraineté des États-Unis.",
+  "themes": [
+   "citoyenneté",
+   "statuts"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 5
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-tuvalu",
+  "titre": "Un État peut-il survivre à son territoire ?",
+  "lieu": "Tuvalu",
+  "horsFrance": true,
+  "echelles": [
+   "national",
+   "monde"
+  ],
+  "question": "Quel traité reconnaît qu'un État subsiste malgré la montée des eaux ?",
+  "attendus": [
+   "Union Falepili, Australie et Tuvalu",
+   "En vigueur le 28 août 2024",
+   "Souveraineté maintenue malgré la montée de la mer",
+   "Accord mutuel sur la sécurité"
+  ],
+  "faits": "Le traité de l'Union Falepili reconnaît que l'État et la souveraineté de Tuvalu continueront malgré la montée du niveau marin. L'Australie ouvre jusqu'à 280 places par an ; en retour, Tuvalu convient avec elle de tout nouvel engagement de sécurité avec un pays tiers.",
+  "usage": "Interroger la définition même de l'État : que reste-t-il sans territoire habitable ?",
+  "limite": "Source australienne : la contrepartie de sécurité fait débat à Tuvalu. L'accord ouvre une mobilité choisie, il n'organise pas une évacuation.",
+  "themes": [
+   "environnement",
+   "souveraineté"
+  ],
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "pm-falepili"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "e-et-loi-notre",
+  "titre": "L'État redessine ses propres niveaux",
+  "lieu": "France",
+  "horsFrance": false,
+  "echelles": [
+   "regional",
+   "national"
+  ],
+  "question": "Quel exemple français illustre une recomposition des niveaux décidée par l'État ?",
+  "attendus": [
+   "Loi NOTRe, 7 août 2015",
+   "Compétences des régions et des intercommunalités",
+   "Décision venue de l'État"
+  ],
+  "faits": "La loi du 7 août 2015 porte une nouvelle organisation territoriale de la République. Elle renforce les régions et les intercommunalités.",
+  "usage": "Discuter le rescaling : une recomposition par le bas peut être décidée d'en haut.",
+  "limite": "Le contenu précis de la loi reste à relire : seule sa date et son objet ont été contrôlés.",
+  "themes": [
+   "rescaling",
+   "aménagement"
+  ],
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "senat-notre"
+   },
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 1
+ }
+]

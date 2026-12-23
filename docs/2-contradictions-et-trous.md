@@ -49,8 +49,25 @@ Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelle
 | Weber « corrigé » par Agulhon | Impossible dans ce sens : Agulhon publie en 1970, Weber en 1976 | Dates concordantes dans les notes |
 | Hau'ofa en accroche | À garder comme auteur, à éviter comme ouverture | Vérifié (R26 p. 15) |
 | L'Indopacifique comme cadre du sujet | Le programme l'exclut | Vérifié |
-| Maryland, Nouvelle-Amsterdam, RCEP, Wallis-et-Futuna, Raffestin, Bonnemaison, alliés de Taïwan | Dates ou définitions approximatives | À vérifier au lot concerné |
+| Maryland, Nouvelle-Amsterdam | Dates approximatives | À vérifier au lot 3 |
 | Noms mal écrits dans le programme : « Limmonier », « Staszack » | Limonier, Staszak | À vérifier |
+
+### État et Pacifique, contrôlés au lot 2
+
+| Contenu | Constat | Statut |
+|---|---|---|
+| Indépendance de Bougainville « actée pour 2027 » (R26 p. 19) | **Dépassé** : le Parlement papou a refusé la ratification le 2 décembre 2026, par 81 voix contre 25 | Vérifié |
+| Pacte de sécurité entre les Salomon et la Chine (2022) | Traité avec l'Australie signé le 25 novembre 2026. L'abandon du pacte chinois est annoncé par la presse australienne | Vérifié (presse) |
+| Nouvelle-Calédonie, accord de Bougival | Révision constitutionnelle rejetée par l'Assemblée nationale le 2 avril 2026 (190 contre 107) ; élections provinciales le 28 juin 2026 | Vérifié |
+| Discours de Simon Kofe dans l'eau, daté de 2022 | COP26, **novembre 2021** | Vérifié |
+| Kiribati achète des terres à Fidji « pour y reloger sa population » | Achat réel (2014), relogement non établi : terres peu adaptées, village déjà présent | Vérifié |
+| Les atolls « disparaissent » | 88,6 % des îles étudiées sont stables ou agrandies (Duvat, 2019). Cela n'annule pas la menace | Vérifié |
+| Bonnemaison, l'îléité comme simple isolement | L'îléité est une rupture, que les Océaniens surmontent par le réseau (1990) | Vérifié |
+| Citation « L'iléité est ce sentiment… » | Non retrouvée dans l'article | À ne pas citer |
+| Loi britannique sur le Rwanda (2024) | Abrogée en 2025 | Vérifié |
+| RCEP ; population de Wallis-et-Futuna | 1er janvier 2022 ; 11 151 habitants (Insee) | Vérifié |
+| Alliés de Taïwan | 12 États en avril 2026. Liste des trois États du Pacifique non confirmée par une source ouverte | Partiel |
+| Raffestin (1993), Laporte (2016) | Textes non lus | À vérifier |
 
 ## 4. Les deux dépôts
 
@@ -83,12 +100,17 @@ Pacifique 43, Amériques 51, Campagne 43, Santé 36, État 35, France 24, plus u
 
 ## 6. Sources non lues
 
+- **Dossiers 2025 et 2026** : les questions sont dans les rapports, mais les documents ne sont pas accessibles. Seuls les trois dossiers 2024, complets, sont dans l'application.
 - **Géoconfluences** refuse la lecture automatique (erreur 403). Pages à ouvrir à la main et à enregistrer en PDF dans `sources/` : « Ressources concours », les bibliographies des quatre questions, le glossaire santé.
 - **Date exacte des écrits de géographie** : non trouvée. La fenêtre du concours externe, 17 février - 5 mars 2027, est lue sur digiSchool ; la page officielle ne s'est pas ouverte. En 2024 et 2025, les quatre écrits se sont suivis sur quatre jours. La convocation tranchera.
 - **Manuels** : aucun consulté. *Géographies de la santé* (R. Woessner, Atlande) est annoncé pour octobre 2026.
 
 ## Liens
 
+- Bougainville : https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote
+- Salomon : https://www.abc.net.au/news/2026-11-24/china-solomon-islands-security-pact-australia/107421976
+- Nouvelle-Calédonie : https://lcp.fr/actualites/nouvelle-caledonie-l-assemblee-nationale-rejette-le-projet-de-loi-constitutionnelle
+- Autres liens État et Pacifique : dans chaque fiche de l'application (`public/contenu/sources.json`)
 - Programme 2027 : https://www.devenirenseignant.gouv.fr/media/20180/download
 - Épreuves : https://www.devenirenseignant.gouv.fr/les-epreuves-de-l-agregation-externe-section-geographie-874
 - Rapports 2023, 2022, 2020, 2019 : https://devenirenseignant.gouv.fr/media/11232/download · https://devenirenseignant.gouv.fr/media/6692/download · https://devenirenseignant.gouv.fr/media/6926/download · https://devenirenseignant.gouv.fr/media/8843/download

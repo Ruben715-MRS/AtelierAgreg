@@ -1,0 +1,131 @@
+[
+ {
+  "id": "du-pa-isolement",
+  "sujet": "Les îles du Pacifique sont-elles isolées ?",
+  "auteurs": [
+   "a-bonnemaison",
+   "a-hauofa",
+   "a-duvat",
+   "a-blais"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-bonnemaison",
+     "a-hauofa"
+    ],
+    "tension": "Partir de la rupture, ou partir du lien.",
+    "arguments": [
+     "Bonnemaison part d'une rupture réelle, que les Océaniens surmontent par le réseau.",
+     "Hau'ofa refuse le point de départ : l'isolement est une image venue des continents."
+    ],
+    "depassement": "L'isolement n'est pas une donnée : il dépend des réseaux, et de qui regarde."
+   },
+   {
+    "auteurs": [
+     "a-hauofa",
+     "a-blais"
+    ],
+    "tension": "La mer vue des îles, ou vue des navires européens.",
+    "arguments": [
+     "Hau'ofa décrit une mer d'îles depuis l'Océanie.",
+     "Blais étudie comment les voyages européens ont fait du Pacifique un « bout du monde »."
+    ],
+    "depassement": "Confronter les deux regards montre que la distance se fabrique aussi."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-pa-decoupage",
+  "sujet": "Le Pacifique est-il une région ?",
+  "auteurs": [
+   "a-antheaume",
+   "a-grataloup",
+   "a-hauofa",
+   "a-argounes"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-antheaume",
+     "a-grataloup"
+    ],
+    "tension": "Emboîter des échelles, ou retracer leur invention.",
+    "arguments": [
+     "Antheaume, avec Bonnemaison, propose un espace gigogne utile à l'analyse.",
+     "Grataloup rappelle que tout découpage a une histoire, largement européenne."
+    ],
+    "depassement": "Garder l'emboîtement comme outil, en disant qui l'a produit."
+   },
+   {
+    "auteurs": [
+     "a-grataloup",
+     "a-hauofa"
+    ],
+    "tension": "Déconstruire une région, ou s'en donner une.",
+    "arguments": [
+     "Grataloup montre l'arbitraire des divisions du monde.",
+     "Hau'ofa revendique une unité océanienne vécue et politique."
+    ],
+    "depassement": "Une région inventée peut devenir réelle quand des acteurs s'en saisissent : le « continent bleu »."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ },
+ {
+  "id": "du-pa-climat",
+  "sujet": "Faut-il présenter les îles du Pacifique comme des victimes du climat ?",
+  "auteurs": [
+   "a-duvat",
+   "a-hauofa",
+   "a-staszak",
+   "a-bonnemaison"
+  ],
+  "paires": [
+   {
+    "auteurs": [
+     "a-duvat",
+     "a-hauofa"
+    ],
+    "tension": "Mesurer la vulnérabilité, ou refuser l'image de la petitesse.",
+    "arguments": [
+     "Duvat mesure, atoll par atoll, et montre des évolutions contrastées.",
+     "Hau'ofa refuse que l'on définisse les Océaniens par leur faiblesse."
+    ],
+    "depassement": "Reconnaître le risque sans retirer aux habitants leur capacité d'agir."
+   },
+   {
+    "auteurs": [
+     "a-duvat",
+     "a-staszak"
+    ],
+    "tension": "Des faits de terrain, ou des représentations.",
+    "arguments": [
+     "Duvat apporte des données sur la surface des îles.",
+     "Staszak invite à analyser le regard porté sur les lieux lointains."
+    ],
+    "depassement": "L'île engloutie est aussi une image exotique : elle circule mieux que les mesures."
+   }
+  ],
+  "avertissement": "Aucune paire n'est « la bonne ». Celles-ci sont défendables ; une autre peut l'être si vous la justifiez.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027"
+   }
+  ]
+ }
+]

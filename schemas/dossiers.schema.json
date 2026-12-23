@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "dossiers",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "option",
+      "session",
+      "intitule",
+      "lien",
+      "pages",
+      "resultats",
+      "piege",
+      "documents",
+      "groupes",
+      "corpus",
+      "questions",
+      "graphique",
+      "statut",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^s-"
+      },
+      "option": {
+        "type": "string",
+        "enum": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "session": {
+        "type": "integer"
+      },
+      "intitule": {
+        "type": "string",
+        "minLength": 1
+      },
+      "questionId": {
+        "type": "string",
+        "pattern": "^[a-z]+$"
+      },
+      "lien": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "pages": {
+        "type": "string",
+        "minLength": 1
+      },
+      "resultats": {
+        "type": "string",
+        "minLength": 1
+      },
+      "piege": {
+        "type": "string",
+        "minLength": 1
+      },
+      "documents": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "numero",
+            "type",
+            "reference"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "numero": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reference": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "minItems": 2
+      },
+      "groupes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "titre",
+            "documents"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "titre": {
+              "type": "string",
+              "minLength": 1
+            },
+            "documents": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9]+$"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        "minItems": 2
+      },
+      "corpus": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "texte"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "texte": {
+              "type": "string",
+              "minLength": 1
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      },
+      "questions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "intitule",
+            "page",
+            "attendus"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "intitule": {
+              "type": "string",
+              "minLength": 1
+            },
+            "page": {
+              "type": "integer"
+            },
+            "attendus": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2
+            }
+          }
+        },
+        "minItems": 4
+      },
+      "graphique": {
+        "type": "object",
+        "required": [
+          "remplace",
+          "documents",
+          "intitule",
+          "attendus",
+          "pistes"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "remplace": {
+            "type": "integer"
+          },
+          "documents": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+            "minItems": 2
+          },
+          "intitule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "attendus": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 2
+          },
+          "pistes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "texte"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "texte": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "page": {
+                  "type": "integer"
+                }
+              }
+            },
+            "minItems": 1
+          }
+        }
+      },
+      "statut": {
+        "type": "string",
+        "enum": [
+          "verifie",
+          "a-verifier"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "page": {
+              "type": "integer"
+            }
+          }
+        },
+        "minItems": 1
+      }
+    }
+  }
+}

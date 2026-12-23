@@ -9,22 +9,31 @@
   - Mémoire : 80 cartes en rappel libre, import Anki, révisions calées sur l'écrit.
   - Duels : 4 questions. Fiches : notions, auteurs, dates, 25 exemples.
   - Programme du jour (20, 45 ou 90 min), export et import, fonctionnement hors ligne.
-- **Tests** : `npm test` (13 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
+- **Lot 2 (23 décembre 2026)** : dossier, croquis, État et Pacifique. Livré, **en attente de l'essai sur iPhone et iPad**.
+  - Dossier : les trois sujets de 2024 (options A, B, C) en six étapes, du corpus à la correction ; 16 critères sourcés. La question graphique de chacun est une **adaptation de l'application** au format 2027, non officielle.
+  - Croquis : un seul outil pour la composition et le dossier (informations, figurés, hiérarchie, légende, contrôle). Le dessin reste sur papier. Les croquis du lot 1 restent lisibles.
+  - État et Pacifique : 54 notions, 22 auteurs, 16 dates, 37 exemples, 16 sujets, 6 duels. Deux sujets sont réellement tombés en 2026.
+  - Programme du jour : varie les questions et propose un dossier pour deux compositions.
+- **Tests** : `npm test` (15 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
 
-- Essai réel dans Safari, du 31 décembre au 2 janvier : liste dans `docs/4-essai-et-installation.md`.
+- Essai réel dans Safari des lots 1 et 2 : liste dans `docs/4-essai-et-installation.md`.
 
 ## À faire
 
-- Lot 2, 3-9 janvier : dossier (avec la question graphique 2027), croquis, État, Pacifique
 - Lot 3, 10-17 janvier : histoire (Amériques), Campagne
 - Lot 4, 18-24 janvier : France, localisations, tableau de bord
 - Gel des fonctions le 25 janvier
 
 ## À vérifier
 
-- Contenu marqué « à vérifier » dans l'application : exemples Lyon A7, Mecklembourg, Châtel-Guyon, La Réunion ; notions létalité, quarantaine, santé mondiale ; sujets proposés, exemples de traitement et duels (raisonnements de l'application)
+- 46 contenus marqués « à vérifier » dans l'application
+- État : Raffestin (1993) et Laporte (2016), non lus ; notion « États faillis, fragiles, tampons »
+- Pacifique : Capdepuy et Staszak, non lus ; liste des alliés de Taïwan dans le Pacifique
+- Abandon du pacte chinois par les Salomon : annoncé par la presse, texte officiel non consulté
+- Dossiers 2025 et 2026 : documents non accessibles
+- Santé : exemples Lyon A7, Mecklembourg, Châtel-Guyon, La Réunion ; notions létalité, quarantaine, santé mondiale ; sujets proposés, exemples de traitement et duels (raisonnements de l'application)
 - Fiches Vaillant, Hoyez et Gasquet-Blanchard, Picheral, Chasles : fondées sur le programme ou des notices, leurs textes n'ont pas été lus
 - Article de Gesler (1992) : résumé lu seulement
 - Origine de l'expression « géographie impliquée » chez Vigneron : attestée par le programme seul

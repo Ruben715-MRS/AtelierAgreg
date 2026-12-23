@@ -1,0 +1,674 @@
+[
+ {
+  "id": "s-esd-2024",
+  "option": "A",
+  "session": 2024,
+  "intitule": "Géographie de la santé",
+  "questionId": "sante",
+  "lien": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "pages": "p. 5 à 25 du fichier",
+  "resultats": "Moyenne 7,97 sur 20, note maximale 18.",
+  "piege": "Grouper les questions, ou épuiser son temps sur les deux premières.",
+  "documents": [
+   {
+    "numero": "1",
+    "type": "Texte",
+    "reference": "B. Ménard, « Questions de géographie de la santé », L'Espace géographique, 2002"
+   },
+   {
+    "numero": "2",
+    "type": "Texte",
+    "reference": "G. Salem, « Géographie de la santé, santé de la géographie », Espace, populations, sociétés, 1995"
+   },
+   {
+    "numero": "3",
+    "type": "Carte",
+    "reference": "J.-M. Amat-Roze, « L'infection à VIH/sida en Afrique subsaharienne », Hérodote, 2003"
+   },
+   {
+    "numero": "4",
+    "type": "Texte",
+    "reference": "E. Vigneron, « Inégalités de santé, inégalités de soins dans les territoires français », Les Tribunes de la santé, 2013"
+   },
+   {
+    "numero": "5",
+    "type": "Carte",
+    "reference": "E. Vigneron, « La France des déserts médicaux », Le Monde, 2017"
+   },
+   {
+    "numero": "6",
+    "type": "Texte",
+    "reference": "M. Honta, N. Haschar-Noé, L. Sallé, « La fabrique des territoires de santé publique en France », Cahiers de géographie du Québec, 2011"
+   },
+   {
+    "numero": "7",
+    "type": "Texte",
+    "reference": "Comité national français de géographie, page de la commission « Géographies de la santé »"
+   },
+   {
+    "numero": "8",
+    "type": "Schéma",
+    "reference": "« Agir pour un urbanisme favorable à la santé », guide EHESP, 2014"
+   },
+   {
+    "numero": "9",
+    "type": "Schéma",
+    "reference": "É. Tremblay, évaluation d'impact sur la santé en milieu municipal, Québec, 2012"
+   },
+   {
+    "numero": "10",
+    "type": "Texte",
+    "reference": "A. Mariette et L. Pitti, « Covid-19 en Seine-Saint-Denis », Métropolitiques, 2020"
+   },
+   {
+    "numero": "11",
+    "type": "Texte",
+    "reference": "S. Tomasi et R. Vanny, le paludisme au Mondolkiri (Cambodge), Dynamiques environnementales, 2015"
+   },
+   {
+    "numero": "12",
+    "type": "Texte",
+    "reference": "E. Girard et T. Daum, la mortalité du Covid-19 en Europe et en France, Géoconfluences, 2020"
+   },
+   {
+    "numero": "13",
+    "type": "Texte et cartes",
+    "reference": "S. Tabarly, le choléra en Haïti, 2010-2012, Géoconfluences, 2012"
+   },
+   {
+    "numero": "14",
+    "type": "Cartes",
+    "reference": "G. Salem et F. Fournet, Atlas mondial de la santé, Autrement, 2020"
+   }
+  ],
+  "groupes": [
+   {
+    "titre": "La construction d'un champ de la géographie",
+    "documents": [
+     "1",
+     "2",
+     "7"
+    ]
+   },
+   {
+    "titre": "Inégalités de soins et fabrique des territoires",
+    "documents": [
+     "4",
+     "5",
+     "6",
+     "10"
+    ]
+   },
+   {
+    "titre": "Maladies, milieux et diffusion",
+    "documents": [
+     "3",
+     "11",
+     "12",
+     "13",
+     "14"
+    ]
+   },
+   {
+    "titre": "Une géographie pour agir",
+    "documents": [
+     "8",
+     "9"
+    ]
+   }
+  ],
+  "corpus": [
+   {
+    "texte": "Le dossier couvre à peine trois décennies : la géographie de la santé plus ancienne reste implicite.",
+    "page": 36
+   },
+   {
+    "texte": "Les pathologies dites « de civilisation » (cancer, diabète) sont largement absentes.",
+    "page": 36
+   },
+   {
+    "texte": "Le mot « territoire » est peu employé dans les documents, alors que la question 2 porte dessus.",
+    "page": 38
+   },
+   {
+    "texte": "Les supports disent la visibilité des géographes : revues, presse, atlas, site d'une institution.",
+    "page": 38
+   }
+  ],
+  "questions": [
+   {
+    "intitule": "Comment la géographie de la santé s'inscrit-elle dans les différents champs de la géographie et dans son histoire ? Comment interroge-t-elle la place de la géographie dans les sciences humaines et sociales ?",
+    "page": 36,
+    "attendus": [
+     "Un axe : l'institutionnalisation, de 1995 à la commission du Comité national français de géographie",
+     "Le temps long : géographie coloniale et tropicale, approche causale, complexe pathogène resté implicite dans le corpus",
+     "Les ruptures : santé comme fait social complexe, approche systémique, tournant actoriel",
+     "Le retard français expliqué : « inculture de santé publique », poids du biomédical",
+     "Le contact avec la santé publique, la sociologie et l'histoire ; l'apport propre : le territoire"
+    ]
+   },
+   {
+    "intitule": "Comment articuler santé et territoire ?",
+    "page": 38,
+    "attendus": [
+     "Définir le territoire dans ses trois sens : fonctionnel, politique, culturel et social",
+     "L'accessibilité comme porte d'entrée : répartition de l'offre et capacité à se l'approprier",
+     "Une approche par les acteurs et à plusieurs échelles",
+     "Ne pas se limiter aux déserts médicaux de l'Hexagone",
+     "S'étonner que « territoire » soit peu employé dans les documents"
+    ]
+   },
+   {
+    "intitule": "Comment la géographie de la santé peut-elle contribuer à l'action en faveur de la santé des populations ?",
+    "page": 38,
+    "attendus": [
+     "Révéler des phénomènes en les spatialisant",
+     "Contextualiser : replacer la santé dans un territoire",
+     "Dénoncer la fabrique des inégalités",
+     "Analyser les sources des documents et la visibilité des géographes",
+     "Entrer par les acteurs et poser la question de l'engagement du géographe"
+    ]
+   },
+   {
+    "intitule": "Proposer une définition de la géographie de la santé. Vous considérerez notamment les méthodes d'analyse, les outils et les objectifs de la géographie de la santé.",
+    "page": 39,
+    "attendus": [
+     "Une synthèse hiérarchisée, et non une définition recopiée",
+     "La tension entre singulier et pluriel",
+     "La transversalité des objets et des approches",
+     "Le commun : territorialités, spatialités, analyse multiscalaire, métriques cartographiques"
+    ]
+   }
+  ],
+  "graphique": {
+   "remplace": 2,
+   "documents": [
+    "4",
+    "5",
+    "6"
+   ],
+   "intitule": "À partir des documents 4, 5 et 6, réalisez une production graphique qui montre comment s'articulent santé et territoire en France.",
+   "attendus": [
+    "Les trois documents sont confrontés : un discours sur les inégalités, une carte de l'offre, une analyse de l'action publique",
+    "Des relations ou des flux entre territoires, et non une simple répartition",
+    "Un territoire replacé dans un système plus vaste",
+    "L'accès aux soins compris comme une offre et comme une capacité à s'en saisir",
+    "Une légende dont les parties répondent à la question"
+   ],
+   "pistes": [
+    {
+     "texte": "Les plus réussies montraient les relations entre territoires, ou l'emboîtement d'un territoire dans un système spatial plus vaste.",
+     "page": 38
+    },
+    {
+     "texte": "Une frise chronologique, un tableau ou un graphique convenaient à la question 1.",
+     "page": 37
+    }
+   ]
+  },
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sujet-esd-2024"
+   },
+   {
+    "id": "r24",
+    "page": 34
+   },
+   {
+    "id": "r24",
+    "page": 36
+   }
+  ]
+ },
+ {
+  "id": "s-esd-b-2024",
+  "option": "B",
+  "session": 2024,
+  "intitule": "Les sécheresses dans le monde",
+  "lien": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "pages": "p. 26 à 42 du fichier",
+  "resultats": "Moyenne 7,79 sur 20, note maximale 16. Option choisie par un candidat sur deux.",
+  "piege": "Confondre sécheresse, aridité et réchauffement, ou faire le procès des méga-bassines.",
+  "documents": [
+   {
+    "numero": "1",
+    "type": "Texte",
+    "reference": "J.-P. Vigneau, L'eau atmosphérique et continentale, SEDES, 1996"
+   },
+   {
+    "numero": "2",
+    "type": "Texte",
+    "reference": "V. Dubreuil, « Un risque climatique à géométrie variable : la sécheresse », 2005"
+   },
+   {
+    "numero": "3",
+    "type": "Graphique, cartes, texte",
+    "reference": "La sécheresse en Bretagne : bilan de l'eau, déficience d'évaporation en 2003, impacts (Dubreuil, 2005 ; Quénol et al., 2008)"
+   },
+   {
+    "numero": "4",
+    "type": "Texte et schéma",
+    "reference": "A. Van Loon, « Hydrological drought explained », WIREs Water, 2015 : définitions et types"
+   },
+   {
+    "numero": "5",
+    "type": "Carte, texte, schémas",
+    "reference": "E. Longépée, la résilience des atolls de Kiribati, Tarawa et Beru, Cybergeo, 2016"
+   },
+   {
+    "numero": "6",
+    "type": "Cartes",
+    "reference": "Prévisions et mesures de la sécheresse aux États-Unis, étés 2011 et 2012, Journal of Hydrometeorology, 2015"
+   },
+   {
+    "numero": "7",
+    "type": "Texte",
+    "reference": "F. Raymond et A. Ullmann, les séquences sèches en France depuis 1950, Cybergeo, 2021"
+   },
+   {
+    "numero": "8",
+    "type": "Texte",
+    "reference": "A. Collas, « Au Maroc, l'oued victime des “voleurs d'eau” et de la sécheresse », Le Monde, 2022"
+   },
+   {
+    "numero": "9",
+    "type": "Texte",
+    "reference": "N. Garambois, U. Le Goff, L. Thibaudeau, le bassin arachidier sénégalais, 2019"
+   },
+   {
+    "numero": "10",
+    "type": "Textes et schéma",
+    "reference": "Les réserves d'eau en France : Greenpeace, « Bassines, non merci », FNSEA (France 3)"
+   },
+   {
+    "numero": "11",
+    "type": "Cartes",
+    "reference": "Deux indicateurs de la sécheresse, drought.gov"
+   }
+  ],
+  "groupes": [
+   {
+    "titre": "Définir et mesurer un phénomène relatif",
+    "documents": [
+     "1",
+     "2",
+     "4",
+     "6",
+     "7",
+     "11"
+    ]
+   },
+   {
+    "titre": "La France de l'Ouest, entre sécheresse et choix agricoles",
+    "documents": [
+     "3",
+     "10"
+    ]
+   },
+   {
+    "titre": "Vulnérabilités et adaptations dans les Suds",
+    "documents": [
+     "5",
+     "8",
+     "9"
+    ]
+   }
+  ],
+  "corpus": [
+   {
+    "texte": "Les documents 10 sont surtout des prises de position d'acteurs : une association, un collectif, un syndicat. Leur source est une information."
+   },
+   {
+    "texte": "Aucune étude de cas ne porte sur l'Asie ni sur l'Amérique du Sud, alors que le sujet dit « dans le monde »."
+   },
+   {
+    "texte": "Les documents vont de l'échelle mondiale (11) à celle d'une île (5) : ils permettent de comparer des contextes."
+   },
+   {
+    "texte": "Le jury attendait que tous les documents soient employés et répartis entre les réponses.",
+    "page": 41
+   }
+  ],
+  "questions": [
+   {
+    "intitule": "En quoi la notion de sécheresse est-elle complexe à définir ? Sur quels indicateurs la mesure de la sécheresse se fonde-t-elle ? Quelles limites révèlent-ils ?",
+    "page": 42,
+    "attendus": [
+     "Plusieurs dimensions en système : climatique, hydrologique, bioclimatique (documents 4b, 5c, 5d)",
+     "Une définition relative : à quelle « normale », ou à quels besoins, compare-t-on (documents 1, 4a) ?",
+     "Le temps : un phénomène cumulatif, fait de seuils dépassés",
+     "Sécheresse structurelle et sécheresse accidentelle (document 1)",
+     "Une dimension vécue : même déficit, effets différents selon les sociétés"
+    ]
+   },
+   {
+    "intitule": "Dans quelle mesure les sécheresses soulèvent-elles des enjeux géographiques ?",
+    "page": 43,
+    "attendus": [
+     "Durée et extension spatiale, avec des effets de localisation (document 7)",
+     "Des choix de mise en valeur parfois inadaptés, comme le maïs dans l'Ouest (documents 3c et 10)",
+     "Une approche en système, avec le contexte territorial : comparer Tarawa et Beru (document 5)",
+     "Des inégalités à toutes les échelles, du monde à la famille",
+     "Des conflits d'acteurs autour des usages de l'eau (document 10)"
+    ]
+   },
+   {
+    "intitule": "Quelles sont les conséquences des sécheresses pour les territoires et les sociétés concernés par ces phénomènes ?",
+    "page": 44,
+    "attendus": [
+     "Conséquences environnementales et sanitaires (documents 5, 8, 9)",
+     "Conséquences économiques, d'abord agricoles : rendements, revenus, endettement",
+     "Un « cercle vicieux » pour les plus précaires (documents 8 et 9)",
+     "La migration, à la fois conséquence et adaptation (document 9)",
+     "Des conflits, du local à l'international (documents 8 et 10)",
+     "Des effets variables selon les pratiques des sociétés"
+    ]
+   },
+   {
+    "intitule": "Quelles sont les adaptations des sociétés face à la sécheresse ? Quelles en sont les limites ?",
+    "page": 45,
+    "attendus": [
+     "La prévision, et ses échecs : 2011 et 2012 aux États-Unis (document 6)",
+     "Agir sur la ressource : stocker, forer, et les effets induits (documents 8 et 10)",
+     "Changer les systèmes productifs : mil plutôt qu'arachide, nomadisme (document 9)",
+     "Partir, ou recourir à l'aide extérieure (documents 5 et 9)",
+     "Un bilan critique, sans réquisitoire : des adaptations ambivalentes",
+     "L'inégale prise en charge par les pouvoirs publics"
+    ]
+   }
+  ],
+  "graphique": {
+   "remplace": 3,
+   "documents": [
+    "8",
+    "9",
+    "10"
+   ],
+   "intitule": "À partir des documents 8, 9 et 10, réalisez une production graphique qui montre comment une sécheresse devient une crise pour des territoires et des sociétés.",
+   "attendus": [
+    "Les trois cas (Maroc, Sénégal, ouest de la France) sont comparés, et non juxtaposés",
+    "Des liens de cause à effet entre conséquences environnementales, économiques, sociales et politiques",
+    "Une boucle de rétroaction : l'appauvrissement accroît la vulnérabilité",
+    "Ce qui diffère selon les pratiques, les moyens et les acteurs",
+    "Une légende ou un code de flèches expliqué et ordonné"
+   ],
+   "pistes": [
+    {
+     "texte": "Le jury suggérait de traduire le document 8 en croquis des enjeux territoriaux au Maroc.",
+     "page": 42
+    },
+    {
+     "texte": "Il admettait un organigramme allant des facteurs physiques aux enjeux humains, ou une synthèse des documents 10.",
+     "page": 42
+    },
+    {
+     "texte": "Il a jugé les organigrammes « souvent indigents » : hiérarchisez les liens.",
+     "page": 41
+    }
+   ]
+  },
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sujet-esd-2024"
+   },
+   {
+    "id": "r24",
+    "page": 40
+   },
+   {
+    "id": "r24",
+    "page": 42
+   }
+  ]
+ },
+ {
+  "id": "s-esd-c-2024",
+  "option": "C",
+  "session": 2024,
+  "intitule": "Patrimoine et aménagement",
+  "lien": "https://devenirenseignant.gouv.fr/media/12417/download",
+  "pages": "p. 43 à 62 du fichier",
+  "resultats": "Moyenne 7,8 sur 20, note maximale 17.",
+  "piege": "Choisir l'option C sans connaître les outils et les débats de l'aménagement.",
+  "documents": [
+   {
+    "numero": "1",
+    "type": "Texte",
+    "reference": "P. Chamoiseau, Guyane : Traces-mémoires du bagne, 1994"
+   },
+   {
+    "numero": "2",
+    "type": "Texte",
+    "reference": "N. Lahmini, patrimonialisation dans le logement populaire, 2005"
+   },
+   {
+    "numero": "3",
+    "type": "Texte",
+    "reference": "V. Berdoulay et O. Soubeyran, le patrimoine naturel à l'heure de l'aménagement durable, L'Espace géographique, 2013"
+   },
+   {
+    "numero": "4",
+    "type": "Texte",
+    "reference": "A. Geppert et E. Lorenzi, « Le “patrimoine du quotidien” », Bulletin de l'association de géographes français, 2013"
+   },
+   {
+    "numero": "5",
+    "type": "Organigramme",
+    "reference": "C. Colin, Patrimoine du présent, thèse de géographie, 2013 (Val de Loire)"
+   },
+   {
+    "numero": "6",
+    "type": "Texte",
+    "reference": "S. Jacquot et al., Le PLU patrimonial, programme PLUPAT, 2019"
+   },
+   {
+    "numero": "7",
+    "type": "Carte",
+    "reference": "Plan de l'aire de mise en valeur de l'architecture et du patrimoine du Havre, 2016"
+   },
+   {
+    "numero": "8",
+    "type": "Photographie",
+    "reference": "Vue aérienne de la Porte Océane et de l'avenue Foch, Le Havre"
+   },
+   {
+    "numero": "9",
+    "type": "Texte",
+    "reference": "A. Matthys, « L'effet UNESCO sur le développement local », Métropolitiques, 2018"
+   },
+   {
+    "numero": "10",
+    "type": "Tableau",
+    "reference": "M. Margarito, le paysage-patrimoine dans la Convention européenne du paysage, 2019"
+   },
+   {
+    "numero": "11",
+    "type": "Carte",
+    "reference": "« La vallée patrimoniale », orientations du plan local d'urbanisme de Vitré, 2020"
+   },
+   {
+    "numero": "12",
+    "type": "Texte et carte",
+    "reference": "S. Salles, le sentier métropolitain GR2013 à Marseille, Projets de paysage, 2021"
+   },
+   {
+    "numero": "13",
+    "type": "Texte",
+    "reference": "Association de sauvegarde du patrimoine roussillonnais (ASPAHR), site internet, 2021"
+   },
+   {
+    "numero": "14",
+    "type": "Texte",
+    "reference": "Mairie de Perpignan, révision du plan de sauvegarde et de mise en valeur, 2017"
+   },
+   {
+    "numero": "15",
+    "type": "Texte",
+    "reference": "D. Bianco, « L'aménagement du territoire est-il une catégorie du patrimoine culturel ? », 2022"
+   },
+   {
+    "numero": "16",
+    "type": "Texte",
+    "reference": "T. Zanetti, patrimoine et gentrification à la Guillotière (Lyon), Territoire en mouvement, 2022"
+   },
+   {
+    "numero": "17",
+    "type": "Texte et carte",
+    "reference": "Association Sites & Monuments, site internet, 2023"
+   },
+   {
+    "numero": "18",
+    "type": "Photographie",
+    "reference": "P. Hoad, « Arles or nothing », The Guardian, 2023"
+   },
+   {
+    "numero": "19",
+    "type": "Cartes et chronologie",
+    "reference": "L. Barbier, héritages industriels et patrimonialisation à Nancy, Territoire en mouvement, 2023"
+   }
+  ],
+  "groupes": [
+   {
+    "titre": "Une définition qui s'élargit",
+    "documents": [
+     "1",
+     "3",
+     "4",
+     "10",
+     "15",
+     "19"
+    ]
+   },
+   {
+    "titre": "Des outils et des plans",
+    "documents": [
+     "6",
+     "7",
+     "8",
+     "9",
+     "11",
+     "14"
+    ]
+   },
+   {
+    "titre": "Des conflits et des exclusions",
+    "documents": [
+     "13",
+     "16",
+     "17",
+     "18"
+    ]
+   },
+   {
+    "titre": "Des habitants qui participent",
+    "documents": [
+     "2",
+     "5",
+     "12"
+    ]
+   }
+  ],
+  "corpus": [
+   {
+    "texte": "Le corpus mêle écrits scientifiques et documents opérationnels : plans, règlements, sites d'associations.",
+    "page": 47
+   },
+   {
+    "texte": "Les documents 13 et 14 opposent deux acteurs de la même ville, Perpignan : à confronter.",
+    "page": 50
+   },
+   {
+    "texte": "Les documents sont classés par date de publication : ce classement ne fait pas un plan."
+   },
+   {
+    "texte": "Les cas sont presque tous français. Le document 10 et le document 9 ouvrent vers l'Europe et l'UNESCO."
+   }
+  ],
+  "questions": [
+   {
+    "intitule": "Qu'est-ce que le patrimoine en aménagement ? Comment est-il construit ?",
+    "page": 48,
+    "attendus": [
+     "Une perspective dans le temps : du monument au quartier, au paysage, au quotidien (documents 4, 10, 15, 19)",
+     "Un patrimoine peu à peu intégré à l'aménagement : loi Malraux de 1962, secteurs sauvegardés, plans locaux d'urbanisme (documents 4, 6, 11, 14)",
+     "La patrimonialisation : une intention, des acteurs, des outils",
+     "Des acteurs à plusieurs échelles : UNESCO, État, collectivités, associations (documents 5, 9, 14, 16)"
+    ]
+   },
+   {
+    "intitule": "Pourquoi et comment la prise en compte du patrimoine dans l'aménagement peut-elle être conflictuelle ?",
+    "page": 50,
+    "attendus": [
+     "L'usage et le devenir des lieux : attractivité contre conservation, à Perpignan (documents 13 et 14)",
+     "Deux visions du patrimoine, jusqu'au tribunal (document 13)",
+     "Des associations contre des projets d'aménagement (document 17)",
+     "Des mémoires en conflit : le bagne et l'histoire coloniale (document 1)",
+     "Paysages officiels et paysages vécus à Marseille (document 12)",
+     "La gentrification (document 16)"
+    ]
+   },
+   {
+    "intitule": "Le patrimoine peut-il être un facteur d'inclusion ?",
+    "page": 51,
+    "attendus": [
+     "Définir l'inclusion : participer à égalité, en lien avec l'espace",
+     "Commencer par l'exclusion, dans les définitions et dans les politiques (documents 1, 16, 18, 19)",
+     "Des habitants et des collectifs qui s'approprient le patrimoine (documents 2, 5, 12, 16)",
+     "Un patrimoine ordinaire reconnu, qui peut inclure (documents 10, 11, 19)",
+     "Les limites : des collectifs pas toujours représentatifs"
+    ]
+   },
+   {
+    "intitule": "Le patrimoine permet-il de penser et de pratiquer autrement l'aménagement ?",
+    "page": 54,
+    "attendus": [
+     "L'aménagement a lui-même une histoire (document 15)",
+     "Du monument seul à l'ensemble d'un espace (document 19)",
+     "Des plans qui associent patrimoine, environnement et temps long (documents 3, 6, 7, 11)",
+     "Un choix politique, et pas seulement technique (documents 9 et 14)",
+     "Une pratique plus participative, à des degrés divers (documents 2, 5, 12, 13)"
+    ]
+   }
+  ],
+  "graphique": {
+   "remplace": 2,
+   "documents": [
+    "13",
+    "14",
+    "16"
+   ],
+   "intitule": "À partir des documents 13, 14 et 16, réalisez une production graphique qui montre pourquoi le patrimoine peut devenir un objet de conflit dans la ville.",
+   "attendus": [
+    "Des acteurs placés selon leurs objectifs : mairie, association, collectifs, habitants",
+    "Les deux documents de Perpignan sont confrontés, et non résumés l'un après l'autre",
+    "Lyon et Perpignan comparés : ce qui se ressemble, ce qui diffère",
+    "Un processus : décision, effets, contestation",
+    "Une légende ou un code de flèches ordonné"
+   ],
+   "pistes": [
+    {
+     "texte": "Le corpus permet de croiser cartes, organigramme et textes : gardez votre propre organisation."
+    },
+    {
+     "texte": "Le jury admet toute forme : croquis, schéma, organigramme, tableau construit. Elle doit apporter une plus-value."
+    }
+   ]
+  },
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "sujet-esd-2024"
+   },
+   {
+    "id": "r24",
+    "page": 47
+   },
+   {
+    "id": "r24",
+    "page": 48
+   }
+  ]
+ }
+]

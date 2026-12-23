@@ -1,0 +1,272 @@
+[
+ {
+  "id": "a-hauofa",
+  "nom": "Epeli Hau'ofa",
+  "question": "Quelle thèse Hau'ofa défend-il, et comment la citer sans automatisme ?",
+  "attendus": [
+   "Une mer d'îles, 1993",
+   "L'océan relie",
+   "Contre l'image d'îles petites et isolées",
+   "À réemployer dans la copie"
+  ],
+  "these": "Le Pacifique n'est pas un semis d'îles isolées, mais une mer d'îles que l'océan met en relation.",
+  "contexte": "Écrivain et anthropologue tongien. Vision océanienne, postcoloniale, reprise par des organisations régionales.",
+  "limite": "Une affirmation politique autant qu'une description : elle peut masquer les inégalités entre îles et le coût réel de la distance.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "r26",
+    "page": 15
+   },
+   {
+    "id": "r26",
+    "page": 20
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-bonnemaison",
+  "nom": "Joël Bonnemaison",
+  "question": "Comment Bonnemaison articule-t-il îléité et réseau ?",
+  "attendus": [
+   "« Vivre dans l'île », 1990",
+   "Insularité : isolement ; îléité : rupture",
+   "Le réseau dépasse la contrainte",
+   "Trois ans avant Hau'ofa"
+  ],
+  "these": "L'îléité est une rupture qui fait rêver ceux du dehors. Les Océaniens la surmontent par un espace en réseau : l'île est l'étape d'un parcours.",
+  "contexte": "Géographe, chercheur à l'ORSTOM. Géographie culturelle ; article dans L'Espace géographique, 1990.",
+  "limite": "Une analyse centrée sur l'Océanie traditionnelle : elle dit peu des villes et des dépendances contemporaines.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "bonnemaison-1990"
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-antheaume",
+  "nom": "Benoît Antheaume",
+  "question": "Quelle image Antheaume et Bonnemaison proposent-ils du Pacifique ?",
+  "attendus": [
+   "Un espace gigogne",
+   "Années 1980",
+   "Du bassin au Pacifique insulaire"
+  ],
+  "these": "Le Pacifique se comprend par emboîtements, du bassin aux petites îles, et non par une seule limite.",
+  "contexte": "Géographe, avec Joël Bonnemaison, dans la décennie 1980.",
+  "limite": "L'emboîtement ordonne les échelles, mais ne dit pas qui les a tracées.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 11
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-duvat",
+  "nom": "Virginie Duvat",
+  "question": "Que montrent les travaux de Duvat sur les atolls ?",
+  "attendus": [
+   "88,6 % des îles étudiées stables ou étendues",
+   "30 atolls, 709 îles",
+   "Les aménagements réduisent la capacité d'ajustement"
+  ],
+  "these": "Les îles d'atoll n'ont pas massivement rétréci malgré la montée de la mer. Leur avenir dépend aussi des pressions humaines, qui affaiblissent leur ajustement naturel.",
+  "contexte": "Géographe des littoraux. Réanalyse publiée en ligne en 2018, puis article avec Alexandre Magnan en 2019.",
+  "limite": "Résultats sur les décennies passées : ils ne garantissent pas l'avenir si la montée s'accélère.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "duvat-2019"
+   },
+   {
+    "id": "duvat-magnan-2019"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-gay",
+  "nom": "Jean-Christophe Gay",
+  "question": "Sur quels deux thèmes le programme convoque-t-il Gay ?",
+  "attendus": [
+   "Statuts politiques",
+   "Tourisme : moins d'un millième des flux mondiaux",
+   "Un poids énorme dans les imaginaires"
+  ],
+  "these": "Le Pacifique insulaire pèse peu dans les flux touristiques mais beaucoup dans l'imaginaire et les pratiques du tourisme. Ses statuts politiques sont d'une grande diversité.",
+  "contexte": "Géographe du tourisme et des outre-mer. Dès 1990, il étudie la promotion touristique de « Tahiti et ses îles ».",
+  "limite": "Bien distinguer les deux usages : tourisme et statuts.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   },
+   {
+    "id": "prog-2027",
+    "page": 15
+   },
+   {
+    "id": "gay-1990"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-grataloup",
+  "nom": "Christian Grataloup",
+  "question": "Que permet Grataloup à propos du découpage du monde ?",
+  "attendus": [
+   "Les découpages ont une histoire",
+   "Invention européenne",
+   "Géohistoire"
+  ],
+  "these": "Les grandes divisions du monde sont des constructions historiques, largement européennes, et non des évidences naturelles.",
+  "contexte": "Géohistorien, cité par le programme avec Vincent Capdepuy.",
+  "limite": "Dire que tout est inventé ne suffit pas : montrer à quoi sert l'invention, et qui la réemploie.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 12
+   },
+   {
+    "id": "notes-docx"
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-capdepuy",
+  "nom": "Vincent Capdepuy",
+  "question": "Quelle notion Capdepuy proposerait-il pour dépasser l'opposition entre rupture et réseau ?",
+  "attendus": [
+   "Archipélité",
+   "Penser ensemble la terre et la mer",
+   "Article de 2026, selon vos notes"
+  ],
+  "these": "D'après vos notes, l'archipélité est la géographicité propre d'un espace entrecoupé de terre et de mer. Elle évite de privilégier l'une ou l'autre.",
+  "contexte": "Géohistorien, cité par le programme pour le découpage du Pacifique.",
+  "limite": "L'article (Géoconfluences, 2026) n'a pas pu être ouvert : à relire avant de citer.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "notes-docx"
+   },
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-blais",
+  "nom": "Hélène Blais",
+  "question": "À quoi rattacher Hélène Blais dans la question ?",
+  "attendus": [
+   "Voyages et savoirs européens",
+   "« Bout du monde »",
+   "Explorations et colonisation"
+  ],
+  "these": "Les voyages d'exploration ont nourri des connaissances et des représentations européennes de ce « bout du monde ».",
+  "contexte": "Historienne des savoirs géographiques. Le programme la cite à propos des voyages de Cook et de Darwin.",
+  "limite": "Regard sur l'Europe qui explore : à compléter par des sources océaniennes.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 12
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-staszak",
+  "nom": "Jean-François Staszak",
+  "question": "Pourquoi citer Staszak avant d'employer une œuvre exotique ?",
+  "attendus": [
+   "L'exotisme est une construction",
+   "Comprendre ce qu'il implique",
+   "Gauguin, Pacifiction"
+  ],
+  "these": "L'exotisme n'est pas dans l'objet mais dans le regard porté sur lui : il faut l'analyser avant d'employer une œuvre.",
+  "contexte": "Géographe des représentations. Le programme l'écrit « Staszack » ; la graphie de l'auteur est Staszak.",
+  "limite": "Résumé à vérifier dans ses textes ; le programme ne donne que le renvoi.",
+  "statut": "a-verifier",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   },
+   {
+    "id": "prog-2027",
+    "page": 15
+   }
+  ],
+  "priorite": 1
+ },
+ {
+  "id": "a-saura",
+  "nom": "Bruno Saura",
+  "question": "Quel nom de l'océan Saura permet-il de mobiliser ?",
+  "attendus": [
+   "Te Moana Nui a Hiva",
+   "Réappropriation symbolique"
+  ],
+  "these": "Nommer l'océan depuis la Polynésie est une réappropriation.",
+  "contexte": "Cité par le programme à propos du Moana polynésien.",
+  "limite": "Texte non lu ici.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   }
+  ],
+  "priorite": 2
+ },
+ {
+  "id": "a-argounes",
+  "nom": "Fabrice Argounès",
+  "question": "Sur quels points le programme s'appuie-t-il sur Argounès ?",
+  "attendus": [
+   "Autres imaginaires géographiques",
+   "Dépendance et émancipation",
+   "Inquiétudes de l'Australie, de la Nouvelle-Zélande et de la France"
+  ],
+  "these": "Le Pacifique se lit aussi depuis les récits et les stratégies des États de la région.",
+  "contexte": "Géographe. Cité trois fois par le programme, une fois avec Mohamed-Gaillard et Vacher.",
+  "limite": "Ouvrages non lus ici : ne pas lui prêter de thèse plus précise.",
+  "statut": "verifie",
+  "sources": [
+   {
+    "id": "prog-2027",
+    "page": 13
+   },
+   {
+    "id": "prog-2027",
+    "page": 14
+   }
+  ],
+  "priorite": 2
+ }
+]
