@@ -8,6 +8,20 @@
    "Physique, mental et social",
    "Pas seulement l'absence de maladie ou d'infirmité"
   ],
+  "explications": [
+   {
+    "texte": "L'OMS décrit un état positif : se sentir bien, et non seulement ne pas être soigné. La barre est très haute : presque personne n'est toujours dans cet état.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trois plans à la fois. Le mot « social » vous intéresse le plus : il fait entrer le logement, le revenu et le lieu de vie dans la santé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une personne sans maladie peut aller mal : isolement, pauvreté, peur. La santé ne se confond donc pas avec la médecine.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La Constitution de l'OMS définit la santé comme « un état de complet bien-être physique, mental et social », qui « ne consiste pas seulement en une absence de maladie ou d'infirmité ». Le mot « social » autorise le géographe à sortir de la seule maladie : logement, revenus, lieux de vie deviennent des objets de santé.",
   "statut": "verifie",
   "sources": [
@@ -30,6 +44,20 @@
    "Elle met en valeur les ressources sociales et individuelles",
    "La promotion de la santé dépasse le secteur sanitaire"
   ],
+  "explications": [
+   {
+    "texte": "On n'est pas en bonne santé pour elle-même : elle sert à vivre, travailler, participer. L'OMS de 1946 parlait d'un état ; la charte parle d'un moyen.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ressources individuelles : savoirs, revenu, corps. Ressources sociales : entourage, école, quartier. Deux personnes également malades n'ont pas les mêmes moyens d'agir.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Promouvoir la santé, c'est agir avant la maladie, sur le logement, l'école ou l'alimentation. Un urbaniste y contribue autant qu'un médecin.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La charte présente la santé comme une ressource de la vie quotidienne, et non comme le but de la vie. Elle insiste sur la capacité d'un groupe ou d'un individu à réaliser ses ambitions et à évoluer avec son milieu. La promotion de la santé ne relève donc pas du seul secteur sanitaire : elle engage le logement, l'éducation, l'alimentation, les revenus.",
   "statut": "verifie",
   "sources": [
@@ -50,6 +78,20 @@
    "Santés humaine, animale, végétale et des écosystèmes liées",
    "Approche intégrée, collaboration entre secteurs",
    "Zoonoses, antibiorésistance, vecteurs, alimentation"
+  ],
+  "explications": [
+   {
+    "texte": "Les maladies passent entre animaux, humains et milieux. Soigner les uns sans surveiller les autres laisse la cause intacte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Médecins, vétérinaires, agronomes et écologues travaillent ensemble, au lieu d'agir chacun de leur côté.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Zoonose : maladie passée de l'animal à l'humain. Antibiorésistance : des bactéries résistent aux antibiotiques. Vecteur : moustique ou tique qui transmet.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Selon l'OMS, l'approche vise à optimiser ensemble la santé des humains, des animaux, des végétaux et des écosystèmes, par la collaboration entre secteurs. Elle s'applique aux zoonoses, à la résistance aux antimicrobiens, aux maladies à vecteurs, à la sécurité des aliments. Le programme la traduit par « santé intégrée globale ». Limite à discuter : une approche globale peut laisser dans l'ombre les inégalités sociales et les rapports de pouvoir, que le programme place au centre.",
   "statut": "verifie",
@@ -72,6 +114,20 @@
    "Diversification des fondements épistémologiques et des méthodes",
    "Diversification des objets et des contextes spatiaux",
    "Un commun demeure : territorialités, spatialités, analyse multiscalaire"
+  ],
+  "explications": [
+   {
+    "texte": "Fondements épistémologiques : la façon dont une discipline construit son savoir. Certains géographes mesurent et cartographient, d'autres interrogent les expériences.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Objets : maladies, hôpitaux, aidants, pollutions. Contextes : un quartier, un village tropical, le monde. Aucun ne résume le champ.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Territorialité : la manière de s'approprier un lieu. Spatialité : la manière d'employer l'espace. Multiscalaire : à plusieurs échelles. Tous partagent ces outils.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le pluriel traduit la diversification des fondements épistémologiques, des méthodes, des objets et des contextes étudiés. La commission du Comité national français de géographie revendique ce passage « du singulier au pluriel ». Le jury attend aussi que l'on nomme ce qui reste commun : l'attention aux territorialités et aux spatialités de la santé, l'analyse à plusieurs échelles, le jeu sur les métriques cartographiques.",
   "statut": "verifie",
@@ -99,6 +155,24 @@
    "Organisationnelles et critiques",
    "Au centre : inégalités socio-spatiales et rapports de pouvoir"
   ],
+  "explications": [
+   {
+    "texte": "Elles étudient le milieu : air, eau, climat, animaux vecteurs. À condition de ne jamais en faire la seule cause.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elles partent des groupes sociaux : revenu, métier, genre, âge. Qui tombe malade, et qui peut se soigner ?",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Organisationnelles : hôpitaux, cabinets, politiques. Critiques : à qui profite cette organisation, et qui en est écarté ?",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Socio-spatial : l'inégalité tient à la fois au groupe social et au lieu. C'est le fil qui relie les trois approches, et donc votre problématique.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme décrit un triptyque articulant approches environnementales, sociales, organisationnelles et critiques. Au cœur de l'analyse : les inégalités socio-spatiales et les rapports de pouvoir.",
   "statut": "verifie",
   "sources": [
@@ -117,6 +191,20 @@
    "Déterminants naturels et sociaux des états de santé en des lieux donnés",
    "Systèmes de santé, offre et recours",
    "Territoires, échelles, inégalités"
+  ],
+  "explications": [
+   {
+    "texte": "Déterminant : ce qui pèse sur la santé. Naturel : le climat, l'eau. Social : le revenu, le travail. On les étudie ensemble, dans un lieu précis.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Offre : les soignants et équipements présents. Recours : leur usage réel. On peut habiter près d'un médecin et ne pas le consulter.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est la marque du géographe : le médecin part du malade, lui part du lieu et compare les échelles.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Champ de la géographie qui met en perspective les déterminants naturels et sociaux des états de santé en des lieux donnés, et l'organisation des systèmes de santé. Sa marque propre est l'entrée par le territoire, dans ses trois sens (fonctionnel, politique, culturel et social), et par le jeu des échelles.",
   "statut": "verifie",
@@ -145,6 +233,20 @@
    "Puis la santé comme fait social complexe, approche systémique",
    "Tournant actoriel, inégalités, rapports de pouvoir"
   ],
+  "explications": [
+   {
+    "texte": "Causale : on cherche dans le milieu la cause directe de la maladie. Ce savoir naît dans les colonies et sous les tropiques.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Fait social : la santé dépend de la société, pas seulement du corps. Systémique : on étudie des éléments qui agissent les uns sur les autres, sans cause unique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Actoriel : on s'intéresse aux acteurs (patients, soignants, élus, entreprises), à ce qu'ils veulent et à leur pouvoir inégal.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Les questions de santé entrent en géographie par la géographie coloniale et tropicale, dans une approche causale reliant milieu et état sanitaire. La santé est ensuite pensée comme un fait social complexe : on abandonne la recherche de causalités simples pour analyser des situations spatiales, des acteurs, des inégalités et des rapports de pouvoir.",
   "statut": "verifie",
   "sources": [
@@ -168,6 +270,20 @@
    "L'homme y est à la fois patient et agent",
    "Exemples : paludisme et anophèle, maladie du sommeil et glossines, peste et puces"
   ],
+  "explications": [
+   {
+    "texte": "Ces êtres forment une chaîne : un parasite, un moustique qui le porte, un humain, un milieu. Si un maillon manque, la maladie ne circule plus.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Patient : il subit la maladie. Agent : il la favorise en défrichant, en irriguant, en se déplaçant. C'est ce qui interdit le déterminisme.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Paludisme : l'anophèle est un moustique. Maladie du sommeil : la glossine est la mouche tsé-tsé. Peste : la puce passe du rat à l'humain.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Notion proposée par Maximilien Sorre en 1933. Des êtres vivants en relation (agent, vecteur, hôtes, homme) forment un complexe dont l'activité aboutit à une maladie. L'homme y entre « à la fois comme patient et comme agent ». Sorre écrit que la malaria « est à bien des égards une affection sociale au même titre que la tuberculose » : le réduire à un déterminisme du milieu est donc une erreur.",
   "statut": "verifie",
   "sources": [
@@ -186,6 +302,20 @@
    "Une géographie qui éclaire la planification territoriale de l'offre",
    "Dans le contexte de l'émergence de la santé publique",
    "Limite : proximité avec le décideur"
+  ],
+  "explications": [
+   {
+    "texte": "Planifier l'offre, c'est décider où placer hôpitaux et maternités. Le géographe aide à décider : il ne se contente pas de décrire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Santé publique : organiser la protection de toute une population, et non soigner un malade. Quand l'État s'y engage, il a besoin de cartes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un géographe qui travaille pour l'administration peut reprendre ses catégories sans les discuter. C'est le débat à poser dans une copie.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme associe l'expression à Emmanuel Vigneron et à l'intérêt des décideurs pour une géographie qui éclaire la planification territoriale de l'offre de santé. À discuter : une géographie proche du décideur risque de reprendre ses catégories ; le rapport 2024 invite à poser la question de l'engagement du géographe.",
   "statut": "verifie",
@@ -209,6 +339,20 @@
    "Définir des systèmes de santé à partir des faits de santé",
    "Dépasser la juxtaposition maladies / soins",
    "La santé se comprend dans la géographie générale des lieux"
+  ],
+  "explications": [
+   {
+    "texte": "On ne part pas de l'hôpital mais de ce qui se passe : qui est malade, où, comment on se soigne. Le système se déduit de ces faits.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une carte des maladies à côté d'une carte des hôpitaux n'explique rien. Il faut montrer comment l'une agit sur l'autre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'état de santé d'un quartier s'explique par son histoire, ses emplois, ses transports. La santé est une entrée pour comprendre le lieu entier.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'expression est associée à Gérard Salem par le programme. D'après Béatrice Ménard, qui s'appuie sur lui, il s'agit d'une approche globale et différenciée d'un espace, qui définit des systèmes de santé à partir de faits de santé, sans juxtaposer géographie des maladies et géographie des soins.",
   "statut": "verifie",
@@ -235,6 +379,24 @@
    "Environnement symbolique",
    "Un même lieu n'est pas thérapeutique pour tous"
   ],
+  "explications": [
+   {
+    "texte": "Ce que l'on voit et touche : un parc, une source, l'architecture d'un hôpital.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les relations dans le lieu : soignants, patients, familles, et leurs rapports de pouvoir.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce que le lieu signifie : croyance, réputation, souvenir. À Lourdes, le sens religieux compte autant que l'eau.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "À Bath, le riche baigneur et le mendiant ne vivent pas le même endroit. Demandez toujours : thérapeutique pour qui ?",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Concept de Wilbert Gesler (1992). Un lieu de soin s'analyse par ses environnements physique, social et symbolique. Gesler précise que ce n'est pas la recherche d'un lieu idéal, mais une grille d'analyse de lieux réels, hôpitaux compris. À Bath au XVIIIe siècle, mendiants et baigneurs ne vivaient pas le même lieu.",
   "statut": "verifie",
   "sources": [
@@ -260,6 +422,20 @@
    "Inégalités sociales et territoriales qui structurent leur accès et leur mise en œuvre",
    "Expériences selon position sociale, genre, âge, lieu"
   ],
+  "explications": [
+   {
+    "texte": "Care veut dire à la fois soin et souci de l'autre. Il inclut laver, écouter, accompagner, et pas seulement le geste médical.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Qui s'occupe des autres, et qui peut se l'offrir ? Ce travail revient souvent à des femmes, à des proches ou à des travailleuses migrantes.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Vieillir dans un village sans voiture ou dans un centre-ville équipé n'est pas la même expérience, ni pour un homme et une femme.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Selon le programme, elle met en lumière les pratiques d'attention, d'accompagnement et de prise en charge, ainsi que les inégalités sociales et territoriales qui structurent leur accès et leur mise en œuvre. Elle permet d'étudier aussi le domicile, la famille et les aidants, et non le seul hôpital.",
   "statut": "verifie",
   "sources": [
@@ -277,6 +453,20 @@
    "Répartition de l'offre dans les territoires",
    "Capacité des populations à s'approprier l'offre",
    "Dimensions sociales, culturelles, économiques et territoriales"
+  ],
+  "explications": [
+   {
+    "texte": "C'est la face la plus visible : combien de médecins, où, à quelle distance.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "S'approprier l'offre : savoir qu'elle existe, oser y aller, être compris. Un cabinet voisin peut rester hors d'atteinte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Social : le statut. Culturel : la langue, la confiance. Économique : le prix, la mutuelle. Territorial : le trajet et le découpage.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le jury la définit par deux faces : la répartition de l'offre de soins et la capacité des populations à s'approprier cette offre. Le programme y range des dimensions sociales, culturelles, économiques et territoriales. Un cabinet proche peut rester inaccessible faute de couverture, de langue, de temps ou de confiance.",
   "statut": "verifie",
@@ -301,6 +491,24 @@
    "Exprimée en consultations par an et par habitant",
    "Elle ne mesure ni le recours réel ni les refus de soins"
   ],
+  "explications": [
+   {
+    "texte": "Adéquation spatiale : y a-t-il assez de médecins, assez près, pour les habitants du lieu ? Premier recours : le médecin que l'on voit d'abord.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un médecin à mi-temps compte moins, un médecin loin aussi. Une population âgée, qui consulte plus, fait baisser le résultat.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est un nombre de consultations possibles. À 2,5 ou moins, la commune est dite sous-dotée.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Potentielle : ce qui est possible, pas ce qui se passe. Un patient qui renonce n'apparaît pas.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Indicateur développé par la Drees et l'Irdes. Il mesure à échelon fin l'adéquation entre l'offre et la demande de soins de premier recours, en tenant compte de l'activité des praticiens, du temps d'accès et de la consommation par âge. À 2,5 consultations par an et par habitant ou moins, une commune est dite sous-dotée. C'est une accessibilité potentielle : elle ne dit rien du recours réel.",
   "statut": "verifie",
   "sources": [
@@ -319,6 +527,20 @@
    "Expression du débat public",
    "Associée au rural, alors qu'il existe des déserts urbains",
    "Elle masque l'accès social et les disparités fines"
+  ],
+  "explications": [
+   {
+    "texte": "Le mot vient des médias et des élus. Il dit un sentiment d'abandon ; il ne correspond pas à une mesure unique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La Seine-Saint-Denis manque de médecins en pleine agglomération parisienne : la densité d'habitants ne garantit rien.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "« Désert » fait croire que seule la distance compte. Il cache le renoncement, les refus de soins et les écarts entre communes voisines.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'Insee relève qu'elle appartient au débat public et traduit un sentiment de difficulté. Audrey Mariette et Laure Pitti montrent un « désert médical urbain » en Seine-Saint-Denis, avec des écarts forts entre communes. L'expression cache aussi les obstacles sociaux : renoncement, refus de soins, absence de mutuelle.",
   "statut": "verifie",
@@ -342,6 +564,20 @@
    "Politique",
    "Culturel et social"
   ],
+  "explications": [
+   {
+    "texte": "Un espace défini par son usage : le bassin de patients d'un hôpital, l'aire de recours d'un cabinet.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un espace délimité par un pouvoir : région, commune, territoire de santé. On y décide et on y finance.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un espace approprié : on s'y reconnaît, on y a confiance. C'est pourquoi la fermeture d'une maternité y blesse au-delà du soin.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le corrigé 2024 distingue trois acceptions : fonctionnelle (bassins, aires de recours), politique (découpages et action publique), culturelle et sociale (appropriation, identités). Les meilleures copies définissent d'abord le mot, puis montrent ses liens avec la santé.",
   "statut": "verifie",
   "sources": [
@@ -361,6 +597,20 @@
    "Les collectivités se mobilisent",
    "Effet : différenciation accrue selon les acteurs locaux"
   ],
+  "explications": [
+   {
+    "texte": "Régionaliser : adapter la politique nationale à chaque région, avec des partenaires locaux, au lieu d'imposer un même modèle.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les communes n'y sont pas toutes obligées : elles se saisissent du sujet par choix, avec leurs moyens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Différenciation : les écarts entre territoires grandissent. Une grande ville sait répondre aux appels à projets, une petite commune non.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "À propos du Programme national nutrition santé, Honta, Haschar-Noé et Sallé montrent un État qui régionalise son action, et des collectivités qui se saisissent de la santé. Mais les financements restent cloisonnés, et les petites communes peinent à répondre aux appels à projets : la territorialisation peut accroître les différences entre territoires.",
   "statut": "verifie",
   "sources": [
@@ -379,6 +629,20 @@
    "Forces plus larges qui façonnent ces conditions",
    "Poids supérieur à la génétique ou à l'accès aux soins, selon l'OMS"
   ],
+  "explications": [
+   {
+    "texte": "Autrement dit, toute la vie ordinaire : logement, école, emploi, quartier.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces conditions ne tombent pas du ciel : politiques, économie et normes sociales les produisent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Construire un hôpital ne suffit donc pas à réduire les inégalités de santé. C'est l'argument le plus utile dans une copie.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'OMS désigne ainsi les conditions dans lesquelles les gens naissent, grandissent, travaillent, vivent et vieillissent, et les forces plus larges qui les façonnent. Elle estime qu'ils pèsent davantage sur l'état de santé que la génétique ou l'accès aux soins.",
   "statut": "verifie",
   "sources": [
@@ -396,6 +660,20 @@
    "Relation continue le long de l'échelle sociale",
    "Revenu, études, lieu de résidence",
    "Il concerne toute la société"
+  ],
+  "explications": [
+   {
+    "texte": "Gradient : pente continue. Chaque marche sociale compte, même au milieu de l'échelle, et pas seulement tout en bas.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces trois mesures vont dans le même sens. Le lieu de résidence permet de passer du social au spatial.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Aider seulement les plus pauvres ne supprime pas la pente. C'est ce qui distingue le gradient d'un simple écart.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La santé s'améliore à chaque degré de l'échelle sociale : l'OMS relie quartier défavorisé, bas revenu, études courtes et moins d'années en bonne santé. Le gradient concerne donc toute la société, et pas seulement les plus pauvres.",
   "statut": "verifie",
@@ -419,6 +697,20 @@
    "S'y ajoute l'effet de la distance, géographique ou sociale",
    "Présentes à toutes les échelles, dispositif centre / périphérie"
   ],
+  "explications": [
+   {
+    "texte": "Un territoire pauvre est souvent en mauvaise santé, mais la pauvreté n'explique pas tout l'écart.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Distance géographique : des kilomètres, dans le rural. Distance sociale : la barrière de la langue, de l'argent ou du mépris, en banlieue.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On retrouve un centre favorisé et une périphérie défavorisée dans le pays, dans la région et dans l'agglomération.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Non. Elles se recouvrent en partie, mais s'y ajoute l'effet de la distance : géographique dans le rural, sociale dans les banlieues. Vigneron observe une configuration centre / périphérie à toutes les échelles, qui complique l'ancienne opposition Nord / Sud.",
   "statut": "verifie",
   "sources": [
@@ -438,6 +730,24 @@
    "Âge des maladies de dégénérescence et de société",
    "Critique : lecture linéaire, démentie par les cumuls et les retours"
   ],
+  "explications": [
+   {
+    "texte": "Les épidémies et les disettes tuent beaucoup, et surtout les jeunes. L'espérance de vie reste basse.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les grandes épidémies s'espacent, la mortalité baisse, la population augmente.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On meurt surtout de maladies liées à l'âge et aux modes de vie : cœur, cancers.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Linéaire : comme si chaque pays passait par les mêmes étapes, dans l'ordre. Or le Covid-19 est revenu, et des pays cumulent infections et diabète.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Omran (1971) décrit trois âges successifs, de la pestilence et de la famine aux maladies dégénératives et dues aux modes de vie. Il distingue des modèles classique, accéléré et tardif : il n'ignore donc pas la diversité des trajectoires. Critique à construire : le retour des épidémies et le cumul des maladies infectieuses et chroniques rendent la succession trop simple.",
   "statut": "verifie",
   "sources": [
@@ -455,6 +765,20 @@
    "Durée de vie moyenne d'une génération fictive",
    "Soumise aux conditions de mortalité par âge de l'année",
    "Ce n'est pas une prédiction pour les nouveau-nés"
+  ],
+  "explications": [
+   {
+    "texte": "Fictive : on imagine une génération qui vivrait toute sa vie avec les risques de décès d'une seule année.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On prend les risques de mourir à 1 an, 20 ans, 80 ans cette année-là, et on les enchaîne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les conditions changeront pendant leur vie. L'indicateur résume l'année présente, il ne prévoit rien.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Durée de vie moyenne d'une génération fictive soumise aux conditions de mortalité par âge de l'année considérée. C'est un résumé de la mortalité d'une année, non la durée que vivront les enfants nés cette année-là.",
   "statut": "verifie",
@@ -474,6 +798,20 @@
    "Conditions de santé et de mortalité de l'année",
    "France, 2022 : 65,3 ans pour les femmes, 63,8 pour les hommes"
   ],
+  "explications": [
+   {
+    "texte": "Incapacité : ne plus pouvoir faire normalement les gestes du quotidien. On compte les années vécues sans cette gêne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Comme l'espérance de vie, il décrit l'année de calcul, et non l'avenir d'une personne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les femmes vivent plus longtemps, mais avec plus d'années de gêne : l'écart avec les hommes se réduit à un an et demi.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Elle mesure les années que l'on peut espérer vivre sans limitation des activités de la vie quotidienne. En France, en 2022 : 65,3 ans pour les femmes et 63,8 ans pour les hommes. L'écart entre femmes et hommes y est bien plus faible que pour l'espérance de vie.",
   "statut": "verifie",
   "sources": [
@@ -491,6 +829,16 @@
   "attendus": [
    "Enfants nés vivants et décédés avant un an",
    "Rapportés à l'ensemble des naissances vivantes"
+  ],
+  "explications": [
+   {
+    "texte": "On compte seulement les bébés nés vivants : les enfants mort-nés n'entrent pas dans ce taux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On divise par les naissances de l'année, puis on exprime le résultat pour mille. C'est ce qui permet de comparer des pays.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Il rapporte le nombre d'enfants nés vivants et décédés à moins d'un an à l'ensemble des enfants nés vivants. Il s'exprime en général pour mille naissances.",
   "statut": "verifie",
@@ -511,6 +859,20 @@
    "Prévalence : personnes concernées, à un moment donné",
    "Un flux et un stock"
   ],
+  "explications": [
+   {
+    "texte": "Exemple : le nombre de grippes déclarées cette semaine. L'incidence dit si la maladie progresse.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Exemple : la part des adultes diabétiques aujourd'hui. La prévalence dit combien il faut soigner.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Pensez à une baignoire : l'incidence est l'eau qui arrive, la prévalence est le niveau. Une maladie longue remplit la baignoire.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'incidence compte les nouveaux cas apparus pendant une période dans une population. La prévalence mesure la proportion de personnes concernées à un moment donné. La première est un flux, la seconde un stock : une maladie chronique peut avoir une incidence faible et une prévalence forte.",
   "statut": "verifie",
   "sources": [
@@ -528,6 +890,20 @@
    "Mortalité : décès rapportés à toute la population",
    "Létalité : décès rapportés aux seuls malades",
    "Morbidité : fréquence des maladies"
+  ],
+  "explications": [
+   {
+    "texte": "On divise les décès par tous les habitants, malades ou non.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On divise les décès par les seuls malades. La létalité dit si la maladie est dangereuse quand on l'a.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Elle ne parle pas de décès, mais de malades : une population peut mourir peu et être souvent malade.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "La mortalité rapporte les décès à l'ensemble de la population. La létalité les rapporte aux seules personnes atteintes. La morbidité mesure la fréquence des maladies. Une maladie très létale peut peser peu dans la mortalité si elle reste rare.",
   "statut": "a-verifier",
@@ -548,6 +924,20 @@
    "Épidémie : développement et propagation rapides",
    "Pandémie : extension à un continent, voire au monde"
   ],
+  "explications": [
+   {
+    "texte": "La maladie est toujours là, à un niveau assez stable. Exemple : le paludisme dans une partie de l'Afrique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le nombre de cas augmente vite, dans un temps et un lieu donnés.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La différence avec l'épidémie est l'étendue, et non la gravité. C'est donc une définition géographique.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'endémie est la présence continue d'une maladie dans une région ou une population. L'épidémie est son développement rapide. La pandémie est une épidémie étendue à un continent, voire au monde. Le dernier critère est donc d'abord spatial.",
   "statut": "verifie",
   "sources": [
@@ -565,6 +955,20 @@
    "Maladie infectieuse transmissible entre animaux vertébrés et humains",
    "Environ 60 à 75 % des maladies infectieuses émergentes chez l'humain",
    "Lieux de contact : élevages, marchés, lisières"
+  ],
+  "explications": [
+   {
+    "texte": "Vertébrés : animaux à colonne vertébrale, comme les mammifères et les oiseaux. L'agent peut être un virus, une bactérie ou un parasite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Émergente : nouvelle, ou en forte progression. L'essentiel des nouvelles maladies vient donc du contact avec l'animal.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Lisière : limite entre la forêt et l'espace habité. Quand on défriche, elle s'allonge et les contacts se multiplient.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Maladie infectieuse pouvant se transmettre naturellement entre animaux vertébrés et êtres humains. L'OMS estime que les zoonoses forment environ 60 à 75 % des maladies infectieuses émergentes. Le géographe étudie les lieux du contact : élevage, marché, lisière forestière, ville en extension.",
   "statut": "verifie",
@@ -587,6 +991,20 @@
    "Souvent un insecte hématophage",
    "Réservoir : homme, animal ou milieu où l'agent survit ou se multiplie"
   ],
+  "explications": [
+   {
+    "texte": "Il transporte l'agent d'un hôte à l'autre. Agent pathogène : ce qui cause la maladie, virus, bactérie ou parasite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Hématophage : qui se nourrit de sang. En piquant un malade puis une personne saine, le moustique transmet.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il héberge l'agent, souvent sans être malade. Tuer les moustiques ne suffit pas si le réservoir demeure.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le vecteur est un organisme vivant qui transmet l'agent d'un hôte à un autre, souvent un insecte se nourrissant de sang, comme l'anophèle pour le paludisme. Le réservoir est l'homme, l'animal ou le milieu où l'agent survit ou se multiplie, sans forcément rendre malade.",
   "statut": "verifie",
   "sources": [
@@ -608,6 +1026,20 @@
    "Répartition équitable",
    "De la promotion et de la prévention au traitement, au plus près"
   ],
+  "explications": [
+   {
+    "texte": "L'OMS parle d'une façon d'organiser toute la société, école et logement compris, et non d'un type de cabinet.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le but est l'équité : que les plus éloignés du soin en profitent aussi.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Promotion : créer de bonnes conditions. Prévention : éviter la maladie. La proximité est un moyen, pas la définition.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'OMS les définit comme une approche associant toute la société, qui vise le meilleur niveau de santé et sa répartition équitable, depuis la promotion et la prévention jusqu'au traitement, au plus près des lieux de vie. La proximité n'en est qu'un moyen.",
   "statut": "verifie",
   "sources": [
@@ -625,6 +1057,20 @@
    "Piloter la politique de santé publique en région",
    "Réguler l'offre de santé (ville, hôpital, médico-social)",
    "Établissement public sous tutelle ministérielle"
+  ],
+  "explications": [
+   {
+    "texte": "Elle applique dans la région les choix nationaux : veille, prévention, gestion des crises.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Réguler l'offre : autoriser, regrouper ou fermer des services. Médico-social : maisons de retraite, structures pour personnes handicapées.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle dépend du ministère et n'est pas élue. Voilà pourquoi des élus locaux contestent ses décisions, comme à Guingamp.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Établissement public placé sous la tutelle des ministères sociaux et de la santé. L'agence pilote la politique de santé publique en région (veille, prévention, crises) et régule l'offre : médecine de ville, hôpital, médico-social. La loi Hôpital, patients, santé et territoires de 2009 lui confie la définition des territoires de santé.",
   "statut": "verifie",
@@ -648,6 +1094,20 @@
    "Fixe des orientations locales de santé",
    "Permet d'étudier l'emboîtement des échelles d'action"
   ],
+  "explications": [
+   {
+    "texte": "La ville et l'agence s'engagent ensemble, par écrit. L'une connaît le terrain, l'autre porte la politique de l'État.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il choisit des priorités pour la commune : accès aux soins, nutrition, santé mentale.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ville, département, région et État se rencontrent dans un seul document. C'est un bon terrain pour parler d'échelles.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Texte qui fixe les orientations choisies par une ville pour sa politique de santé, en lien avec l'agence régionale de santé. Céline Véniat s'en sert pour étudier les inégalités dans une ville de Seine-Saint-Denis et l'articulation entre ville, département, région et État.",
   "statut": "verifie",
   "sources": [
@@ -666,6 +1126,20 @@
    "Résistance : choix militants, collectifs et argumentés",
    "Elle met au jour des rapports de pouvoir"
   ],
+  "explications": [
+   {
+    "texte": "La personne pourrait se faire vacciner, mais attend ou refuse. Le mot décrit un comportement individuel.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le refus devient une position défendue à plusieurs, avec des arguments et des associations.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Refuser un vaccin, c'est aussi contester ceux qui décident : l'État, les experts, les laboratoires.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'hésitation désigne le report ou le refus d'un vaccin malgré une offre de qualité. Guimier choisit « résistances », car elle étudie des choix militants et collectifs, qui mettent en jeu le rapport au pouvoir politique. Le choix du mot fait passer d'une question de comportement à une question géopolitique.",
   "statut": "verifie",
   "sources": [
@@ -683,6 +1157,20 @@
    "Qualité de l'air, de l'eau, de l'alimentation",
    "L'exposition est socialement et spatialement inégale",
    "Refus de la causalité linéaire"
+  ],
+  "explications": [
+   {
+    "texte": "Ce sont les voies par lesquelles un milieu agit sur le corps : respirer, boire, manger.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les logements bon marché sont souvent près des axes routiers ou des usines : les plus modestes y sont plus exposés.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Linéaire : une cause, un effet. Il faut au contraire croiser exposition, revenu, accès aux soins.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme juge la dimension environnementale « majeure », mais demande de refuser déterminisme et causalité linéaire. En 2019, 99 % de la population mondiale vivait là où les seuils de l'OMS sur l'air n'étaient pas respectés : tout le monde est exposé, mais ni aux mêmes niveaux, ni avec les mêmes moyens de se protéger.",
   "statut": "verifie",
@@ -706,6 +1194,20 @@
    "Il ne résiste pas au changement d'échelle",
    "Le rôle des connexions entre les lieux est plus fort"
   ],
+  "explications": [
+   {
+    "texte": "Au printemps 2020, les espaces peu denses semblaient protégés. D'où l'idée, trop rapide, que la densité tue.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Corrélation : deux faits varient ensemble. Elle disparaît quand on regarde des espaces plus petits, donc elle n'explique rien.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un lieu très relié reçoit la maladie plus tôt : autoroutes, aéroport, rassemblements. On parle de connexité.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Au printemps 2020, faible densité et faible surmortalité semblent aller ensemble. Girard et Daum montrent que ce lien ne résiste pas à l'examen à plusieurs échelles : plus que la densité, ce sont les interactions avec d'autres lieux qui expliquent la diffusion. Mulhouse, carrefour autoroutier et aéroportuaire, en est l'exemple.",
   "statut": "verifie",
   "sources": [
@@ -727,6 +1229,20 @@
    "Isolement : malades",
    "Confinement : toute une population sur un territoire"
   ],
+  "explications": [
+   {
+    "texte": "Elles ont peut-être été contaminées. On attend de voir si la maladie se déclare.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "La maladie est là : on évite qu'ils la transmettent.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On ne trie plus les personnes : on limite les déplacements de tous. C'est la mesure la plus territoriale.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "La quarantaine vise des personnes exposées mais sans signe de maladie, l'isolement des malades, le confinement toute une population sur un territoire. Le cordon sanitaire, lui, vise un territoire dont on interdit la sortie.",
   "statut": "a-verifier",
   "sources": [
@@ -744,6 +1260,20 @@
    "Santé publique : action collective sur une population",
    "Internationale : coopération entre États",
    "Mondiale : enjeux transnationaux, acteurs multiples"
+  ],
+  "explications": [
+   {
+    "texte": "Exemples : vacciner, assainir l'eau, prévenir le tabac. L'échelle habituelle est l'État ou la ville.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Les États restent les acteurs principaux et passent des accords entre eux.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Transnational : qui traverse les frontières sans passer par les seuls États. Fondations et entreprises y pèsent, ce qui pose la question de leur légitimité.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "La santé publique organise l'action collective pour une population. La santé internationale repose sur la coopération entre États. La santé mondiale traite d'enjeux transnationaux et mêle États, organisations, fondations, entreprises et associations.",
   "statut": "a-verifier",

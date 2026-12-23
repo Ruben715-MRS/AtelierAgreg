@@ -48,6 +48,11 @@ Dans Safari : Partager, puis « Sur l'écran d'accueil ». Travailler ensuite to
 4. Vérifier que vos travaux des lots 1 à 3 sont toujours là.
 5. Si vous aviez importé votre fichier Anki : « Retirer les cartes importées », puis importer de nouveau. Les six questions sont désormais couvertes : seul un paquet hors programme reste coché.
 
+### Correction 0.4.1, deux minutes
+
+1. Mémoire : comparer une réponse. Chaque point attendu doit porter son explication.
+2. Toucher une explication ne doit pas cocher la case ; toucher le titre du point doit la cocher.
+
 ## Sauvegarder
 
 Une fois par semaine : Réglages, « Exporter une sauvegarde ». L'accueil le rappelle.

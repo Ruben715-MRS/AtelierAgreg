@@ -16,6 +16,20 @@
    "Amalgame à partir de 1572",
    "Pic de production en 1592"
   ],
+  "explications": [
+   {
+    "texte": "Un homme sur sept doit partir, parfois très loin de chez lui. Les villages perdent leurs bras.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Mélanger le minerai au mercure permet d'exploiter ce que l'on jetait auparavant.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Potosí est alors un des grands centres d'argent du monde. Ensuite, la production décline peu à peu.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "Gisement connu en 1545. Après une baisse, la production repart en 1572 avec la mita organisée par Toledo et l'amalgame au mercure ; elle culmine en 1592.",
   "usage": "Prouver que l'argent repose sur une relation de travail, et non sur la seule richesse du sous-sol.",
   "limite": "Ne représente pas toutes les mines : à Zacatecas, le travail et le peuplement sont organisés autrement.",
@@ -48,6 +62,20 @@
    "Mita de deux mois",
    "1604 : la « maladie de Huancavelica » est décrite"
   ],
+  "explications": [
+   {
+    "texte": "Sans mercure, l'argent pauvre ne peut pas être extrait. La mine est donc stratégique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Deux mois au lieu de douze : les autorités savent que l'on n'y résiste pas longtemps.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un contemporain décrit déjà le mal, et lui donne un nom. On ne peut donc pas dire que nul ne savait.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le cinabre y est exploité dès 1564. Des hommes de 18 à 50 ans y servent deux mois, contre douze à Potosí. En 1604, Damián de Jeria décrit la maladie des mineurs.",
   "usage": "Écrire une histoire environnementale et sanitaire de l'exploitation.",
   "limite": "Les tonnages de mercure rejeté sont des estimations modernes, sur 1564-1810.",
@@ -79,6 +107,20 @@
    "Amalgame dès 1554",
    "Une avancée vers le nord"
   ],
+  "explications": [
+   {
+    "texte": "Presque en même temps que Potosí, connu en 1545, mais dans le nord du Mexique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Près de vingt ans avant Potosí. La nouveauté n'est donc pas venue du Pérou.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La mine attire des colons dans des régions peu soumises. L'argent déplace la frontière.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le gisement est découvert en 1546 et exploité à partir de 1548. L'amalgame y est employé dès 1554, près de vingt ans avant Potosí.",
   "usage": "Montrer que l'innovation technique circule à l'intérieur des Amériques, du Mexique vers le Pérou.",
   "limite": "La source porte sur l'argent, peu sur les travailleurs.",
@@ -108,6 +150,20 @@
    "Liaison régulière entre Manille et Acapulco",
    "Argent contre soieries et porcelaines",
    "La Nouvelle-Espagne relie deux océans"
+  ],
+  "explications": [
+   {
+    "texte": "Le voyage est long et dangereux, mais il a lieu presque chaque année.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Acheter de la soie de Chine à Mexico est possible. C'est une preuve concrète de liens mondiaux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Mexique touche l'Atlantique et le Pacifique : il est un carrefour, pas une périphérie.",
+    "statut": "verifie"
+   }
   ],
   "faits": "À partir de 1565, des navires relient Manille à Acapulco. Les soieries et porcelaines sont vendues en Amérique ou repartent vers l'Europe ; l'argent va vers l'Asie.",
   "usage": "Discuter l'idée de première mondialisation, avec l'Amérique au centre et non en périphérie.",
@@ -142,6 +198,20 @@
    "Casa de la Contratación",
    "Un départ unique, quelques ports autorisés",
    "Surveillance limitée, contrebande"
+  ],
+  "explications": [
+   {
+    "texte": "Le bureau royal qui délivre les autorisations et tient les registres.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Tout passe par quelques points. L'empire est un réseau de ports plus qu'une surface tenue.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trop de côtes, trop peu d'agents. Une part du commerce échappe toujours au roi.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Les départs se font de Séville. Les agents contrôlent à La Havane et aux ports d'arrivée, Veracruz, Porto Belo et Carthagène. Séville enregistre près de 17 000 tonnes d'argent entre 1503 et 1660.",
   "usage": "Montrer un empire de points et de lignes, plus que de surfaces.",
@@ -178,6 +248,20 @@
    "Commerce florissant",
    "Contraste avec Nouvelle-Amsterdam en 1624"
   ],
+  "explications": [
+   {
+    "texte": "Espagnols, Indiens, Africains et métis y vivent ensemble, dans l'ancienne capitale aztèque.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On y vend des produits d'Europe, d'Asie et d'Amérique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Même année, deux mondes. Placez ce contraste dans l'introduction.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "En 1624, Mexico est une capitale très peuplée, multiethnique et commerçante, quand la Nouvelle-Amsterdam ne compte que quelques colons.",
   "usage": "Installer dès l'introduction la synchronie inégale des colonisations.",
   "limite": "La lettre de cadrage ne donne pas de chiffre : ne pas en inventer.",
@@ -209,6 +293,20 @@
    "Quelques colons, 1624",
    "Compagnie des Indes occidentales",
    "Fourrures et commerce avant peuplement"
+  ],
+  "explications": [
+   {
+    "texte": "C'est la future New York. Elle naît petite et marchande.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Pour la compagnie, ce n'est qu'un comptoir parmi d'autres, en Afrique et au Brésil.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On vient acheter des peaux, pas fonder un pays. Le peuplement suit lentement.",
+    "statut": "a-verifier"
+   }
   ],
   "faits": "Quelques colons s'installent en 1624 sur l'île de Manhattan, dans le cadre de la Compagnie des Indes occidentales, active aussi au Brésil et en Afrique.",
   "usage": "Relier une petite implantation du Nord à une stratégie à l'échelle de l'Atlantique.",
@@ -249,6 +347,20 @@
    "Nassau, 1637-1644",
    "Reconquête portugaise en 1654"
   ],
+  "explications": [
+   {
+    "texte": "Le sucre est rare et cher en Europe. Prendre Recife, c'est prendre une source de richesse.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il gouverne la colonie pour la compagnie. L'occupation dure plus longtemps que lui.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Hollandais partent. Certains savoirs du sucre circulent ensuite vers la Caraïbe.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "La Compagnie des Indes occidentales prend Olinda et Recife en 1630. Jean-Maurice de Nassau gouverne de 1637 à 1644. Recife tombe en 1654.",
   "usage": "Montrer que les empires se disputent un système productif, avec ses moulins et ses captifs.",
   "limite": "Ne pas confondre les dates de Nassau et celles de l'occupation.",
@@ -279,6 +391,20 @@
    "Occupée par les Portugais en 1575",
    "Prise par les Hollandais en 1641, reprise en 1648",
    "Relations directes avec le Brésil"
+  ],
+  "explications": [
+   {
+    "texte": "La ville est fondée comme point d'appui. Elle devient un très grand port de départ des captifs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Hollandais s'allient à la reine Njinga. Des Africains prennent donc part au conflit avec leurs propres buts.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le navire ne passe pas toujours par l'Europe. Le « commerce triangulaire » ne décrit pas ce cas.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Port majeur de la traite, Luanda alimente l'asiento et le Brésil. Les Hollandais s'en emparent en 1641, avec l'alliance de la reine Njinga. Une expédition partie du Brésil reprend la ville en 1648.",
   "usage": "Sortir du triangle centré sur l'Europe et donner un rôle à des acteurs africains.",
@@ -316,6 +442,20 @@
    "Plusieurs villages, une organisation politique",
    "Résiste près d'un siècle"
   ],
+  "explications": [
+   {
+    "texte": "Ils quittent les moulins à sucre et se réfugient dans l'arrière-pays.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils ont des chefs élus et se défendent ensemble. C'est une société politique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Deux puissances européennes échouent à le détruire pendant longtemps.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Des esclaves en fuite y forment un ensemble de villages, avec des chefs élus. Portugais et Hollandais l'attaquent sans le réduire pendant une grande partie du siècle.",
   "usage": "Donner aux Africains un rôle d'acteurs politiques, et non de seule main-d'œuvre.",
   "limite": "Population discutée : la notice avance 20 000 à 30 000 personnes. Destruction à la fin du XVIIe siècle, après la période.",
@@ -346,6 +486,20 @@
    "Loreto, 1609 ; onze autres missions avant 1630",
    "Évangéliser et encadrer",
    "Se protéger des chasseurs d'esclaves"
+  ],
+  "explications": [
+   {
+    "texte": "Une première mission, puis onze autres en vingt ans. L'expansion est rapide.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On y prie, on y cultive, on y vit selon des horaires fixés par les pères.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Entre la mission et l'esclavage, beaucoup choisissent la mission. Un choix, mais sous contrainte.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Loreto est fondée en 1609. En 1630, onze autres missions existent. Beaucoup de Guaranis y cherchent une protection contre les colons espagnols et les chasseurs d'esclaves.",
   "usage": "Montrer une institution où contrainte et protection vont ensemble.",
@@ -378,6 +532,20 @@
    "Repli au nord du Bío-Bío",
    "Frontière de guerre et d'échanges"
   ],
+  "explications": [
+   {
+    "texte": "Tuer un gouverneur est un événement rare : l'empire est touché à sa tête.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Espagnols abandonnent leurs villes du Sud.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On s'y bat, puis on y commerce. Une frontière est aussi un lieu de rencontre.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Après la défaite de 1598, les Espagnols abandonnent leurs villes du Sud. Une armée payée par le Pérou tient la frontière à partir de 1603. À partir des années 1620, les échanges prennent le pas sur la guerre.",
   "usage": "Placer des Autochtones au même rang que les Européens : ils fixent une frontière.",
   "limite": "Éviter la « guerre de trois cents ans » : l'historiographie distingue un siècle de guerre, puis des relations de frontière.",
@@ -409,6 +577,20 @@
    "Traite des fourrures",
    "Alliances montagnaise, algonquine, huronne",
    "À peine cent habitants en 1627"
+  ],
+  "explications": [
+   {
+    "texte": "Le castor sert à faire des chapeaux en Europe. Toute la colonie en dépend.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ces peuples chassent, transportent et guident. Les Français doivent en échange se battre avec eux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Près de vingt ans après la fondation. Si peu de monde ne peut rien imposer.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Fondée en 1608, la colonie compte à peine cent habitants en 1627. Elle vit des fourrures livrées par ses alliés, qu'elle doit aider contre les Iroquois.",
   "usage": "Prouver qu'il n'y a pas de colonisation sans alliance.",
@@ -447,6 +629,20 @@
    "Hurons dispersés, certains adoptés par les Iroquois",
    "Armes et castor pèsent sur la guerre"
   ],
+  "explications": [
+   {
+    "texte": "Un millier d'hommes attaquent en mars.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des ennemis deviennent membres du groupe. La nation disparaît, mais pas toutes les personnes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le commerce avec les Européens fournit des armes et des raisons de se battre. Il n'est pas la seule cause.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Un millier d'Iroquois attaquent en mars 1649. Les Hurons brûlent leurs villages et se dispersent ; plusieurs milliers sont adoptés par les nations iroquoises.",
   "usage": "Montrer une géopolitique autochtone qui échappe aux Européens tout en étant liée à leur commerce.",
   "limite": "L'explication par le seul castor est discutée : la guerre sert aussi à capturer et à adopter.",
@@ -481,6 +677,20 @@
    "Morue, huile de baleine, Basques",
    "Présence saisonnière, sans colonie"
   ],
+  "explications": [
+   {
+    "texte": "Terre-Neuve est au large du Canada. La mer y est très poissonneuse.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La morue salée se conserve et nourrit l'Europe. L'huile de baleine sert à s'éclairer.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On pêche pendant la saison et on rentre. Exploiter un lieu ne demande pas toujours d'y vivre.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Vers 1550, quelque 500 navires de France vont chaque année à Terre-Neuve. Les Basques y chassent la baleine. Les marins repartent à la fin de la saison.",
   "usage": "Rappeler que l'exploitation précède la colonisation et peut s'en passer.",
   "limite": "Le chiffre est un ordre de grandeur.",
@@ -510,6 +720,20 @@
    "104 colons en 1607",
    "Hiver 1609-1610 : siège et famine",
    "Une minorité de survivants au printemps 1610"
+  ],
+  "explications": [
+   {
+    "texte": "Ils ne savent guère cultiver ce sol et comptent sur les habitants pour manger.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Siège : on empêche les colons de sortir. Ils meurent de faim derrière leurs murs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ceux qui restent sont prêts à partir. La colonie tient à très peu de chose.",
+    "statut": "verifie"
+   }
   ],
   "faits": "La Virginia Company envoie 104 colons en 1607. Les Powhatans, dont l'aide les faisait vivre, assiègent le fort en novembre 1609 : c'est l'hiver de la famine.",
   "usage": "Montrer la fragilité des implantations et le pouvoir des Autochtones sur leur survie.",
@@ -542,6 +766,20 @@
    "Rolfe, 1612",
    "20 000 livres exportées en 1617",
    "Terres, engagés, puis esclaves"
+  ],
+  "explications": [
+   {
+    "texte": "John Rolfe est un colon. Il plante des graines venues des colonies espagnoles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La colonie a enfin quelque chose à vendre : elle devient rentable.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le tabac use le sol, il faut toujours plus de terres et de bras. Une plante entraîne tout un système.",
+    "statut": "verifie"
+   }
   ],
   "faits": "John Rolfe plante des graines venues des colonies espagnoles vers 1612. La Virginie exporte 20 000 livres en 1617 et 60 000 en 1622, malgré le soulèvement powhatan de cette année-là. La culture épuise les sols et réclame des terres.",
   "usage": "Relier une plante, un marché, une main-d'œuvre et une dépossession.",
@@ -578,6 +816,20 @@
    "Arawaks réduits en esclavage",
    "Tabac et coton, puis sucre"
   ],
+  "explications": [
+   {
+    "texte": "Une île de la Caraïbe orientale. Dès le premier jour, il y a des esclaves.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Venus enseigner leurs cultures, ils sont trompés et asservis. L'esclavage touche aussi des Autochtones.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On essaie plusieurs plantes avant de trouver la plus rentable. Le modèle sucrier n'était pas prévu.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "En 1627 arrivent 80 colons anglais et 10 esclaves africains. 32 Arawaks, venus de Guyane pour enseigner leurs cultures, sont réduits en esclavage. Le tabac et le coton cèdent la place au sucre dans les années 1630 ou 1640, selon les sources.",
   "usage": "Montrer la construction progressive de la société de plantation, en une génération.",
   "limite": "Une petite île : les Grandes Antilles espagnoles suivent un autre rythme.",
@@ -608,6 +860,20 @@
    "Environ 20 000 migrants",
    "Départ en familles, motif religieux",
    "« Cité sur une colline »"
+  ],
+  "explications": [
+   {
+    "texte": "En treize ans seulement. C'est beaucoup plus que dans la Nouvelle-France de la même époque.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des femmes et des enfants viennent aussi : la population grandit ensuite d'elle-même.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Formule de Winthrop, tirée de l'Évangile : la colonie doit servir de modèle.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Entre 1630 et 1643, une vingtaine de milliers de personnes gagnent le Massachusetts, surtout en familles. Winthrop leur assigne une mission exemplaire.",
   "usage": "Opposer une colonie de peuplement familial à une colonie de compagnie ou de plantation.",
@@ -642,6 +908,20 @@
    "Règles tirées de l'Ancien Testament",
    "Comparable aux réductions, à petite échelle"
   ],
+  "explications": [
+   {
+    "texte": "Pasteur du Massachusetts, il apprend la langue des habitants pour les convertir.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On organise le village comme le peuple de la Bible. Se convertir, c'est changer toute sa vie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Même but que les jésuites, moyens bien plus faibles. Comparez l'échelle et la date.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le pasteur John Eliot y installe des Autochtones convertis, organisés selon des modèles bibliques. Il traduit la Bible dans une langue algonquienne.",
   "usage": "Comparer deux projets missionnaires, catholique et protestant.",
   "limite": "Date discutée, 1650 ou 1651. Beaucoup d'habitants meurent de maladie.",
@@ -671,6 +951,20 @@
    "Enfant africain vendu à Québec",
    "1629",
    "L'esclavage existe hors des plantations"
+  ],
+  "explications": [
+   {
+    "texte": "Un enfant seul, dans une très petite colonie. Il est vendu comme un bien.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Québec est alors aux mains des Anglais : ce sont les frères Kirke qui l'amènent.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Pas de sucre ni de champ immense, et pourtant un esclave. Le système circule jusqu'au nord.",
+    "statut": "verifie"
+   }
   ],
   "faits": "En 1629, les frères Kirke amènent un enfant africain à Québec, où il est vendu 50 écus trois ans plus tard. Il reçoit le nom d'Olivier Le Jeune. À sa mort, en 1654, il est désigné comme domestique.",
   "usage": "Incarner l'esclavage par une vie, et le montrer au nord.",

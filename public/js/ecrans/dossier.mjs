@@ -5,7 +5,7 @@ import { ETAPES_DOSSIER as ETAPES, avancementDossier } from '../programme.mjs';
 import { nouveauCroquis, croquisPret } from '../croquis.mjs';
 import { texteDossier } from '../correction.mjs';
 import { chrono } from '../chrono.mjs';
-import { sources, provenance } from '../morceaux.mjs';
+import { sources, provenance, explication, avertirExplications } from '../morceaux.mjs';
 import { long, criteres, rappel as rappeler, comparer, navEtapes, evaluer, copierTexte } from './etapes.mjs';
 import { outilCroquis } from './croquis.mjs';
 
@@ -73,12 +73,14 @@ function presentation(ctx) {
     sources([{ id: 'r26', page: 24 }, { id: 'r26', page: 25 }]), rappel(['corpus']));
 }
 
+const jury = q => ({ ...q, statut: 'verifie' });
+
 function attendus(ctx, i, q) {
   const { d } = ctx, zone = h('div', {});
   const montrer = () => {
     const fait = new Set(ctx.w.coches[i] ?? []);
     remplacer(zone, h('fieldset', { class: 'attendus' }, h('legend', {}, 'Ce que le jury attendait : cochez ce que vous aviez'),
-      q.attendus.map((a, n) => h('label', { class: 'coche' }, h('input', { type: 'checkbox', checked: fait.has(n), onchange: e => { e.target.checked ? fait.add(n) : fait.delete(n); ctx.maj({ coches: { ...ctx.w.coches, [i]: [...fait] } }); } }), h('span', {}, a))),
+      q.attendus.map((a, n) => h('div', { class: 'point' }, h('label', { class: 'coche' }, h('input', { type: 'checkbox', 'aria-describedby': `explication-${n}`, checked: fait.has(n), onchange: e => { e.target.checked ? fait.add(n) : fait.delete(n); ctx.maj({ coches: { ...ctx.w.coches, [i]: [...fait] } }); } }), h('span', {}, a)), explication(jury(q), n, { id: `explication-${n}` }))), avertirExplications(jury(q)),
       q.page && sources([{ id: `r${d.session % 100}`, page: q.page }])));
   };
   const voir = bouton('Voir les attendus du jury', () => { ctx.maj({ coches: { ...ctx.w.coches, [i]: ctx.w.coches[i] ?? [] } }); montrer(); }, 'clair', { disabled: !long(ctx.w.reponses[i]) });
@@ -121,7 +123,7 @@ function graphique(ctx) {
   const { d } = ctx, g = d.graphique, refs = d.documents.filter(x => g.documents.includes(x.numero));
   const lireCroquis = () => ctx.w.croquis ?? nouveauCroquis();
   const cmp = comparer('Comparer avec ce qui est attendu', "Attendus proposés par l'application, à partir des critères 2027 et du rapport.", () => croquisPret(ctx.w.croquis) && long(ctx.w.plusValue), [
-    h('ul', {}, g.attendus.map(a => h('li', {}, a))), h('h3', {}, 'Pistes'),
+    h('ul', { class: 'points' }, g.attendus.map((a, n) => h('li', {}, h('strong', {}, a), explication(jury(g), n)))), avertirExplications(jury(g)), h('h3', {}, 'Pistes'),
     h('ul', {}, g.pistes.map(p => h('li', {}, p.texte, h('span', { class: 'discret' }, p.page ? ` Rapport ${d.session}, p. ${p.page}.` : " Remarque de l'application."))))]);
   return h('section', {},
     h('p', { class: 'citation' }, `Question ${g.remplace}. ${g.intitule}`), h('p', { class: 'aide' }, avertir(d)),

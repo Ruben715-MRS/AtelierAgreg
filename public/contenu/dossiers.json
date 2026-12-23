@@ -145,6 +145,28 @@
      "Les ruptures : santé comme fait social complexe, approche systémique, tournant actoriel",
      "Le retard français expliqué : « inculture de santé publique », poids du biomédical",
      "Le contact avec la santé publique, la sociologie et l'histoire ; l'apport propre : le territoire"
+    ],
+    "explications": [
+     {
+      "texte": "S'institutionnaliser : devenir une spécialité reconnue, avec ses groupes et ses postes. Le jury veut un récit qui a un sens, pas une liste de dates.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Resté implicite : aucun document ne le nomme. Vous montrez que vous en savez plus que le dossier.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Actoriel : centré sur les acteurs. On passe de la maladie causée par le milieu à une santé produite par la société.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Biomédical : qui explique tout par la biologie. Salem l'écrit en 1995 : géographes et médecins s'ignorent.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "La question porte aussi sur les autres sciences. Dites ce que le géographe apporte et que les autres n'ont pas.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -156,6 +178,28 @@
      "Une approche par les acteurs et à plusieurs échelles",
      "Ne pas se limiter aux déserts médicaux de l'Hexagone",
      "S'étonner que « territoire » soit peu employé dans les documents"
+    ],
+    "explications": [
+     {
+      "texte": "Fonctionnel : un usage. Politique : un pouvoir. Culturel et social : une appropriation. Définissez le mot avant de l'employer.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Il ne suffit pas qu'un médecin existe : encore faut-il pouvoir aller le voir. Ces deux faces structurent la réponse.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Qui décide, qui soigne, qui subit ? Et à quelle échelle : le quartier, le pays, le monde ?",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Le dossier contient Haïti, le Cambodge et l'Afrique. N'en rester qu'à la France, c'est ignorer la moitié des documents.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Remarquer une absence dans le corpus est une vraie analyse critique. Le jury l'attend rarement et la récompense.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -167,6 +211,28 @@
      "Dénoncer la fabrique des inégalités",
      "Analyser les sources des documents et la visibilité des géographes",
      "Entrer par les acteurs et poser la question de l'engagement du géographe"
+    ],
+    "explications": [
+     {
+      "texte": "Spatialiser : placer sur une carte. On voit alors un regroupement de cas que le tableau de chiffres cachait.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "La même maladie n'a pas les mêmes causes ici et là. Agir demande de connaître le lieu.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Montrer que des inégalités sont produites par des choix, c'est déjà aider à les corriger.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Qui a écrit ces textes, et où ? Regardez si les géographes sont lus au-delà de leur discipline.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Un chercheur engagé prend parti. Est-ce utile, est-ce un risque ? Posez la question sans trancher trop vite.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -177,6 +243,24 @@
      "La tension entre singulier et pluriel",
      "La transversalité des objets et des approches",
      "Le commun : territorialités, spatialités, analyse multiscalaire, métriques cartographiques"
+    ],
+    "explications": [
+     {
+      "texte": "Hiérarchisée : l'essentiel d'abord. C'est la conclusion de votre réflexion, avec vos mots.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Une géographie ou plusieurs ? Le pluriel est dans les documents : expliquez ce qui varie et ce qui reste commun.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Transversal : qui traverse plusieurs domaines. La santé touche à la ville, à l'environnement, à la politique.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Métrique : façon de mesurer la distance, en kilomètres, en temps ou en coût. Voilà ce que tous ces géographes partagent.",
+      "statut": "verifie"
+     }
     ]
    }
   ],
@@ -194,6 +278,28 @@
     "Un territoire replacé dans un système plus vaste",
     "L'accès aux soins compris comme une offre et comme une capacité à s'en saisir",
     "Une légende dont les parties répondent à la question"
+   ],
+   "explications": [
+    {
+     "texte": "Confronter : faire répondre un document à l'autre. Dites où ils s'accordent et où ils se contredisent.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Des flèches, et pas seulement des points : patients, soignants, décisions, financements.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Un territoire dépend d'autres lieux : l'hôpital de la grande ville, l'agence régionale, l'État.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Montrez les deux : où sont les soins, et qui peut vraiment s'en servir.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Chaque partie de la légende est une partie de votre démonstration. Un simple inventaire ne répond à rien.",
+     "statut": "verifie"
+    }
    ],
    "pistes": [
     {
@@ -340,6 +446,28 @@
      "Le temps : un phénomène cumulatif, fait de seuils dépassés",
      "Sécheresse structurelle et sécheresse accidentelle (document 1)",
      "Une dimension vécue : même déficit, effets différents selon les sociétés"
+    ],
+    "explications": [
+     {
+      "texte": "Hydrologique : l'eau des rivières et des nappes. Bioclimatique : l'eau utile aux plantes. En système : l'une agit sur l'autre.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "La même pluie est une sécheresse en Bretagne et une bonne année au Sahel. Il n'existe pas de sécheresse en soi.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Cumulatif : le manque s'ajoute semaine après semaine. Seuil : la limite au-delà de laquelle les effets commencent.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Structurelle : elle est normale sous ce climat. Accidentelle : elle surprend un lieu d'habitude humide.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Vécue : ressentie. Deux villages également privés de pluie souffrent différemment selon leurs réserves et leurs moyens.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -351,6 +479,28 @@
      "Une approche en système, avec le contexte territorial : comparer Tarawa et Beru (document 5)",
      "Des inégalités à toutes les échelles, du monde à la famille",
      "Des conflits d'acteurs autour des usages de l'eau (document 10)"
+    ],
+    "explications": [
+     {
+      "texte": "Extension : l'étendue touchée. Une même vague de sécheresse frappe plus fort certains sols ou certaines pentes.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Mise en valeur : la façon d'utiliser le sol. Le maïs a besoin d'eau en été, juste quand elle manque.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Deux atolls du même pays ne réagissent pas pareil : l'un est très peuplé, l'autre non. Le climat n'explique pas tout.",
+      "statut": "a-verifier"
+     },
+     {
+      "texte": "Du pays riche au pays pauvre, du grand au petit agriculteur, et jusque dans la maison : qui va chercher l'eau ?",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Agriculteurs, écologistes, habitants, État : chacun a une raison de vouloir cette eau.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -363,6 +513,32 @@
      "La migration, à la fois conséquence et adaptation (document 9)",
      "Des conflits, du local à l'international (documents 8 et 10)",
      "Des effets variables selon les pratiques des sociétés"
+    ],
+    "explications": [
+     {
+      "texte": "Sols secs, eau de mauvaise qualité, maladies : le milieu et le corps sont touchés ensemble.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Rendement : quantité récoltée par hectare. S'il chute, on emprunte pour tenir jusqu'à l'année suivante.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "On vend son bétail pour manger, donc on est plus pauvre à la sécheresse suivante. La cause et l'effet se nourrissent.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Partir est un effet du manque, mais aussi une solution : celui qui part envoie de l'argent.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Entre voisins pour un puits, entre pays pour un fleuve.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Les pratiques changent l'effet. Évitez donc d'écrire « la sécheresse provoque » sans dire où et chez qui.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -375,6 +551,32 @@
      "Partir, ou recourir à l'aide extérieure (documents 5 et 9)",
      "Un bilan critique, sans réquisitoire : des adaptations ambivalentes",
      "L'inégale prise en charge par les pouvoirs publics"
+    ],
+    "explications": [
+     {
+      "texte": "Prévoir aide à se préparer. Mais une prévision fausse coûte cher : montrez les deux.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Effet induit : conséquence non voulue. Un forage plus profond peut vider le puits du voisin.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Le mil résiste au manque d'eau, l'arachide se vend mieux. S'adapter peut donc faire perdre de l'argent.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "C'est le dernier recours, quand agir sur place ne suffit plus.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Ambivalent : bon d'un côté, mauvais de l'autre. Le jury ne veut ni éloge ni procès.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "L'État aide davantage certains que d'autres. L'adaptation est donc aussi une question politique.",
+      "statut": "verifie"
+     }
     ]
    }
   ],
@@ -392,6 +594,28 @@
     "Une boucle de rétroaction : l'appauvrissement accroît la vulnérabilité",
     "Ce qui diffère selon les pratiques, les moyens et les acteurs",
     "Une légende ou un code de flèches expliqué et ordonné"
+   ],
+   "explications": [
+    {
+     "texte": "Juxtaposer : poser côte à côte. Comparer : dire ce qui est semblable et ce qui change, dans la même figure.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Chaque flèche doit dire « entraîne ». Une flèche sans sens précis ne vaut rien.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Boucle de rétroaction : l'effet renforce la cause. Ici, plus on est pauvre, plus la sécheresse suivante fait mal.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Faites apparaître la différence entre le grand exploitant et le petit paysan.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Une couleur ou un trait par type de lien. Le lecteur doit comprendre sans votre texte.",
+     "statut": "verifie"
+    }
    ],
    "pistes": [
     {
@@ -595,6 +819,24 @@
      "Un patrimoine peu à peu intégré à l'aménagement : loi Malraux de 1962, secteurs sauvegardés, plans locaux d'urbanisme (documents 4, 6, 11, 14)",
      "La patrimonialisation : une intention, des acteurs, des outils",
      "Des acteurs à plusieurs échelles : UNESCO, État, collectivités, associations (documents 5, 9, 14, 16)"
+    ],
+    "explications": [
+     {
+      "texte": "On protégeait un château. On protège aujourd'hui une rue, un paysage, une usine, une habitude.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Secteur sauvegardé : quartier ancien protégé en entier. Le patrimoine entre dans les règles de construction de la ville.",
+      "statut": "a-verifier"
+     },
+     {
+      "texte": "Patrimonialiser : décider qu'une chose ancienne mérite d'être gardée. Rien n'est patrimoine tout seul : quelqu'un l'a voulu.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Chacun a ses raisons : l'image du pays, le tourisme, la mémoire d'un quartier.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -607,6 +849,32 @@
      "Des mémoires en conflit : le bagne et l'histoire coloniale (document 1)",
      "Paysages officiels et paysages vécus à Marseille (document 12)",
      "La gentrification (document 16)"
+    ],
+    "explications": [
+     {
+      "texte": "Attirer des visiteurs ou garder les vieux murs ? Les deux buts entrent en conflit dans la même rue.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "La mairie et l'association parlent toutes deux du patrimoine, mais n'y mettent pas la même chose. Un juge doit trancher.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Le patrimoine sert parfois d'argument pour bloquer un chantier.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Pour l'un c'est un lieu à visiter, pour l'autre une douleur. Garder les murs ne règle pas la mémoire.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Officiel : choisi par les institutions. Vécu : connu des habitants. Le sentier de Marseille montre les lieux oubliés.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Un quartier rénové devient plus cher. Les habitants modestes en partent : le patrimoine peut exclure.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -618,6 +886,28 @@
      "Des habitants et des collectifs qui s'approprient le patrimoine (documents 2, 5, 12, 16)",
      "Un patrimoine ordinaire reconnu, qui peut inclure (documents 10, 11, 19)",
      "Les limites : des collectifs pas toujours représentatifs"
+    ],
+    "explications": [
+     {
+      "texte": "Inclure n'est pas seulement laisser entrer : c'est donner la même place dans la décision.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Qui n'est pas représenté dans le patrimoine officiel ? On comprend mieux l'inclusion en partant de là.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "S'approprier : faire sien. Les habitants racontent eux-mêmes l'histoire de leur immeuble ou de leur quartier.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Ordinaire : sans prestige. Reconnaître une cité ouvrière, c'est reconnaître ceux qui y ont vécu.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Une association parle au nom des habitants, mais lesquels ? Ce sont souvent les plus à l'aise qui prennent la parole.",
+      "statut": "verifie"
+     }
     ]
    },
    {
@@ -629,6 +919,28 @@
      "Des plans qui associent patrimoine, environnement et temps long (documents 3, 6, 7, 11)",
      "Un choix politique, et pas seulement technique (documents 9 et 14)",
      "Une pratique plus participative, à des degrés divers (documents 2, 5, 12, 13)"
+    ],
+    "explications": [
+     {
+      "texte": "Un barrage ou un grand ensemble devient ancien à son tour. L'aménagement d'hier est un patrimoine possible.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "On pense le quartier entier : ses rues, ses vues, ses usages.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Temps long : plusieurs générations. On ne construit plus sans regarder ce qui existait.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "Garder ou démolir : c'est une décision d'élus, avec des gagnants et des perdants. La technique ne tranche pas.",
+      "statut": "verifie"
+     },
+     {
+      "texte": "De la simple information à la décision partagée, il y a beaucoup de degrés. Dites lequel.",
+      "statut": "verifie"
+     }
     ]
    }
   ],
@@ -646,6 +958,28 @@
     "Lyon et Perpignan comparés : ce qui se ressemble, ce qui diffère",
     "Un processus : décision, effets, contestation",
     "Une légende ou un code de flèches ordonné"
+   ],
+   "explications": [
+    {
+     "texte": "Mettez les acteurs dans l'espace de la figure selon ce qu'ils veulent. Deux acteurs proches ont des buts proches.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "La mairie et l'association se répondent. Montrez leur opposition d'un seul coup d'œil.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Un même mécanisme dans deux villes est un argument fort. Gardez aussi ce qui les sépare.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Processus : une suite d'étapes. La figure doit se lire dans le temps, du projet au conflit.",
+     "statut": "verifie"
+    },
+    {
+     "texte": "Un code par type de relation : soutien, opposition, pression. Rangez-le dans la légende.",
+     "statut": "verifie"
+    }
    ],
    "pistes": [
     {

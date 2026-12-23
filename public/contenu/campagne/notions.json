@@ -8,6 +8,20 @@
    "Artisans, commerçants, ouvriers, fonctionnaires, médecins",
    "À partir de 1962, les agriculteurs sont minoritaires dans les campagnes"
   ],
+  "explications": [
+   {
+    "texte": "Rural : qui concerne la campagne. Agricole : qui concerne la culture et l'élevage. Un village contient les deux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Citez un forgeron, un épicier ou un instituteur. Votre copie sera plus juste que si elle ne montre que des laboureurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Après cette date, la plupart de ceux qui vivent à la campagne ne vivent plus de la terre.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme refuse de réduire la question à une histoire agricole. Le monde rural se caractérise par la pluriactivité, l'artisanat, le commerce, l'industrie et les services. Selon le rapport 2026, la population agricole active n'est plus majoritaire à la campagne à partir de 1962.",
   "statut": "verifie",
   "sources": [
@@ -36,6 +50,20 @@
    "Plusieurs échelles, diversité des territoires",
    "Vivre : manger, apprendre, prier, lutter, aimer, mourir"
   ],
+  "explications": [
+   {
+    "texte": "Matériel : outils, maisons, repas. Intime : émotions, croyances, amour. Les deux comptent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On passe de la ferme au village, puis au pays. La Beauce et la Creuse n'ont pas la même histoire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Servez-vous de ces verbes pour bâtir un plan : ils évitent de ne parler que de production.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "C'est une histoire sociale, culturelle, économique, technique, environnementale, politique et religieuse, à plusieurs échelles et attentive aux vécus. Le programme décline « vivre » en une vingtaine de verbes, liste ni fermée ni hiérarchisée.",
   "statut": "verifie",
   "sources": [
@@ -56,6 +84,20 @@
    "Années 1970 : la déprise s'infléchit, la petite exploitation s'efface",
    "Néo-ruraux, tourisme vert, parcs naturels, ministère de l'environnement"
   ],
+  "explications": [
+   {
+    "texte": "Tambora : volcan d'Indonésie dont l'éruption refroidit le climat. Émigrés : nobles qui avaient fui la Révolution.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Déprise : recul des cultures et de la population. Elle ralentit, tandis que la ferme familiale recule.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Néo-rural : citadin installé à la campagne. On la regarde désormais comme un paysage à protéger.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "En 1815, la société rurale sort transformée de la Révolution et de l'Empire, et l'éruption du Tambora ouvre une crise agricole. Dans les années 1970, la déprise ralentit, la petite exploitation familiale disparaît et le regard sur la campagne change.",
   "statut": "verifie",
   "sources": [
@@ -75,6 +117,20 @@
    "1846 : commune de plus de 2 000 habitants agglomérés au chef-lieu = urbaine",
    "Critère statistique",
    "La ruralité dépend aussi des perceptions"
+  ],
+  "explications": [
+   {
+    "texte": "Agglomérés : dont les maisons se touchent. Chef-lieu : le bourg principal de la commune.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est une règle pour compter. Un village de 1 900 habitants n'est pas différent d'un bourg de 2 100.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On peut se sentir de la campagne dans une petite ville. Aucun chiffre ne le dit.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Depuis 1846, une commune est urbaine si plus de 2 000 habitants sont agglomérés à son chef-lieu ; l'Insee raisonne ensuite par unités urbaines. Le programme rappelle que la ruralité déborde ce cadre démographique.",
   "statut": "verifie",
@@ -98,6 +154,20 @@
    "Plusieurs activités dans une même famille",
    "Compléter des revenus insuffisants",
    "Recul à partir de 1860-1880, sans disparition"
+  ],
+  "explications": [
+   {
+    "texte": "Le père laboure, la mère file, un fils part sur les chantiers. L'unité, c'est la famille.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La terre seule ne nourrit pas tout le monde. On ajoute donc d'autres gains.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'usine et les machines remplacent le travail à domicile. Mais certaines régions s'y tiennent.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Une famille cultive, tisse, forge, vend ou part travailler ailleurs. Ces revenus complémentaires permettent de survivre sur de petites terres. Le jury situe un recul à partir des années 1860-1880, avec l'usine et la mécanisation, mais signale des résistances, comme l'horlogerie comtoise.",
   "statut": "verifie",
@@ -127,6 +197,20 @@
    "Production pour un marché lointain",
    "« Première phase » de l'industrialisation : lien discuté"
   ],
+  "explications": [
+   {
+    "texte": "Proto : avant. On fabrique chez soi, avec ses outils, entre deux travaux des champs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un marchand apporte la matière et reprend l'objet fini, vendu parfois à l'étranger.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Mendels pense que cela prépare l'usine. D'autres montrent que certaines régions n'ont jamais eu d'usine ensuite.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le mot désigne l'essor d'une industrie rurale dispersée, à domicile, tournée vers des marchés extérieurs. Mendels y voit la première phase de l'industrialisation. Ce lien de cause à effet a été contesté : des régions se sont désindustrialisées ensuite.",
   "statut": "verifie",
   "sources": [
@@ -149,6 +233,20 @@
    "Terres ou forêts à usage collectif",
    "Pâture, bois, glanage",
    "Mis à l'épreuve par l'État et la propriété privée"
+  ],
+  "explications": [
+   {
+    "texte": "Communal : terrain qui appartient à la commune. Chacun peut s'en servir selon des règles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Pâture : faire manger les bêtes. Glanage : ramasser ce qui reste après la récolte. Pour les pauvres, c'est vital.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'État veut protéger la forêt, le propriétaire veut vendre le bois. L'habitant perd son droit.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Les communaux et les droits d'usage donnent aux habitants un accès collectif à la pâture ou au bois. Le programme parle de leur « mise à l'épreuve ». Le Code forestier, dans les Pyrénées ariégeoises, montre le conflit entre droit de l'État et coutumes locales.",
   "statut": "verifie",
@@ -173,6 +271,20 @@
    "Grands propriétaires, puis médecins, vétérinaires, notaires",
    "Encadrement concurrencé par l'État et les organisations agricoles"
   ],
+  "explications": [
+   {
+    "texte": "Notable : personne que l'on écoute et qui rend des services. Son pouvoir ne vient pas seulement de l'argent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le noble recule, des hommes à diplôme montent. L'autorité change de source.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Encadrement : façon de guider les autres. Le syndicat et l'instituteur prennent peu à peu cette place.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le notable tire son influence de la terre, du savoir et de ses relations. Le jury montre l'ascension de « petits notables » : vétérinaires étudiés par Hubscher, médecins de campagne, instituteurs.",
   "statut": "verifie",
   "sources": [
@@ -195,6 +307,20 @@
    "Concours, primes, expériences",
    "Diffuser des techniques",
    "Sociabilité et politique sous couvert d'agriculture"
+  ],
+  "explications": [
+   {
+    "texte": "On récompense la plus belle bête ou le meilleur blé. C'est une fête autant qu'un concours.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On voit ce que fait le voisin et on l'imite. Une nouveauté passe mieux ainsi que par un livre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On y mange, on y parle, un élu y prononce un discours. On apprend la politique sans le dire.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Un comice réunit propriétaires et cultivateurs autour de concours et de primes. Il diffuse des techniques et professionnalise. C'est aussi un lieu où notables et élus se montrent, donc un lieu d'apprentissage politique.",
   "statut": "verifie",
@@ -222,6 +348,20 @@
    "Métayage : partage de la récolte",
    "Faire-valoir direct : le propriétaire exploite"
   ],
+  "explications": [
+   {
+    "texte": "Le paysan paie la même somme, que l'année soit bonne ou mauvaise. Le risque est pour lui.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il donne une part de ce qu'il récolte, souvent la moitié. Le risque est partagé, la dépendance aussi.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il cultive sa propre terre. C'est l'idéal de beaucoup de paysans.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "Le fermier paie un loyer fixe, le métayer partage la récolte avec le propriétaire, le propriétaire exploitant travaille sa terre. En 1946, le statut du fermage protège le fermier par un bail de neuf ans.",
   "statut": "a-verifier",
   "sources": [
@@ -244,6 +384,20 @@
    "1846 : 75,6 % de ruraux, 26,4 millions",
    "1911 : 55,8 % ; urbains majoritaires entre 1921 et 1936",
    "Départs inégaux selon régions et métiers"
+  ],
+  "explications": [
+   {
+    "texte": "C'est le maximum. Trois Français sur quatre vivent alors à la campagne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La campagne reste majoritaire très longtemps. La France devient urbaine plus tard que l'Angleterre.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le journalier, sans terre, part d'abord. Le propriétaire reste. Dites toujours qui part.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La population rurale culmine en part et en nombre au milieu du XIXe siècle : 26,4 millions, soit 75,6 %, en 1846. Elle reste majoritaire en 1911. Le basculement se fait entre les recensements de 1921 et de 1936. Les journaliers et artisans partent davantage, et le nombre d'agriculteurs augmente encore entre 1880 et 1945.",
   "statut": "verifie",
@@ -268,6 +422,20 @@
    "Par le bas : conflits et pratiques des villageois",
    "Quand : Révolution, IIe République ou IIIe République"
   ],
+  "explications": [
+   {
+    "texte": "Les idées viendraient de Paris et seraient expliquées aux villageois par les gens instruits.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On apprend la politique en défendant sa forêt ou son prix du vin.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Chaque réponse correspond à des historiens. Placez la date et le nom ensemble.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Vigreux distingue trois moments proposés par les historiens : la Révolution, la IIe République avec Agulhon, les années 1870-1914 avec Weber. Un autre débat oppose une politisation venue d'en haut à une politisation née des luttes locales.",
   "statut": "verifie",
   "sources": [
@@ -290,6 +458,20 @@
    "Agulhon l'emploie pour le Var",
    "Loisirs, travail et politique s'y mêlent"
   ],
+  "explications": [
+   {
+    "texte": "Ces lieux paraissent sans importance, mais c'est là que l'on parle, que l'on s'informe et que l'on s'organise.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Var est un département de Provence, aux gros villages. Les gens s'y retrouvent facilement.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un cercle où l'on boit devient un cercle où l'on discute de la République.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La sociabilité désigne les façons de se réunir. Chez Agulhon, les chambrées du Var, d'abord lieux de loisir, deviennent des relais républicains. Le programme cite forge, lavoir, café, bal, veillée et terrain de sport.",
   "statut": "verifie",
   "sources": [
@@ -311,6 +493,20 @@
    "Travail et loisir mêlés",
    "Recul entre 1880 et 1945",
    "Vers des loisirs plus individuels et urbains"
+  ],
+  "explications": [
+   {
+    "texte": "On se réunit le soir chez l'un ou l'autre, pour s'éclairer et se chauffer à moindre coût.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le recul est lent. Il ne tient pas à un seul événement.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On va au café ou au cinéma au lieu de rester entre voisins. Le temps libre devient un temps à part.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "À la veillée, on répare des outils, on casse des noix et on parle. Pour le jury, son recul est révélateur : le travail devient moins collectif et le loisir s'en sépare, avec le café, la radio et le cinéma.",
   "statut": "verifie",
@@ -335,6 +531,20 @@
    "Coopératives, crédit, mutuelles",
    "JAC 1929, FNSEA 1946"
   ],
+  "explications": [
+   {
+    "texte": "Elle autorise les syndicats, à la ville comme à la campagne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Coopérative : on achète et on vend ensemble. Mutuelle : on s'assure ensemble. Le petit paysan devient moins seul.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "JAC : Jeunesse agricole catholique. FNSEA : Fédération nationale des syndicats d'exploitants agricoles.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Les crises agricoles poussent à s'organiser. La loi de 1884 permet les syndicats ; coopératives et crédit suivent. La Jeunesse agricole catholique forme de jeunes agriculteurs à partir de 1929. La FNSEA, créée en 1946, porte la modernisation d'après-guerre.",
   "statut": "verifie",
   "sources": [
@@ -358,6 +568,20 @@
    "Idéologie du retour à la terre",
    "Annonce des réformes d'après-guerre"
   ],
+  "explications": [
+   {
+    "texte": "Corporation : tous les métiers de la terre dans une seule organisation, contrôlée par l'État.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Vichy présente le paysan comme le vrai Français. « La terre ne ment pas » dit cette propagande.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Des réformes d'après-guerre avaient commencé sous Vichy. L'histoire ne repart pas de zéro en 1945.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le régime de Vichy encadre les agriculteurs dans la Corporation paysanne. Le jury souligne une continuité : remembrement, sélection et insecticides y sont déjà promus. La Confédération générale de l'agriculture la remplace en 1945.",
   "statut": "verifie",
   "sources": [
@@ -377,6 +601,20 @@
    "Mouvement de modernisation, à partir des années 1950",
    "Progrès technique, niveau de vie, liberté individuelle",
    "Une expression d'acteur, à mettre à distance"
+  ],
+  "explications": [
+   {
+    "texte": "Silencieuse : sans émeute. La vie change pourtant entièrement en vingt ans.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Machine, confort de la maison, choix de sa vie : on gagne en confort et en liberté.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Debatisse est l'un des chefs de ce mouvement. Il le raconte à son avantage.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Debatisse nomme ainsi la transformation des campagnes à partir des années 1950 : technique, efficacité, niveau de vie, liberté individuelle. C'est la formule d'un responsable syndical : elle décrit et elle défend un projet.",
   "statut": "verifie",
@@ -398,6 +636,20 @@
    "SAFER : intervenir sur le marché des terres",
    "GAEC : exploiter en commun, 1962"
   ],
+  "explications": [
+   {
+    "texte": "Parcelle : morceau de champ. On échange des bouts dispersés pour en faire de grands, où passe la machine.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "SAFER : société d'aménagement foncier et d'établissement rural. Elle peut acheter une terre pour l'attribuer à un agriculteur.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "GAEC : groupement agricole d'exploitation en commun. Plusieurs agriculteurs partagent une ferme.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le remembrement regroupe des parcelles dispersées : près de 500 000 hectares par an dans les années 1960. Les SAFER, issues des lois de 1960-1962, interviennent sur le marché foncier. Le groupement agricole d'exploitation en commun permet de s'associer.",
   "statut": "verifie",
   "sources": [
@@ -417,6 +669,20 @@
    "Un récit à sens unique",
    "Diffusion inégale, méfiances, rythmes régionaux",
    "Gagnants et perdants"
+  ],
+  "explications": [
+   {
+    "texte": "On raconte l'histoire en connaissant la fin, comme si elle était prévue. C'est un récit téléologique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le tracteur n'arrive pas partout en même temps. Certains le refusent, et ont leurs raisons.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Grandir suppose que d'autres partent. Demandez toujours qui perd.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Raconter la modernisation comme une marche naturelle fait de l'issue une cause. Le jury rappelle que la mécanisation n'est ni uniforme ni linéaire : machines coûteuses, méfiance devant la perte d'emplois, traction animale dominante jusque dans les années 1930.",
   "statut": "verifie",
@@ -442,6 +708,20 @@
    "École, conscription, guerres",
    "Adhésion ou rejet : pas de remplacement mécanique"
   ],
+  "explications": [
+   {
+    "texte": "Petite patrie : le pays où l'on est né. Grande patrie : la France. On peut aimer les deux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Conscription : service militaire obligatoire. Un jeune homme y découvre d'autres régions et le français.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Mécanique : automatique. L'école apprend aussi la géographie du village, elle n'efface pas tout.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme parle d'un « réagencement » entre petites patries et grande patrie. École, conscription et guerres participent à l'intégration nationale sans effacer langues, cuisines ou accents. L'un peut nourrir l'autre.",
   "statut": "verifie",
   "sources": [
@@ -461,6 +741,20 @@
    "Insecte repéré en 1863 dans le Gard",
    "Vignoble détruit puis replanté sur porte-greffes américains",
    "Départs, crédit, nouvelle géographie du vin"
+  ],
+  "explications": [
+   {
+    "texte": "C'est un minuscule puceron venu d'Amérique, qui tue la vigne par la racine.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Porte-greffe : le pied sur lequel on fixe la vigne. Le pied américain résiste à l'insecte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut de l'argent pour replanter. Les plus pauvres partent, les régions du vin changent.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'insecte, repéré à Roquemaure en 1863, détruit une grande partie du vignoble. On replante des plants greffés sur des porte-greffes américains. La crise pousse au départ et change durablement les manières de produire.",
   "statut": "verifie",
@@ -487,6 +781,20 @@
    "Un autre regard sur la campagne",
    "Vivre à la campagne sans en être issu"
   ],
+  "explications": [
+   {
+    "texte": "Ils arrivent quand les paysans s'en vont. Leur nombre est faible, mais on en parle beaucoup.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils cherchent la nature et une autre vie, pas une bonne terre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La campagne devient un lieu à habiter. C'est pourquoi la question peut s'arrêter là.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Dans les années 1970, des urbains s'installent à la campagne. Avec le tourisme vert et les parcs naturels, ils signalent un nouveau regard : la campagne devient un cadre de vie et un environnement à protéger, et non plus seulement un lieu de production.",
   "statut": "verifie",
   "sources": [
@@ -506,6 +814,20 @@
    "Dire qui parle, quand, pour qui",
    "Croiser avec statistiques et archives",
    "Nadaud, Grenadou, Émilie Carles, Hélias"
+  ],
+  "explications": [
+   {
+    "texte": "Un notable qui décrit un paysan ne dit pas la même chose que le paysan lui-même.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une vie seule ne prouve rien pour tous. Un chiffre seul ne montre personne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Quatre témoins du monde rural. Choisissez-en un ou deux et dites d'où ils parlent.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Un récit de vie donne accès aux gestes et aux émotions, mais il est écrit après coup, souvent par ceux qui ont quitté leur condition. Le jury valorise Nadaud, Grenadou, Émilie Carles, Mémé Santerre ou Hélias à condition de les commenter.",
   "statut": "verifie",

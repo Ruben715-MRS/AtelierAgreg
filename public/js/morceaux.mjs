@@ -18,6 +18,14 @@ export const provenance = x => h('details', { class: 'provenance' },
 
 export const textes = x => corps(x).map(([titre, texte]) => [titre && h('h3', {}, titre), h('p', {}, texte)]);
 
+// Un point attendu s'explique toujours. Sous une fiche vérifiée, l'étiquette signale l'explication qui ne l'est pas.
+export const explication = (x, n, attributs = {}) => {
+  const e = x.explications[n];
+  return h('p', { class: 'explication', ...attributs }, e.texte, e.statut !== x.statut && [' ', statut(e.statut)]);
+};
+const seulesAVerifier = x => x.explications.some(e => e.statut !== x.statut);
+export const avertirExplications = x => seulesAVerifier(x) && h('p', { class: 'aide' }, "« À vérifier » : ce complément n'a pas été contrôlé dans une source. Les autres explications reformulent la fiche ou définissent un mot.");
+
 // Barre d'échelle de carte : les échelles couvertes sont encrées.
 export function barreEchelles(couvertes, { legende = true } = {}) {
   const noms = Object.keys(ECHELLES);

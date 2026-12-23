@@ -8,6 +8,20 @@
    "Paris concentre et vide le reste",
    "Une prédiction démentie"
   ],
+  "explications": [
+   {
+    "texte": "Désert : le reste du pays serait vidé par la capitale. L'image a marqué des générations d'aménageurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Emplois, chemins de fer, administration y convergent. Cette critique du centralisme inspire ensuite l'État.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La province a regagné des habitants. Citez Gravier comme un moment, pas comme un constat actuel.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Paris attire à lui la croissance et prive le reste du pays : un « désert français » menace.",
   "contexte": "L'ouvrage de 1947 a servi de référence à la politique d'aménagement.",
   "limite": "Le Bras juge la prévision démentie par les recensements : la croissance s'est étendue à partir de 1968.",
@@ -28,6 +42,20 @@
    "Des communes qui choisissent leurs habitants",
    "L'opposition villes-campagnes masque les vraies inégalités"
   ],
+  "explications": [
+   {
+    "texte": "Revanche : l'exode rural les avait vidés, le périurbain les remplit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En limitant les constructions, une commune garde des prix élevés. Seuls les plus aisés y entrent : c'est l'effet de club.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La vraie coupure passe souvent entre un centre pauvre et des villages aisés, à quelques kilomètres.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Les villages périurbains ont pris leur revanche sur l'exode rural. L'opposition entre villes et campagnes cache les inégalités qui séparent centres en crise et couronnes aisées.",
   "contexte": "Article de 2017, avant le livre La Revanche des villages (2019). Il avait étudié la « clubbisation » dans La Ville émiettée (2011).",
   "limite": "Cas fort autour des villes moyennes ; il reconnaît lui-même que le contraste varie beaucoup d'une ville à l'autre.",
@@ -47,6 +75,20 @@
    "La France périphérique, 2014",
    "Métropoles gagnantes contre reste du pays",
    "Dualisme contredit par les enquêtes"
+  ],
+  "explications": [
+   {
+    "texte": "Essai destiné au grand public, et non enquête scientifique. Dites-le.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il oppose deux blocs : grandes villes intégrées au monde, et tout le reste oublié.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Dualisme : couper en deux. Or il y a des pauvres en métropole et des campagnes prospères.",
+    "statut": "verifie"
+   }
   ],
   "these": "La France se partage entre des métropoles qui profitent de la mondialisation et une « France périphérique » populaire et délaissée.",
   "contexte": "Essai de 2014, très présent dans le débat public.",
@@ -71,6 +113,20 @@
    "Salaires publics, retraites, tourisme, prestations",
    "Produire et vivre bien ne coïncident pas"
   ],
+  "explications": [
+   {
+    "texte": "Invisible : l'argent circule par les impôts, les pensions et les vacances, sans qu'on le voie sur une carte des usines.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un retraité ou un touriste dépense là où il est, pas là où la richesse a été produite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'Île-de-France produit beaucoup et redistribue. Une région littorale peut vivre bien sans usine.",
+    "statut": "a-verifier"
+   }
+  ],
   "these": "Les revenus publics, les retraites, le tourisme et les prestations font circuler la richesse : des régions peu productives vivent bien, d'autres produisent beaucoup et vivent moins bien.",
   "contexte": "La République et ses territoires. La circulation invisible des richesses, 2008.",
   "limite": "Écrit avant la crise de 2008 : ce modèle dépend de la dépense publique. Lu ici à travers un compte rendu.",
@@ -91,6 +147,20 @@
    "Une mythologie qui ne résiste pas aux faits",
    "Concentrer l'argent aggrave les inégalités"
   ],
+  "explications": [
+   {
+    "texte": "Quatre mots que les politiques emploient ensemble. Les auteurs en font un sigle pour s'en moquer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Mythologie : un récit auquel on croit sans preuve.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Si l'on aide seulement les métropoles, les autres prennent du retard. La politique crée ce qu'elle croyait constater.",
+    "statut": "verifie"
+   }
+  ],
   "these": "L'idée que seules quelques métropoles pourraient porter la croissance est une « mythologie » : elle ne résiste pas aux faits et justifie de concentrer l'argent public.",
   "contexte": "Texte de 2018, dans le débat sur la métropolisation.",
   "limite": "Critique économique des politiques ; elle ne nie pas la concentration de certaines fonctions.",
@@ -110,6 +180,20 @@
    "Reterritorialisation de l'agriculture, 2009",
    "Qualité, environnement, patrimoine",
    "S'oppose à la déterritorialisation productiviste"
+  ],
+  "explications": [
+   {
+    "texte": "L'agriculture retrouve un lien avec un lieu précis. Donnez la date, le phénomène a continué.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trois moteurs : le goût du terroir, le souci de l'environnement, la valeur d'un paysage hérité.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Productiviste : qui cherche d'abord à produire plus. Cette agriculture dépend de marchés lointains.",
+    "statut": "verifie"
+   }
   ],
   "these": "L'agriculture se reterritorialise : elle profite de l'engouement pour les terroirs, du souci de l'environnement, de la mise en patrimoine et des politiques de projet.",
   "contexte": "Article de L'Information géographique, 2009, recommandé par le rapport 2020.",
@@ -134,6 +218,20 @@
    "La Renaissance rurale, 1990",
    "Nouvelles fonctions, nouveaux habitants",
    "À dater : une thèse d'il y a plus de trente ans"
+  ],
+  "explications": [
+   {
+    "texte": "Renaissance : la campagne revit alors qu'on annonçait sa fin.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Résidence, loisirs, tourisme : elle ne sert plus seulement à produire de la nourriture.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle décrit la fin du XXe siècle. Le jury demande de la replacer dans son temps.",
+    "statut": "verifie"
+   }
   ],
   "these": "L'espace rural ne meurt pas avec la paysannerie : il change de fonctions et d'habitants. Agriculteurs et ruraux non agricoles y ont des intérêts à construire ensemble.",
   "contexte": "Géographe à Toulouse. Son article de 1991 discute les rapports entre agriculteurs et ruraux.",
@@ -163,6 +261,20 @@
    "Les réseaux diffusent la crise",
    "Paris face à la crue de 1910"
   ],
+  "explications": [
+   {
+    "texte": "Elle étudie ce qui rend une ville fragile, et pas seulement l'eau qui monte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Couper le métro ou l'électricité touche des gens loin du fleuve.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une crue semblable ferait plus de dégâts aujourd'hui, car on a construit davantage près de l'eau.",
+    "statut": "verifie"
+   }
+  ],
   "these": "La vulnérabilité ne se limite pas à la zone inondable : les réseaux propagent la perturbation à toute la métropole, et l'urbanisation a accru l'exposition.",
   "contexte": "Géographe, thèse de 2006 sur la métropole parisienne face à la crue centennale.",
   "limite": "Étude d'une métropole riche : la transposer à Mayotte ou aux Antilles demande de changer les facteurs.",
@@ -182,6 +294,20 @@
    "Papy-boom pavillonnaire",
    "Les périurbains des années 1970 ont vieilli",
    "Des logements grands, peu adaptés"
+  ],
+  "explications": [
+   {
+    "texte": "Elle détourne « baby-boom » : la génération des pavillons arrive à la retraite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils avaient trente ans avec des enfants, ils en ont plus de soixante-dix. Le quartier a vieilli avec eux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Escalier, jardin, voiture obligatoire : la maison du couple avec enfants devient un piège.",
+    "statut": "verifie"
+   }
   ],
   "these": "Les ménages qui ont bâti le périurbain dans les années 1970 y vieillissent : un « papy-boom pavillonnaire » qui interroge logements, déplacements et services.",
   "contexte": "Citée par le corrigé de « Vieillir en France ».",
@@ -204,6 +330,20 @@
    "Aider des personnes ou des lieux ?",
    "De l'égalité à la compétition entre territoires"
   ],
+  "explications": [
+   {
+    "texte": "Cette passion remonte loin : l'État veut être présent partout de la même façon.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Une aide versée à une commune ne va pas forcément à ses habitants pauvres.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Au lieu d'être servis également, les territoires doivent se battre pour des financements.",
+    "statut": "a-verifier"
+   }
+  ],
   "these": "L'égalité entre territoires peut masquer le sort des personnes ; mieux vaut s'interroger sur l'accès de chacun que sur l'équipement de chaque commune.",
   "contexte": "Entretien de 2013 à l'Observatoire des inégalités.",
   "limite": "Texte non ouvert ici, seulement un extrait : à relire avant de le citer.",
@@ -223,6 +363,20 @@
    "Le Pouvoir des territoires, 2008",
    "Aucun périmètre n'est le bon",
    "Penser les relations entre territoires"
+  ],
+  "explications": [
+   {
+    "texte": "« Inter » : entre. On cesse de chercher la bonne limite pour regarder les liens.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On dort dans une commune, on travaille dans une autre, on se soigne ailleurs. Aucun découpage ne contient tout.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Transports, eau, logement demandent des accords entre collectivités voisines.",
+    "statut": "a-verifier"
+   }
   ],
   "these": "Il n'existe pas de périmètre idéal : il faut organiser les relations entre des territoires qui se chevauchent.",
   "contexte": "Essai de 2008, utile sur la pertinence des découpages.",

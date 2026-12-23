@@ -14,6 +14,20 @@
    "Longtemps indigent, propriétaire tardif",
    "Un fils conseiller municipal"
   ],
+  "explications": [
+   {
+    "texte": "Analphabète : qui ne sait ni lire ni écrire. Il n'a donc rien pu raconter lui-même.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Indigent : assez pauvre pour recevoir une aide. Il finit pourtant par posséder sa maison.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En une génération, la famille passe de l'aide publique à la mairie.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Corbin choisit ce nom au hasard en 1995. Sabotier, longtemps indigent, Pinagot possède une maison à 58 ans, et l'un de ses fils siège au conseil municipal.",
   "usage": "Sortir du paysan type et incarner la vie d'un humble du XIXe siècle.",
   "limite": "On connaît son monde, non ses pensées.",
@@ -45,6 +59,20 @@
    "Terre et industrie dans une même maison",
    "Étudiée par Brelot et Mayaud"
   ],
+  "explications": [
+   {
+    "texte": "Un atelier qui forge des outils tranchants, comme les faux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On travaille le métal et on élève des bêtes, au même endroit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le jury cite ces deux historiens. Donnez leurs noms avec l'exemple.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "La taillanderie fabrique des outils tranchants tout en restant une ferme. Elle associe production agricole et industrielle.",
   "usage": "Preuve matérielle de la pluriactivité et de l'industrie rurale.",
   "limite": "Une entreprise reconnue, plus solide que beaucoup d'ateliers domestiques.",
@@ -75,6 +103,20 @@
    "Clous, horloges, montres",
    "Travail d'hiver, à domicile",
    "Recul avec l'usine, sans disparition"
+  ],
+  "explications": [
+   {
+    "texte": "Morez est dans le Jura. De petits objets chers, faciles à transporter.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "La neige arrête les champs. On fabrique donc à la maison pendant l'hiver.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'usine prend une partie du travail, mais le savoir-faire reste.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Entre les années 1820 et 1880, les familles de la région fabriquent des clous, des horloges et des montres à la mauvaise saison.",
   "usage": "Relier relief, saison et marché.",
@@ -112,6 +154,20 @@
    "Nadaud part avec son père",
    "L'argent revient au village"
   ],
+  "explications": [
+   {
+    "texte": "On part à pied, avec des gens du pays, vers des chantiers connus.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le métier passe de père en fils. Nadaud a raconté sa vie : c'est une source et un exemple.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il sert à payer l'impôt, à acheter une terre. La ville fait donc vivre le village.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "Des hommes partent chaque année travailler sur les chantiers, entre parents et voisins. Martin Nadaud, qui l'a raconté, part jeune avec son père pour Paris.",
   "usage": "Prouver que les campagnes sont mobiles, et reliées à la ville avant le chemin de fer.",
   "limite": "Un récit écrit après coup, par un homme sorti de sa condition.",
@@ -148,6 +204,20 @@
    "Contact avec bourgeois et artisans",
    "Insurrection de décembre 1851"
   ],
+  "explications": [
+   {
+    "texte": "On y joue, on y boit, on y chante. Rien de politique au départ.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les artisans circulent et lisent. Ils apportent les idées nouvelles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le village défend la République contre le coup d'État.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Dans les gros villages du Var, les hommes se réunissent en chambrées. Conflits forestiers et idées républicaines y circulent. Le département, d'abord royaliste, se soulève en décembre 1851.",
   "usage": "Dater la politisation avant la IIIe République et la relier à la sociabilité.",
   "limite": "La sociabilité méridionale ne se retrouve pas partout.",
@@ -182,6 +252,20 @@
    "Contre gardes et forges",
    "Hommes déguisés en femmes, la nuit"
   ],
+  "explications": [
+   {
+    "texte": "Ce sont des droits anciens, transmis sans papier. La loi nouvelle les ignore.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La forge a besoin de charbon de bois : elle prend la forêt que les habitants utilisent.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le déguisement empêche d'être reconnu et rappelle le carnaval.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le nouveau Code forestier restreint les usages coutumiers. La nuit, des hommes déguisés en femmes attaquent gardes, gendarmes, grands propriétaires et maîtres de forges. Le mouvement culmine de 1829 à 1832 et resurgit par moments ensuite.",
   "usage": "Analyser un conflit sur les communs, où l'État ignore les équilibres locaux.",
   "limite": "Ne pas le réduire au folklore : l'interprétation carnavalesque est discutée.",
@@ -212,6 +296,20 @@
    "Environ dix mille affaires de cloches étudiées",
    "Rythmer le temps, annoncer, rassembler",
    "Maîtriser la sonnerie : un enjeu de pouvoir"
+  ],
+  "explications": [
+   {
+    "texte": "Dix mille disputes au sujet de cloches : ce qui semble futile ne l'est pas.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sans montre, c'est la cloche qui dit l'heure, l'incendie ou la mort.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le maire ou le curé ? Celui qui sonne commande un peu le village.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Corbin étudie quelque dix mille affaires de cloches. La sonnerie règle le temps et l'espace, annonce feu, morts et fêtes. En avoir la maîtrise est un enjeu de pouvoir local.",
   "usage": "Aborder les sensibilités, la religion et la politique par un objet.",
@@ -244,6 +342,20 @@
    "Entrée dans la consommation",
    "Lieu d'échanges et de sociabilité"
   ],
+  "explications": [
+   {
+    "texte": "Un village du Jura. L'épicier voit passer tout le monde.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On achète du sucre, du café, des tissus. On ne vit plus seulement de ce que l'on produit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On y parle autant qu'on y achète. Un commerce est aussi un lieu social.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Les épiciers se multiplient dans la seconde moitié du siècle. Charles Ernest Petit, à Montbarrey, est l'exemple cité par le jury.",
   "usage": "Montrer un rural qui n'est pas agriculteur, et l'ouverture au marché.",
   "limite": "Le rapport ne donne pas plus de détails.",
@@ -275,6 +387,20 @@
    "Insecte repéré à Roquemaure",
    "Porte-greffes américains",
    "Savants, État, vignerons"
+  ],
+  "explications": [
+   {
+    "texte": "Un village du Gard, près du Rhône.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La maladie vient d'Amérique, le remède aussi.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Aucun ne peut réussir seul : il faut trouver, payer et convaincre.",
+    "statut": "verifie"
+   }
   ],
   "faits": "L'insecte apparaît à Roquemaure en 1863. La solution retenue est de greffer les cépages français sur des plants américains résistants.",
   "usage": "Relier crise biologique, savoirs et coût de la replantation.",
@@ -312,6 +438,20 @@
    "Montpellier, 9 juin : plus de 500 000 personnes",
    "Mairies démissionnaires, mutinerie du 17e régiment"
   ],
+  "explications": [
+   {
+    "texte": "Mévente : on ne vend plus, ou à perte. Fraude : du vin fabriqué avec du sucre et de l'eau.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On vient de tous les villages, par trains entiers.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Des soldats du pays refusent d'obéir contre les leurs. L'État est touché de l'intérieur.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le mouvement part d'Argeliers avec Marcelin Albert. Il réunit plus de 500 000 personnes à Montpellier le 9 juin ; 442 municipalités ont démissionné au 14 juin. La troupe tire à Narbonne et le 17e régiment se mutine.",
   "usage": "Montrer une mobilisation régionale de masse, au-delà des classes, qui s'adresse à l'État.",
   "limite": "Éviter la lecture purement occitane : la demande est surtout une protection par la loi.",
@@ -343,6 +483,20 @@
    "Belges, Polonais, Italiens",
    "Tâches dures et mal payées"
   ],
+  "explications": [
+   {
+    "texte": "Journalier : ouvrier payé à la journée. Il part à l'usine, où l'on gagne mieux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils viennent pour la saison ou pour rester. Le village devient lui aussi cosmopolite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le travail est pénible et le salaire faible : les Français partent vers d'autres emplois.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Les journaliers se raréfient. Les grandes exploitations de betteraves de Picardie, comme les Salins du Midi, recrutent des Belges, des Polonais et des Italiens.",
   "usage": "Rappeler que les campagnes sont aussi des terres d'immigration.",
   "limite": "Donnée d'ensemble : chercher un lieu et une année pour la copie.",
@@ -373,6 +527,20 @@
    "Environ 850 000 à la tête d'exploitations",
    "Labours, fauchage, négociation des prix",
    "Maris présents par lettres, peu de reconnaissance"
+  ],
+  "explications": [
+   {
+    "texte": "Près d'un million de femmes décident seules, au jour le jour.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des tâches que l'on disait réservées aux hommes. Elles montrent qu'elles savent les faire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le mari écrit ce qu'il faut semer ou vendre. L'autorité reste à distance.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Près de 850 000 femmes dirigent une exploitation. Elles prennent des tâches réservées aux hommes, mais ceux-ci suivent les affaires par lettres et permissions. La loi de 1918 les ramène aux tâches ménagères.",
   "usage": "Nuancer l'émancipation par la guerre et faire une histoire du genre.",
@@ -406,6 +574,20 @@
    "Lait, beurre, œufs, viande",
    "Prix multipliés par trois ou quatre"
   ],
+  "explications": [
+   {
+    "texte": "Réquisition : l'État ou l'occupant prend une partie de la récolte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des produits frais, introuvables en ville. Ceux qui en ont peuvent en tirer beaucoup d'argent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La ville s'en souvient longtemps. Mais tous les paysans n'en ont pas profité.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Réquisitions et ravitaillement provoquent des pénuries. Une partie des agriculteurs adapte sa production à la demande clandestine. 700 000 agriculteurs sont prisonniers.",
   "usage": "Penser ensemble contrainte, opportunité et ressentiment des villes.",
   "limite": "Une partie des agriculteurs seulement : éviter l'accusation générale.",
@@ -436,6 +618,20 @@
    "Film de 1946",
    "Le travail d'une famille de paysans",
    "Image d'une France encore très traditionnelle"
+  ],
+  "explications": [
+   {
+    "texte": "Entre documentaire et mise en scène, tourné dans une vraie ferme.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On les suit au fil des saisons : pain, labour, veillée.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "C'est juste avant les tracteurs. Le contraste avec 1960 est frappant.",
+    "statut": "a-verifier"
+   }
   ],
   "faits": "Rouquier filme une famille de paysans dans sa ferme. Le jury s'en sert pour montrer une campagne encore traditionnelle en 1945.",
   "usage": "Un point de départ visuel avant la modernisation.",
@@ -471,6 +667,20 @@
    "140 000 en 1950",
    "Près d'un million en 1963"
   ],
+  "explications": [
+   {
+    "texte": "Presque rien : la traction animale domine encore.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Quatre fois plus en cinq ans.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En une génération, le cheval disparaît. Beaucoup ont emprunté pour cela.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le nombre de tracteurs passe d'environ 35 000 en 1945 à 107 000 en 1948, 140 000 en 1950 et près d'un million en 1963, souvent à crédit.",
   "usage": "Donner la vitesse du changement en une phrase.",
   "limite": "Un total national cache des écarts entre régions et la dette des familles.",
@@ -503,6 +713,20 @@
    "Entrer dans le marché et le conseil technique",
    "Exemple de Mendras"
   ],
+  "explications": [
+   {
+    "texte": "Hybride : issu d'un croisement. Le grain récolté ne se ressème pas bien, il faut en racheter.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On demande conseil à un technicien, et non plus à son père.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une simple graine change toute une façon de vivre. C'est la force de l'exemple.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Mendras étudie l'arrivée du maïs hybride. Accepter cette semence, c'est changer de techniques, de fournisseurs et de rapport au temps.",
   "usage": "Relier un objet minuscule à la fin d'un genre de vie.",
   "limite": "Mendras y lit un basculement de civilisation : d'autres y voient une adaptation de plus.",
@@ -532,6 +756,20 @@
    "Laiteries industrielles mayennaises",
    "Moulinex en Normandie",
    "Un salaire sans quitter la campagne"
+  ],
+  "explications": [
+   {
+    "texte": "Le lait de la ferme devient yaourt sur place.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une usine d'appareils ménagers embauche des ruraux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On garde la maison et parfois quelques bêtes. C'est une nouvelle pluriactivité.",
+    "statut": "verifie"
+   }
   ],
   "faits": "L'agroalimentaire mayennais se lance dans les yaourts, et Moulinex emploie des ruraux en Normandie. Beaucoup de familles combinent ferme et salaire.",
   "usage": "Prouver que la campagne s'industrialise encore pendant l'exode agricole.",
@@ -565,6 +803,20 @@
    "Alliances : syndicat, catholiques, gauche radicale",
    "Tensions entre paysans et militants"
   ],
+  "explications": [
+   {
+    "texte": "Plus de cinq fois plus grand. Une centaine de fermes sont menacées.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des gens qui ne se parlaient pas se retrouvent pour une même cause.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les paysans veulent garder leur terre, certains militants veulent changer la société.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le 28 octobre 1971, Michel Debré annonce l'extension du camp militaire. Plus de cent exploitations sont menacées. Syndicat, Église et militants venus d'ailleurs se rejoignent, non sans méfiance. Le projet est abandonné en 1981.",
   "usage": "Montrer une campagne redevenue centre politique et lieu de projection des urbains.",
   "limite": "Des agriculteurs modernisés autant que traditionnels : ne pas en faire un combat du passé.",
@@ -595,6 +847,20 @@
    "Décret du 1er mars 1967",
    "Protéger un espace habité",
    "Un regard urbain sur la campagne ?"
+  ],
+  "explications": [
+   {
+    "texte": "Il est publié la même année que La Fin des paysans.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "À la différence d'une réserve, des gens y vivent et y travaillent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Protéger le paysage, pour qui ? Pour celui qui le regarde ou celui qui l'entretient ?",
+    "statut": "verifie"
+   }
   ],
   "faits": "Le décret du 1er mars 1967 crée une protection pour des territoires habités, en lien avec la DATAR.",
   "usage": "Illustrer la fin de période : la campagne devient patrimoine et environnement.",
@@ -629,6 +895,20 @@
    "Éruption de 1815",
    "Récoltes gâtées en 1816",
    "Prix multipliés par deux ou trois"
+  ],
+  "explications": [
+   {
+    "texte": "Le volcan est à plus de dix mille kilomètres de la France.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On parle d'une année sans été. Le blé ne mûrit pas.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un choc lointain devient une faim locale. C'est une belle entrée à l'échelle du monde.",
+    "statut": "verifie"
+   }
   ],
   "faits": "L'éruption du Tambora refroidit le climat. Les récoltes de 1816 sont mauvaises, les prix doublent ou triplent, la disette touche plusieurs régions.",
   "usage": "Ouvrir le devoir à l'échelle du monde dès 1815.",

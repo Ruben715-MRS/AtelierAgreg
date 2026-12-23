@@ -9,6 +9,24 @@
    "Façades d'Asie et d'Amérique, dans leur rapport au Pacifique",
    "L'Indopacifique est hors sujet"
   ],
+  "explications": [
+   {
+    "texte": "Béring : le détroit entre la Sibérie et l'Alaska. Le 60e parallèle sud marque la limite avec les eaux de l'Antarctique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce sont les terres dispersées dans l'océan, de la Papouasie-Nouvelle-Guinée à l'île de Pâques.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Façade : côte tournée vers l'océan, avec ses ports. Shanghai y entre pour ses échanges, pas pour toute la Chine.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Indopacifique : ensemble qui réunit océan Indien et Pacifique, surtout employé par les stratèges. Le programme l'écarte.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme part de l'océan, d'un détroit (Béring) à un parallèle (60e sud), puis inclut les îles et les archipels. Les façades d'Asie et d'Amérique entrent seulement par leur rapport au Pacifique. La notion d'Indopacifique « n'est pas insérée dans le sujet ».",
   "statut": "verifie",
   "sources": [
@@ -33,6 +51,20 @@
    "Plus que toutes les terres émergées réunies",
    "Environ 63 millions de milles carrés, soit 163 millions de km²"
   ],
+  "explications": [
+   {
+    "texte": "Un seul océan occupe presque un tiers de la surface de la planète. D'où l'importance de la distance.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Émergées : au-dessus de l'eau. On pourrait y placer tous les continents.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Retenez l'ordre de grandeur, environ 160 millions de km². Le chiffre exact dépend des limites choisies.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le Pacifique couvre près d'un tiers du globe, plus que l'ensemble des terres émergées. L'agence océanique américaine donne environ 63 millions de milles carrés, soit à peu près 163 millions de km². Les chiffres varient selon la limite sud et les mers bordières retenues.",
   "statut": "verifie",
   "sources": [
@@ -56,6 +88,24 @@
    "Mélanésie, Micronésie, Polynésie",
    "Sans l'Australie, la Nouvelle-Zélande ni le Japon",
    "20 000 à 30 000 îles"
+  ],
+  "explications": [
+   {
+    "texte": "État : Fidji, Samoa. Territoire : la Polynésie française, rattachée à un autre pays. Le terme réunit les deux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trois ensembles d'îles : Mélanésie à l'ouest, Micronésie au nord-ouest, Polynésie à l'est.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces pays sont trop grands ou trop puissants pour poser les mêmes questions. Dites-le pour justifier votre choix.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La fourchette est large car on ne compte pas toujours les îlots de la même façon. Citez-la entière.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le corrigé 2026 y range l'ensemble des petits États et territoires insulaires, à l'exclusion des grandes îles et des masses continentales. À distinguer de « îles du Pacifique ». Un autre choix était accepté s'il était justifié.",
   "statut": "verifie",
@@ -82,6 +132,24 @@
    "Océanie",
    "Pacifique insulaire"
   ],
+  "explications": [
+   {
+    "texte": "Gigogne : qui s'emboîte, comme des poupées russes. Le bassin est la plus grande, avec tout l'océan et ses rives.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'ensemble dominé par les économies de l'Asie orientale, tournées vers l'océan.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ici comptent l'Australie et la Nouvelle-Zélande, qui coopèrent avec les îles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La plus petite poupée : les seules petites îles, avec leurs problèmes propres.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Antheaume et Bonnemaison présentent le Pacifique comme un espace gigogne : le bassin et ses deux puissances, l'Asie-Pacifique, l'Océanie comme espace de coopération, enfin le Pacifique insulaire. Chaque emboîtement appelle ses propres problèmes.",
   "statut": "verifie",
   "sources": [
@@ -104,6 +172,20 @@
    "Territoires riverains reliés par leurs échanges",
    "Notion anglophone (Johnston)",
    "Risque : un océan vide entre deux rives"
+  ],
+  "explications": [
+   {
+    "texte": "Rim : bord, en anglais. On regarde la couronne de ports et de pays autour de l'océan, et leurs échanges.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Nommez-la comme une notion anglophone, avec l'auteur que cite le programme.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les îles deviennent un espace que l'on traverse. Hau'ofa répond exactement à cette idée.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le Pacific Rim désigne les territoires riverains, et certaines îles, associés par leurs échanges et des enjeux géopolitiques. La notion met en valeur ports et façades. Prise seule, elle réduit les îles à un vide à traverser, ce que critique Hau'ofa.",
   "statut": "verifie",
@@ -129,6 +211,24 @@
    "L'océan relie",
    "Epeli Hau'ofa, 1993"
   ],
+  "explications": [
+   {
+    "texte": "On regarde d'habitude depuis les continents : les îles paraissent petites et perdues.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Vu depuis les îles, l'espace est vaste et habité : parents, échanges et voyages les relient.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La mer est une route, pas un mur. C'est le renversement à expliquer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il est tongien et parle de l'intérieur. Son texte est aussi politique : il refuse un regard qui rabaisse.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Epeli Hau'ofa invite à voir non des îles perdues dans une mer lointaine, mais une mer d'îles en relation. La question du programme s'ouvre sur ce renversement.",
   "statut": "verifie",
   "sources": [
@@ -153,6 +253,20 @@
    "Une contrainte que vivent les habitants",
    "À ne pas associer d'emblée à la fermeture"
   ],
+  "explications": [
+   {
+    "texte": "Être loin des autres terres et des services : c'est un fait que l'on peut mesurer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut attendre un bateau, payer plus cher, partir pour étudier. Ce sont des effets vécus.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une île peut être très reliée. Montrez les liens avant d'affirmer qu'elle est fermée.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Bonnemaison écrit en 1990 : « L'insularité, c'est l'isolement. » Les habitants la vivent parfois comme un malheur, et la dépassent par une organisation en réseau. Le programme demande de ne pas associer a priori insularité et fermeture.",
   "statut": "verifie",
   "sources": [
@@ -176,6 +290,24 @@
    "Les îliens répondent par le réseau et le parcours",
    "Ni centre ni périphérie : l'élément d'un parcours"
   ],
+  "explications": [
+   {
+    "texte": "Insularité : un fait. Iléité : un ressenti. On se sent coupé du monde, dans un espace à part.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'île du voyageur ou du romancier. L'habitant, lui, cherche plutôt à en sortir et à y revenir.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Réseau : des lieux reliés. Parcours : aller d'île en île, pour la famille, l'échange ou l'alliance.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'île n'est ni au milieu du monde ni à son bord : elle est une étape sur un chemin.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "« L'îléité, c'est la rupture » : un espace hors de l'espace, d'autant plus fort que la rupture est ressentie. Ceux qui vivent dans l'île sont rarement ceux qui en rêvent. Pour l'habiter, les Océaniens en font l'élément d'un parcours qui la réunit au monde.",
   "statut": "verifie",
   "sources": [
@@ -198,6 +330,20 @@
    "Une invention européenne du XIXe siècle",
    "Un découpage discuté (Tcherkézoff, Grataloup, Capdepuy)",
    "Réemployé aujourd'hui par des organisations régionales"
+  ],
+  "explications": [
+   {
+    "texte": "Des Européens ont classé les îles et leurs habitants. Les noms ne viennent donc pas des Océaniens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces auteurs montrent que le découpage reposait sur des jugements, et non sur de simples distances.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un mot imposé peut servir ensuite à s'unir. C'est l'exemple d'un découpage réapproprié.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme parle d'invention européenne du découpage et de ses divisions. Ces noms sont pourtant repris par des acteurs océaniens : Groupe fer de lance mélanésien, Groupe des dirigeants polynésiens, Forum des îles micronésiennes.",
   "statut": "verifie",
@@ -227,6 +373,20 @@
    "Inventée par des géographes français du XIXe siècle",
    "Notion jugée un peu désuète (Laux)"
   ],
+  "explications": [
+   {
+    "texte": "Après l'Europe, l'Asie, l'Afrique et l'Amérique : on a cherché à classer toutes les terres du globe.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le mot est né en Europe, pour les besoins de ses cartes. Voilà l'européocentrisme.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Désuète : vieillie. Employez le mot, mais dites en une phrase d'où il vient.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'Océanie est une cinquième partie du monde inventée par les géographes français du XIXe siècle. Le programme la garde comme repère, tout en débordant vers les façades d'Asie et d'Amérique.",
   "statut": "verifie",
   "sources": [
@@ -245,6 +405,20 @@
    "Nom polynésien de l'océan",
    "Réappropriation symbolique",
    "Référence : Saura"
+  ],
+  "explications": [
+   {
+    "texte": "Moana désigne l'océan dans les langues polynésiennes.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Se réapproprier : reprendre pour soi. Rendre au lieu un nom local conteste le regard européen.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'auteur que cite le programme sur ce point.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "C'est une forme de réappropriation symbolique de l'océan que les Occidentaux ont nommé Pacifique. Le nom fait partie de l'enjeu : qui nomme, et d'où ?",
   "statut": "verifie",
@@ -266,6 +440,24 @@
    "Enfants ultramarins de l'Inde",
    "Tricontinentalidad chilienne"
   ],
+  "explications": [
+   {
+    "texte": "Sinocentré : avec la Chine au centre. Pékin raconte une région qui se tourne vers elle.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Austronésien : famille de langues et de peuples, de Taïwan à la Polynésie. Taïwan s'en sert pour se dire parent des îles.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "L'Inde s'appuie sur ses émigrés et leurs descendants, nombreux à Fidji.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le Chili se dit présent sur trois continents : Amérique, Océanie avec l'île de Pâques, Antarctique.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "Des États construisent leur propre Pacifique : récit régional de Pékin, parenté austronésienne pour Taïwan, diaspora indienne, triple dimension continentale du Chili. L'Europe n'est pas la seule à inventer des régions.",
   "statut": "verifie",
   "sources": [
@@ -284,6 +476,20 @@
    "Un regard qui met à distance",
    "Surf, cocotier, collier de fleurs, hula",
    "Un poids immense dans l'imaginaire, infime dans les flux"
+  ],
+  "explications": [
+   {
+    "texte": "Est exotique ce qui paraît lointain à celui qui regarde. Pour l'habitant, rien ne l'est.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces images reviennent partout. Elles font vendre et cachent la vie ordinaire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Peu de touristes y vont, mais tout le monde a une image de Tahiti. L'écart est votre argument.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'exotisme dit d'abord celui qui regarde. Le programme demande de comprendre ce qu'il implique (Staszak, Bensa) avant d'employer Gauguin ou les récits de voyage. Les îles pèsent moins d'un millième du tourisme mondial, mais lui ont donné beaucoup d'images et de pratiques.",
   "statut": "verifie",
@@ -305,6 +511,24 @@
    "Libre association : îles Cook et Niue avec la Nouvelle-Zélande",
    "Territoires rattachés : Nouvelle-Calédonie, Polynésie française, Guam",
    "Un dégradé plus que deux cases"
+  ],
+  "explications": [
+   {
+    "texte": "Ils décident de leurs lois et de leur politique étrangère, et siègent à l'ONU.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils se gouvernent seuls, mais gardent un lien étroit avec un pays plus grand.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils relèvent d'un autre État, avec plus ou moins d'autonomie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Entre indépendant et dépendant, il y a beaucoup d'intermédiaires. Un classement en deux cases serait faux.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le corrigé 2026 oppose États souverains, territoires sous tutelle et États en libre association. Une même personne peut ainsi être habitante des îles Cook et citoyenne néo-zélandaise.",
   "statut": "verifie",
@@ -333,6 +557,20 @@
    "Le partenaire aide pour la défense et les affaires étrangères",
    "Citoyenneté néo-zélandaise pour les îles Cook"
   ],
+  "explications": [
+   {
+    "texte": "Il a son gouvernement et son parlement, et vote ses lois.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'aide se fait à la demande des îles : ce n'est pas une tutelle.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les habitants peuvent s'installer en Nouvelle-Zélande. Beaucoup y vivent, ce qui rend le lien difficile à rompre.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Les îles Cook s'administrent elles-mêmes. La Nouvelle-Zélande doit répondre à leurs demandes d'aide en matière d'affaires étrangères, de catastrophes et de défense. Les habitants ont la citoyenneté néo-zélandaise.",
   "statut": "verifie",
   "sources": [
@@ -350,6 +588,20 @@
    "Nouvelle-Calédonie : compétences étendues du Congrès",
    "Polynésie française : autonomie",
    "Wallis-et-Futuna : rois coutumiers reconnus par la République"
+  ],
+  "explications": [
+   {
+    "texte": "Le Congrès est l'assemblée locale. Il décide dans de nombreux domaines à la place de Paris.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Autonomie : elle gère une grande partie de ses affaires, sans être indépendante.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Coutumier : fondé sur la tradition. Une République qui reconnaît des rois : c'est un cas unique à citer.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Trois territoires, trois statuts. Le Congrès de Nouvelle-Calédonie a des compétences étendues. La Polynésie française est autonome. À Wallis-et-Futuna, la République reconnaît l'autorité des rois coutumiers : trois circonscriptions, chacune un royaume (Uvéa, Alo, Sigave).",
   "statut": "verifie",
@@ -375,6 +627,24 @@
    "Une économie de relations, pas d'autarcie",
    "Ne convient pas à tous les territoires"
   ],
+  "explications": [
+   {
+    "texte": "Remises : argent envoyé par ceux qui sont partis. Bureaucratie : les emplois publics. Le tout fait vivre l'île.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce sont deux économistes qui travaillent sur de petites îles. Datez le modèle : il a quarante ans.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Autarcie : vivre sans échanges. Ici, c'est l'inverse : l'île vit de ses liens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une île qui vend son poisson ou son minerai vit autrement. Dites à quel territoire vous l'appliquez.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Bertram et Watters décrivent des micro-économies insulaires fondées sur l'émigration, les remises des migrants, l'aide internationale et l'emploi public. Le modèle éclaire des dépendances, mais aussi une stratégie familiale à distance. Il s'applique mal à des économies minières ou halieutiques.",
   "statut": "verifie",
   "sources": [
@@ -395,6 +665,24 @@
    "Convention de Montego Bay, 1982, en vigueur en 1994",
    "Petits par les terres, grands par la mer",
    "Des moyens de surveillance limités"
+  ],
+  "explications": [
+   {
+    "texte": "Un mille marin vaut 1,852 km : la zone s'étend jusqu'à environ 370 km des côtes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La convention sur le droit de la mer fixe ces règles pour le monde. Montego Bay est en Jamaïque.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une poussière d'îles peut donner droit à un espace marin immense.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Peu de navires pour surveiller une très grande surface : le droit ne garantit pas le contrôle.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La convention de 1982 donne aux États côtiers des droits sur les ressources de vastes espaces marins. Des dirigeants océaniens se disent pour cela « large ocean states ». Gérer ces espaces avec peu de moyens reste difficile, comme le note le jury.",
   "statut": "verifie",
@@ -423,6 +711,24 @@
    "Aucune île de plus de 10 hectares n'a rétréci",
    "L'habitabilité est une autre question que la surface"
   ],
+  "explications": [
+   {
+    "texte": "Atoll : anneau de corail avec un lagon au centre. L'étude est large, elle ne porte pas sur un seul cas.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La surface n'a pas changé, ou elle a augmenté. Les vagues apportent aussi du sable.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les îlots minuscules sont les plus fragiles. La taille compte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une île peut garder sa surface et manquer d'eau douce. On peut alors devoir partir sans qu'elle ait disparu.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Virginie Duvat réanalyse 709 îles d'atolls du Pacifique et de l'océan Indien : 88,6 % sont stables ou se sont étendues, 11,4 % ont rétréci. La menace existe pourtant : submersions, sel dans l'eau douce, coraux affaiblis, aménagements qui bloquent l'ajustement naturel.",
   "statut": "verifie",
   "sources": [
@@ -444,6 +750,20 @@
    "Relocalisation : déplacer un village, souvent à courte distance",
    "Mobilité : partir en gardant le choix",
    "« Réfugié climatique » : expression entre guillemets dans le programme"
+  ],
+  "explications": [
+   {
+    "texte": "Le village reste sur l'île ou dans le pays. C'est un déménagement collectif et proche.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La personne part travailler ou étudier et peut revenir. Elle n'est pas chassée.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le droit des réfugiés protège contre la persécution, pas contre le climat. L'expression suggère aussi des victimes passives.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "Déplacer un village de deux kilomètres n'est pas organiser l'exode d'un pays. Le programme met « réfugiés climatiques » entre guillemets. Beaucoup d'habitants refusent l'expression, qui les réduit à des victimes.",
   "statut": "verifie",
@@ -470,6 +790,24 @@
    "Forum des îles du Pacifique, 1971, 18 membres",
    "Groupes mélanésien, polynésien, micronésien",
    "AOSIS, au-delà du Pacifique : 39 membres"
+  ],
+  "explications": [
+   {
+    "texte": "Technique : santé, pêche, statistiques. Les anciennes puissances coloniales en font encore partie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Politique : les dirigeants s'y réunissent et prennent position ensemble.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trois groupes plus petits, par grande région. Ils pèsent parfois contre le Forum.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Alliance de petits États insulaires du monde entier. Elle négocie surtout sur le climat.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La CPS, fondée en 1947 par les puissances coloniales, est technique et compte 27 membres. Le Forum, créé en 1971, est politique et en compte 18, dont l'Australie, la Nouvelle-Zélande, la Nouvelle-Calédonie et la Polynésie française. L'AOSIS réunit 39 petits États insulaires et côtiers du monde, dont 14 du Pacifique.",
   "statut": "verifie",
@@ -501,6 +839,24 @@
    "RCEP : autour de l'ASEAN, en vigueur le 1er janvier 2022",
    "Les petites îles restent en marge du commerce mondial"
   ],
+  "explications": [
+   {
+    "texte": "APEC : coopération économique Asie-Pacifique. On y discute, sans s'engager par un traité commercial.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils abaissent les taxes et harmonisent les règles entre membres. CPTPP : partenariat transpacifique. RCEP : partenariat régional global.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "ASEAN : association des nations d'Asie du Sud-Est. Le RCEP l'associe à ses grands voisins, dont la Chine et le Japon.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Leur marché est trop petit pour peser. Le libre-échange ne concerne donc pas tout le Pacifique de la même façon.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme cite ces accords comme signe de l'importance du libre-échange. Le RCEP est entré en vigueur le 1er janvier 2022. Les petits États insulaires participent surtout à d'autres accords, comme PACER Plus.",
   "statut": "verifie",
   "sources": [
@@ -528,6 +884,24 @@
    "Flotte du Pacifique, Guam, Hawaï",
    "Un ordre contesté par la Chine"
   ],
+  "explications": [
+   {
+    "texte": "Après la victoire sur le Japon, la marine des États-Unis n'a plus de rivale. L'océan semble leur appartenir.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Pivot : changement de priorité. Washington tourne vers l'Asie des moyens jusque-là placés ailleurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces îles servent de bases avancées, entre l'Amérique et l'Asie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La marine chinoise grandit. L'expression décrit donc un moment passé plus que le présent.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'océan a pu être considéré comme un « lac américain ». Le pivot désigne le rééquilibrage de la stratégie des États-Unis vers le Pacifique. Le programme évoque les 3e et 7e flottes, près des deux tiers des forces navales du pays, et des points d'appui comme Guam et Hawaï.",
   "statut": "verifie",
   "sources": [
@@ -549,6 +923,24 @@
    "Mesures de rétorsion : Palaos",
    "Les États insulaires négocient aussi"
   ],
+  "explications": [
+   {
+    "texte": "On construit une route ou un stade ; en échange, l'État vote ou se prononce comme on le souhaite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Chacune veut être reconnue comme la vraie Chine. Chaque petit État compte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Rétorsion : punition. Pékin a réduit ses touristes à Palaos, qui reste allié de Taïwan.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elles font monter les offres, changent de camp ou refusent. Ne les présentez pas comme de simples pions.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Des puissances financent des États insulaires contre leur soutien ou leur reconnaissance. Le jury cite aussi la sanction : la Chine a réduit le tourisme vers Palaos, resté allié de Taïwan. Mais ces États arbitrent, retardent, changent de partenaire.",
   "statut": "verifie",
   "sources": [
@@ -567,6 +959,20 @@
    "Traite de travailleurs océaniens au XIXe siècle",
    "Plantations",
    "Descendants aujourd'hui, par exemple à Fidji"
+  ],
+  "explications": [
+   {
+    "texte": "Des hommes sont emmenés par la ruse ou la force pour travailler au loin.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Elles demandaient beaucoup de main-d'œuvre, notamment pour le sucre.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Au village de Naviavia vivent environ 500 descendants de Salomonais. L'histoire se lit encore dans le peuplement.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le blackbirding est la traite de travailleurs océaniens, notamment pour les plantations. Il laisse des communautés : au village de Naviavia, à Fidji, vivent quelque 500 descendants de Salomonais déportés à la fin du XIXe siècle.",
   "statut": "verifie",
@@ -590,6 +996,20 @@
    "Effondrement démographique au XIXe siècle",
    "Fragilise durablement des territoires"
   ],
+  "explications": [
+   {
+    "texte": "Les îliens n'avaient jamais rencontré ces maladies et n'étaient pas protégés contre elles.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Une partie de la population meurt. Des sociétés entières sont désorganisées.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Moins d'habitants, donc moins de moyens de résister à la colonisation. L'effet dure.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le corrigé 2026 emploie l'expression pour l'effacement de populations dû aux Européens au XIXe siècle. Elle relie l'histoire coloniale à la géographie de la santé et au peuplement actuel.",
   "statut": "verifie",
   "sources": [
@@ -609,6 +1029,24 @@
    "Des contrats d'exploration parrainés par des États",
    "Nodules entre 4 000 et 6 000 mètres",
    "Zone de Clarion-Clipperton"
+  ],
+  "explications": [
+   {
+    "texte": "Elle gère les fonds qui n'appartiennent à aucun État. Elle a été créée par le droit de la mer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Exploration : chercher et mesurer. Une entreprise doit être soutenue par un État, comme Nauru.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Nodule : boule de métaux posée sur le fond, utile aux batteries. La profondeur rend l'extraction difficile.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "C'est une plaine sous-marine immense entre Hawaï et le Mexique, riche en nodules.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Au-delà des juridictions nationales, l'Autorité internationale des fonds marins délivre des contrats d'exploration. Les nodules d'intérêt économique se trouvent surtout entre 4 000 et 6 000 mètres, notamment dans la zone de Clarion-Clipperton. En juillet 2026, le règlement d'exploitation n'était toujours pas adopté.",
   "statut": "verifie",
@@ -636,6 +1074,24 @@
    "Eau, relief et sols inégaux",
    "Atolls : terres étroites et basses",
    "Ne pas en déduire mécaniquement le développement"
+  ],
+  "explications": [
+   {
+    "texte": "L'île haute est le sommet d'un volcan. Elle a une montagne qui retient la pluie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Plus d'eau et de terre d'un côté, presque rien de l'autre : la vie agricole n'est pas la même.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'île basse dépasse à peine la mer. L'eau douce y forme une mince réserve, vite salée.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Tahiti et Nauru montrent que statut, rente et histoire comptent aussi. Le relief n'explique pas tout.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "L'île haute, souvent volcanique, offre relief, eau et sols. L'île basse, corallienne, manque d'eau et de terres. Le jury suggère aussi des contrastes plus fins : côte au vent et sous le vent, littoral et intérieur, îlot principal et secondaires.",
   "statut": "verifie",

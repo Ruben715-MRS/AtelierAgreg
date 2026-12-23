@@ -26,6 +26,7 @@ Règles appliquées automatiquement :
 
 - pas de contenu sans source ni statut ;
 - « vérifié » est refusé si la source n'a pas de date de consultation, ou si elle est de niveau 4 ;
+- chaque point attendu porte une explication, avec son propre statut ;
 - un sujet est soit `tombé` (avec session et épreuve), soit `proposé` ; l'écran l'affiche ;
 - `sources/` ne peut être ni validé dans Git, ni mis en ligne : un test le contrôle.
 

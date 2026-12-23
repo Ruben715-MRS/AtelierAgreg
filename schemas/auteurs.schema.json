@@ -9,6 +9,7 @@
       "nom",
       "question",
       "attendus",
+      "explications",
       "these",
       "contexte",
       "limite",
@@ -37,6 +38,31 @@
           "minLength": 1
         },
         "minItems": 2
+      },
+      "explications": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "texte",
+            "statut"
+          ],
+          "properties": {
+            "texte": {
+              "type": "string",
+              "minLength": 1
+            },
+            "statut": {
+              "type": "string",
+              "enum": [
+                "verifie",
+                "a-verifier"
+              ]
+            }
+          }
+        }
       },
       "these": {
         "type": "string",

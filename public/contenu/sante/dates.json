@@ -8,6 +8,16 @@
    "Louis-René Villermé : surmortalité et quartiers de Paris",
    "John Snow : choléra et eau à Londres"
   ],
+  "explications": [
+   {
+    "texte": "Il compare les quartiers riches et pauvres de Paris : on meurt plus dans les seconds. La maladie devient une question sociale.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il reporte les décès sur un plan et montre que l'eau transmet la maladie. La carte sert ici de preuve.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Villermé relie la surmortalité de quartiers parisiens à leur densité et au niveau social des habitants. Snow cartographie le choléra londonien et montre le rôle de l'eau. La lecture spatiale précède donc la discipline.",
   "statut": "verifie",
   "sources": [
@@ -25,6 +35,16 @@
   "attendus": [
    "1933, Annales de géographie",
    "1943 est la date de la reprise en ouvrage"
+  ],
+  "explications": [
+   {
+    "texte": "C'est la date de l'idée. L'article s'intitule « Complexes pathogènes et géographie médicale ».",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le livre Les fondements biologiques de la géographie humaine reprend la notion. Beaucoup de copies donnent cette date par erreur.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Point de départ d'une géographie médicale attentive aux relations entre vivants, avant l'ouvrage de 1943.",
   "statut": "verifie",
@@ -47,6 +67,16 @@
    "Adoptée le 22 juillet 1946",
    "En vigueur le 7 avril 1948"
   ],
+  "explications": [
+   {
+    "texte": "Le texte est signé juste après la guerre. Il donne la définition célèbre de la santé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'OMS existe officiellement à cette date : il fallait qu'assez d'États approuvent le texte.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "La santé devient un état de bien-être, et un droit fondamental porté par une institution mondiale.",
   "statut": "verifie",
   "sources": [
@@ -65,6 +95,20 @@
    "Groupe de travail au Comité national français de géographie",
    "Confié à Henri Picheral",
    "Devenu commission"
+  ],
+  "explications": [
+   {
+    "texte": "Le Comité réunit les géographes français. Y avoir un groupe, c'est être reconnu comme spécialité.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il est à Montpellier et travaille sur la géographie des soins.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le groupe de travail est devenu une commission : la spécialité s'installe dans la durée.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La discipline s'organise. Le rapport 2024 fait de cette institutionnalisation un axe possible de problématisation.",
   "statut": "verifie",
@@ -88,6 +132,16 @@
    "Charte d'Ottawa",
    "Promotion de la santé"
   ],
+  "explications": [
+   {
+    "texte": "Elle est adoptée au Canada, à la première conférence sur la promotion de la santé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Donner aux gens les moyens d'améliorer leur santé, par le logement, l'école ou le revenu, et pas seulement par les soins.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Première conférence internationale pour la promotion de la santé, du 17 au 21 novembre 1986. L'action sort du seul secteur du soin.",
   "statut": "verifie",
   "sources": [
@@ -109,6 +163,16 @@
    "Gesler, « Therapeutic landscapes »",
    "Social Science & Medicine"
   ],
+  "explications": [
+   {
+    "texte": "Il montre que certains lieux aident à guérir par leur cadre, leurs relations et leur sens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Cette revue réunit sciences sociales et médecine : le débat dépasse la géographie.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Les lieux de soin deviennent des lieux vécus et symboliques. C'est un article, et non un livre.",
   "statut": "verifie",
   "sources": [
@@ -127,6 +191,16 @@
    "Gérard Salem",
    "Espace, populations, sociétés"
   ],
+  "explications": [
+   {
+    "texte": "Il plaide pour que la santé devienne une entrée normale de la géographie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Son titre retourne la formule : « Géographie de la santé, santé de la géographie ». L'état de cette spécialité renseigne sur toute la discipline.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Texte du dossier 2024. Il sert à expliquer le retard français par rapport aux universités anglophones.",
   "statut": "verifie",
   "sources": [
@@ -144,6 +218,16 @@
   "attendus": [
    "Loi Hôpital, patients, santé et territoires, 2009",
    "Agences régionales de santé"
+  ],
+  "explications": [
+   {
+    "texte": "Le titre dit l'intention : organiser l'hôpital et les soins par territoire, et non plus service par service.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Créées par cette loi, elles réunissent en région le pilotage de la santé et la définition des territoires de santé.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Le territoire entre dans le vocabulaire légal de la santé, après les territoires de santé de l'ordonnance de 2003. La synthèse de l'Irdes donne tantôt le 21, tantôt le 22 juillet : s'en tenir à l'année.",
   "statut": "verifie",

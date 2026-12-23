@@ -8,6 +8,16 @@
    "Repère de l'ordre géopolitique fondé sur les États",
    "Souveraineté interne et reconnaissance réciproque"
   ],
+  "explications": [
+   {
+    "texte": "On date de là un monde partagé entre États, plutôt qu'entre empires, Église et seigneurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Chacun est maître chez soi, et chacun reconnaît que l'autre l'est aussi.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Point de repère d'un ordre où l'État devient la forme privilégiée d'organisation politique. C'est une convention commode : d'autres formes ont coexisté.",
   "statut": "verifie",
   "sources": [
@@ -28,6 +38,20 @@
    "Citoyens américains depuis 1917",
    "Pas tous les droits, notamment électoraux"
   ],
+  "explications": [
+   {
+    "texte": "C'est un titre officiel : l'île s'administre en partie elle-même, mais elle relève de Washington.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils peuvent s'installer librement aux États-Unis.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En habitant l'île, ils ne votent pas à l'élection présidentielle. Le même citoyen n'a donc pas les mêmes droits selon son lieu de vie.",
+    "statut": "a-verifier"
+   }
+  ],
   "portee": "Le mot « État » peut désigner une entité qui n'en a pas tous les caractères, et la citoyenneté être incomplète selon le lieu de résidence.",
   "statut": "verifie",
   "sources": [
@@ -47,6 +71,20 @@
    "51 en 1945",
    "193 depuis 2011, avec le Soudan du Sud",
    "Décolonisation, URSS, Yougoslavie, micro-États"
+  ],
+  "explications": [
+   {
+    "texte": "Ce sont les fondateurs. Une grande partie de l'Afrique et de l'Asie est encore colonisée.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Soudan du Sud, séparé du Soudan, est le dernier entré.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Quatre vagues : fin des empires coloniaux, éclatement de l'URSS, puis de la Yougoslavie, entrée de très petits États.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La mondialisation a multiplié les États au lieu de les effacer. La dernière adhésion est celle du Soudan du Sud.",
   "statut": "verifie",
@@ -71,6 +109,20 @@
    "Déclaration sur l'octroi de l'indépendance",
    "Comité spécial créé en 1961"
   ],
+  "explications": [
+   {
+    "texte": "Presque deux fois plus qu'en 1945 : les nouveaux pays indépendants entrent en nombre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'ONU affirme que la domination coloniale doit cesser. L'indépendance devient la norme.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il examine chaque année la situation des territoires qui ne se gouvernent pas encore entièrement.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "La décolonisation devient une norme internationale. Le comité spécial suit encore 17 territoires.",
   "statut": "verifie",
   "sources": [
@@ -94,6 +146,20 @@
    "Loi n° 2015-991",
    "L'État redessine lui-même ses niveaux"
   ],
+  "explications": [
+   {
+    "texte": "NOTRe : nouvelle organisation territoriale de la République.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le numéro est utile pour retrouver le texte, il n'est pas exigible dans une copie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Parlement national fixe les pouvoirs des régions. Même en décentralisant, l'État décide.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Exemple français de recomposition des niveaux décidée par l'État : décentraliser reste un acte de l'État.",
   "statut": "verifie",
   "sources": [
@@ -112,6 +178,20 @@
    "L'État doit réduire ses émissions",
    "Obligation fondée sur les droits humains",
    "Première affaire de ce type gagnée par des citoyens"
+  ],
+  "explications": [
+   {
+    "texte": "L'obligation est chiffrée et datée : au moins 25 % de baisse d'ici 2020 par rapport à 1990.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le juge estime que le climat menace la vie des habitants, que l'État doit protéger.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "D'autres associations reprennent ensuite cette méthode ailleurs : une idée juridique circule.",
+    "statut": "verifie"
+   }
   ],
   "portee": "L'État est rappelé à ses obligations par des citoyens et par ses propres juges.",
   "statut": "verifie",
@@ -132,6 +212,20 @@
    "Décret de dissolution",
    "Fuite de la majorité des Arméniens"
   ],
+  "explications": [
+   {
+    "texte": "Azerbaïdjan : l'État-parent, qui reprend par la force un territoire peuplé d'Arméniens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le dirigeant séparatiste signe lui-même la fin de ses institutions.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sans État reconnu pour les protéger, les habitants partent vers l'Arménie.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Un quasi-État peut disparaître quand l'État-parent reprend le contrôle du territoire.",
   "statut": "verifie",
   "sources": [
@@ -150,6 +244,20 @@
    "Israël",
    "26 décembre 2025",
    "Indépendance proclamée en 1991"
+  ],
+  "explications": [
+   {
+    "texte": "C'est le premier État membre de l'ONU à le faire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La date est récente : contrôlez avant l'écrit si d'autres pays ont suivi.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il s'est donc gouverné seul pendant plus de trente ans, sans existence officielle.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Trente-quatre ans de fonctionnement sans reconnaissance, puis une reconnaissance liée à des intérêts stratégiques : elle est un acte politique, pas un constat.",
   "statut": "verifie",

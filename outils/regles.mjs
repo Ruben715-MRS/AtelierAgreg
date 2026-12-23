@@ -21,6 +21,10 @@ export function controlerFiabilite(contenu) {
     if (x.statut === 'verifie' && !citees.some(s => s && s.niveau < 4 && s.consulte)) {
       erreurs.push(`${ici} : « vérifié » sans source consultée de niveau 1 à 3`);
     }
+    for (const y of [x, ...(x.questions ?? []), x.graphique ?? {}]) {
+      if (Array.isArray(y.attendus) && y.explications?.length !== y.attendus.length) erreurs.push(`${ici} : chaque point attendu doit avoir son explication`);
+    }
+    if (x.statut !== 'verifie' && x.explications?.some(e => e.statut === 'verifie')) erreurs.push(`${ici} : une fiche à vérifier ne peut pas porter d'explication « vérifiée »`);
     if (type === 'sujets') {
       if (x.nature === 'tombe' && !(x.session && x.statut === 'verifie' && x.lien)) {
         erreurs.push(`${ici} : un sujet tombé exige une session, un lien et une vérification`);

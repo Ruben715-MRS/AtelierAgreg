@@ -2,7 +2,7 @@ import { h, bouton, champ, remplacer, lien } from '../dom.mjs';
 import { garder, lire } from '../magasin.mjs';
 import { noter, proposer, echeance } from '../repetition.mjs';
 import { joursEntre, ajouterJours, enClair } from '../dates.mjs';
-import { statut, provenance, textes } from '../morceaux.mjs';
+import { statut, provenance, textes, explication, avertirExplications } from '../morceaux.mjs';
 import { estFaible } from '../bord.mjs';
 import { etatMemoire, jour } from './aujourdhui.mjs';
 
@@ -77,7 +77,9 @@ export function seance(max, paquet) {
       dessinerNotes();
       remplacer(suite,
         c.attendus ? h('fieldset', { class: 'attendus' }, h('legend', { tabindex: '-1' }, 'Points attendus : cochez ceux que vous aviez'),
-          c.attendus.map((a, n) => h('label', { class: 'coche' }, h('input', { type: 'checkbox', onchange: e => { e.target.checked ? coches.add(n) : coches.delete(n); dessinerNotes(); } }), h('span', {}, a))))
+          c.attendus.map((a, n) => h('div', { class: 'point' },
+            h('label', { class: 'coche' }, h('input', { type: 'checkbox', 'aria-describedby': `explication-${n}`, onchange: e => { e.target.checked ? coches.add(n) : coches.delete(n); dessinerNotes(); } }), h('span', {}, a)),
+            explication(c.fiche, n, { id: `explication-${n}` }))), avertirExplications(c.fiche))
           : h('div', { class: 'reponse-anki' }, h('h2', { tabindex: '-1' }, 'Réponse'), h('p', {}, c.reponse), statut(c.statut)),
         c.fiche && h('div', { class: 'corrige' }, textes(c.fiche), provenance(c.fiche)),
         c.attendus && h('p', { class: 'aide' }, 'Le résultat encadré est proposé d\'après vos coches. Vous gardez le dernier mot.'),

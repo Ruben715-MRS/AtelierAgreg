@@ -14,6 +14,20 @@
    "Décret de septembre 2023, effet au 1er janvier 2024",
    "Plus de la moitié des 120 000 Arméniens déjà partis à la date du décret"
   ],
+  "explications": [
+   {
+    "texte": "Territoire du Caucase, en Azerbaïdjan, longtemps tenu par des Arméniens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trois mois séparent la signature de la fin officielle. Le pouvoir était déjà perdu sur le terrain.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le chiffre date du décret. Les départs ont continué, il ne donne donc pas le total.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "Après une opération militaire de l'Azerbaïdjan en septembre 2023, le président séparatiste signe un décret qui dissout toutes les institutions au 1er janvier 2024. À cette date du décret, plus de la moitié des 120 000 habitants arméniens ont déjà fui vers l'Arménie.",
   "usage": "Montrer que des fonctions étatiques ne suffisent pas : sans reconnaissance, l'État de fait est réversible.",
   "limite": "Article de presse daté du décret : le nombre final de départs demande une autre source.",
@@ -46,6 +60,24 @@
    "Première reconnaissance : Israël, 26 décembre 2025",
    "Refus de la Somalie"
   ],
+  "explications": [
+   {
+    "texte": "Au nord de la Somalie, dans la Corne de l'Afrique, face au golfe d'Aden.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "La Somalie s'effondre alors dans la guerre civile ; le nord se déclare séparé.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Reconnaître est un choix politique, lié à des intérêts. Ce n'est pas une récompense pour bonne gestion.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle est l'État-parent : accepter reviendrait à perdre une partie de son territoire.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le Somaliland proclame son indépendance de la Somalie en 1991. Aucun État membre de l'ONU ne le reconnaît avant Israël, le 26 décembre 2025. La Somalie y voit une atteinte à sa souveraineté.",
   "usage": "Opposer contrôle effectif et reconnaissance ; montrer la reconnaissance comme instrument géopolitique.",
   "limite": "Situation mouvante : vérifier qu'aucune autre reconnaissance n'est intervenue avant l'écrit.",
@@ -75,6 +107,20 @@
    "Taïwan",
    "Une douzaine d'États",
    "Dont trois dans le Pacifique : Palaos, îles Marshall, Tuvalu"
+  ],
+  "explications": [
+   {
+    "texte": "Île d'Asie orientale : gouvernement, armée, monnaie, élections. La Chine la considère comme sienne.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ce nombre baisse, car des pays préfèrent les relations avec Pékin.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "De petits États, dont chacun a une voix à l'Assemblée générale de l'ONU. C'est un lien avec la question Pacifique.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Taïwan possède l'intégralité des attributs étatiques classiques, mais seule une douzaine d'États la reconnaît (12 en avril 2026, contre plus de 20 dix ans plus tôt).",
   "usage": "Discuter la définition de l'État : la reconnaissance fait-elle l'État, ou le constate-t-elle ?",
@@ -113,6 +159,20 @@
    "Six ministères ont gardé leur siège à Bonn",
    "Tous ont des bureaux dans les deux villes"
   ],
+  "explications": [
+   {
+    "texte": "Bundestag : le parlement allemand. L'Allemagne vient d'être réunifiée.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le partage évite que Bonn perde tout. Une capitale est donc un ensemble de fonctions que l'on peut séparer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le siège principal est dans une ville, des bureaux dans l'autre. Le fonctionnement est réellement double.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "En juin 1991, le Bundestag choisit Berlin comme siège du parlement et du gouvernement. Six ministères fédéraux gardent leur siège principal à Bonn, qui porte le titre de ville fédérale.",
   "usage": "Montrer que la capitale est un ensemble de fonctions séparables, et que le fédéralisme négocie sa géographie.",
   "limite": "La part de Berlin augmente : ne pas présenter le partage comme figé.",
@@ -146,6 +206,20 @@
    "Bâtiments de l'exécutif achevés",
    "Fonctionnement visé en 2028",
    "Transfert officiel soumis à une décision du président"
+  ],
+  "explications": [
+   {
+    "texte": "Exécutif : le président et ses ministres. Leurs bâtiments sont prêts, sur l'île de Bornéo.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "C'est un objectif annoncé, pas un fait. Écrivez « visé ».",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Jakarta reste la capitale tant que le président n'a pas tranché.",
+    "statut": "verifie"
+   }
   ],
   "faits": "En décembre 2026, une commission du Parlement indonésien annonce que la nouvelle capitale devrait être prête à fonctionner en 2028. Le déplacement officiel dépend encore d'une décision présidentielle.",
   "usage": "Illustrer la volonté « quasiment performative » du pouvoir : construire le lieu pour faire exister le projet national.",
@@ -183,6 +257,24 @@
    "65 millions d'EVP visés dans les années 2040",
    "Quatre phases, terrains gagnés sur la mer"
   ],
+  "explications": [
+   {
+    "texte": "À l'ouest de Singapour. L'État y regroupe des terminaux jusque-là dispersés.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Plus de 13 km² : c'est l'ampleur du choix public qui compte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "EVP : équivalent vingt pieds, l'unité de mesure des conteneurs. L'objectif dépasse de loin les 37,5 millions de 2021.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Singapour manque de sol : l'État en fabrique pour garder sa place dans le commerce mondial.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "L'autorité maritime de Singapour regroupe à Tuas les terminaux de la cité-État. Le port, ouvert en 2022, doit atteindre 65 millions de conteneurs EVP par an dans les années 2040, contre 37,5 millions traités en 2021, sur 1 337 hectares en partie gagnés sur la mer.",
   "usage": "Relier l'échelle du terre-plein à celle de la mondialisation : l'État produit du sol pour rester un nœud mondial.",
   "limite": "Chiffres de projet, donnés par l'autorité elle-même.",
@@ -212,6 +304,20 @@
    "Jebel Ali, 1985",
    "Créée par décret du souverain de Dubaï",
    "19 entreprises en 1985, plus de 11 000 aujourd'hui"
+  ],
+  "explications": [
+   {
+    "texte": "C'est le port de Dubaï, dans le Golfe. La zone franche est collée au port.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La dérogation naît d'une décision du pouvoir, et non de son absence.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le succès est réel, mais le chiffre vient de l'exploitant de la zone.",
+    "statut": "verifie"
+   }
   ],
   "faits": "La zone franche de Jebel Ali naît en 1985 d'un décret du souverain de Dubaï, à côté du port. Elle passe de 19 entreprises à plus de 11 000, selon son exploitant.",
   "usage": "Illustrer la phrase du programme : la dérégulation est un repositionnement de l'État, pas sa disparition.",
@@ -247,6 +353,20 @@
    "Identité numérique pour des non-résidents",
    "Plus de 180 pays"
   ],
+  "explications": [
+   {
+    "texte": "Résidence électronique : un statut donné à distance, pour les affaires.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il permet de signer et de créer une entreprise en ligne. Il ne donne ni passeport ni droit de séjour.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'État estonien offre des services à des gens qui ne vivent pas chez lui.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Depuis 2014, l'Estonie propose à des étrangers une résidence électronique qui leur permet notamment de créer une entreprise. Le programme annonce des participants venus de plus de 180 pays.",
   "usage": "Discuter l'État hors de ses frontières et la citoyenneté recomposée.",
   "limite": "Ce n'est ni une citoyenneté ni un droit de séjour. Source : le programme lui-même.",
@@ -277,6 +397,24 @@
    "Première décision le 24 juin 2015",
    "Confirmée par la Cour suprême le 20 décembre 2019",
    "Au moins 25 % de baisse d'ici 2020, par rapport à 1990"
+  ],
+  "explications": [
+   {
+    "texte": "Urgenda est une association néerlandaise. Des citoyens portent l'affaire avec elle.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un tribunal ordonne pour la première fois à un État de réduire davantage ses émissions.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est la plus haute juridiction du pays : la décision est définitive.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'ordre porte sur un chiffre et une date, ce qui rend l'État comptable de ses actes.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Le 24 juin 2015, un tribunal de La Haye ordonne à l'État néerlandais de réduire ses émissions d'au moins 25 % d'ici la fin de 2020 par rapport à 1990. La Cour suprême confirme le 20 décembre 2019.",
   "usage": "Montrer la légitimité de l'État discutée par l'entrée environnementale, et un modèle juridique qui circule entre pays.",
@@ -311,6 +449,20 @@
    "Un préjudice écologique",
    "Quatre associations requérantes"
   ],
+  "explications": [
+   {
+    "texte": "Carence : ne pas faire ce qu'on devait faire. Elle est partielle : l'État a agi, mais pas assez.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est le tort causé à la nature elle-même, et non à une personne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elles demandent au juge de contraindre l'État : défiance et attente à la fois.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le 3 février 2021, le tribunal administratif de Paris reconnaît un préjudice écologique lié au changement climatique. Il juge que la carence partielle de l'État à respecter ses propres objectifs engage sa responsabilité.",
   "usage": "Relier la demande d'État et la défiance envers lui.",
   "limite": "L'État est jugé sur les objectifs qu'il s'est lui-même fixés, pas sur le climat en général.",
@@ -339,6 +491,16 @@
   "attendus": [
    "Safety of Rwanda Act, 2024",
    "Abrogée par une loi de 2025"
+  ],
+  "explications": [
+   {
+    "texte": "La loi déclarait le Rwanda sûr, pour y envoyer des demandeurs d'asile. La frontière serait passée à des milliers de kilomètres.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Abroger : supprimer une loi. Citez-la donc au passé.",
+    "statut": "verifie"
+   }
   ],
   "faits": "La loi britannique de 2024 déclarait le Rwanda pays sûr afin d'y envoyer des demandeurs d'asile. Elle est abrogée par l'article 40 du Border Security, Asylum and Immigration Act 2025.",
   "usage": "Montrer une frontière projetée au loin, et les limites de cette stratégie.",
@@ -373,6 +535,20 @@
    "Enclaves dans des enclaves",
    "L'adresse fiscale dépend de la porte d'entrée"
   ],
+  "explications": [
+   {
+    "texte": "Deux communes, l'une belge, l'autre néerlandaise, imbriquées dans le même bourg.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Enclave : morceau d'un pays entouré par un autre. Ici, certaines contiennent un morceau du premier pays.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une maison peut être coupée en deux par la frontière. On paie l'impôt du côté où s'ouvre la porte.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "À Baarle, des enclaves belges et néerlandaises s'imbriquent, certaines contenant elles-mêmes des enclaves. Le traité de Maastricht de 1843 en fixe une grande partie. Pour une maison traversée, l'impôt dépend du côté où donne la porte d'entrée.",
   "usage": "Descendre à l'échelle de la maison : la frontière est une convention, qui produit des effets concrets.",
   "limite": "Cas curieux et pacifié par l'intégration européenne : à employer brièvement, jamais comme modèle.",
@@ -401,6 +577,20 @@
    "Le Donbass",
    "Ouverture d'un front avec un État voisin",
    "Marge produite, et non héritée"
+  ],
+  "explications": [
+   {
+    "texte": "Région industrielle de l'est de l'Ukraine, à la frontière de la Russie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La guerre coupe la région de son pays et ruine son économie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle n'était pas une marge par nature. Une décision politique l'a rendue telle : c'est le mot « produite » qui compte.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Le corrigé 2026 cite le Donbass comme l'exemple actuel le plus parlant d'une marginalité produite par la guerre russo-ukrainienne.",
   "usage": "Montrer que la marge est un processus politique.",
@@ -437,6 +627,20 @@
    "Citoyenneté américaine depuis 1917",
    "Droits électoraux incomplets"
   ],
+  "explications": [
+   {
+    "texte": "Le mot « État » est dans son titre, mais il n'est pas souverain.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils circulent sans passeport vers le reste du pays.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La citoyenneté existe, mais incomplète. Ce n'est donc pas un quasi-État : c'est un territoire dépendant.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Les Portoricains sont citoyens des États-Unis depuis 1917 et y circulent sans passeport. Ils ne bénéficient pas de tous les droits américains, notamment électoraux.",
   "usage": "Distinguer le mot et la chose ; montrer une citoyenneté variable selon le lieu.",
   "limite": "Ne pas le ranger parmi les quasi-États : il relève de la souveraineté des États-Unis.",
@@ -469,6 +673,24 @@
    "Souveraineté maintenue malgré la montée de la mer",
    "Accord mutuel sur la sécurité"
   ],
+  "explications": [
+   {
+    "texte": "Tuvalu est un archipel très bas du Pacifique. Falepili est le nom donné à cette union.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le traité s'applique : vous pouvez en parler au présent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'État resterait un État même si ses terres devenaient inhabitables. C'est une nouveauté dans la définition de l'État.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En échange de cette aide, Tuvalu doit s'entendre avec l'Australie avant tout accord de sécurité avec un autre pays.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le traité de l'Union Falepili reconnaît que l'État et la souveraineté de Tuvalu continueront malgré la montée du niveau marin. L'Australie ouvre jusqu'à 280 places par an ; en retour, Tuvalu convient avec elle de tout nouvel engagement de sécurité avec un pays tiers.",
   "usage": "Interroger la définition même de l'État : que reste-t-il sans territoire habitable ?",
   "limite": "Source australienne : la contrepartie de sécurité fait débat à Tuvalu. L'accord ouvre une mobilité choisie, il n'organise pas une évacuation.",
@@ -498,6 +720,20 @@
    "Loi NOTRe, 7 août 2015",
    "Compétences des régions et des intercommunalités",
    "Décision venue de l'État"
+  ],
+  "explications": [
+   {
+    "texte": "Elle redistribue les rôles entre régions, départements et communes.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Intercommunalité : groupement de communes qui gèrent ensemble des services.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "La recomposition vient d'en haut. L'État choisit à qui il confie quoi.",
+    "statut": "a-verifier"
+   }
   ],
   "faits": "La loi du 7 août 2015 porte une nouvelle organisation territoriale de la République. Elle renforce les régions et les intercommunalités.",
   "usage": "Discuter le rescaling : une recomposition par le bas peut être décidée d'en haut.",

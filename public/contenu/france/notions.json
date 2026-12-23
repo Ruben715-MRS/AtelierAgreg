@@ -8,6 +8,20 @@
    "Union européenne et mondialisation",
    "Des acteurs qui ne se réduisent pas aux institutions"
   ],
+  "explications": [
+   {
+    "texte": "La Réunion, la Guyane ou l'espace marin comptent autant que la Beauce. Placez-les dans chaque partie, pas à la fin.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Rien ne s'explique à l'intérieur des seules frontières : aides agricoles, normes, usines étrangères viennent aussi d'ailleurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'État et les élus ne sont pas seuls. Un collectif d'habitants ou une entreprise transforme aussi un lieu.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme veut la France « dans toutes ses dimensions, thématiques et régionales », outre-mer compris. Il demande d'inscrire chaque réflexion dans l'Union européenne et la mondialisation. Il refuse de réduire les acteurs aux seules institutions : habitants, associations, collectifs et entreprises comptent.",
   "statut": "verifie",
   "sources": [
@@ -32,6 +46,24 @@
    "Dé- : l'activité se détache du lieu",
    "Re- : elle s'y rattache, par la qualité ou la proximité",
    "Exemple : filières exportatrices contre produits de terroir"
+  ],
+  "explications": [
+   {
+    "texte": "Un espace devient territoire quand un groupe l'investit, l'organise et y tient.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un élevage qui nourrit ses bêtes de soja importé pourrait être ailleurs. Il n'a plus besoin de ce lieu-là.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une appellation d'origine ou une vente à la ferme n'ont de sens qu'à cet endroit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Filière : la chaîne qui va du champ à l'assiette. L'une vise le marché mondial, l'autre vend un lieu avec le produit.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme en fait le fil de la question. L'agriculture en donne l'exemple le plus sûr : le rapport 2020 oppose des filières productivistes déterritorialisées à une reterritorialisation par les filières de qualité et de proximité, d'après Rieutort.",
   "statut": "verifie",
@@ -66,6 +98,24 @@
    "21 métropoles au 1er janvier 2026",
    "Lyon : collectivité à part"
   ],
+  "explications": [
+   {
+    "texte": "Fonctions de commandement : sièges, finance, recherche, administration. Elles se regroupent dans les grandes villes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Intercommunalité : groupement de communes. Le mot désigne ici une case administrative, pas une réalité économique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le chiffre évolue avec la loi : donnez toujours la date.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Lyon exerce aussi les pouvoirs du département sur son sol. D'où l'écart entre 21 et 22.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La métropolisation est un processus économique et spatial. La métropole est aussi un statut d'intercommunalité : la liste officielle en compte 21 au 1er janvier 2026, de Paris (7,19 millions d'habitants) à Brest (219 395). Lyon n'y figure pas, car c'est une collectivité territoriale.",
   "statut": "verifie",
   "sources": [
@@ -85,6 +135,24 @@
    "Une couronne : au moins 15 % des actifs travaillent dans le pôle",
    "699 aires, 93 % de la population",
    "A remplacé l'aire urbaine"
+  ],
+  "explications": [
+   {
+    "texte": "Pôle : la ville qui concentre habitants et emplois, et qui attire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Actifs : ici, ceux qui ont un emploi. Si 15 sur 100 vont travailler au pôle, la commune entre dans la couronne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Presque tout le monde vit sous l'influence d'une ville. Cela ne veut pas dire vivre en ville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Aire urbaine : l'ancien zonage. Un manuel ancien emploie donc un mot et des chiffres dépassés.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Une aire réunit un pôle et une couronne, formée des communes dont au moins 15 % des actifs occupés travaillent dans le pôle. 93 % des habitants vivent dans l'une des 699 aires ; celle de Paris en concentre près d'un sur cinq.",
   "statut": "verifie",
@@ -108,6 +176,20 @@
    "Au moins 2 000 habitants",
    "Un critère de forme, et non de fonction"
   ],
+  "explications": [
+   {
+    "texte": "Bâti : les constructions. Si deux maisons sont à moins de 200 mètres, on reste dans le même ensemble.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le seuil est bas : un gros bourg peut être une unité urbaine.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On regarde les bâtiments, pas les trajets. L'aire d'attraction fait l'inverse.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'unité urbaine repose sur le bâti continu (pas de coupure de plus de 200 mètres) et sur un seuil de 2 000 habitants. Elle décrit une forme, l'aire d'attraction décrit une influence.",
   "statut": "verifie",
   "sources": [
@@ -128,6 +210,24 @@
    "88 % des communes, un tiers de la population",
    "Croisée avec l'influence des pôles"
   ],
+  "explications": [
+   {
+    "texte": "Défini en creux : par ce qu'il n'est pas. Le rural était le reste, une fois les villes retirées.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Densité : habitants au kilomètre carré, observés sur une grille fine. Le rural a enfin un critère propre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Presque toutes les communes, mais un habitant sur trois. Donnez les deux chiffres ensemble.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un village près d'une grande ville et un village isolé ne vivent pas de la même façon.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Jusqu'en 2020, le rural était défini en creux, comme ce qui n'appartenait pas à une unité urbaine. Il réunit désormais les communes peu ou très peu denses : 88 % des communes et 33 % de la population. L'influence des pôles d'emploi distingue ensuite rural autonome et rural sous influence.",
   "statut": "verifie",
   "sources": [
@@ -146,6 +246,20 @@
    "Bassin de vie : accès aux équipements et services courants",
    "Zone d'emploi : lieux où l'on vit et travaille",
    "L'emploi ne définit plus le bassin de vie depuis 2012"
+  ],
+  "explications": [
+   {
+    "texte": "On demande : où va-t-on pour le collège, la pharmacie, le supermarché ?",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On demande : où va-t-on travailler ? Les trajets quotidiens dessinent la zone.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'ancienne définition mêlait les deux. Depuis, chaque zonage répond à une seule question.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le bassin de vie est le plus petit territoire où les habitants accèdent aux équipements et services les plus courants. Avant 2012, sa définition comptait aussi l'emploi. La zone d'emploi repose sur les déplacements entre domicile et travail.",
   "statut": "verifie",
@@ -169,6 +283,20 @@
    "1 252 intercommunalités à fiscalité propre",
    "Un tiers de la population par grande catégorie"
   ],
+  "explications": [
+   {
+    "texte": "C'est un nombre très élevé pour l'Europe. Beaucoup ont peu d'habitants et peu de moyens.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Fiscalité propre : le groupement lève lui-même des impôts. Il a donc un vrai pouvoir.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Grandes villes, villes moyennes, campagnes et petites villes : le pays se partage à peu près en trois.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La France compte 34 875 communes et 1 252 intercommunalités à fiscalité propre au 1er janvier 2026. Un tiers des habitants vit dans une métropole ou une communauté urbaine, un tiers dans une communauté d'agglomération, un tiers dans une communauté de communes.",
   "statut": "verifie",
   "sources": [
@@ -188,6 +316,24 @@
    "Décentraliser : des collectivités élues reçoivent des compétences",
    "Différencier : des règles ou des compétences qui varient selon les lieux",
    "La loi 3DS réunit les trois mots"
+  ],
+  "explications": [
+   {
+    "texte": "Le préfet décide sur place, mais au nom de Paris. L'État se rapproche, il ne cède rien.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Compétence : domaine où l'on a le droit de décider. Le maire ou le président de région répond devant ses électeurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une règle adaptée à l'île ou à la montagne. Le risque : que tous n'aient plus les mêmes droits.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Différenciation, décentralisation, déconcentration : le S ajoute la simplification. C'est la loi du 21 février 2022.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Déconcentrer, c'est rapprocher les services de l'État sans perdre la décision. Décentraliser, c'est la confier à des élus locaux. Différencier, c'est admettre que la règle varie. La loi du 21 février 2022 porte les trois mots dans son titre.",
   "statut": "verifie",
@@ -213,6 +359,24 @@
    "NOTRe, 7 août 2015 : compétences et seuil de 15 000 habitants",
    "Fin de la clause de compétence générale des régions et départements"
   ],
+  "explications": [
+   {
+    "texte": "Son nom complet : modernisation de l'action publique territoriale et affirmation des métropoles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est elle qui fusionne les régions, par exemple en créant le Grand Est.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle répartit les rôles et oblige des intercommunalités à grandir.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Cette clause permettait d'agir dans tous les domaines. Désormais, chaque niveau a sa liste.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Trois lois se suivent. La première affirme les métropoles, la deuxième ramène les régions métropolitaines de 22 à 13, la troisième renforce les régions et relève le seuil des intercommunalités de 5 000 à 15 000 habitants, avec des dérogations.",
   "statut": "verifie",
   "sources": [
@@ -235,6 +399,20 @@
    "Six RUP françaises : Guadeloupe, Guyane, Martinique, Mayotte, La Réunion, Saint-Martin",
    "PTOM : associés, hors de l'Union"
   ],
+  "explications": [
+   {
+    "texte": "Région ultrapériphérique. Le droit européen s'y applique, avec des adaptations dues à l'éloignement.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Cinq départements ou régions d'outre-mer, plus une exception : Saint-Martin.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Pays et territoire d'outre-mer. Exemple : la Polynésie française, liée à l'Union sans en faire partie.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Les régions ultrapériphériques font partie de l'Union : la France en compte six sur neuf. Les pays et territoires d'outre-mer lui sont seulement associés. Saint-Martin est une collectivité d'outre-mer et pourtant une région ultrapériphérique.",
   "statut": "verifie",
   "sources": [
@@ -253,6 +431,20 @@
    "Environ 11 millions de km² avec le plateau continental",
    "97 % outre-mer",
    "20 000 km de côtes"
+  ],
+  "explications": [
+   {
+    "texte": "Plateau continental : prolongement du continent sous la mer. L'État y a des droits sur le sol et le sous-sol.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sans l'outre-mer, la France maritime serait modeste. La Polynésie en apporte la plus grande part.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "La longueur dépend de la façon de mesurer : donnez-la comme un ordre de grandeur.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La France exerce des droits sur un espace maritime proche de 11 millions de km², dont 97 % outre-mer. Ce n'est pas un territoire comme un autre : dans la zone économique exclusive, l'État a des droits sur les ressources, pas une pleine souveraineté.",
   "statut": "verifie",
@@ -280,6 +472,24 @@
    "Au sens de la loi : les communes littorales",
    "Loi Littoral, sans e, avec majuscule"
   ],
+  "explications": [
+   {
+    "texte": "Interface : zone de contact entre deux milieux. Elle va plus loin que la plage.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Avant-pays : l'espace marin relié au port. Arrière-pays : l'espace terrestre qu'il dessert.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La loi raisonne par commune. C'est un choix pratique, différent de la définition du géographe.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle encadre la construction près du rivage. Son nom officiel est un détail que le jury remarque.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le rapport 2019 définit le littoral comme une zone de contact d'épaisseur variable entre terre et mer. Il est convoité, fragile et limité, donc conflictuel. Le Conservatoire du littoral (1975) y achète des terrains pour les préserver et les ouvrir au public.",
   "statut": "verifie",
   "sources": [
@@ -305,6 +515,24 @@
    "Croissance due au solde migratoire",
    "1,56 enfant par femme"
   ],
+  "explications": [
+   {
+    "texte": "Solde naturel : naissances moins décès. Il est négatif quand on meurt plus qu'on ne naît.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La population augmente donc encore un peu, malgré ce solde.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Solde migratoire : arrivées moins départs. C'est lui seul qui fait croître le pays.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il en faudrait environ 2,1 pour remplacer les générations sans migration.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "En 2025, les décès dépassent les naissances pour la première fois depuis la fin de la Seconde Guerre mondiale. La population atteint 69,1 millions, portée par le solde migratoire (+176 000). Les 65 ans ou plus forment 22 % des habitants, presque autant que les moins de 20 ans.",
   "statut": "verifie",
   "sources": [
@@ -323,6 +551,20 @@
    "Vieillissement : la part des personnes âgées augmente",
    "Gérontocroissance : leur nombre augmente",
    "Creuse vieillie, Nord nombreux : plus de 30 % contre 400 000 personnes"
+  ],
+  "explications": [
+   {
+    "texte": "C'est un pourcentage. Il monte aussi quand les jeunes s'en vont.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est un effectif. Il peut augmenter dans une ville où la part des jeunes reste forte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le pourcentage désigne la Creuse, le nombre désigne le Nord. Les services nécessaires ne sont donc pas les mêmes.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le vieillissement est une part, la gérontocroissance un nombre. La Creuse dépasse 30 % de personnes de 65 ans ou plus, mais n'en compte que 35 000 ; le Nord, jeune en proportion, en compte plus de 400 000. Les besoins ne se lisent donc pas sur la seule carte des parts.",
   "statut": "verifie",
@@ -348,6 +590,20 @@
    "Les propriétaires fonciers poussent à ouvrir les terrains",
    "Les nouveaux habitants veulent ensuite fermer la porte"
   ],
+  "explications": [
+   {
+    "texte": "Chaque maire décide où l'on peut construire. Des milliers de petites décisions font l'étalement.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un champ devenu constructible prend beaucoup de valeur : ses propriétaires y ont intérêt.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une fois installés, ils refusent de nouveaux voisins. La ville s'étend alors dans la commune suivante.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Charmes explique l'étalement par l'addition de décisions communales. Les propriétaires demandent d'abord des terrains à bâtir ; puis les nouveaux venus, devenus majoritaires, freinent la construction pour garder leur cadre de vie. La croissance se reporte plus loin.",
   "statut": "verifie",
   "sources": [
@@ -366,6 +622,20 @@
    "Remplacement d'une population populaire par une plus aisée",
    "En ville : logement ancien rénové",
    "Gentrification rurale : néoruraux et néoagriculteurs"
+  ],
+  "explications": [
+   {
+    "texte": "Le mot vient de « gentry », la petite noblesse anglaise. Les prix montent, les plus modestes partent.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On rachète et on rénove des logements anciens bien placés. Le quartier change de commerces aussi.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Néorural : ancien citadin venu vivre à la campagne. S'il est plus aisé, il change aussi les prix du village.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le mot désigne l'arrivée de ménages plus aisés dans un lieu populaire, qui en change le bâti, les prix et les usages. Le rapport 2020 cite la gentrification rurale, étudiée par Pistre, Tommasi et Richard : elle peut accroître les inégalités entre anciens et nouveaux habitants.",
   "statut": "verifie",
@@ -386,6 +656,20 @@
    "Égalité des lieux : mêmes équipements partout",
    "Équité : donner plus à ceux qui ont moins",
    "Soutenir un lieu ne suffit pas à soutenir ses habitants"
+  ],
+  "explications": [
+   {
+    "texte": "Une école et une poste dans chaque commune : on traite les lieux de la même façon.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On ne donne pas la même chose à tous, on corrige un écart. C'est plus juste, mais moins égal.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Aider un quartier pauvre peut profiter à des promoteurs ou à de nouveaux venus. Demandez toujours : qui en bénéficie ?",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "Le programme demande de penser inégalités territoriales et justice spatiale. Le débat oppose deux cibles : équiper chaque territoire, ou garantir à chaque personne l'accès aux droits, où qu'elle vive. Les deux ne se recouvrent pas.",
   "statut": "a-verifier",
@@ -410,6 +694,20 @@
    "1 362 quartiers en métropole en 2024",
    "5,3 millions d'habitants, 8 % de la population"
   ],
+  "explications": [
+   {
+    "texte": "On regarde les revenus des habitants par petits carreaux. Ni l'origine, ni la délinquance n'entrent dans le calcul.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ils reçoivent des aides ciblées : c'est une façon de donner plus à ceux qui ont moins.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Moins d'un habitant sur dix. La pauvreté existe donc aussi ailleurs, notamment en campagne.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La géographie prioritaire repose sur la concentration de ménages à bas revenus. En 2024, elle compte 1 362 quartiers en métropole, où vivent 5,3 millions de personnes.",
   "statut": "verifie",
   "sources": [
@@ -430,6 +728,24 @@
    "Objectif : moins de vingt minutes",
    "Un guichet n'est pas le retour du service"
   ],
+  "explications": [
+   {
+    "texte": "Grand débat : consultation nationale après le mouvement des Gilets jaunes. L'accès aux services y est un reproche fréquent.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Une structure labellisée peut être une mairie ou une poste. On y aide pour l'emploi, la santé, les impôts.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "La mesure est un temps de trajet, souvent en voiture. Qui n'a pas de voiture n'est pas à vingt minutes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'agent aide à remplir un dossier. La perception ou la maternité fermées ne reviennent pas.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le Sénat compte 2 865 maisons France services, pour un objectif d'accès en moins de vingt minutes. Le réseau répond au sentiment d'abandon né des fermetures. Il accompagne les démarches, mais ne remplace pas les services disparus.",
   "statut": "verifie",
   "sources": [
@@ -449,6 +765,24 @@
    "Moitié moins d'espaces consommés sur 2021-2031",
    "Artificialisation et consommation d'espaces : deux mesures",
    "Objectif contesté, assoupli dès 2023"
+  ],
+  "explications": [
+   {
+    "texte": "Artificialiser : transformer un sol naturel ou agricole, en le bâtissant par exemple. « Nette » : ce que l'on prend, on doit le rendre ailleurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'étape intermédiaire. Elle se compare aux dix années précédentes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Consommer : passer d'un usage agricole ou naturel à un usage urbain. Artificialiser : abîmer le sol lui-même. Un jardin compte différemment.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Des maires ruraux craignent de ne plus pouvoir accueillir d'habitants. La loi a donc été adaptée.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La loi d'août 2021 vise le zéro artificialisation nette en 2050, avec une étape : diviser par deux la consommation d'espaces entre 2021 et 2031. Des élus dénoncent un objectif vertical ; la loi du 20 juillet 2023 a facilité son application, et d'autres assouplissements sont discutés.",
   "statut": "verifie",
@@ -471,6 +805,20 @@
    "Vulnérabilité : potentiel de dommage et capacité à faire face",
    "Les réseaux propagent la perturbation",
    "Résilience : absorber et se réorganiser, non revenir à l'identique"
+  ],
+  "explications": [
+   {
+    "texte": "Elle réunit ce que l'on peut perdre et ce que l'on peut faire pour s'en sortir.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une centrale électrique inondée prive de courant un quartier sec. La crise voyage.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Se relever autrement, pas comme avant. Reconstruire à l'identique, c'est parfois refaire l'erreur.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Reghezza montre qu'il n'est pas nécessaire d'avoir les pieds dans l'eau pour être victime d'une crue : électricité, transports et eau portent la crise au-delà de la zone inondée. La vulnérabilité est donc une propriété du territoire et de ses réseaux.",
   "statut": "verifie",
@@ -496,6 +844,24 @@
    "D'usages",
    "De représentations"
   ],
+  "explications": [
+   {
+    "texte": "On s'oppose sur les effets : pollution, espèces, paysage. Exemple : un aéroport.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On se dispute un bien limité. Exemple : l'eau d'irrigation à Sainte-Soline.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Deux activités veulent le même lieu. Exemple : pêcheurs et éoliennes en mer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On n'a pas la même idée du lieu : campagne à cultiver pour l'un, à contempler pour l'autre.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme cite les conflits environnementaux, d'accès aux ressources, d'usages et de représentations. Un même lieu peut les cumuler. Le conflit révèle les rapports de pouvoir : il participe à la fabrique du territoire et ne se réduit pas à un blocage.",
   "statut": "verifie",
   "sources": [
@@ -516,6 +882,20 @@
    "Un discontinu, avec des villes et des arrivées",
    "Une image héritée du « désert français »"
   ],
+  "explications": [
+   {
+    "texte": "Il y a des habitants, moins nombreux au kilomètre carré. « Vide » est donc faux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On y trouve des villes et des communes qui gagnent des habitants. La bande n'est pas continue.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Expression de Gravier en 1947. L'image a survécu alors que ses prévisions étaient fausses.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'expression décrit une bande de faibles densités, du nord-est au sud-ouest. Elle efface des villes, des arrivées et des contrastes. Le Bras rappelle que les prédictions de désertification se sont révélées fausses : la tendance longue est à l'étalement de l'habitat.",
   "statut": "verifie",
   "sources": [
@@ -535,6 +915,24 @@
    "Représentations",
    "Attachements",
    "Différences de genre, de classe, d'âge et d'origine"
+  ],
+  "explications": [
+   {
+    "texte": "Ce que les gens font : se déplacer, travailler, se retrouver.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce qu'ils pensent du lieu : tranquille, dangereux, à la mode.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce qui les y retient : famille, souvenirs, maison.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une rue le soir n'est pas la même pour une adolescente et pour un homme de quarante ans.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme demande de partir des pratiques, des représentations et des attachements, et d'observer comment genre, classe, âge et origine changent l'expérience d'un lieu. « Vieillir en France » (2023) appliquait cette entrée.",
   "statut": "verifie",
@@ -559,6 +957,20 @@
    "1 784 975 inscrits au registre consulaire en janvier 2026",
    "Inscription volontaire : le nombre réel est plus élevé",
    "Réseaux : consulats, lycées, bases, entreprises"
+  ],
+  "explications": [
+   {
+    "texte": "Registre consulaire : liste des Français qui se sont déclarés au consulat du pays où ils vivent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Beaucoup ne se déclarent pas. Écrivez « inscrits », et non « Français de l'étranger ».",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces lieux forment un réseau. La France agit donc sans posséder le territoire.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme inclut la présence française hors de France. Au 1er janvier 2026, 1 784 975 personnes étaient inscrites au registre consulaire. L'inscription est volontaire : le registre ne mesure qu'une partie de la population.",
   "statut": "verifie",

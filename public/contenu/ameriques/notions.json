@@ -8,6 +8,20 @@
    "Fin : l'emprise est acquise là où les Européens ont pris pied",
    "Années 1550 pour votre concours, 1560 pour l'agrégation d'histoire"
   ],
+  "explications": [
+   {
+    "texte": "Conquête : le moment où l'Espagne prend le Mexique et le Pérou. Ensuite, elle organise ce qu'elle a pris. C'est ce second temps qui vous occupe.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Emprise : contrôle réel d'un territoire. Vers 1660, les Européens ne risquent plus d'être chassés des lieux où ils se sont installés.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Deux programmes, deux dates. Employez celle du vôtre, et montrez que vous connaissez l'autre.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme de géographie dit « années 1550 » et ne donne aucun cadrage. Celui d'histoire dit « années 1560 » et justifie son choix : après le cataclysme de la conquête, l'Amérique hispanique se stabilise. Dans les années 1660, l'emprise est acquise à peu près partout où les Européens ont pris pied et les rivalités s'accentuent, comme le montre le traité anglo-franco-caraïbe de 1660.",
   "statut": "verifie",
   "sources": [
@@ -32,6 +46,20 @@
    "1624 : Nouvelle-Amsterdam naît, Mexico est déjà une capitale",
    "Comparer sans aligner les chronologies"
   ],
+  "explications": [
+   {
+    "texte": "Ibériques : Espagnols et Portugais. Ils ont environ un siècle d'avance sur les Anglais, les Français et les Hollandais.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La même année, une grande capitale au sud et quelques maisons au nord. L'exemple rend l'idée visible.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Synchronie : ce qui se passe en même temps. Comparez des débuts entre eux, ou dites que les stades diffèrent.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "À la même date, les colonisations n'ont pas le même âge. Quand quelques colons fondent la Nouvelle-Amsterdam sur l'île de Manhattan en 1624, Mexico est une capitale très peuplée, multiethnique et commerçante. La comparaison doit donc dire à quel moment de chaque colonisation elle se place.",
   "statut": "verifie",
   "sources": [
@@ -52,6 +80,20 @@
    "Choc microbien, appropriation des terres et des ressources",
    "Providentialisme, distance avec l'Europe, économie tournée vers le commerce"
   ],
+  "explications": [
+   {
+    "texte": "Hémisphérique : à l'échelle du continent entier, du Canada au Chili. Métissage : mélange de populations et de cultures.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Microbien : dû aux maladies. Appropriation : le fait de prendre pour soi une terre que d'autres occupent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Providentialisme : croire que Dieu guide la conquête. Ces traits se retrouvent chez les catholiques comme chez les protestants.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Malgré des institutions et des cultures politiques différentes, des phénomènes comparables se retrouvent partout : villes, esclavage, providentialisme, choc microbien, métissage, distance avec l'Europe, appropriation des terres et des ressources, économie tournée vers le commerce. L'expression invite à comparer et à relever les connexions.",
   "statut": "verifie",
   "sources": [
@@ -70,6 +112,20 @@
    "Une notion à discuter, dit la lettre de cadrage d'histoire",
    "Pour : l'Amérique relie Atlantique et Pacifique",
    "Contre : circulations encadrées, inégales, contraintes"
+  ],
+  "explications": [
+   {
+    "texte": "Mondialisation : mise en relation des parties du monde. « Première » suppose qu'il y en a eu d'autres : on peut en débattre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'argent du Pérou paie des soieries de Chine. L'Amérique est donc au milieu du circuit, pas au bout.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Peu de gens et de marchandises circulent, sous surveillance. Beaucoup voyagent enchaînés.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La lettre de cadrage d'histoire cite l'expression avec des guillemets et demande de la discuter. Elle a pour elle la liaison de l'Europe, de l'Afrique et de l'Asie à travers l'Amérique, dont Potosí et le galion de Manille sont les preuves. Elle a contre elle des circulations surveillées, lentes, et en grande partie forcées.",
   "statut": "verifie",
@@ -94,6 +150,20 @@
    "Des Indiens confiés à un Espagnol",
    "Tribut ou travail contre protection et évangélisation",
    "Porte sur des personnes, et non sur une terre"
+  ],
+  "explications": [
+   {
+    "texte": "Confier : le roi donne à un colon le droit d'exiger quelque chose d'un groupe d'habitants.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Tribut : impôt payé en biens ou en travail. L'échange est présenté comme juste, mais il est imposé.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le colon ne reçoit pas de terre. C'est ce qui distingue l'encomienda du grand domaine, l'hacienda.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "La Couronne confie à un Espagnol un groupe d'Indiens, qui lui doit un tribut ou du travail ; il doit en échange les protéger et les faire évangéliser. Elle porte sur des personnes, non sur un sol. Le service personnel est interdit en 1549, mais l'écart entre la loi et le terrain reste fort.",
   "statut": "a-verifier",
@@ -121,6 +191,20 @@
    "Mita : Pérou, organisée par Toledo pour Potosí",
    "Repartimiento : Nouvelle-Espagne"
   ],
+  "explications": [
+   {
+    "texte": "Par roulement : chaque communauté envoie à tour de rôle une partie de ses hommes, puis d'autres les remplacent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Mita vient des Incas, qui pratiquaient déjà un travail dû à l'État. Toledo la détourne au profit des mines.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Nouvelle-Espagne : le Mexique d'alors. Le principe est le même, le nom change.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Ce sont des systèmes de travail obligatoire par roulement, imposés aux communautés autochtones. Dans les Andes, le vice-roi Toledo organise la mita de Potosí : 17 districts y envoient un septième de leurs hommes adultes. En Nouvelle-Espagne, on parle de repartimiento. Le travailleur reçoit un salaire, mais il n'a pas le choix.",
   "statut": "verifie",
   "sources": [
@@ -147,6 +231,20 @@
    "But : évangéliser, encadrer",
    "Exemple : missions jésuites du Paraguay, à partir de 1609"
   ],
+  "explications": [
+   {
+    "texte": "« Réduire » veut dire ici rassembler. On quitte un habitat dispersé pour un village aux rues droites.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un groupe réuni est plus facile à convertir, à compter et à faire travailler.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les jésuites sont un ordre religieux. Les Guaranis y trouvent aussi un refuge contre les chasseurs d'esclaves.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Une réduction regroupe des autochtones dispersés dans un village au plan régulier, pour les évangéliser et les encadrer. Au Paraguay, les jésuites fondent Loreto en 1609, puis une trentaine de missions avant la fin du siècle. Des Guaranis s'y réfugient aussi pour échapper aux chasseurs d'esclaves.",
   "statut": "verifie",
   "sources": [
@@ -170,6 +268,20 @@
    "L'Église encadre les populations",
    "Elle compense la faible présence des agents royaux"
   ],
+  "explications": [
+   {
+    "texte": "Le pape lui a cédé ce pouvoir. Le roi peut choisir les évêques d'Amérique.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Baptême, mariage, école, confession : l'Église suit les gens dans toute leur vie.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Un curé est présent là où aucun officier du roi ne vit. Il sert donc aussi l'État.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "Le patronage donne au souverain ibérique un rôle dans l'organisation de l'Église d'outre-mer, dont la nomination des évêques. L'Église devient un acteur politique de premier ordre, d'autant plus que les agents du pouvoir sont peu nombreux.",
   "statut": "a-verifier",
   "sources": [
@@ -192,6 +304,20 @@
    "Agents peu nombreux, distances longues",
    "Relais locaux : villes, Église, caciques, compagnies"
   ],
+  "explications": [
+   {
+    "texte": "Régner : être reconnu comme le maître. Gouverner : faire appliquer ses décisions. Le premier n'assure pas le second.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une lettre met des mois à traverser l'océan. La réponse arrive quand la situation a changé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Cacique : chef autochtone reconnu par les Espagnols. Ces relais obéissent, mais négocient aussi.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La formule est celle de la lettre de cadrage d'histoire. Les lois se décident en Europe mais s'appliquent mal : les agents sont rares, les distances longues. Le pouvoir passe donc par des relais, vice-rois, municipalités, évêques, caciques ou compagnies, qui négocient et adaptent.",
   "statut": "verifie",
   "sources": [
@@ -211,6 +337,20 @@
    "Installée à Séville",
    "Organise la route des Indes et le passage des migrants",
    "Contrôle à La Havane, puis Veracruz, Porto Belo, Carthagène"
+  ],
+  "explications": [
+   {
+    "texte": "« Maison de commerce » en français. Séville est un port sur un fleuve, à l'intérieur de l'Espagne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut son autorisation pour partir. Elle surveille les hommes autant que les marchandises.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Peu de ports sont ouverts : c'est plus simple à contrôler. Ailleurs, la contrebande s'installe.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Cette institution installée à Séville organise la route vers les Indes espagnoles. Elle contrôle les départs, les marchandises et les migrants. Des agents vérifient à La Havane et aux ports d'arrivée : Veracruz, Porto Belo, Carthagène des Indes. Sa capacité de surveillance reste limitée.",
   "statut": "verifie",
@@ -236,6 +376,20 @@
    "Fournir des Africains réduits en esclavage",
    "D'abord avec des Portugais et des Génois"
   ],
+  "explications": [
+   {
+    "texte": "Le roi n'organise pas ce commerce lui-même : il en vend le droit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des captifs sont livrés comme une marchandise prévue par contrat. L'État est donc responsable, pas seulement les marchands.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Portugal tient des comptoirs en Afrique, l'Espagne non. Elle doit passer par d'autres.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "L'asiento est un contrat par lequel la Couronne espagnole confie à des particuliers la livraison d'esclaves africains en Amérique. Il est d'abord passé avec des Portugais et des Génois. Il montre un commerce structuré par la volonté de l'État.",
   "statut": "verifie",
   "sources": [
@@ -254,6 +408,20 @@
    "Le mercure extrait l'argent du minerai pauvre",
    "Zacatecas dès 1554, Potosí à partir de 1572",
    "Dépendance envers Huancavelica, ravages sanitaires"
+  ],
+  "explications": [
+   {
+    "texte": "Minerai pauvre : roche qui contient peu d'argent. Le mercure s'unit au métal, puis on chauffe pour les séparer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La technique naît au Mexique et gagne le Pérou près de vingt ans plus tard.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sans le mercure de Huancavelica, Potosí s'arrête. Ce métal empoisonne ceux qui le travaillent.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le mercure se lie à l'argent et permet de traiter des minerais pauvres. Le procédé est employé au Mexique dès 1554 et à Potosí à partir de 1572. La production s'envole, atteint un pic en 1592, et dépend désormais du mercure de Huancavelica, au prix d'une lourde pollution.",
   "statut": "verifie",
@@ -279,6 +447,20 @@
    "Habitation : exploitation coloniale, dans les Antilles françaises",
    "Main-d'œuvre de plus en plus servile et africaine"
   ],
+  "explications": [
+   {
+    "texte": "Le moulin écrase la canne. Le mot a fini par désigner tout le domaine : champs, bâtiments, esclaves.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Faux ami : ce n'est pas seulement une maison, c'est une exploitation agricole.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Servile : esclave. Le modèle se met en place peu à peu, il n'existe pas tout fait en 1550.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "L'engenho est le moulin à sucre et, par extension, le domaine sucrier du Brésil. L'habitation est l'exploitation agricole des Antilles françaises, de taille variable. Les deux mots disent un système : monoculture, défrichement, transformation sur place, esclavage.",
   "statut": "a-verifier",
   "sources": [
@@ -302,6 +484,20 @@
    "Obraje : atelier, surtout textile",
    "Production pour les marchés américains aussi"
   ],
+  "explications": [
+   {
+    "texte": "On y élève du bétail et on y cultive. Le propriétaire possède la terre, contrairement à l'encomendero.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les ouvriers y tissent, souvent sous la contrainte.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Villes et mines ont besoin de pain, de viande et de tissu. Les Amériques se vendent donc aussi entre elles.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'hacienda est un grand domaine d'élevage ou de culture. L'obraje est un atelier, surtout textile. Ils approvisionnent les villes et les mines : l'économie des Amériques n'est pas seulement tournée vers l'exportation.",
   "statut": "verifie",
   "sources": [
@@ -321,6 +517,20 @@
    "Contrat de travail contre le passage",
    "Durée : 4 à 7 ans en Virginie, 3 ans en Nouvelle-France",
    "Précède ou accompagne l'esclavage africain"
+  ],
+  "explications": [
+   {
+    "texte": "Le passage : la traversée en bateau. Trop pauvre pour la payer, l'engagé la rembourse en travaillant.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "En Nouvelle-France, trois ans font trente-six mois, d'où leur surnom.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'engagé redevient libre, l'esclave ne le redevient pas et ses enfants naissent esclaves.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'engagé, Européen le plus souvent, paie sa traversée par quelques années de travail : 4 à 7 ans en Virginie, 3 ans en Nouvelle-France, d'où le surnom de « trente-six mois ». En Virginie, les esclaves africains remplacent les engagés à la fin du XVIIe siècle.",
   "statut": "verifie",
@@ -348,6 +558,20 @@
    "Le risque passe à des marchands",
    "Virginia Company 1606, WIC 1621, Cent-Associés 1627"
   ],
+  "explications": [
+   {
+    "texte": "Privilège : droit accordé à un seul. La compagnie peut commercer là où les autres n'ont pas le droit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Si l'affaire échoue, le roi n'a rien perdu. C'est une façon de coloniser à bas prix.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trois pays, trois compagnies : anglaise, néerlandaise, française. La comparaison est toute prête.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le souverain accorde un privilège, commerce ou terres, contre l'obligation d'exploiter et de peupler. Il délègue ainsi le coût et le risque. Exemples : Virginia Company (1606), Compagnie néerlandaise des Indes occidentales (1621), Compagnie des Cent-Associés (1627). En 1663, le roi de France reprend la Nouvelle-France.",
   "statut": "verifie",
   "sources": [
@@ -371,6 +595,20 @@
    "Nouvelle-France : seigneuries concédées, censitaires",
    "Brésil : capitaineries héréditaires confiées à des donataires",
    "Transposer une institution européenne, en l'adaptant"
+  ],
+  "explications": [
+   {
+    "texte": "Censitaire : paysan qui verse une redevance au seigneur pour la terre qu'il cultive.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Donataire : celui qui reçoit du roi une large bande de terre, à lui de la développer.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On apporte un modèle d'Europe, mais la terre abonde et les bras manquent : il change en route.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "En Nouvelle-France, la Compagnie puis le roi concèdent des seigneuries, que des seigneurs font exploiter par des censitaires. Au Brésil, la Couronne découpe d'abord le littoral en capitaineries confiées à des donataires. Dans les deux cas, une institution européenne est transposée et transformée.",
   "statut": "a-verifier",
@@ -397,6 +635,20 @@
    "Recherche d'accommodements et de sens communs",
    "Possible tant que nul ne peut imposer sa volonté"
   ],
+  "explications": [
+   {
+    "texte": "Middle ground : terrain d'entente. Pays d'en haut : nom français de la région, en amont du Saint-Laurent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Accommodement : arrangement. Chacun fait un pas vers les usages de l'autre, sans toujours bien les comprendre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'entente dure tant que les forces s'équilibrent. Quand un camp devient plus fort, elle disparaît.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Dans la région des Grands Lacs, entre 1650 et 1815, Européens et Autochtones construisent un monde commun, fait d'accommodements et de sens partagés, parfois sur des malentendus. L'équilibre se rompt quand un camp peut se passer de l'autre.",
   "statut": "verifie",
   "sources": [
@@ -415,6 +667,20 @@
    "Soumission, alliance, résistance : une diversité d'actions",
    "Les placer sur le même plan que celles des Européens",
    "Pas de colonisation sans alliances"
+  ],
+  "explications": [
+   {
+    "texte": "Agentivité : capacité d'agir et de choisir. Il n'y a pas une seule réponse autochtone à la colonisation.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Racontez une guerre en donnant les buts des deux camps, et non ceux des seuls Européens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les colons, peu nombreux, dépendent de voisins qui les nourrissent et les guident.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La lettre de cadrage d'histoire demande de placer les actions autochtones sur le même plan que celles des Européens. Les nations pourvoient en castor et en nourriture, arbitrent des rivalités, négocient ou combattent. Dire cela ne nie pas la dépossession : la contrainte réduit les choix sans les supprimer.",
   "statut": "verifie",
@@ -435,6 +701,20 @@
    "Maladies venues d'Afro-Eurasie",
    "Aggravées par guerre, travail forcé, déplacements, faim",
    "Ampleur variable, chiffres discutés"
+  ],
+  "explications": [
+   {
+    "texte": "Afro-Eurasie : l'Ancien Monde. Variole et rougeole y circulent depuis longtemps, pas en Amérique.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Un malade affamé et déplacé de force meurt plus facilement. La colonisation aggrave donc l'épidémie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On ne connaît pas la population de départ. Donnez une fourchette, et dites qu'elle est débattue.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Les maladies venues d'Afro-Eurasie jouent un rôle massif : des estimations vont jusqu'à 95 % de baisse sur le premier siècle. Mais l'absence d'immunité n'explique pas tout. Des historiens insistent sur l'esclavage, les déplacements, la guerre et la faim, qui aggravent les épidémies et freinent la reprise.",
   "statut": "verifie",
@@ -462,6 +742,20 @@
    "Quilombo : communauté de fugitifs au Brésil",
    "Palmares, au XVIIe siècle"
   ],
+  "explications": [
+   {
+    "texte": "Marron : esclave en fuite. Partir est une forme de résistance.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On y vit, on y cultive, on s'y défend. C'est une société, et pas seulement une cachette.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le quilombo le plus connu, dans le Nord-Est du Brésil. Il tient des dizaines d'années.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le marronage est la fuite hors de l'esclavage. Au Brésil, les fugitifs forment des communautés, les quilombos. Palmares, dans le Nord-Est, résiste pendant près d'un siècle aux expéditions portugaises et hollandaises.",
   "statut": "verifie",
   "sources": [
@@ -483,6 +777,20 @@
    "Expéditions parties surtout de São Paulo",
    "Capture d'Autochtones, recherche de métaux",
    "Attaque des missions jésuites"
+  ],
+  "explications": [
+   {
+    "texte": "Bandeira : bannière. Le mot désigne la troupe qui part vers l'intérieur.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ils cherchent des captifs à vendre et de l'or. Ils repoussent ainsi la frontière du Brésil.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Les villages des jésuites réunissent beaucoup de monde au même endroit : une proie facile.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "Ce sont des hommes partis surtout de la région de São Paulo, qui s'enfoncent dans l'intérieur pour capturer des Autochtones et chercher des métaux. Ils attaquent les missions jésuites du Paraguay. En 1640, le conflit conduit à l'expulsion des jésuites de São Paulo.",
   "statut": "a-verifier",
@@ -509,6 +817,20 @@
    "Massachusetts, John Eliot",
    "Natick, au milieu du XVIIe siècle"
   ],
+  "explications": [
+   {
+    "texte": "« Villages de prière ». Les habitants doivent changer de religion, mais aussi de mode de vie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Eliot est un pasteur puritain. C'est l'équivalent protestant du missionnaire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Natick est donc plus tardif et plus petit que les missions du Paraguay. La comparaison est là.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Dans le Massachusetts, le pasteur John Eliot regroupe des Autochtones convertis dans des villages réglés sur des modèles bibliques. Natick est le premier. On peut les comparer aux réductions : regrouper pour convertir, mais avec beaucoup moins de moyens et plus tard.",
   "statut": "verifie",
   "sources": [
@@ -530,6 +852,20 @@
    "L'histoire suit un dessein de Dieu",
    "Chez les puritains : une cité sur la colline",
    "Aussi chez les catholiques ibériques"
+  ],
+  "explications": [
+   {
+    "texte": "Dessein : projet. Chaque victoire paraît voulue par Dieu, ce qui justifie la conquête.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Puritains : protestants anglais très stricts. Leur colonie doit servir d'exemple au monde entier.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Espagnols pensent aussi accomplir une mission. N'en faites pas une particularité anglaise.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le providentialisme lit l'expansion comme un dessein de Dieu. En 1630, John Winthrop voit la colonie puritaine comme une « cité sur une colline », exposée aux regards de tous. La lettre de cadrage d'histoire en fait un trait commun aux Amériques, catholiques comme protestantes.",
   "statut": "verifie",
@@ -553,6 +889,20 @@
    "Mer entourée de terres et d'îles",
    "Toutes les puissances européennes s'y côtoient",
    "Commerce, course, contrebande"
+  ],
+  "explications": [
+   {
+    "texte": "Comme la Méditerranée, on la traverse d'une rive à l'autre et tout le monde s'y rencontre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Espagnols, Anglais, Français et Hollandais vivent à quelques jours de mer les uns des autres.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Course : attaque de navires ennemis avec l'accord du roi. Contrebande : commerce interdit.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Au XVIIe siècle, toutes les puissances européennes se côtoient dans la Caraïbe. L'image dit un espace de circulations denses, de concurrence et de contrebande. En 1660, les Petites Antilles y sont partagées par traité.",
   "statut": "verifie",

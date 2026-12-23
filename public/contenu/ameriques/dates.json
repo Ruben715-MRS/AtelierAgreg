@@ -10,6 +10,20 @@
    "Résistances des colons",
    "« J'obéis mais je n'exécute pas »"
   ],
+  "explications": [
+   {
+    "texte": "Le roi veut protéger les Indiens, mais aussi empêcher les colons de devenir trop puissants.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les colons perdent des revenus. Leur opposition est telle que le roi recule en partie.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "La formule reconnaît l'autorité du roi et refuse d'appliquer son ordre. Elle résume l'écart entre loi et terrain.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Avant la période, mais indispensable : le roi tente de reprendre la main sur les encomenderos. L'application est partielle, ce que résume la formule « j'obéis mais je n'exécute pas ».",
   "statut": "verifie",
   "sources": [
@@ -30,6 +44,20 @@
    "Fournit le mercure",
    "Rend possible l'amalgame à Potosí"
   ],
+  "explications": [
+   {
+    "texte": "Dans les Andes, à distance raisonnable de Potosí.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Auparavant, il fallait le faire venir d'Espagne.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Deux mines, un seul système : l'une nourrit l'autre.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Le cinabre de Huancavelica fournit sur place le mercure nécessaire à l'amalgame. Mine de mercure et mine d'argent forment désormais un seul système.",
   "statut": "verifie",
   "sources": [
@@ -49,6 +77,20 @@
    "Andrés de Urdaneta",
    "Liaison régulière Manille-Acapulco",
    "Argent contre soieries et porcelaines"
+  ],
+  "explications": [
+   {
+    "texte": "Navigateur et religieux. Il trouve les vents qui permettent de revenir vers l'est.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Manille est aux Philippines, Acapulco au Mexique. L'aller était connu, le retour manquait.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La Chine veut de l'argent, l'Amérique et l'Europe veulent de la soie : chacun a ce que l'autre cherche.",
+    "statut": "verifie"
+   }
   ],
   "portee": "En trouvant une route de retour, Urdaneta permet une liaison qui durera jusqu'en 1815. L'Amérique relie désormais l'Atlantique et le Pacifique.",
   "statut": "verifie",
@@ -74,6 +116,20 @@
    "Après l'échec du Brésil, en 1555 et dans les années suivantes",
    "Les Ibériques écartent encore leurs rivaux"
   ],
+  "explications": [
+   {
+    "texte": "Des Français s'installent sur une côte que l'Espagne revendique. Elle les en chasse.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La France essaie plusieurs fois avant de réussir à Québec. L'échec est la règle au XVIe siècle.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Au XVIe siècle, l'Amérique reste presque fermée aux autres Européens.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Au XVIe siècle, les Français échouent au Canada, au Brésil puis en Floride. Les autres puissances ne s'implantent durablement qu'au XVIIe siècle.",
   "statut": "verifie",
   "sources": [
@@ -98,6 +154,20 @@
    "Travail obligatoire de 17 districts",
    "Production en hausse, pic en 1592"
   ],
+  "explications": [
+   {
+    "texte": "Représentant du roi au Pérou, il réorganise tout le pays.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il fixe qui doit partir, combien et quand. La contrainte devient une administration.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Main-d'œuvre et technique arrivent en même temps : c'est leur réunion qui fait la hausse.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "La combinaison du travail forcé et du mercure relance une production qui baissait depuis 1550. Potosí entre dans son âge d'or.",
   "statut": "verifie",
   "sources": [
@@ -117,6 +187,20 @@
    "Un même roi, deux empires",
    "Quatre continents reliés",
    "Le Brésil devient une cible des Hollandais"
+  ],
+  "explications": [
+   {
+    "texte": "Les deux empires gardent leurs lois et leurs agents, mais obéissent au même souverain.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Du Brésil à Goa et à Manille : jamais un roi n'avait eu des terres si dispersées.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Les Hollandais font la guerre à l'Espagne. Le Brésil, portugais, devient donc une terre ennemie.",
+    "statut": "a-verifier"
+   }
   ],
   "portee": "Gruzinski y voit le cadre politique d'une première globalisation. L'union expose aussi le Brésil portugais aux ennemis de l'Espagne.",
   "statut": "verifie",
@@ -141,6 +225,20 @@
    "Repli espagnol au nord du Bío-Bío",
    "Une frontière durable"
   ],
+  "explications": [
+   {
+    "texte": "Les Mapuches sont un peuple du sud du Chili. Ils battent une armée européenne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Bío-Bío est un fleuve. Il devient la limite de l'empire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Conquérir n'est donc pas inévitable. C'est l'exemple à opposer à l'idée d'une avance continue.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Des Autochtones fixent une limite à l'empire. Les villes fondées au sud sont abandonnées. En 1641, des paix sont négociées entre Espagnols et Mapuches.",
   "statut": "verifie",
   "sources": [
@@ -161,6 +259,20 @@
    "Une centaine de colons, puis la famine de 1609-1610",
    "Survie incertaine, dépendance envers les Powhatans"
   ],
+  "explications": [
+   {
+    "texte": "C'est une entreprise privée qui fonde la ville, avec l'accord du roi.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La colonie perd la plupart de ses habitants. Rien ne garantissait son succès.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Powhatans sont les habitants de la région. Quand ils cessent d'aider, les colons meurent de faim.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Première implantation anglaise durable en Amérique. Elle manque d'échouer : au printemps 1610, il reste moins de cent survivants.",
   "statut": "verifie",
   "sources": [
@@ -180,6 +292,20 @@
    "Champlain",
    "Traite des fourrures",
    "Alliance avec Montagnais, Algonquins et Hurons"
+  ],
+  "explications": [
+   {
+    "texte": "Navigateur et cartographe, il fonde un poste sur le Saint-Laurent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Traite : échange. On donne des objets de métal contre des peaux de castor, très demandées en Europe.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Montagnais : aujourd'hui Innus. Ils livrent les fourrures et attendent en retour une aide contre leurs ennemis.",
+    "statut": "a-verifier"
+   }
   ],
   "portee": "Québec tient par le commerce et par les alliances. Dès 1609, Champlain combat les Iroquois aux côtés de ses alliés.",
   "statut": "verifie",
@@ -204,6 +330,20 @@
    "Attaque l'empire ibérique",
    "Brésil, Caraïbe, Nouvelle-Amsterdam, traite"
   ],
+  "explications": [
+   {
+    "texte": "Une société de marchands reçoit de l'État le droit de commercer et de faire la guerre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Hollandais combattent l'Espagne : la guerre se poursuit en Amérique.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Quatre terrains, une même entreprise. Son échelle est tout l'Atlantique.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Un outil à la fois marchand et militaire. La WIC prend Salvador en 1624, puis Olinda et Recife en 1630.",
   "statut": "verifie",
   "sources": [
@@ -224,6 +364,20 @@
    "1637-1644 : gouvernement de Nassau",
    "1654 : chute de Recife"
   ],
+  "explications": [
+   {
+    "texte": "Ce sont les ports du sucre, dans le Nord-Est du Brésil.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Nassau est le gouverneur envoyé par la compagnie. Sept ans seulement sur vingt-quatre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Portugais reprennent la ville. L'occupation prend fin.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "L'épisode montre la valeur du sucre et la fragilité des empires. Nassau n'en gouverne qu'une partie, de 1637 à 1644.",
   "statut": "verifie",
   "sources": [
@@ -243,6 +397,20 @@
    "Port africain de la traite",
    "Sans captifs, pas de sucre",
    "Reprise par les Portugais en 1648"
+  ],
+  "explications": [
+   {
+    "texte": "En Angola, sur la côte africaine face au Brésil. Traite : ici, commerce des esclaves.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les moulins fonctionnent avec des esclaves. Qui tient Luanda tient la main-d'œuvre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'expédition part du Brésil, et non du Portugal : la colonie défend ses propres intérêts.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Luanda, centre névralgique de la traite, est pris en 1641 et repris en 1648. L'économie du Brésil se joue des deux côtés de l'Atlantique Sud.",
   "statut": "verifie",
@@ -268,6 +436,20 @@
    "Survivants dispersés ou adoptés",
    "La politique autochtone commande la géographie coloniale"
   ],
+  "explications": [
+   {
+    "texte": "Les Iroquois sont une ligue de cinq nations, au sud des Grands Lacs.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Adopter des captifs permet de remplacer les morts. La guerre n'a pas le même sens qu'en Europe.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Français perdent leur allié sans avoir décidé de cette guerre. Ils subissent une histoire qui n'est pas la leur.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Les Français perdent leurs principaux partenaires commerciaux. Une guerre entre nations autochtones redessine l'intérieur du continent.",
   "statut": "verifie",
   "sources": [
@@ -291,6 +473,20 @@
    "Produits d'Asie, d'Afrique et d'Amérique : navires anglais seulement",
    "Visés : les intermédiaires hollandais"
   ],
+  "explications": [
+   {
+    "texte": "L'Angleterre est alors une république : c'est le Parlement qui décide, pas un roi.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Une marchandise des colonies doit voyager sous pavillon anglais. C'est du protectionnisme.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les Hollandais transportent pour toute l'Europe, à bas prix. La loi veut leur prendre ce marché.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "L'Angleterre affirme un empire commercial fermé, complété par d'autres actes après 1660.",
   "statut": "verifie",
   "sources": [
@@ -310,6 +506,20 @@
    "Partage des Petites Antilles",
    "Dominique et Saint-Vincent laissées aux Caraïbes",
    "Un traité avec des Autochtones, non seulement sur eux"
+  ],
+  "explications": [
+   {
+    "texte": "Petites Antilles : l'arc d'îles à l'est de la Caraïbe. Anglais et Français se répartissent les îles.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ces deux îles restent à leurs habitants. Le détail reste à contrôler dans un ouvrage.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Les Caraïbes signent : ils sont reconnus comme une puissance avec laquelle on négocie.",
+    "statut": "a-verifier"
+   }
   ],
   "portee": "Pour la lettre de cadrage d'histoire, il illustre des rivalités qui s'accentuent quand l'emprise est acquise. La réserve de la Dominique et de Saint-Vincent aux Caraïbes est à vérifier dans un ouvrage.",
   "statut": "a-verifier",
@@ -331,6 +541,20 @@
    "Fin de la Compagnie des Cent-Associés",
    "Gouvernement royal",
    "Bonne borne de fin"
+  ],
+  "explications": [
+   {
+    "texte": "Elle devait peupler la colonie et n'a pas réussi.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le roi envoie désormais ses propres agents. L'État remplace les marchands.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une forme de colonisation s'achève, une autre commence. C'est un bon argument pour s'arrêter là.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La délégation à une compagnie a montré ses limites. L'État reprend la main : c'est un argument pour arrêter la question dans les années 1660.",
   "statut": "verifie",

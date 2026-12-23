@@ -8,6 +8,20 @@
    "Accommodements, sens partagés, malentendus",
    "Pays d'en haut, 1650-1815"
   ],
+  "explications": [
+   {
+    "texte": "Commun ne veut pas dire égal ni paisible : on partage des règles, pas toujours des intérêts.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Chacun interprète l'autre à sa façon. Un malentendu peut suffire à faire tenir un accord.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La région des Grands Lacs. La thèse commence en 1650 : elle ne vaut que pour la fin de votre période.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Autour des Grands Lacs, ni les Européens ni les Autochtones ne peuvent imposer leur volonté. Ils inventent un monde commun, puis le perdent.",
   "contexte": "Historien américain. The Middle Ground, Cambridge University Press, 1991.",
   "limite": "La thèse porte sur une région et sur 1650-1815 : elle n'éclaire que la fin de votre période. Présentation de l'éditeur lue, non l'ouvrage.",
@@ -27,6 +41,20 @@
    "Empire et métissages, 2003",
    "Pays d'en haut, 1660-1715",
    "Le métissage coexiste avec un projet impérial"
+  ],
+  "explications": [
+   {
+    "texte": "Le titre tient les deux bouts : la domination et le mélange.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Son étude commence quand la vôtre se termine. Citez-le comme un prolongement.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Vivre ensemble n'empêche pas de vouloir dominer. C'est sa nuance face à White.",
+    "statut": "a-verifier"
+   }
   ],
   "these": "Dans le pays d'en haut, l'accommodement avec les Autochtones ne supprime pas l'empire : les Français cherchent aussi à étendre leur domination.",
   "contexte": "Historien français. Empire et métissages, 2003.",
@@ -52,6 +80,20 @@
    "Le métissage a un contexte politique",
    "Relier le local et le global"
   ],
+  "explications": [
+   {
+    "texte": "Monarchie catholique : l'ensemble des terres du roi d'Espagne, Portugal compris à cette date. Europe, Amérique, Afrique et Asie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les cultures se mêlent parce qu'un empire les met de force en contact.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On part d'un objet ou d'un lieu, et on remonte vers le monde entier. C'est une bonne méthode de copie.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Entre 1580 et 1640, l'union des couronnes ibériques met en contact des mondes éloignés. Le métissage naît de cette domination planétaire : on ne le comprend qu'en reliant le local et le global.",
   "contexte": "Historien français. « Les mondes mêlés de la Monarchie catholique », Annales, 2001 ; Les Quatre Parties du monde, 2004.",
   "limite": "L'échelle impériale peut effacer les Autochtones restés hors de l'empire, et l'Amérique du Nord. Résumé de l'article lu.",
@@ -71,6 +113,20 @@
    "Les empires espagnol et britannique d'Amérique",
    "Ressemblances autant que différences",
    "Refus d'opposer simplement conquête et commerce"
+  ],
+  "explications": [
+   {
+    "texte": "Deux colonisations souvent racontées à part, étudiées ici côte à côte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elles diffèrent par la date, le milieu et les peuples rencontrés, plus que par un caractère national.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'idée reçue : l'Espagnol conquiert, l'Anglais commerce. Or tous font les deux.",
+    "statut": "verifie"
+   }
   ],
   "these": "Comparer l'Amérique espagnole et l'Amérique britannique montre des ressemblances et des écarts qui tiennent au moment, au milieu et aux populations rencontrées, plus qu'à deux caractères nationaux.",
   "contexte": "Historien britannique. Empires of the Atlantic World, 2006.",
@@ -92,6 +148,20 @@
    "Plantes, animaux, microbes passent d'un monde à l'autre",
    "Une histoire écologique de la conquête"
   ],
+  "explications": [
+   {
+    "texte": "« L'échange colombien », du nom de Colomb. L'expression est devenue courante.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le maïs part vers l'Europe ; le cheval et la variole arrivent en Amérique.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Écologique : qui concerne les relations entre les êtres vivants. La conquête se gagne aussi par eux.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Le contact de 1492 est d'abord biologique : plantes, animaux et microbes passent d'un continent à l'autre et transforment les deux.",
   "contexte": "Historien américain. The Columbian Exchange, 1972 ; article de 1976 sur les épidémies en « terre vierge ».",
   "limite": "Sa thèse a été durcie par d'autres en explication purement immunologique. Lu à travers la critique de D. S. Jones.",
@@ -111,6 +181,20 @@
    "« Virgin Soils Revisited », 2003",
    "Contre le déterminisme immunologique",
    "Rôle des conditions sociales, de la guerre, de la faim"
+  ],
+  "explications": [
+   {
+    "texte": "Le titre veut dire « retour sur les terres vierges ». L'auteur reprend une idée admise pour la contester.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Immunologique : qui tient aux défenses du corps. Dire « ils n'étaient pas protégés » n'explique pas tout.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Fuir, manquer de nourriture, perdre ses terres : ce sont des causes humaines de la mort.",
+    "statut": "verifie"
+   }
   ],
   "these": "Dire que les Autochtones étaient sans défense biologique ne suffit pas. Les conditions sociales créées par la colonisation expliquent aussi l'ampleur des morts.",
   "contexte": "Historien et médecin américain. Article du William and Mary Quarterly, 2003.",
@@ -132,6 +216,20 @@
    "Mémoire, déstructuration des sociétés",
    "1530-1570"
   ],
+  "explications": [
+   {
+    "texte": "Le titre inverse le regard habituel, qui est celui des conquérants.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Déstructuration : ce qui tenait la société ensemble se défait. La mémoire, elle, continue de vivre.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "L'étude s'arrête quand votre période commence. Elle aide surtout à poser le point de départ.",
+    "statut": "a-verifier"
+   }
+  ],
   "these": "La conquête se lit aussi du côté des vaincus : leurs traditions en gardent la mémoire et leurs sociétés se désorganisent.",
   "contexte": "Historien et anthropologue français. La Vision des vaincus, 1971.",
   "limite": "Le mot « vaincus » insiste sur la défaite ; les travaux récents insistent davantage sur les capacités d'action. Ouvrage non lu ici.",
@@ -151,6 +249,20 @@
    "Séville et l'Atlantique, avec Huguette Chaunu",
    "Histoire quantitative",
    "Trafics entre 1504 et 1650"
+  ],
+  "explications": [
+   {
+    "texte": "Une œuvre immense, écrite à deux, à partir des registres du port.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Quantitative : fondée sur des séries de chiffres. On voit les hausses et les crises du commerce.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Les chiffres viennent des registres officiels. Ce qui passe en fraude n'y figure pas.",
+    "statut": "a-verifier"
+   }
   ],
   "these": "Compter les navires et les tonnages permet de mesurer les rythmes du monopole sévillan et de l'Atlantique espagnol.",
   "contexte": "Historien français. Séville et l'Atlantique, années 1950, avec Huguette Chaunu.",

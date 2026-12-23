@@ -109,6 +109,7 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
     assert.ok(await attendus.isDisabled());
     await page.getByLabel('Votre réponse, en plan').fill('Les documents 1 et 4 ne prennent pas la même référence pour mesurer le manque d’eau.');
     await attendus.click(); await page.getByText('Sécheresse structurelle et sécheresse accidentelle').waitFor();
+    await page.getByText('Structurelle : elle est normale sous ce climat.').waitFor();
     await sansDebordement(page);
     await page.locator('.sous-etapes a', { hasText: '3, graphique' }).click();
     await page.getByRole('link', { name: 'Préparer la production graphique' }).click();
@@ -132,6 +133,9 @@ for (const [nom, options] of Object.entries(APPAREILS)) {
     assert.ok(await page.getByRole('button', { name: 'Comparer ma réponse' }).isDisabled());
     await page.getByLabel('Votre réponse').fill('Ma réponse');
     await page.getByRole('button', { name: 'Comparer ma réponse' }).click();
+    assert.equal(await page.locator('.point .explication').count(), await page.locator('.attendus input').count());
+    await page.locator('.point .explication').first().click();
+    assert.equal(await page.locator('.attendus input:checked').count(), 0);
     for (const c of await page.locator('.attendus input').all()) await c.check();
     assert.match(await page.locator('.conseil').innerText(), /^Su$/);
     await sansDebordement(page);

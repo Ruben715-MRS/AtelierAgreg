@@ -16,6 +16,24 @@
    "Près de la moitié a moins de 18 ans",
    "Loin des 500 000 annoncés par des élus"
   ],
+  "explications": [
+   {
+    "texte": "L'Insee a compté chaque logement. C'est le chiffre à citer, avec sa date.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un quart de plus en moins de dix ans : écoles et eau ne suivent pas.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'inverse de la Creuse. La France n'a pas un seul âge.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces élus réclament des moyens. Un chiffre de population sert aussi à demander de l'argent.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "L'Insee dénombre 323 153 habitants, soit 26 % de plus qu'en 2017. La croissance vient surtout des naissances. Des élus parlaient d'un demi-million d'habitants : le chiffre est lui-même un enjeu. L'essentiel de la population vit avec très peu de ressources, 77 % sous le seuil de pauvreté national.",
   "usage": "Montrer qu'un recensement est aussi un objet politique. Refuser l'idée d'une France uniformément vieillissante.",
   "limite": "Ne pas présenter Mayotte par la seule immigration : les départs de bacheliers comptent aussi.",
@@ -51,6 +69,24 @@
    "Quartiers aisés au sud, vers la mer",
    "Mais une hausse des prix aussi au centre"
   ],
+  "explications": [
+   {
+    "texte": "Un habitant sur quatre vit sous le seuil de pauvreté, c'est-à-dire avec moins de 60 % du niveau de vie médian.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Grands ensembles et anciens quartiers ouvriers, près du port.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Les collines et le bord de mer attirent les plus riches.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des quartiers populaires du centre, comme Noailles, deviennent plus chers. La carte bouge.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "En 2021, un quart des Marseillais vit sous le seuil de pauvreté, le taux le plus élevé des cinq plus grandes villes de métropole. Les quartiers pauvres se concentrent au nord et au centre, les plus aisés au sud. Les prix montent aussi à Noailles ou Belsunce.",
   "usage": "Descendre au quartier dans un sujet sur les inégalités ou les mobilités.",
   "limite": "Nord et sud résument : des quartiers modestes suivent aussi l'autoroute à l'est.",
@@ -81,6 +117,24 @@
    "Zimmersheim, à moins de 6 km : plus de 32 000 €",
    "Désindustrialisation au centre",
    "Proximité de la Suisse"
+  ],
+  "explications": [
+   {
+    "texte": "Médian : la moitié des foyers gagne moins, l'autre moitié plus.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le double, à six kilomètres. La campagne est ici plus riche que la ville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les usines textiles et mécaniques ont fermé, et les ménages aisés sont partis en périphérie.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Des habitants de la couronne touchent un salaire suisse, plus élevé. Cela grossit l'écart.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Mulhouse se remet mal de la désindustrialisation. À moins de six kilomètres, le village de Zimmersheim compte parmi les communes les plus riches du pays. L'inégalité passe entre le centre et sa couronne, pas entre la ville et la campagne.",
   "usage": "Contredire l'image d'un périurbain relégué et d'une France coupée en deux.",
@@ -113,6 +167,24 @@
    "Communauté urbaine",
    "Vaste périmètre, communes rurales incluses"
   ],
+  "explications": [
+   {
+    "texte": "Autant de maires autour de la table : décider ensemble est long.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La ville de Reims pèse la majorité de la population, les villages la majorité des communes.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "C'est une catégorie d'intercommunalité, juste au-dessous de la métropole.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une collectivité dite « urbaine » peut donc être faite surtout de champs.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "La communauté urbaine du Grand Reims réunit 143 communes et 303 136 habitants. La plupart de ces communes sont des villages autour de Reims.",
   "usage": "Interroger la distance entre l'élu et l'habitant quand le périmètre grandit.",
   "limite": "La taille ne dit rien du fonctionnement : pas de source lue sur les conflits internes.",
@@ -142,6 +214,20 @@
    "Texte adopté par l'Assemblée en juin 2026",
    "Rejeté par le Sénat en octobre 2026",
    "Différenciation contre unité"
+  ],
+  "explications": [
+   {
+    "texte": "Les députés représentent la population : ils acceptent une règle propre à l'île.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Sénat représente les collectivités : il refuse. Le projet est bloqué.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La même loi pour tous, ou des règles adaptées à chaque lieu ? C'est tout le débat.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Les députés adoptent le 23 juin 2026 le projet « pour une Corse autonome au sein de la République » (271 voix contre 202). Le Sénat le rejette lors de sa séance du 26 octobre (134 voix contre 181). Une révision de la Constitution exige un texte identique dans les deux chambres.",
   "usage": "Discuter la différenciation et le fait régional.",
@@ -177,6 +263,20 @@
    "135 000 transfrontaliers dans la région en 2021",
    "Trajets surtout en voiture"
   ],
+  "explications": [
+   {
+    "texte": "Le Genevois français borde Genève, en Haute-Savoie et dans l'Ain. Il dépend d'une ville étrangère.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Transfrontalier : qui habite d'un côté et travaille de l'autre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Routes saturées, logements chers : les effets de la ville suisse se paient côté français.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Dans le Genevois français, plus d'un actif en emploi sur deux travaille en Suisse. Auvergne-Rhône-Alpes comptait 135 000 transfrontaliers en 2021, dont le trajet moyen atteint 28 km. La métropole genevoise déborde ainsi sur un autre État.",
   "usage": "Montrer un territoire organisé par une métropole étrangère, hors des découpages nationaux.",
   "limite": "Une part des habitants n'a pas de salaire suisse : la frontière crée aussi des inégalités locales.",
@@ -210,6 +310,20 @@
    "Résidences secondaires : 20,3 % des logements en 2021",
    "Règlement de 2022 : compenser le logement retiré",
    "Bataille devant les juges jusqu'en 2026"
+  ],
+  "explications": [
+   {
+    "texte": "Une maison sur cinq est vide une partie de l'année, alors que des habitants cherchent un toit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Compenser : qui loue à des touristes doit créer un logement ordinaire ailleurs. C'est cher, donc dissuasif.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des propriétaires attaquent la règle. Le Conseil d'État, plus haute juridiction administrative, leur donne tort.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Une résidence sur cinq est secondaire. En 2022, l'agglomération oblige certains propriétaires de meublés touristiques à remettre un logement sur le marché. Les loueurs attaquent ; le Conseil d'État rejette leurs pourvois le 11 juin 2026.",
   "usage": "Exemple de conflit d'usage sur le logement, avec des acteurs privés et publics.",
@@ -247,6 +361,24 @@
    "Consultation locale en 2016",
    "Abandon le 17 janvier 2018"
   ],
+  "explications": [
+   {
+    "texte": "On imagine alors un grand trafic, avec des avions comme le Concorde.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Métropoles d'équilibre : huit grandes villes que l'État veut renforcer face à Paris. Nantes en fait partie avec Saint-Nazaire.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le oui l'emporte, mais seuls les électeurs du département votent. Le périmètre est contesté.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "L'État juge le pays trop divisé pour continuer.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "L'aéroport naît de l'idée de rééquilibrer le pays par de grandes métropoles. Agriculteurs, riverains puis occupants s'y opposent. La consultation de 2016 donne l'avantage au projet ; l'État l'abandonne pourtant en janvier 2018.",
   "usage": "Lire l'histoire de l'aménagement dans un seul lieu : du projet d'État à la contestation.",
   "limite": "Ne pas réduire les opposants aux occupants du site.",
@@ -277,6 +409,24 @@
    "Quatre réserves jugées illégales sans dérogation",
    "Espèce protégée : l'outarde",
    "Gestion de l'eau jugée équilibrée"
+  ],
+  "explications": [
+   {
+    "texte": "Un tribunal de second degré : il rejuge l'affaire.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Dérogation : autorisation exceptionnelle. Sans elle, on ne peut pas détruire l'habitat d'une espèce protégée.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est un grand oiseau de plaine, devenu rare. Une espèce suffit à arrêter un chantier.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le juge n'interdit pas de stocker l'eau. Il demande de respecter la règle sur les espèces.",
+    "statut": "verifie"
+   }
   ],
   "faits": "La cour exige une dérogation « espèces protégées » pour quatre réserves d'irrigation, dont Sainte-Soline, et suspend leur autorisation en attendant. Elle ne condamne pas le principe du projet. Agriculteurs, État, associations et juges s'opposent sur l'usage de l'eau.",
   "usage": "Conflit d'accès à une ressource, où le droit de l'environnement arbitre.",
@@ -313,6 +463,24 @@
    "Démolition engagée en février 2023",
    "Indemnisation après six ans de procédure"
   ],
+  "explications": [
+   {
+    "texte": "Il est à Soulac-sur-Mer, en Gironde. La mer paraissait loin.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Quarante-sept ans plus tard, la dune a tant reculé que l'immeuble est menacé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On détruit pour éviter qu'il tombe sur la plage.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Qui doit payer ? La loi protégeait contre les risques soudains, moins contre une érosion lente.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "Le Signal devait ouvrir une grande station. En 2014, la dune recule tant qu'il faut l'évacuer. Les copropriétaires obtiennent fin 2020 une indemnisation à 70 % de la valeur d'origine ; la démolition commence le 3 février 2023.",
   "usage": "Relier aménagement des années 1960, érosion et question de l'indemnisation.",
   "limite": "L'érosion est ancienne : le changement climatique l'accentue, il ne la crée pas.",
@@ -343,6 +511,24 @@
    "Programme lancé en 2018",
    "Habitants associés",
    "École refuge et logements sur les hauteurs"
+  ],
+  "explications": [
+   {
+    "texte": "Village du nord de la Martinique. La mer menace d'un côté, la boue du volcan de l'autre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est une démarche longue, menée par la mairie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On ne déplace pas des gens sans eux : leur façon de vivre guide le projet.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'école sert d'abri en cas de crise, et le nouveau quartier se construit autour.",
+    "statut": "verifie"
+   }
   ],
   "faits": "La commune est prise entre la mer et le volcan. En juillet 2024, la houle de l'ouragan Beryl la touche durement. Depuis 2018, la mairie prépare avec les habitants un repli vers les hauteurs : école refuge, logements adaptés au climat et aux façons d'habiter.",
   "usage": "Montrer une résilience construite avec les habitants, à l'échelle du quartier.",
@@ -376,6 +562,24 @@
    "Électricité, eau, transports",
    "Des quartiers secs seraient paralysés"
   ],
+  "explications": [
+   {
+    "texte": "C'est la crue de référence. On parle de crue centennale : une chance sur cent chaque année.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On a construit près de l'eau et enterré des équipements.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ces réseaux passent en sous-sol ou près du fleuve. Une coupure touche toute la ville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est la vulnérabilité par les réseaux : le dommage dépasse la zone inondée.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "La crue de 1910 atteint 8,62 m au pont d'Austerlitz. Depuis, l'urbanisation a gagné les zones inondables. Selon Reghezza, la rupture des réseaux toucherait bien au-delà des rues inondées, et d'abord les personnes les plus fragiles.",
   "usage": "Employer vulnérabilité et résilience avec un cas précis.",
   "limite": "Scénario, et non événement récent de cette ampleur.",
@@ -406,6 +610,24 @@
    "Cinq remontées mécaniques",
    "20 % de la fréquentation",
    "De vives protestations"
+  ],
+  "explications": [
+   {
+    "texte": "La station choisit de réduire maintenant, au lieu d'attendre un hiver sans neige.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elles vieillissent et coûtent cher à remplacer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On ferme la partie la moins utilisée : le calcul est aussi économique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Tous n'acceptent pas la décision. S'adapter ne veut pas dire que tout le monde y gagne.",
+    "statut": "verifie"
+   }
   ],
   "faits": "En septembre 2024, la plus grande station du Jura ferme environ 30 % de son domaine, secteur coûteux et peu fréquenté. La décision anticipe la fin du ski alpin en moyenne montagne et divise les habitants.",
   "usage": "Exemple d'adaptation choisie, avec des perdants.",
@@ -440,6 +662,24 @@
    "Batteries pour l'automobile",
    "Marché européen incertain"
   ],
+  "explications": [
+   {
+    "texte": "Dunkerque est un port industriel du Nord, marqué par la sidérurgie.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Annoncés ne veut pas dire créés. Vérifiez avant de parler de réussite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'usine dépend du passage à la voiture électrique : une décision européenne transforme un littoral.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La demande hésite et les usines asiatiques sont moins chères.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "L'usine de batteries Verkor ouvre près de Dunkerque : 1,5 milliard d'euros investis, 1 200 emplois annoncés. Son avenir dépend de la demande européenne et de la concurrence asiatique.",
   "usage": "Relier mondialisation, transition et territoire industriel.",
   "limite": "Emplois annoncés, non constatés. Les usines voisines n'en sont pas au même stade : ne pas parler d'une « vallée » achevée.",
@@ -472,6 +712,24 @@
    "353 éléments, dont 124 cités et 51 terrils",
    "Des difficultés sociales qui durent"
   ],
+  "explications": [
+   {
+    "texte": "Une longue bande dans le Nord et le Pas-de-Calais. Ce n'est pas une ville, mais une chaîne de villes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les mines deviennent un patrimoine, vingt ans après leur fermeture.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Terril : colline faite des déchets de la mine. Cité : quartier bâti pour les mineurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une image rénovée ne crée pas assez d'emplois pour remplacer la mine.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "La fin du charbon, entre les années 1960 et 1990, provoque des crises démographiques, sociales et économiques. En 2012, l'Unesco inscrit 353 éléments au patrimoine mondial. Un musée du Louvre s'est installé à Lens. L'image change plus vite que la situation des habitants.",
   "usage": "Montrer une reterritorialisation par la culture et ses limites.",
   "limite": "Le musée ne suffit pas à mesurer la reconversion.",
@@ -501,6 +759,20 @@
    "Ligne 15 Sud repoussée à l'automne 2027",
    "Ligne 18 : premier tronçon Massy-Saclay annoncé pour décembre 2026",
    "De banlieue à banlieue"
+  ],
+  "explications": [
+   {
+    "texte": "Elle passe au sud de Paris. Les retards montrent la difficulté du chantier.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Saclay réunit universités et laboratoires. Le métro sert ici une politique de recherche.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On passe aujourd'hui par le centre pour aller d'une banlieue à l'autre. Le réseau évite ce détour.",
+    "statut": "verifie"
+   }
   ],
   "faits": "La ligne 15 Sud, de Pont de Sèvres à Noisy-Champs, est repoussée à l'automne 2027. Un premier tronçon de la ligne 18 doit relier Massy à l'université Paris-Saclay. Le réseau veut relier des banlieues entre elles, sans passer par Paris.",
   "usage": "Relier transport, recherche et inégalités d'accès dans une métropole.",
@@ -534,6 +806,24 @@
    "84,7 millions de tonnes",
    "Un axe : la Seine"
   ],
+  "explications": [
+   {
+    "texte": "Le Havre, Rouen et Paris travaillent ensemble pour peser face à leurs concurrents.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "EVP : équivalent vingt pieds, l'unité de mesure des conteneurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le tonnage compte tout : pétrole, céréales, conteneurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La marchandise remonte le fleuve vers la capitale. Rouen est aussi un grand port céréalier.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Les ports du Havre, de Rouen et de Paris forment un seul établissement. En 2025, il traite 84,7 millions de tonnes et 3,2 millions d'EVP. La vallée de la Seine devient un couloir entre la façade maritime et la capitale.",
   "usage": "Articuler port, fleuve et métropole à trois échelles.",
   "limite": "À comparer avec les ports du nord de l'Europe, plus puissants : aucun chiffre vérifié ici.",
@@ -565,6 +855,24 @@
    "Aires protégées, granulats, éoliennes",
    "Une concertation dès 2008"
   ],
+  "explications": [
+   {
+    "texte": "Avant de construire, on consulte le public. Les acteurs y exposent leur position.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La mer paraît vide, mais chaque zone a déjà un usage.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Granulats : sable et graviers tirés du fond pour le bâtiment. Trois usages se disputent le même espace.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les pêcheurs ne refusent pas tout : ils veulent choisir le lieu.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Au débat public de 2013, le comité régional des pêches décrit une mer côtière déjà partagée entre aires protégées, extraction de granulats et énergies. Il demande à peser sur l'emplacement du parc, sans refuser toute éolienne.",
   "usage": "Montrer que la mer est un territoire disputé.",
   "limite": "C'est la parole d'un acteur. Le parc a été construit depuis.",
@@ -595,6 +903,24 @@
    "240 hectares par an",
    "De grands besoins de logements",
    "Un rythme qui ralentit"
+  ],
+  "explications": [
+   {
+    "texte": "Presque deux fois plus vite, sur une île dont le centre montagneux est peu constructible.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Soit 2,4 km² chaque année, sur une île où l'espace manque.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On ne construit pas par caprice : il faut loger les habitants.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On construit davantage dans la ville existante. Densifier, c'est cela.",
+    "statut": "verifie"
+   }
   ],
   "faits": "L'espace urbanisé de La Réunion augmente de 11 % entre 2013 et 2022, deux fois plus vite que dans l'Hexagone. Les besoins de logements l'expliquent. Construire dans les zones déjà bâties freine un peu le mouvement.",
   "usage": "Discuter le zéro artificialisation nette à partir d'une île où l'espace manque.",
@@ -629,6 +955,24 @@
    "Autonomie européenne d'accès à l'espace",
    "PIB par habitant de 17 700 € en Guyane"
   ],
+  "explications": [
+   {
+    "texte": "Près de l'équateur, la rotation de la Terre aide la fusée. Le lieu a donc été choisi pour sa position.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le nouveau lanceur européen y décolle pour la première fois.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sans lui, l'Europe devait payer d'autres pays pour lancer ses satellites.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "C'est environ la moitié du niveau national. La haute technologie n'a pas enrichi toute la Guyane.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "Depuis 1979, les fusées européennes partent de Guyane. En 2024, Ariane 6 et Vega-C y rétablissent l'autonomie d'accès de l'Europe à l'espace. L'activité pèse dans l'économie, mais le PIB par habitant reste faible, à 17 700 euros.",
   "usage": "Montrer un lieu mondial dans un territoire pauvre : l'enclave et ses effets limités.",
   "limite": "Éviter le mot « enclave » sans le discuter : des emplois et des services en dépendent.",
@@ -658,6 +1002,20 @@
    "Creuse : plus de 30 % de 65 ans ou plus, 35 000 personnes",
    "Nord : plus de 400 000 personnes",
    "Part et nombre donnent deux cartes"
+  ],
+  "explications": [
+   {
+    "texte": "Une forte part, dans un département peu peuplé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une faible part, dans un département très peuplé. Le total est dix fois plus grand.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Choisissez la carte selon la question : la part pour décrire un lieu, le nombre pour prévoir des services.",
+    "statut": "verifie"
+   }
   ],
   "faits": "La Creuse est l'un des départements les plus âgés, le Nord l'un des plus jeunes. Le Nord compte pourtant plus de dix fois plus de personnes âgées. L'accès aux soins et aux services ne pose pas les mêmes problèmes.",
   "usage": "Éviter le réflexe rural dans un sujet sur la vieillesse.",
@@ -689,6 +1047,20 @@
    "Départ massif des jeunes",
    "Natalité qui ne compense plus",
    "Contraste avec la Guyane et Mayotte"
+  ],
+  "explications": [
+   {
+    "texte": "Ils vont étudier et travailler dans l'Hexagone. Ceux qui restent sont plus âgés.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il naît moins d'enfants, et les parents possibles sont partis.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces territoires ont beaucoup d'enfants. « L'outre-mer » au singulier cache donc deux situations opposées.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Martinique et Guadeloupe cumulent vieillissement et hausse du nombre de personnes âgées, car les jeunes partent et les naissances baissent. La Guyane et Mayotte restent très jeunes, La Réunion est entre les deux.",
   "usage": "Montrer qu'il n'y a pas un outre-mer, mais plusieurs.",
@@ -725,6 +1097,20 @@
    "Fragmentation spatiale",
    "Fragmentation sociale : qui peut payer ?"
   ],
+  "explications": [
+   {
+    "texte": "Résidence services : logement privé avec restauration, ménage, animations. C'est payant.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Les plus âgés se retrouvent entre eux, à part du reste de la ville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une bonne vieillesse s'achète : les plus modestes n'y ont pas accès.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "À Cannes-la-Bocca, Pornic, Aix-les-Bains ou Carcassonne, l'offre pour seniors se concentre. Le jury y voit une double fragmentation : dans l'espace, par le regroupement ; dans la société, entre ceux qui peuvent payer et les autres.",
   "usage": "Descendre à l'échelle du quartier et du logement.",
   "limite": "Le corrigé cite ces lieux sans les détailler : ne pas inventer de description.",
@@ -757,6 +1143,24 @@
    "Occitanie : première région en surface",
    "Une diffusion inégale"
   ],
+  "explications": [
+   {
+    "texte": "Pionnier : le premier à s'y mettre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En nombre de fermes, un autre département arrive devant : tout dépend de ce que l'on compte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En surface, c'est encore un autre classement. Dites toujours l'indicateur.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le bio existe partout, mais surtout dans le Sud et en Bretagne.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "La Drôme fait figure de pionnière du bio. Le Gers la dépasse en nombre d'exploitations et l'Occitanie arrive en tête pour la surface. Le bio se diffuse partout, mais surtout en Bretagne et dans le Sud.",
   "usage": "Illustrer la reterritorialisation de l'agriculture.",
   "limite": "Classement donné par le rapport 2020 : à actualiser.",
@@ -788,6 +1192,24 @@
    "302 319 hectares",
    "Un paysage entretenu par l'élevage",
    "Une activité économiquement fragile"
+  ],
+  "explications": [
+   {
+    "texte": "Les bêtes pâturent sur de grands plateaux calcaires et dans des vallées.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "C'est une surface immense : on protège une région vivante, pas un monument.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sans troupeaux, la forêt et les broussailles reviennent. Le paysage est un travail.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Si les éleveurs arrêtent, le paysage classé disparaît. Le label ne paie pas leur salaire.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Le bien couvre 302 319 hectares au sud du Massif central. Drailles, terrasses et fermes y racontent un pastoralisme très ancien. Le label protège un paysage que seule une activité fragile entretient.",
   "usage": "Montrer que le patrimoine dépend d'une activité vivante.",
@@ -824,6 +1246,24 @@
    "Jachères plus courtes, surfaces plus grandes",
    "Vergers à la place des abattis"
   ],
+  "explications": [
+   {
+    "texte": "On coupe et brûle une parcelle, on cultive quelques années, puis on laisse la forêt revenir.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Peu de gens, beaucoup d'espace : le sol avait le temps de se refaire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Jachère : temps de repos du sol. S'il est trop court, la terre s'épuise.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le verger reste en place : la forêt ne revient plus.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Le rapport 2020 cite Tsayem-Demaze (2008) : les abattis s'accordaient au milieu forestier et à la vie des communautés. L'extension des surfaces, la jachère plus courte et les vergers les rendent moins durables.",
   "usage": "Sortir l'agriculture du seul modèle hexagonal.",
   "limite": "Une tradition n'est ni immobile ni durable par nature.",
@@ -856,6 +1296,24 @@
    "11,5 milliards d'euros mobilisés fin 2024",
    "Logement, commerce, espaces publics"
   ],
+  "explications": [
+   {
+    "texte": "Les centres de villes moyennes perdent alors des commerces et des habitants.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce sont des villes moyennes, longtemps oubliées derrière les métropoles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Cette somme réunit l'État et ses partenaires. Elle dit l'effort, pas le résultat.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On agit sur tout à la fois : un magasin ne revient que s'il y a des habitants.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Depuis 2018, 243 villes moyennes sont aidées à rénover leur centre. Fin 2024, 11,5 milliards d'euros ont été mobilisés, dont 1,58 milliard de l'État.",
   "usage": "Discuter une politique qui vise les villes moyennes, et non plus seulement les métropoles.",
   "limite": "Les sommes engagées ne mesurent pas les effets.",
@@ -886,6 +1344,24 @@
    "Ménages installés dans les années 1970",
    "Logements grands, peu adaptés",
    "Dépendance à la voiture"
+  ],
+  "explications": [
+   {
+    "texte": "Ce sont les communes autour des plus grandes villes, là où l'on habite en pavillon.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils ont acheté jeunes et sont restés. Tout un quartier prend sa retraite en même temps.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trop de pièces, un étage, un jardin : la maison ne convient plus au corps.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le jour où l'on ne conduit plus, on perd l'accès au médecin et aux courses.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Entre 2008 et 2018, le nombre de personnes âgées progresse le plus dans les couronnes des grandes aires, comme Toulouse, Lyon ou Rennes. Les ménages qui ont bâti le périurbain y sont à la retraite. Ils tiennent à des maisons devenues grandes et peu adaptées.",
   "usage": "Placer le vieillissement dans le périurbain, et pas seulement dans le rural.",
@@ -921,6 +1397,20 @@
    "Réseau des Villes amies des aînés, lié à l'OMS",
    "Le quartier devient l'espace de référence",
    "Parcours à pied, commerces proches"
+  ],
+  "explications": [
+   {
+    "texte": "Des villes échangent leurs méthodes. L'OMS a lancé l'idée à l'échelle mondiale.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On va moins loin en vieillissant. Ce qui est à dix minutes à pied devient tout le monde.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Bancs, trottoirs larges, bus proches : des détails qui décident si l'on sort ou non.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Quand la mobilité baisse, le quartier devient l'espace de référence. Angers, Laval ou Dijon adhèrent au réseau des Villes et communautés amies des aînés. Le jury attend des parcours « marchables », des transports adaptés et des lieux de sociabilité.",
   "usage": "Relier pratiques des habitants et action publique, à grande échelle.",

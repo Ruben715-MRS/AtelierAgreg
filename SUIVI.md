@@ -24,6 +24,9 @@
   - Localisations : 75 lieux sur 4 cartes muettes (France, Pacifique, Amériques, monde). On place au doigt ou au clavier, la correction donne l'écart, puis on justifie un lieu par écrit.
   - Tableau de bord, depuis l'accueil : question de la semaine, points faibles, couverture par question, rythme des cartes, rétroplanning jusqu'à l'écrit.
   - Programme du jour : la question de la semaine passe devant ; la localisation entre dans l'alternance des exercices.
+- **Correction 0.4.1 (23 décembre 2026)**, après le premier essai sur iPhone : chaque point attendu est expliqué en une ou deux phrases simples, sous la case à cocher, dans les fiches et dans les attendus des trois dossiers.
+  - 1339 explications pour les 426 cartes, 76 pour les dossiers. Le validateur refuse un point sans explication.
+  - 134 explications portent leur propre étiquette « à vérifier » : elles ajoutent un fait non contrôlé dans une source. Les autres reformulent la fiche ou définissent un mot ; elles n'ont pas été sourcées une à une.
 - **Tests** : `npm test` (22 tests) et `npm run test:parcours` (5 parcours dans Chromium, tailles iPhone et iPad, hors ligne compris).
 
 ## En attente
@@ -37,6 +40,7 @@
 
 ## À vérifier
 
+- 134 explications marquées « à vérifier » sous des points attendus vérifiés
 - 104 contenus marqués « à vérifier » dans l'application, dont 17 ajoutés au lot 4
 - France : notion « Justice spatiale » ; Estèbe et Vanier, non lus ; date d'inscription des Causses et Cévennes ; six sujets proposés et trois duels (raisonnements de l'application)
 - France : suites à actualiser avant l'écrit : Corse, Sainte-Soline, artificialisation, ligne 18 du Grand Paris Express

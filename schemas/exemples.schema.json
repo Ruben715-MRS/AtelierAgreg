@@ -12,6 +12,7 @@
       "echelles",
       "question",
       "attendus",
+      "explications",
       "faits",
       "usage",
       "limite",
@@ -62,6 +63,31 @@
           "minLength": 1
         },
         "minItems": 1
+      },
+      "explications": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "texte",
+            "statut"
+          ],
+          "properties": {
+            "texte": {
+              "type": "string",
+              "minLength": 1
+            },
+            "statut": {
+              "type": "string",
+              "enum": [
+                "verifie",
+                "a-verifier"
+              ]
+            }
+          }
+        }
       },
       "faits": {
         "type": "string",

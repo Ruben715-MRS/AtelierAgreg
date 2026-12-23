@@ -8,6 +8,20 @@
    "Sociabilité méridionale : chambrées, cercles",
    "Du royalisme à la République, insurrection de décembre 1851"
   ],
+  "explications": [
+   {
+    "texte": "Le titre dit la thèse : la République n'est pas venue seulement des villes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Chambrée : cercle d'hommes qui louent une salle pour se retrouver. On y lit le journal à voix haute.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le même département change de camp en une génération, et se bat pour ses idées.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Dans le Var, la République pénètre au village avant 1851, par des formes de sociabilité et des conflits sur les forêts, au contact des bourgeois et des artisans.",
   "contexte": "Historien français. La République au village, Plon, 1970.",
   "limite": "Le Var, avec ses gros villages, n'est pas toute la France. Lu à travers deux comptes rendus.",
@@ -31,6 +45,20 @@
    "Routes, école, armée, migrations",
    "Une acculturation venue du centre"
   ],
+  "explications": [
+   {
+    "texte": "Avant, beaucoup se sentent surtout de leur village. Devenir français prend du temps.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces quatre choses font sortir du village et entrer dans une vie commune.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Acculturation : adoption d'une autre culture. Weber voit la nation arriver d'en haut ; Agulhon n'est pas d'accord.",
+    "statut": "verifie"
+   }
+  ],
   "these": "La nation ne s'impose vraiment dans les campagnes qu'entre 1870 et 1914, par les routes, l'école, le service militaire et le marché.",
   "contexte": "Historien américain. Peasants into Frenchmen, 1976 ; en français, La Fin des terroirs.",
   "limite": "Thèse contestée par Agulhon et Vigier. Ses exemples viennent surtout du sud d'une ligne Saint-Malo-Genève. Compte rendu lu.",
@@ -53,6 +81,20 @@
    "De l'état de paysan au métier d'agriculteur",
    "Fin d'une civilisation, non de l'agriculture",
    "Exemple du maïs hybride"
+  ],
+  "explications": [
+   {
+    "texte": "Paysan : une façon de vivre, héritée. Agriculteur : un métier, que l'on apprend et que l'on quitte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On produit toujours, et même davantage. Ce qui disparaît, c'est un monde.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut racheter la semence chaque année. L'agriculteur dépend désormais d'une entreprise.",
+    "statut": "verifie"
+   }
   ],
   "these": "Le paysan, qui vivait dans une société locale autonome, devient un producteur comme un autre. Un genre de vie disparaît.",
   "contexte": "Sociologue français. La Fin des paysans, 1967 ; postface en 1984.",
@@ -78,6 +120,20 @@
    "Pluriactive, ouverte au marché et au crédit",
    "Contre l'image d'un retard français"
   ],
+  "explications": [
+   {
+    "texte": "Le titre surprend : on attendait la victoire des grands domaines.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle vend, emprunte et fait plusieurs métiers. Elle n'est pas repliée sur elle-même.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On a souvent reproché à la France ses petites fermes. Mayaud répond qu'elles étaient efficaces.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Au XIXe siècle, la petite exploitation n'est pas un archaïsme : pluriactive, tournée vers le marché, elle triomphe de la grande.",
   "contexte": "Historien français. La Petite Exploitation rurale triomphante, 1999.",
   "limite": "Appuyé sur des études régionales, dont la Franche-Comté. Recension courte lue.",
@@ -102,6 +158,20 @@
    "Sabotier de l'Orne, 1798-1876",
    "Refuser le misérabilisme"
   ],
+  "explications": [
+   {
+    "texte": "Pinagot n'a rien laissé. C'est un défi : l'histoire se fait d'habitude avec des gens connus.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sabotier : fabricant de sabots, dans la forêt. Un rural qui n'est pas agriculteur.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Misérabilisme : ne montrer que la misère. Corbin cherche aussi ce qui faisait sa vie.",
+    "statut": "verifie"
+   }
+  ],
   "these": "On peut reconstituer le monde d'un homme sans archives personnelles : ce qu'il a pu voir, entendre, éprouver. L'histoire des sensibilités vaut aussi pour les humbles.",
   "contexte": "Historien français. Les Cloches de la terre, 1994 ; Le Monde retrouvé de Louis-François Pinagot, 1998.",
   "limite": "Beaucoup de conjectures assumées : Pinagot lui-même reste muet. Compte rendu lu.",
@@ -124,6 +194,20 @@
    "Article de 1972 dans le Journal of Economic History",
    "L'industrie commence aussi au village",
    "Débat sur le passage à l'usine"
+  ],
+  "explications": [
+   {
+    "texte": "C'est la date de naissance du mot « proto-industrialisation ».",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On cherche les origines de l'usine en ville ; il regarde les fermes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le tissage à domicile mène-t-il à l'usine ? Parfois oui, parfois non.",
+    "statut": "verifie"
+   }
   ],
   "these": "Une industrie rurale à domicile, liée aux marchés lointains, précède et prépare l'industrialisation.",
   "contexte": "Historien de l'économie. Article de 1972 sur la proto-industrialisation.",
@@ -149,6 +233,20 @@
    "Réseau local et savoir d'école",
    "Ascension : des « messieurs »"
   ],
+  "explications": [
+   {
+    "texte": "Un diplôme sépare peu à peu le vétérinaire du guérisseur.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il connaît les familles et il a étudié : deux ressources que les autres n'ont pas ensemble.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le mot dit le respect gagné. La campagne permet donc aussi de monter dans la société.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Les vétérinaires utilisent leurs origines rurales et leurs études pour se faire une clientèle, s'enrichir et devenir des notables.",
   "contexte": "Historien français des sociétés rurales, cité par le jury en 2026.",
   "limite": "Connu ici par le rapport du jury seulement.",
@@ -170,6 +268,20 @@
    "Taillanderie, Franche-Comté",
    "Terre et industrie dans une même maison"
   ],
+  "explications": [
+   {
+    "texte": "Un même bâtiment, dans le Doubs, où l'on vit, cultive et fabrique.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Taillanderie : atelier qui forge des outils tranchants, comme les faux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ferme et atelier ne sont pas deux mondes. C'est l'exemple le plus parlant de pluriactivité.",
+    "statut": "verifie"
+   }
+  ],
   "these": "La ferme-atelier unit agriculture et fabrication d'outils : elle prouve l'épaisseur industrielle des campagnes.",
   "contexte": "Historienne française, citée par le jury en 2026 avec Jean-Luc Mayaud.",
   "limite": "Connue ici par le rapport du jury seulement.",
@@ -190,6 +302,20 @@
    "École et armée, moyens directs",
    "Comices, syndicats, foires, cafés, moyens indirects",
    "Période : 1830-1930"
+  ],
+  "explications": [
+   {
+    "texte": "Direct : leur but affiché est de former des citoyens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Indirect : on vient pour autre chose et on apprend à débattre, à voter, à s'organiser.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un siècle entier : la politisation est lente, elle ne se fait pas en une loi.",
+    "statut": "verifie"
+   }
   ],
   "these": "On apprend la citoyenneté hors de la politique : dans les comices, les syndicats, les foires et les cafés autant qu'à l'école.",
   "contexte": "Historienne française. Article dans Parlement(s), 2006 ; Les Petites Villes et le monde agricole, 2021.",
@@ -213,6 +339,20 @@
    "La Révolution silencieuse, 1963",
    "Responsable syndical agricole",
    "Il raconte le projet de sa génération"
+  ],
+  "explications": [
+   {
+    "texte": "Le livre paraît en plein changement. Il participe au combat autant qu'il le décrit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il défend des agriculteurs jeunes et modernes. Ce n'est pas un observateur extérieur.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Demandez-vous ce qu'il ne dit pas : ceux qui ont dû partir.",
+    "statut": "verifie"
+   }
   ],
   "these": "La modernisation serait une révolution menée par de jeunes agriculteurs, sans bruit et par consentement.",
   "contexte": "Syndicaliste. La Révolution silencieuse, 1963.",

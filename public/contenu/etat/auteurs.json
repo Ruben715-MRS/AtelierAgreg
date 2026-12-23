@@ -8,6 +8,20 @@
    "Dispositif de puissance",
    "Dictionnaire de la géographie et de l'espace des sociétés, 2003, 2013"
   ],
+  "explications": [
+   {
+    "texte": "L'État agit sur l'espace, mais les géographes le décrivent rarement comme un acteur.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'ensemble des moyens qui permettent d'imposer une décision : loi, police, impôt.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est dans ce dictionnaire, dirigé avec Michel Lussault, que se trouve l'article « État ».",
+    "statut": "verifie"
+   }
+  ],
   "these": "L'État est un acteur spatial que la géographie mobilise sans le penser. Il se caractérise par un dispositif de puissance : des moyens spécifiques d'imposer des décisions.",
   "contexte": "Article « État » du dictionnaire dirigé avec Michel Lussault. Il participe d'une géographie des acteurs et de l'espace des sociétés.",
   "limite": "Entrer par les moyens d'imposer peut laisser au second plan l'adhésion, les symboles et le quotidien de l'État.",
@@ -33,6 +47,20 @@
    "Sociologue, pas géographe",
    "Formule parfois contestée"
   ],
+  "explications": [
+   {
+    "texte": "L'État est le seul à pouvoir user de la force en étant dans son droit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Annoncez-le comme sociologue. Vous montrez alors ce que la géographie emprunte à une autre discipline.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des groupes armés ou des sociétés privées exercent aussi la force. La formule décrit donc un idéal plus qu'un constat.",
+    "statut": "verifie"
+   }
+  ],
   "these": "L'État se reconnaît au monopole de la violence légitime sur un territoire.",
   "contexte": "Sociologue. Le programme l'emploie pour la dimension juridique, administrative et militaire du contrôle.",
   "limite": "La formule décrit une prétention plus qu'un fait : quasi-États, zones grises et sociétés privées la mettent à l'épreuve.",
@@ -57,6 +85,16 @@
    "« La signification géographique de l'État », 1995",
    "L'État possède une spatialité propre"
   ],
+  "explications": [
+   {
+    "texte": "Le titre dit la thèse : l'État n'est pas seulement affaire de droit, il a un sens pour la géographie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Spatialité : une façon d'occuper et d'organiser l'espace. L'État trace, découpe, relie, aménage.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Il existe une signification géographique de l'État : ses frontières, ses aménagements et ses conflits se lisent dans l'espace.",
   "contexte": "Texte de 1995, issu de l'université d'été d'Annonay, dans Géographes associés.",
   "limite": "Texte non lu ici : ne lui attribuez que la formule reprise par le programme.",
@@ -77,6 +115,20 @@
    "Expression d'une sémiosphère nationale",
    "Ou lieu de mise en scène du pouvoir",
    "Article de 1993"
+  ],
+  "explications": [
+   {
+    "texte": "Sémiosphère : l'univers de signes qu'un groupe partage. La capitale dirait alors ce que la nation pense d'elle-même.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ici, la capitale dit ce que le pouvoir veut montrer. C'est une scène, avec un décor et un public.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il porte sur les capitales. Donnez la date si vous citez l'auteur, sans détailler un texte que vous n'avez pas lu.",
+    "statut": "a-verifier"
+   }
   ],
   "these": "La capitale peut se lire comme l'expression d'un univers de signes partagé par la nation, ou comme la scène que le pouvoir se donne. Son titre pose la question sans la fermer.",
   "contexte": "Géographe du pouvoir et de la territorialité. L'article paraît dans un ouvrage collectif sur les capitales, à Ottawa.",
@@ -101,6 +153,16 @@
    "De Bonn à Berlin, 1990-2010",
    "Ouvrage de 2016"
   ],
+  "explications": [
+   {
+    "texte": "Vingt ans séparent la décision de l'installation : une capitale ne se déplace pas d'un coup.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il est récent et spécialisé. Il peut appuyer un exemple sur les capitales relocalisées.",
+    "statut": "a-verifier"
+   }
+  ],
   "these": "Un transfert de capitale est un processus long, qui recompose les lieux et les symboles de l'État.",
   "contexte": "Géographe. De Bonn à Berlin. Le transfert d'une capitale (1990-2010), Presses universitaires du Midi, 2016.",
   "limite": "Ouvrage non lu ici : la thèse résumée est à vérifier. Le partage durable entre les deux villes, lui, est établi.",
@@ -121,6 +183,20 @@
    "Ampleur et formes de la production de frontières",
    "Liée à la multiplication des États",
    "Dyade : frontière commune à deux États"
+  ],
+  "explications": [
+   {
+    "texte": "On croit que la mondialisation efface les frontières. Foucher montre qu'on n'a jamais cessé d'en créer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Chaque nouvel État apporte de nouvelles limites. L'éclatement de l'URSS en est l'exemple le plus simple.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le mot permet de compter les frontières par paires de pays : France et Espagne forment une dyade.",
+    "statut": "verifie"
+   }
   ],
   "these": "La multiplication des États s'accompagne d'une intense production de frontières internationales, dont il étudie l'ampleur et les formes.",
   "contexte": "Géographe et diplomate. Il travaille à partir de cas mondiaux et propose un vocabulaire : dyade, horogenèse.",
@@ -146,6 +222,20 @@
    "La gouvernance urbaine et l'État se transforment ensemble",
    "Recomposition, pas déclin"
   ],
+  "explications": [
+   {
+    "texte": "Le titre veut dire « les nouveaux espaces de l'État ». C'est une référence en anglais sur le rescaling.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Quand l'État donne du poids aux métropoles, il change lui aussi. On ne peut pas étudier l'un sans l'autre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'État n'est pas plus faible, il est organisé autrement. C'est l'argument à opposer à l'idée de sa disparition.",
+    "statut": "verifie"
+   }
+  ],
   "these": "La restructuration du gouvernement des villes et la transformation des États nationaux vont ensemble dans la mondialisation du capitalisme.",
   "contexte": "New State Spaces. Urban Governance and the Rescaling of Statehood, Oxford University Press, 2004.",
   "limite": "Analyse construite sur l'Europe occidentale : elle se transpose mal sans adaptation. Non cité par le programme, qui n'emploie que la notion.",
@@ -170,6 +260,20 @@
    "Vote des expatriés",
    "Citoyenneté locale et citoyenneté nationale"
   ],
+  "explications": [
+   {
+    "texte": "Le livre part du citoyen, et non du pouvoir central, pour interroger l'espace politique.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Quelqu'un qui vit à l'étranger continue de voter : appartenir à un État ne suppose plus d'y habiter.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On peut participer à la vie de sa commune sans avoir la nationalité. Les deux appartenances ne se recouvrent pas.",
+    "statut": "verifie"
+   }
+  ],
   "these": "La citoyenneté ne coïncide plus exactement avec le territoire de l'État : elle se recompose avec les flux.",
   "contexte": "Géographe. Le programme s'appuie sur son livre de 2020.",
   "limite": "Livre non lu ici : ne lui attribuez que les questions reprises par le programme.",
@@ -190,6 +294,20 @@
    "« C'est l'État qui a “fait” la nation »",
    "La France, exception",
    "Historien et démographe"
+  ],
+  "explications": [
+   {
+    "texte": "En France, le pouvoir est venu d'abord, l'unité du peuple ensuite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ailleurs, on retient plutôt l'ordre inverse : la nation réclame son État.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il étudie les populations dans la durée. Présentez-le ainsi, et non comme géographe.",
+    "statut": "verifie"
+   }
   ],
   "these": "En France, l'État précède la nation et la fonde.",
   "contexte": "Historien et démographe, cité par le programme avec la date de 2015.",
@@ -212,6 +330,20 @@
    "Un espace des possibles",
    "Marges pionnières"
   ],
+  "explications": [
+   {
+    "texte": "Ambivalent : qui a deux faces. La marge exclut, mais elle peut aussi faire naître du neuf.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Loin des règles du centre, on peut essayer d'autres façons de vivre ou de produire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Pionnière : où l'on s'installe et invente en premier. À opposer aux marges que l'on subit.",
+    "statut": "verifie"
+   }
+  ],
   "these": "La marge est un espace d'exclusion, mais aussi un espace des possibles, comme le blanc autour d'un texte.",
   "contexte": "Géographe des marges, cité par le corrigé 2026 du sujet « État et territoires de marge ».",
   "limite": "L'image ne doit pas faire oublier les marges subies.",
@@ -232,6 +364,20 @@
    "Le « piège territorial »",
    "L'État comme contenant de la société",
    "Géographie politique critique"
+  ],
+  "explications": [
+   {
+    "texte": "Le piège : croire que le monde est naturellement découpé en États, et ne plus voir le reste.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Contenant : comme si toute la vie sociale tenait dans les frontières.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Critique : qui interroge les évidences du pouvoir, au lieu de les prendre comme point de départ.",
+    "statut": "verifie"
+   }
   ],
   "these": "Les relations internationales raisonnent comme si l'État était un contenant fixe et évident de la vie sociale. C'est un piège : cette territorialité a une histoire.",
   "contexte": "Géographe politique. Article de 1994 dans la Review of International Political Economy.",

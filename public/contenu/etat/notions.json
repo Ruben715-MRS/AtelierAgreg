@@ -4,9 +4,23 @@
   "terme": "L'État, objet géographique",
   "question": "Par quelles trois dimensions le programme propose-t-il d'aborder l'État ?",
   "attendus": [
-   "Institutionnelle",
-   "Territoriale",
-   "Actorielle"
+   "Dimension institutionnelle",
+   "Dimension territoriale",
+   "Dimension actorielle"
+  ],
+  "explications": [
+   {
+    "texte": "L'État est un ensemble de règles et d'administrations : lois, tribunaux, préfectures.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il s'exerce sur un espace délimité par des frontières, qu'il aménage et découpe.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il agit, comme une firme ou une association : il choisit, négocie, investit, y compris à l'étranger.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'État est une institution, un territoire et un acteur. Il n'est donc pas qu'un territoire : c'est aussi un pouvoir et une administration, qui s'exercent dans ses frontières et au-delà.",
   "statut": "verifie",
@@ -27,6 +41,20 @@
    "Omniprésent dans les analyses géographiques",
    "Rarement étudié pour lui-même",
    "Acquis en géopolitique et en science politique, moins ailleurs en géographie"
+  ],
+  "explications": [
+   {
+    "texte": "On trouve l'État dans presque toute carte ou étude : frontières, statistiques, équipements.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On s'en sert comme d'un décor évident, sans se demander ce qu'il est. C'est cela, un impensé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La géopolitique étudie les rivalités de pouvoir sur les territoires ; la science politique, les institutions. Elles ont pris l'État pour objet plus tôt.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'expression « acteur spatial peu pensé » vient de l'article « État » de Jacques Lévy. Les géographes invoquent sans cesse l'État mais lui consacrent peu d'études, d'où des contours flous. Le programme fait de cette absence un axe fort de la question.",
   "statut": "verifie",
@@ -51,6 +79,20 @@
    "Elle s'impose à ceux qui l'occupent",
    "L'État en est le gardien, notamment par le contrôle des frontières"
   ],
+  "explications": [
+   {
+    "texte": "Souveraineté : le pouvoir de décider en dernier ressort. Elle vaut dans des limites précises.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Quiconque se trouve sur ce sol, étranger compris, est soumis à ses lois.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Linéaire : la ligne sur la carte. Réticulaire : en réseau, comme les aéroports. Immatérielle : contrôle de données ou de visas à distance.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La souveraineté s'exerce sur un territoire et s'impose à ses occupants. L'État la garde en contrôlant ses frontières, que le programme dit linéaires, réticulaires ou immatérielles. L'ordre westphalien y ajoute la reconnaissance réciproque entre États.",
   "statut": "verifie",
   "sources": [
@@ -70,6 +112,20 @@
    "Un contrôle juridique, administratif et militaire",
    "Formule de Max Weber",
    "Parfois contestée : on parle aussi de « coercition légitime »"
+  ],
+  "explications": [
+   {
+    "texte": "L'État est le seul à pouvoir légalement juger, arrêter ou faire la guerre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "« Légitime » veut dire reconnu comme fondé. L'État n'est pas seul à être violent : il est seul à y être autorisé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Coercition : le fait de contraindre. Le mot est plus large que violence : une amende contraint aussi.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Selon la formule de Max Weber, l'État possède le monopole de la violence légitime. Le programme signale qu'elle est parfois contestée et cite la variante « coercition légitime ». Il ajoute que des sociétés privées assurent désormais des tâches régaliennes.",
   "statut": "verifie",
@@ -94,6 +150,20 @@
    "Imposer des décisions",
    "Ce qui caractérise les États"
   ],
+  "explications": [
+   {
+    "texte": "Armée, police, impôts, lois, administration : c'est leur réunion qui compte, et non l'un d'eux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le but est que la décision soit suivie, même par ceux qui la refusent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une grande entreprise a de l'argent, mais ni police, ni impôt, ni loi. La notion distingue l'État des autres acteurs.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Jacques Lévy désigne ainsi l'ensemble spécifique de moyens d'imposer des décisions qui caractérise les États. La notion permet de comparer des États inégalement équipés pour agir.",
   "statut": "verifie",
   "sources": [
@@ -113,6 +183,24 @@
    "Faire faire",
    "Empêcher de faire",
    "Refuser de faire"
+  ],
+  "explications": [
+   {
+    "texte": "Agir soi-même : construire, intervenir, financer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Obtenir d'un autre qu'il agisse comme on le souhaite, par la force, l'argent ou l'influence.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Bloquer l'action d'un autre, par un veto, une sanction ou une menace.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Dire non à un plus fort. C'est souvent la seule capacité d'un petit État, et elle compte.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme reprend Serge Sur : la puissance est la capacité de faire, de faire faire, d'empêcher de faire et de refuser de faire. Elle est relationnelle : un petit État peut manquer des trois premières et garder la quatrième.",
   "statut": "verifie",
@@ -135,6 +223,24 @@
    "Reconnaissance réciproque",
    "D'autres formes ont existé, comme la Hanse"
   ],
+  "explications": [
+   {
+    "texte": "Ils mettent fin à la guerre de Trente Ans en Europe. On en fait, par convention, le début du monde des États.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Chez lui, l'État décide seul : nul pouvoir extérieur ne s'impose à lui.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Chaque État admet que les autres sont souverains aussi. La souveraineté dépend donc du regard des autres.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La Hanse était une ligue de villes marchandes d'Europe du Nord. Elle exerçait un pouvoir en réseau, sans être un État.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "Les traités de Westphalie servent de repère à un ordre fondé sur la souveraineté interne et la reconnaissance réciproque. Le programme rappelle qu'il n'est ni naturel ni éternel : les villes de la Hanse formaient une autorité économique en réseau capable de dominer des États.",
   "statut": "verifie",
   "sources": [
@@ -153,6 +259,20 @@
    "Exerce des fonctions étatiques",
    "N'a pas tous les attributs, surtout la reconnaissance",
    "État-parent et État-protecteur"
+  ],
+  "explications": [
+   {
+    "texte": "Il a un gouvernement, une police, une école, une monnaie parfois. De l'intérieur, il ressemble à un État.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La plupart des pays refusent de le considérer comme un État. Il n'a pas de siège à l'ONU.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "État-parent : celui dont il s'est séparé. État-protecteur : celui qui le soutient. Pour la Transnistrie, la Moldavie et la Russie.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "Un quasi-État exerce des fonctions étatiques sans en posséder tous les attributs, notamment la reconnaissance internationale. Le programme demande de l'étudier avec son État-parent, dont il se sépare, et son État-protecteur. Le rapport 2026 cite le Sahara occidental, Chypre Nord et la Transnistrie.",
   "statut": "verifie",
@@ -178,6 +298,20 @@
    "17 territoires sur la liste de l'ONU",
    "Sahara occidental, Bermudes, îles des Caraïbes et du Pacifique"
   ],
+  "explications": [
+   {
+    "texte": "Puissance administrante : l'État qui gouverne le territoire et doit en rendre compte à l'ONU.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Liste établie par l'ONU dans le cadre de la décolonisation. Y figurer est un acte politique, souvent contesté.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des situations très différentes : un territoire disputé, un paradis fiscal prospère, de petites îles.",
+    "statut": "a-verifier"
+   }
+  ],
   "reponse": "L'ONU inscrit sur sa liste 17 territoires qui ne s'administrent pas encore complètement eux-mêmes, soit près de deux millions d'habitants. Le programme parle de « puissances administrantes ». La liste est politique : y figurer ne dit pas que la population veut l'indépendance.",
   "statut": "verifie",
   "sources": [
@@ -200,6 +334,24 @@
    "Souveraineté entière en droit",
    "Capacités limitées",
    "Adhésions récentes à l'ONU, surtout dans le Pacifique"
+  ],
+  "explications": [
+   {
+    "texte": "Par la surface ou le nombre d'habitants. Aucun seuil ne fait accord : dites-le au lieu d'inventer un chiffre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "À l'Assemblée générale de l'ONU, il a une voix, comme la Chine ou les États-Unis.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Peu d'agents, peu d'argent, une petite armée ou aucune. Le droit est entier, les moyens ne le sont pas.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La décolonisation y a créé des États peu peuplés, qui ont rejoint l'ONU tardivement.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le micro-État est souverain et reconnu, mais petit par la superficie ou la population. Il dissocie l'égalité juridique des États de l'inégalité de leurs moyens. Le programme lui attribue une part de la hausse du nombre de membres de l'ONU. Aucun seuil officiel ne le définit.",
   "statut": "verifie",
@@ -225,6 +377,20 @@
    "Continuité à construire",
    "Espaces maritimes immenses au regard des terres"
   ],
+  "explications": [
+   {
+    "texte": "Réticulé : en forme de réseau. Le pays est fait de points reliés par des lignes maritimes et aériennes, non d'un seul bloc.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un habitant d'une île lointaine doit accéder à l'école ou à l'hôpital. L'État paie des liaisons pour cela.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les eaux autour des îles étendent très loin les droits de l'État, mais elles sont difficiles à surveiller.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Beaucoup d'États s'appuient sur une étendue continue, d'autres sur des territoires dispersés, parfois « éminemment réticulés ». La continuité territoriale devient alors une politique : liaisons, câbles, surveillance des eaux.",
   "statut": "verifie",
   "sources": [
@@ -243,6 +409,20 @@
    "Fusion : unifications italienne et allemande au XIXe siècle",
    "Scission : Timor oriental, Soudan du Sud",
    "Un État peut changer de catégorie"
+  ],
+  "explications": [
+   {
+    "texte": "Plusieurs petits États se réunissent en un seul, au nom d'une même nation.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une région se détache d'un État plus grand. Le Soudan du Sud s'est ainsi séparé du Soudan en 2011.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un pays né d'une réunion peut ensuite se diviser. Ces mots décrivent un moment, pas une nature.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'État-fusion naît d'un sentiment national qui réunit des territoires. L'État-scission naît de la désagrégation d'un empire colonial ou d'un mouvement séparatiste. Le programme précise que des États passent d'une catégorie à l'autre au cours de leur histoire.",
   "statut": "verifie",
@@ -263,6 +443,20 @@
    "En France, l'État précède et fonde la nation",
    "Des États-nations peinent à le rester"
   ],
+  "explications": [
+   {
+    "texte": "Nation : un groupe qui se pense comme uni. Elle préfigure l'État quand elle existe avant lui et le réclame.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le pouvoir central a construit l'unité, par la langue, l'école ou l'administration.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des régions ou des peuples n'adhèrent pas ou plus à la nation commune. L'accord entre les deux se défend sans cesse.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Dans la plupart des cas, la nation préfigure l'État. La France fait figure d'exception : Hervé Le Bras écrit que « c'est l'État qui a “fait” la nation ». Le rapport entre les deux n'est jamais acquis.",
   "statut": "verifie",
   "sources": [
@@ -282,6 +476,20 @@
    "Une multiplication de qualificatifs",
    "Le lien entre État et territoire",
    "Une norme implicite de l'État efficace"
+  ],
+  "explications": [
+   {
+    "texte": "Failli : il n'assure plus ses fonctions. Fragile : il risque de ne plus y arriver. Tampon : placé entre deux puissances rivales.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le pouvoir ne tient plus tout le territoire : des espaces échappent à l'administration.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Dire « failli », c'est comparer à un modèle, souvent occidental. Demandez qui classe et dans quel but.",
+    "statut": "a-verifier"
+   }
   ],
   "reponse": "Le programme cite les États émergents, faillis, fragiles et tampons. Ces mots décrivent un lien distendu entre État et territoire, visible dans les zones grises. Ils supposent aussi une norme de ce qu'un État devrait être : il faut dire qui classe, et avec quels critères.",
   "statut": "a-verifier",
@@ -305,6 +513,20 @@
    "Espace où le contrôle de l'État est contesté ou absent",
    "Le Sahel central, cité par le jury",
    "Aussi à l'échelle d'un quartier"
+  ],
+  "explications": [
+   {
+    "texte": "Sur la carte, l'espace appartient à l'État. Sur place, d'autres font la loi : groupes armés, trafiquants, chefs locaux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le Sahel est la bordure sud du Sahara. Des groupes djihadistes y disputent le contrôle à plusieurs États.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le jury invite à changer d'échelle : un quartier peut échapper en partie à l'autorité publique.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "La zone grise est un espace que l'État revendique sans le contrôler pleinement. Le rapport 2026 cite la partie centrale du Sahel, face à la pression djihadiste, et invite à descendre jusqu'aux quartiers urbains.",
   "statut": "verifie",
@@ -334,6 +556,24 @@
    "La distance suffit rarement à la définir",
    "Marge pionnière : un espace des possibles (Depraz)"
   ],
+  "explications": [
+   {
+    "texte": "Elle dépend du centre pour ses emplois et ses services, mais elle fait partie du même système.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elle ne suit pas les règles du reste du territoire. Elle peut être rejetée, ou s'organiser à sa façon.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un lieu proche du centre peut être une marge, un lieu éloigné ne pas l'être. Ce qui compte, c'est le fonctionnement.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Moins contrôlée, la marge laisse place à l'invention. Elle n'est donc pas seulement un manque.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le rapport 2026 définit la marge comme un territoire qui ne fonctionne pas comme la majorité des autres, affranchi de la logique centre-périphérie. Avec Samuel Depraz, il insiste sur son ambivalence : exclusion, mais aussi espace des possibles. On étudie donc des processus de marginalisation et de démarginalisation.",
   "statut": "verifie",
   "sources": [
@@ -358,6 +598,24 @@
    "Régulateur",
    "Réparateur, ou providence",
    "Stratège : compétitivité et attractivité"
+  ],
+  "explications": [
+   {
+    "texte": "Il veut créer lui-même l'industrie et les équipements. L'extractivisme, tirer ses revenus du sous-sol, en est souvent le moyen.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il ne produit pas, il fixe les règles du jeu : normes, prix, concurrence.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il protège contre la maladie, la vieillesse ou le chômage, et corrige les inégalités.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il cherche à rendre son territoire plus attirant que celui des autres pour les entreprises.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "L'État développeur transforme le territoire, par exemple en Amérique latine, souvent par un extractivisme contesté. L'État régulateur fixe des règles. L'État-providence répare. L'État stratège vise la compétitivité. Un même État combine ces rôles selon les lieux et les moments.",
   "statut": "verifie",
@@ -384,6 +642,24 @@
    "Capitales héritées, nouvelles ou relocalisées",
    "Une volonté « quasiment performative »"
   ],
+  "explications": [
+   {
+    "texte": "Avenues, monuments, cérémonies : l'espace est organisé pour montrer la force du pouvoir.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les lieux de décision y sont proches les uns des autres. On peut les situer sur un plan et en faire un croquis.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Héritée : l'histoire l'a imposée. Nouvelle : construite exprès. Relocalisée : déplacée vers une autre ville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Performatif : qui fait exister une chose en la proclamant. Bâtir la capitale doit créer l'unité que l'on affiche.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "La capitale concentre et met en scène le pouvoir. Le programme oppose les capitales héritées aux capitales créées ou déplacées, qui cherchent de nouvelles significations spatiales. Leur aménagement traduit la trajectoire du pays et la volonté « quasiment performative » du pouvoir central.",
   "statut": "verifie",
   "sources": [
@@ -405,6 +681,24 @@
    "Cimetières étrangers",
    "Vote des expatriés"
   ],
+  "explications": [
+   {
+    "texte": "L'État s'y fait représenter et y aide ses ressortissants.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils diffusent une langue et une culture : c'est une influence sans contrainte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un cimetière militaire garde la trace d'une guerre menée au loin, et d'un lien entre deux États.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le citoyen vote sans habiter le pays. La communauté politique déborde donc le territoire.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Ambassades, consulats, instituts et cimetières traduisent l'influence présente ou passée d'un État. Le vote électronique des expatriés repousse aussi les limites de la communauté politique.",
   "statut": "verifie",
   "sources": [
@@ -423,6 +717,20 @@
    "Un usage stratégique",
    "Inscrire sa légitimité comme si elle allait de soi",
    "Des cartes concurrentes d'un même espace"
+  ],
+  "explications": [
+   {
+    "texte": "La carte sert à gouverner : fixer une limite, lever l'impôt, préparer une guerre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une frontière dessinée paraît naturelle, alors qu'elle résulte d'un choix ou d'un conflit.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Deux pays rivaux publient des cartes différentes du même lieu. Comparer les deux est un excellent argument.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Le programme fait de la carte un outil essentiel pour inscrire « naturellement » la légitimité de l'État sur un territoire. Une carte officielle affirme donc autant qu'elle décrit.",
   "statut": "verifie",
@@ -444,6 +752,24 @@
    "Vers le haut : intégration globale et européenne",
    "Vers le bas : acteurs infranationaux",
    "Pas une disparition de l'État"
+  ],
+  "explications": [
+   {
+    "texte": "Rescaling : changement d'échelle de l'action publique. Des pouvoirs passent d'un étage à l'autre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des décisions se prennent au-dessus de l'État, par exemple dans l'Union européenne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Infranational : au-dessous du niveau de l'État. Régions et métropoles gagnent des pouvoirs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il décide souvent lui-même de ce partage, et garde un rôle d'arbitre. Il change de place, il ne s'efface pas.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Apparue dans la recherche anglophone des années 1990, la notion désigne la remise en question des niveaux à partir desquels se concevaient les politiques publiques. L'État est concurrencé par le haut et par le bas, mais il se repositionne plus qu'il ne disparaît.",
   "statut": "verifie",
@@ -472,6 +798,20 @@
    "Échelle : grandeur et rapport entre espaces",
    "Politique des échelles : jouer sur les échelles face aux partenaires"
   ],
+  "explications": [
+   {
+    "texte": "La commune, la région, l'État, l'Union : des étages où l'on décide.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'échelle est l'étendue que l'on observe : un quartier, un continent. C'est votre outil de géographe.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un acteur porte un problème à l'échelle où il est le plus fort. L'État renvoie ainsi une question à l'Europe, ou aux communes.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Le programme demande de les distinguer. Le niveau renvoie aux étages de gouvernement (local, régional, national, supranational). L'échelle est un outil d'analyse et un enjeu : l'État mène une « politique des échelles » avec ses partenaires et dans son territoire.",
   "statut": "verifie",
   "sources": [
@@ -495,6 +835,20 @@
    "Transnational : liens qui traversent les États, portés par d'autres acteurs",
    "Le mot choisi dit la place donnée à l'État"
   ],
+  "explications": [
+   {
+    "texte": "« Inter » : entre. Traités, guerres et ambassades mettent en relation des États.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "« Trans » : à travers. Une diaspora, c'est-à-dire un peuple dispersé, garde des liens par-dessus les frontières.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Dire « international » met l'État au centre. Dire « transnational » le place parmi d'autres acteurs.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "L'international suppose des États en relation. Le transnational décrit des liens qui les traversent : firmes, organisations non gouvernementales, diasporas. Le programme invite à voir dans ce choix un positionnement épistémologique.",
   "statut": "verifie",
   "sources": [
@@ -515,6 +869,24 @@
    "Attirer des investisseurs étrangers",
    "Repositionnement, pas disparition"
   ],
+  "explications": [
+   {
+    "texte": "C'est l'État qui renonce à l'impôt, par une loi ou un décret. Il pourrait décider autrement.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La règle spéciale ne vaut que dans un périmètre tracé par lui.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il espère en retour des usines, des emplois, des exportations.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Moins de règles ne veut pas dire moins d'État : il agit par la dérogation.",
+    "statut": "verifie"
+   }
+  ],
   "reponse": "Une zone à fiscalité dérogatoire est une dérogation que l'État découpe et accorde lui-même. Le programme conclut que « la dérégulation ne signifie donc pas la disparition de l'État, mais son repositionnement ».",
   "statut": "verifie",
   "sources": [
@@ -533,6 +905,20 @@
    "Des juges nationaux",
    "Des associations et des citoyens requérants",
    "Une défiance et une attente fortes à la fois"
+  ],
+  "explications": [
+   {
+    "texte": "Ce sont les tribunaux du pays qui jugent leur propre État, et non un juge étranger.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Requérant : celui qui saisit le juge. La société civile demande des comptes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Défiance : on accuse l'État d'inaction. Attente : on lui demande d'agir, car lui seul en a les moyens.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Des États sont condamnés pour carence dans la lutte contre le changement climatique : les Pays-Bas dans l'affaire Urgenda, la France dans l'Affaire du Siècle. Le programme y lit à la fois une défiance de la société civile et une attente très forte envers l'État.",
   "statut": "verifie",
@@ -558,6 +944,20 @@
    "L'État, unité fixe d'espace souverain",
    "L'opposition intérieur / extérieur",
    "L'État, contenant de la société"
+  ],
+  "explications": [
+   {
+    "texte": "Comme si les frontières et la souveraineté n'avaient jamais changé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Comme si politique étrangère et vie intérieure étaient deux mondes séparés. Une migration montre le contraire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Comme si une société s'arrêtait à la frontière, tel un liquide dans une boîte. Or familles, langues et firmes la traversent.",
+    "statut": "verifie"
+   }
   ],
   "reponse": "Dans un article de 1994, Agnew critique trois hypothèses des relations internationales : l'État comme unité fixe d'espace souverain, l'opposition entre intérieur et étranger, l'État comme contenant de la société. Utile pour nommer ce qu'il faut éviter.",
   "statut": "verifie",

@@ -14,6 +14,20 @@
    "Rapport de l'OMS sur les déterminants sociaux, 2008",
    "La biologie n'explique rien de tout cela"
   ],
+  "explications": [
+   {
+    "texte": "Grande ville d'Écosse, dans un pays riche. L'écart existe donc à l'intérieur d'une même ville, à 13 kilomètres.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce rapport de l'OMS explique la santé par les conditions de vie. Donnez sa date : le chiffre est ancien.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les deux enfants naissent semblables. Ce sont logement, revenus, école et travail qui créent l'écart.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Selon l'OMS, un enfant né dans une banlieue de Glasgow peut espérer vivre 28 ans de moins qu'un autre né à 13 kilomètres. L'organisation attribue ces écarts à l'environnement social où l'on naît, grandit, vit, travaille et vieillit.",
   "usage": "Montrer que la distance qui compte est sociale : l'écart se lit dans une même agglomération d'un pays riche.",
   "limite": "Chiffre ancien (rapport de 2008), à présenter comme tel. Il oppose deux cas extrêmes.",
@@ -41,6 +55,20 @@
    "Centre de santé du Franc-Moisin, devenu La Place Santé",
    "Médiatrices en santé et interprètes",
    "Fragilité financière"
+  ],
+  "explications": [
+   {
+    "texte": "Il est à Saint-Denis, dans un quartier populaire. Le changement de nom dit l'ambition : un lieu ouvert, et pas seulement un cabinet.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une médiatrice aide à comprendre une ordonnance ou une démarche, un interprète lève la barrière de la langue. L'accès devient réel.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Vingt ans après sa création, son financement n'était pas garanti : une innovation reconnue peut rester menacée.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Le centre est né d'une initiative de professionnels militants, soutenue par la commune et les institutions. Il emploie des médiatrices en santé et fait appel à des interprètes. Vingt ans après sa création, son financement n'était toujours pas assuré.",
   "usage": "Incarner l'accessibilité sociale et culturelle, et des acteurs qui ne sont pas des institutions.",
@@ -73,6 +101,24 @@
    "Disparités entre communes",
    "Médecins salariés de centres municipaux"
   ],
+  "explications": [
+   {
+    "texte": "Rang au nombre de généralistes par habitant : il est parmi les moins bien pourvus, alors qu'il touche Paris.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le manque concerne aussi l'hôpital. Les deux portes d'entrée du soin sont étroites.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des communes voisines n'ont pas la même offre, car certaines mènent une politique de santé et d'autres non.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La commune les paie : ils n'ont pas à ouvrir un cabinet. C'est une réponse locale au manque.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "À la fin des années 2010, le département est 94e sur 100 pour les lits d'hôpitaux publics et 89e pour les généralistes par habitant. Le handicap est triple : moins de médecins, moins de lits, moins d'accès aux soins. Les communes sont inégales, selon leur politique locale de santé.",
   "usage": "Sortir du cliché rural et changer d'échelle : la moyenne départementale cache les communes.",
   "limite": "Texte engagé, ce qui se signale. Données antérieures à 2020.",
@@ -103,6 +149,24 @@
    "Plus d'un millier de manifestants en février 2025",
    "Fermeture définitive officialisée en novembre 2026"
   ],
+  "explications": [
+   {
+    "texte": "Dans les Côtes-d'Armor, en Bretagne. Il faut désormais accoucher dans une autre ville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Suspendre n'est pas fermer : l'arrêt est présenté comme provisoire, puis il dure.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les habitants défendent un service, mais aussi l'importance de leur ville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'agence régionale de santé qui l'annonce, et non les élus. Le conflit porte aussi sur qui décide.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Les accouchements y sont suspendus depuis avril 2023. Plus d'un millier de personnes ont manifesté en février 2025. L'agence régionale de santé a officialisé la fermeture définitive en novembre 2026.",
   "usage": "Montrer l'équipement de santé comme enjeu politique et symbole d'un territoire, et le jeu entre agence, élus et habitants.",
   "limite": "Source de presse. Ne pas en déduire à elle seule un effet sur la santé des mères.",
@@ -132,6 +196,20 @@
    "15 % des habitants en commune sous-dotée",
    "Ain au plus bas (2,7), y compris près de la Suisse"
   ],
+  "explications": [
+   {
+    "texte": "C'est la moyenne de la région. Le seuil de manque est fixé à 2,5.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sous-dotée : 2,5 consultations possibles ou moins. Une moyenne correcte cache donc des manques.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le département attire des habitants qui travaillent en Suisse, mais les médecins ne suivent pas. La croissance peut créer le manque.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "En 2022, un habitant a accès en moyenne à 3,7 consultations par an ; 15 % vivent dans une commune sous-dotée. Dans le rural, un habitant sur trois a un accès difficile. L'Ain, pourtant dynamique, est au plus bas (2,7).",
   "usage": "Discuter un indicateur, et montrer qu'une croissance démographique peut aussi créer du manque.",
   "limite": "Accessibilité potentielle : ni le recours réel, ni les soins pris en Suisse n'y figurent.",
@@ -160,6 +238,20 @@
    "Gradient Nord / Sud défavorable au Midi",
    "Médecins plus sceptiques dans le Sud-Est",
    "Distance au pouvoir central et identité locale"
+  ],
+  "explications": [
+   {
+    "texte": "Gradient : la couverture baisse peu à peu du Nord au Sud, pour l'hépatite B et la rougeole.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les généralistes y doutent davantage des vaccins, et ils influencent leurs patients.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Refuser une consigne venue de Paris peut exprimer une identité régionale. La santé devient politique.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Les couvertures contre l'hépatite B et la rougeole dessinent un gradient Nord / Sud défavorable à la France méridionale. Lucie Guimier l'explique par plusieurs facteurs mêlés : influence des généralistes, distance au pouvoir parisien, identités locales.",
   "usage": "Montrer les dimensions politiques et culturelles de la santé, au-delà de l'offre.",
@@ -193,6 +285,24 @@
    "Lien avec l'épidémie de La Réunion",
    "Nouvelles régions touchées : Nouvelle-Aquitaine, Grand Est, Bourgogne-Franche-Comté"
   ],
+  "explications": [
+   {
+    "texte": "Autochtone : la personne a été contaminée sur place, sans avoir voyagé. C'est le signe que la maladie circule ici.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est le moustique tigre. Il est installé dans l'Hexagone et peut transmettre le virus.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un voyageur infecté arrive, un moustique local le pique, puis pique un voisin. Le foyer est local, l'origine lointaine.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La maladie sort du Sud : la carte du risque change vite.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "En 2025, 809 cas autochtones de chikungunya sont recensés dans l'Hexagone. Trois régions sont touchées pour la première fois. Santé publique France relie cette saison à l'épidémie de l'océan Indien, en particulier de La Réunion, et à une souche bien adaptée au moustique Aedes albopictus.",
   "usage": "Articuler circulation mondiale des personnes, présence du vecteur et foyers locaux.",
   "limite": "L'effet du climat n'est pas mesuré par ce bilan : ne pas le lui attribuer.",
@@ -222,6 +332,20 @@
    "81,3 % des adultes en Guadeloupe, 85,5 % en Martinique ont des traces détectables",
    "Pêcheurs et agriculteurs les plus imprégnés"
   ],
+  "explications": [
+   {
+    "texte": "Il a servi contre un insecte des bananeraies. Il reste dans les sols, d'où il passe dans l'eau et l'alimentation.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Détectable : on en trouve dans le sang. Cela prouve l'exposition, et non la maladie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ils travaillent la terre ou mangent les produits de zones polluées. L'exposition suit le métier et le lieu.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "D'après l'étude Kannari 2, du chlordécone est détectable dans le sang de 81,3 % des adultes en Guadeloupe et de 85,5 % en Martinique. Le seuil de référence est dépassé chez 14,3 % et 18,7 % d'entre eux. Pêcheurs, agriculteurs et habitants des zones contaminées sont les plus touchés.",
   "usage": "Santé environnementale et inégalités : l'exposition dépend du métier, du lieu de vie et de l'alimentation.",
   "limite": "Premiers résultats, en baisse depuis 2013. Détectable ne veut pas dire malade.",
@@ -250,6 +374,20 @@
    "13 ans chez les hommes, 9 ans chez les femmes, 2020-2024",
    "Insee Première n° 2085, décembre 2025",
    "Effet de la région à niveau de vie égal"
+  ],
+  "explications": [
+   {
+    "texte": "Entre les 5 % les plus aisés et les 5 % les plus modestes. L'écart est plus fort chez les hommes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Donnez cette référence : l'étude de 2018, plus connue, donnait 13 et 8 ans.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "À revenu semblable, on vit plus longtemps en Occitanie que dans les Hauts-de-France. Le lieu compte donc en plus du revenu.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Sur 2020-2024, l'écart entre les 5 % les plus aisés et les 5 % les plus modestes atteint 13 ans chez les hommes et 9 ans chez les femmes. À sexe, âge et niveau de vie donnés, on vit plus longtemps en Pays de la Loire et en Occitanie, moins longtemps dans les Hauts-de-France.",
   "usage": "Poser le gradient social, puis montrer que le lieu compte encore à niveau de vie égal.",
@@ -283,6 +421,20 @@
    "Carrefour autoroutier et aéroport de Bâle-Mulhouse",
    "Les liens entre lieux comptent plus que la densité"
   ],
+  "explications": [
+   {
+    "texte": "Plus de 2 000 personnes se réunissent, puis rentrent chez elles. Un rassemblement relie des lieux éloignés.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La ville est reliée à la Suisse, à l'Allemagne et au reste du pays. Elle reçoit et diffuse vite.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Beaucoup d'habitants au kilomètre carré ne suffit pas à expliquer un foyer. Ce qui compte, c'est d'être relié.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Mulhouse devient au début de mars 2020 le premier foyer de propagation en France. Girard et Daum soulignent sa position de carrefour autoroutier et aéroportuaire, et un rassemblement de plus de 2 000 personnes en février. Ce sont les interactions avec d'autres lieux qui expliquent la diffusion, plus que la densité.",
   "usage": "Réfuter une causalité simple et introduire la connexité.",
   "limite": "Article écrit en juin 2020, à chaud.",
@@ -311,6 +463,20 @@
    "Villages entourés de forêt : 39 % de prévalence contre 9 %",
    "Mais rôle des activités en forêt, de la coupe illégale, de l'accès aux soins",
    "Critique de la culturalisation et du blâme des victimes"
+  ],
+  "explications": [
+   {
+    "texte": "Prévalence : part des habitants touchés à un moment donné. Plus il y a de forêt autour, plus elle est forte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On s'expose en travaillant en forêt, et l'on vit loin des soins. Le milieu agit à travers des pratiques et une situation sociale.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Culturaliser : expliquer la maladie par les coutumes des habitants. C'est rejeter la faute sur eux et oublier la pauvreté.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Dans l'est du Cambodge, les villages entourés à plus de 70 % de forêt ont une prévalence de 39 %, contre 9 % ailleurs. Mais Tomasi et Vanny montrent que le milieu ne détermine pas tout : travail en forêt, coupe illégale, faible accès aux soins de populations marginalisées. Ils refusent d'accuser les victimes.",
   "usage": "Réactiver Sorre sans déterminisme : le milieu, les pratiques et la marginalisation s'articulent.",
@@ -344,6 +510,24 @@
    "Souche présente en Asie du Sud",
    "Diffusion le long du fleuve Artibonite"
   ],
+  "explications": [
+   {
+    "texte": "Le pays est désorganisé, l'aide internationale arrive en masse.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En aval : plus bas dans le sens du courant. Le village reçoit l'eau qui est passée près du camp, à 150 mètres.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Souche : variété précise de la bactérie. Elle permet de remonter l'origine, comme une signature.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le choléra se transmet par l'eau. Le fleuve le porte donc vers l'aval, de village en village.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "La maladie avait disparu d'Haïti depuis environ un siècle. Le premier cas est enregistré en octobre 2010, dans le département de l'Artibonite. Les premiers malades viennent de Meille, à 150 mètres en aval d'un camp des Nations unies. La souche est apparentée à une variante d'Asie du Sud. La diffusion suit le fleuve.",
   "usage": "Emboîter les échelles : une aide mondiale, un camp, un fleuve. Montrer qu'une circulation peut suivre l'aide elle-même.",
   "limite": "Ne pas présenter la pauvreté comme cause unique.",
@@ -374,6 +558,20 @@
    "Village de Meliandou, 31 foyers, décembre 2013",
    "Forêt très réduite par mines et exploitation du bois",
    "Diffusion selon distance, densité et fermeture des frontières"
+  ],
+  "explications": [
+   {
+    "texte": "En Guinée, près de la Sierra Leone et du Liberia. L'épidémie part d'un très petit lieu, tout près de deux frontières.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Moins de forêt, donc plus de contacts entre animaux sauvages et habitants. Le lien reste une hypothèse.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La maladie va d'abord vers les lieux proches et peuplés. Fermer une frontière ralentit sa progression.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Le premier malade connu est un enfant de Meliandou, village de 31 foyers, en décembre 2013. L'OMS rapporte une perte de forêt estimée à plus de 80 %, qui aurait rapproché la faune des habitations. Une modélisation de la diffusion retient la distance, la densité et la fermeture des frontières.",
   "usage": "Relier déforestation, zoonose et circulation transfrontalière.",
@@ -406,6 +604,20 @@
    "Delta du fleuve Rouge",
    "Association zones humides, riz et canards",
    "Circulation du virus plus forte près de l'eau"
+  ],
+  "explications": [
+   {
+    "texte": "Dans le nord du Vietnam. C'est une plaine de rizières, très peuplée.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les canards mangent dans les rizières et peuvent y croiser des oiseaux sauvages. L'eau et le riz mettent les animaux en contact.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Le virus survit et circule dans les milieux humides. C'est le système agricole entier qui crée le risque.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Une étude comparant quatre sites en Thaïlande, au Vietnam et à Madagascar confirme le rôle des systèmes associant zones humides, riz et canards. Dans le delta du fleuve Rouge, le virus circule davantage près de l'eau.",
   "usage": "Donner un terrain concret à One Health : un système agricole, pas seulement un virus.",
@@ -441,6 +653,24 @@
    "Genre, classe et migration",
    "Souvent des femmes d'Europe de l'Est"
   ],
+  "explications": [
+   {
+    "texte": "Badanti : nom italien des femmes employées au domicile de personnes âgées pour s'occuper d'elles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'État donne de l'argent plutôt qu'un service. Les familles s'en servent pour employer quelqu'un.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce travail mal payé revient à des femmes, étrangères et modestes. Les trois inégalités se renforcent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Certaines laissent leur propre famille au pays : le soin donné ici manque là-bas.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "En Italie, l'offre publique de soins de longue durée est limitée et les aides passent par des versements en argent. Les familles emploient des travailleuses migrantes, souvent des femmes d'âge moyen venues d'Europe de l'Est. Gallo et Scrinzi montrent, à Rome et à Milan, comment genre et classe organisent cette délégation.",
   "usage": "Montrer le domicile comme lieu de soin et relier vieillissement, migrations et rapports de domination.",
   "limite": "Enquêtes de 2005 à 2011. Dix-sept employeurs interrogés : une étude qualitative, pas une statistique.",
@@ -475,6 +705,20 @@
    "Risque d'aggraver le départ de médecins du public vers le privé",
    "Équité d'accès pour les habitants"
   ],
+  "explications": [
+   {
+    "texte": "Plateforme : lieu qui attire des patients de plusieurs pays, grâce à des cliniques privées réputées et moins chères.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Attirés par les cliniques privées, des spécialistes quitteraient l'hôpital public. Les auteurs parlent d'un risque, sans l'avoir mesuré.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Équité : un accès juste selon les besoins. Le pauvre du pays peut attendre pendant que l'étranger est soigné.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Ces trois pays sont des plateformes régionales du tourisme médical. Pocock et Phua avancent que sa croissance peut aggraver le départ de spécialistes du secteur public vers le privé, au détriment de l'équité d'accès. Ils demandent des données fiables avant de conclure.",
   "usage": "Montrer qu'une mobilité de patients recompose l'offre locale.",
   "limite": "Article de 2011, cadre théorique : les effets y sont présentés comme possibles, non mesurés.",
@@ -504,6 +748,20 @@
    "9 des 10 pays où l'obésité adulte est la plus fréquente",
    "Aliments importés : 53 % des dépenses alimentaires à Kiribati, 52 % aux Tonga",
    "Association, non preuve de causalité"
+  ],
+  "explications": [
+   {
+    "texte": "Chiffre de l'OMS. Il porte sur des États insulaires très peu peuplés.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Plus de la moitié de l'argent de la nourriture part dans des produits venus d'ailleurs. Le riz et le sucre y tiennent une grande place.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Association : deux faits vont ensemble. Causalité : l'un produit l'autre. L'étude s'arrête au premier.",
+    "statut": "verifie"
+   }
   ],
   "faits": "Selon l'OMS, neuf des dix pays où l'obésité des adultes est la plus fréquente sont des États insulaires du Pacifique. Une étude de 2014 estime les produits importés à 53 % des dépenses alimentaires à Kiribati et à 52 % aux Tonga. Elle les associe à l'obésité, avec prudence.",
   "usage": "Montrer une cause commerciale et politique, contre l'explication par les seuls comportements. Croisement possible avec la question Pacifique.",
@@ -539,6 +797,24 @@
    "Quatorze partenaires industriels",
    "L'Afrique importe environ 90 % de ses vaccins"
   ],
+  "explications": [
+   {
+    "texte": "L'ARN messager est la technique de certains vaccins contre le Covid-19. Afrigen doit l'apprendre, puis la transmettre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En pleine pandémie de Covid-19, quand l'accès aux vaccins est un enjeu mondial.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce sont des fabricants de pays du Sud, de l'Argentine au Vietnam : le savoir circule autrement que du Nord au Sud.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Dépendre des autres, c'est être servi en dernier pendant une crise. Produire est un enjeu de pouvoir.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "En juin 2021, l'OMS annonce un programme de transfert de technologie de l'ARN messager, dont la plateforme est chez Afrigen, au Cap. Au 1er mai 2025, il compte quatorze partenaires, de l'Argentine au Vietnam. L'enjeu : l'Afrique importe environ 90 % de ses vaccins.",
   "usage": "Traiter la recherche et l'industrie comme objets géographiques, et la dépendance comme rapport de pouvoir.",
   "limite": "Un transfert de technologie n'est pas encore une production de masse.",
@@ -571,6 +847,20 @@
    "23 % dans les pays à revenu élevé",
    "78 % des infirmiers dans des pays regroupant 49 % de la population"
   ],
+  "explications": [
+   {
+    "texte": "Un métier de soin se mondialise : les soignants migrent, comme les patients.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les pays riches recrutent ailleurs une partie de leurs infirmiers. L'OMS y voit une dépendance.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les soignants sont concentrés là où vit la moitié de la population. L'autre moitié en a donc très peu.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Selon l'OMS (2025), un infirmier sur sept dans le monde est né à l'étranger, et 23 % dans les pays à revenu élevé, contre 1 à 3 % dans les pays à revenu faible ou intermédiaire inférieur. Environ 78 % des infirmiers exercent dans des pays qui regroupent 49 % de la population mondiale.",
   "usage": "Inverser le regard sur les mobilités : ce sont aussi les soignants qui se déplacent.",
   "limite": "« Né à l'étranger » ne veut pas dire « formé à l'étranger ».",
@@ -598,6 +888,16 @@
   "attendus": [
    "94 % des cas, 95 % des décès en 2025",
    "Nigeria, République démocratique du Congo, Éthiopie : plus de la moitié des décès de la région"
+  ],
+  "explications": [
+   {
+    "texte": "Presque tout le paludisme mondial est là. La région de l'OMS ne suit pas exactement les limites du continent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Trois pays suffisent à dépasser la moitié. « L'Afrique » n'est donc pas un ensemble uniforme.",
+    "statut": "verifie"
+   }
   ],
   "faits": "En 2025, la région Afrique de l'OMS concentre environ 94 % des cas de paludisme et 95 % des décès (604 000). Trois pays regroupent un peu plus de la moitié des décès de la région : Nigeria, République démocratique du Congo, Éthiopie.",
   "usage": "Donner la mesure mondiale, puis descendre d'échelle vers un terrain comme le Mondolkiri.",
@@ -628,6 +928,20 @@
    "Environnements physique, social et symbolique",
    "Mendiants et baigneurs du XVIIIe siècle n'y vivent pas le même lieu"
   ],
+  "explications": [
+   {
+    "texte": "Ville thermale anglaise. C'est, avec Épidaure et Lourdes, l'un de ses premiers terrains.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les eaux chaudes et l'architecture ; la vie mondaine ; la croyance dans le pouvoir des sources.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le riche vient se soigner et se montrer, le mendiant y vit tout autre chose. Le lieu n'est pas thérapeutique pour tous.",
+    "statut": "verifie"
+   }
+  ],
   "faits": "Bath est l'un des premiers terrains de Gesler. Il y applique ses trois environnements, physique, social et symbolique. Il rappelle que mendiants et baigneurs du XVIIIe siècle n'y vivaient pas la même expérience.",
   "usage": "Donner un terrain au concept et le critiquer dans la même phrase.",
   "limite": "Exemple historique : le compléter par un lieu de soin contemporain.",
@@ -655,6 +969,16 @@
   "attendus": [
    "Feyzin et Saint-Fons, exposés",
    "Écully et Caluire, plus aisés et moins exposés"
+  ],
+  "explications": [
+   {
+    "texte": "Communes au sud de Lyon, le long de l'autoroute et des usines chimiques.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Communes de l'ouest et du nord, plus aisées et plus loin des axes. L'écart est social et environnemental.",
+    "statut": "a-verifier"
+   }
   ],
   "faits": "Vos notes opposent Feyzin et Saint-Fons, populaires et exposés à l'autoroute A7 et à l'industrie, à Écully et Caluire, plus aisés.",
   "usage": "Croiser exposition et position sociale à l'échelle d'une métropole.",
@@ -684,6 +1008,16 @@
    "Fermetures de maternités",
    "Contrôle social villageois"
   ],
+  "explications": [
+   {
+    "texte": "Il faut aller plus loin pour accoucher, dans un Land peu peuplé du nord-est de l'Allemagne.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Tout le monde se connaît : consulter pour un avortement se sait vite. L'obstacle est social autant que spatial.",
+    "statut": "a-verifier"
+   }
+  ],
   "faits": "Vos notes décrivent une réduction de l'offre de naissance et un contrôle social villageois qui décourage le recours à l'avortement et à la contraception.",
   "usage": "Penser ensemble distance et stigmatisation.",
   "limite": "Aucune source dans vos notes.",
@@ -710,6 +1044,16 @@
   "attendus": [
    "Thermes Henry remplacés",
    "Complexe Aïga, 2020"
+  ],
+  "explications": [
+   {
+    "texte": "Cet établissement soignait des patients, sur ordonnance.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il vend du bien-être à des clients. Le même lieu passe du soin au loisir.",
+    "statut": "a-verifier"
+   }
   ],
   "faits": "Vos notes indiquent la fermeture des thermes Henry en 2019 et l'ouverture du complexe Aïga en 2020, orienté vers le bien-être.",
   "usage": "Suivre un lieu de soin qui devient un lieu de consommation.",
@@ -738,6 +1082,16 @@
   "attendus": [
    "Projet « Kultiv nout santé »",
    "Médiation en créole, contrats locaux de santé"
+  ],
+  "explications": [
+   {
+    "texte": "Le nom est en créole : « Cultive notre santé ». La langue dit à qui l'on s'adresse.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Médiation : un intermédiaire rapproche habitants et soignants. Le contrat local de santé fournit le cadre et les moyens.",
+    "statut": "a-verifier"
+   }
   ],
   "faits": "Vos notes citent un projet de prévention de l'obésité en créole, porté par des contrats locaux de santé.",
   "usage": "Montrer l'adaptation culturelle d'une politique de prévention.",

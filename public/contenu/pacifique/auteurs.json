@@ -9,6 +9,24 @@
    "Contre l'image d'îles petites et isolées",
    "À réemployer dans la copie"
   ],
+  "explications": [
+   {
+    "texte": "Le titre original est « Our Sea of Islands ». Il inverse les mots : la mer vient en premier, et elle est pleine.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les ancêtres naviguaient d'île en île ; les familles vivent aujourd'hui entre plusieurs pays.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Cette image vient des colonisateurs et des experts. Elle justifie que d'autres décident à leur place.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le jury est lassé de l'accroche automatique. Reprenez l'idée plus loin, pour discuter un exemple.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Le Pacifique n'est pas un semis d'îles isolées, mais une mer d'îles que l'océan met en relation.",
   "contexte": "Écrivain et anthropologue tongien. Vision océanienne, postcoloniale, reprise par des organisations régionales.",
   "limite": "Une affirmation politique autant qu'une description : elle peut masquer les inégalités entre îles et le coût réel de la distance.",
@@ -39,6 +57,24 @@
    "Le réseau dépasse la contrainte",
    "Trois ans avant Hau'ofa"
   ],
+  "explications": [
+   {
+    "texte": "Le titre complet joue sur les mots : vivre dans l'île, une approche de l'îléité océanienne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'isolement se mesure en kilomètres. La rupture se ressent, surtout pour qui vient d'ailleurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "En circulant et en s'alliant, les habitants transforment la distance en lien.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il n'a donc pas repris Hau'ofa : il arrive avant lui à une idée proche. C'est une remarque fine à placer.",
+    "statut": "verifie"
+   }
+  ],
   "these": "L'îléité est une rupture qui fait rêver ceux du dehors. Les Océaniens la surmontent par un espace en réseau : l'île est l'étape d'un parcours.",
   "contexte": "Géographe, chercheur à l'ORSTOM. Géographie culturelle ; article dans L'Espace géographique, 1990.",
   "limite": "Une analyse centrée sur l'Océanie traditionnelle : elle dit peu des villes et des dépendances contemporaines.",
@@ -62,6 +98,20 @@
    "Un espace gigogne",
    "Années 1980",
    "Du bassin au Pacifique insulaire"
+  ],
+  "explications": [
+   {
+    "texte": "Des espaces de tailles différentes, placés les uns dans les autres.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'idée date d'avant la montée de la Chine : le jeu des puissances est à mettre à jour.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On passe du plus grand au plus petit en changeant de question : puissance, coopération, puis vie des îles.",
+    "statut": "verifie"
+   }
   ],
   "these": "Le Pacifique se comprend par emboîtements, du bassin aux petites îles, et non par une seule limite.",
   "contexte": "Géographe, avec Joël Bonnemaison, dans la décennie 1980.",
@@ -88,6 +138,20 @@
    "30 atolls, 709 îles",
    "Les aménagements réduisent la capacité d'ajustement"
   ],
+  "explications": [
+   {
+    "texte": "Environ neuf îles sur dix n'ont pas perdu de surface sur les périodes observées.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'échantillon mêle Pacifique et océan Indien. La conclusion est donc solide, sans valoir pour chaque île.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Une digue ou une extraction de sable bloque l'arrivée du sable. L'île ne peut plus se reconstruire seule.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Les îles d'atoll n'ont pas massivement rétréci malgré la montée de la mer. Leur avenir dépend aussi des pressions humaines, qui affaiblissent leur ajustement naturel.",
   "contexte": "Géographe des littoraux. Réanalyse publiée en ligne en 2018, puis article avec Alexandre Magnan en 2019.",
   "limite": "Résultats sur les décennies passées : ils ne garantissent pas l'avenir si la montée s'accélère.",
@@ -110,6 +174,20 @@
    "Statuts politiques",
    "Tourisme : moins d'un millième des flux mondiaux",
    "Un poids énorme dans les imaginaires"
+  ],
+  "explications": [
+   {
+    "texte": "Il classe et compare la situation politique des îles et des outre-mer.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Moins d'un touriste sur mille dans le monde. L'éloignement et le prix l'expliquent en partie.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Plages, surf, colliers de fleurs : ces images ont servi de modèle au tourisme balnéaire mondial.",
+    "statut": "a-verifier"
+   }
   ],
   "these": "Le Pacifique insulaire pèse peu dans les flux touristiques mais beaucoup dans l'imaginaire et les pratiques du tourisme. Ses statuts politiques sont d'une grande diversité.",
   "contexte": "Géographe du tourisme et des outre-mer. Dès 1990, il étudie la promotion touristique de « Tahiti et ses îles ».",
@@ -139,6 +217,20 @@
    "Invention européenne",
    "Géohistoire"
   ],
+  "explications": [
+   {
+    "texte": "Continents et régions ont été dessinés à un moment donné, par des gens qui avaient un but.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ce sont surtout des savants d'Europe qui ont nommé et découpé le monde.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Géohistoire : étudier ensemble l'espace et le temps long. On comprend une carte par son histoire.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Les grandes divisions du monde sont des constructions historiques, largement européennes, et non des évidences naturelles.",
   "contexte": "Géohistorien, cité par le programme avec Vincent Capdepuy.",
   "limite": "Dire que tout est inventé ne suffit pas : montrer à quoi sert l'invention, et qui la réemploie.",
@@ -162,6 +254,20 @@
    "Archipélité",
    "Penser ensemble la terre et la mer",
    "Article de 2026, selon vos notes"
+  ],
+  "explications": [
+   {
+    "texte": "Archipélité : ce qui fait le propre d'un archipel, où l'on vit avec les îles et avec la mer.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On n'étudie pas la terre d'un côté et l'eau de l'autre : l'espace vécu est fait des deux.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il est très récent et n'a pas pu être ouvert. Lisez-le avant de le citer.",
+    "statut": "a-verifier"
+   }
   ],
   "these": "D'après vos notes, l'archipélité est la géographicité propre d'un espace entrecoupé de terre et de mer. Elle évite de privilégier l'une ou l'autre.",
   "contexte": "Géohistorien, cité par le programme pour le découpage du Pacifique.",
@@ -187,6 +293,20 @@
    "« Bout du monde »",
    "Explorations et colonisation"
   ],
+  "explications": [
+   {
+    "texte": "Les explorateurs rapportent des cartes, des dessins, des récits. L'Europe apprend et invente à la fois.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le bout, vu d'où ? L'expression place l'Europe au centre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Connaître un espace aide à le prendre. Le savoir géographique n'est donc pas neutre.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Les voyages d'exploration ont nourri des connaissances et des représentations européennes de ce « bout du monde ».",
   "contexte": "Historienne des savoirs géographiques. Le programme la cite à propos des voyages de Cook et de Darwin.",
   "limite": "Regard sur l'Europe qui explore : à compléter par des sources océaniennes.",
@@ -207,6 +327,20 @@
    "L'exotisme est une construction",
    "Comprendre ce qu'il implique",
    "Gauguin, Pacifiction"
+  ],
+  "explications": [
+   {
+    "texte": "Un lieu n'est pas exotique en soi : il le devient dans le regard d'un étranger.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Qui regarde, qui est regardé, qui en tire profit ? Répondez avant de citer une image.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Gauguin est un peintre installé en Polynésie, Pacifiction un film récent situé à Tahiti. Ce sont des regards à analyser, pas des preuves.",
+    "statut": "a-verifier"
+   }
   ],
   "these": "L'exotisme n'est pas dans l'objet mais dans le regard porté sur lui : il faut l'analyser avant d'employer une œuvre.",
   "contexte": "Géographe des représentations. Le programme l'écrit « Staszack » ; la graphie de l'auteur est Staszak.",
@@ -232,6 +366,16 @@
    "Te Moana Nui a Hiva",
    "Réappropriation symbolique"
   ],
+  "explications": [
+   {
+    "texte": "C'est un nom polynésien du grand océan. « Pacifique » est celui des Européens.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Employer ce nom, c'est rappeler que l'océan était connu et nommé avant l'arrivée des Européens.",
+    "statut": "verifie"
+   }
+  ],
   "these": "Nommer l'océan depuis la Polynésie est une réappropriation.",
   "contexte": "Cité par le programme à propos du Moana polynésien.",
   "limite": "Texte non lu ici.",
@@ -252,6 +396,20 @@
    "Autres imaginaires géographiques",
    "Dépendance et émancipation",
    "Inquiétudes de l'Australie, de la Nouvelle-Zélande et de la France"
+  ],
+  "explications": [
+   {
+    "texte": "Pékin, Taipei ou Santiago se représentent le Pacifique chacun à sa façon.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Dépendance : besoin d'aide extérieure. Émancipation : gagner en liberté. Les îles font les deux à la fois.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Ces trois pays se jugent chez eux dans la région et craignent d'y perdre leur influence.",
+    "statut": "verifie"
+   }
   ],
   "these": "Le Pacifique se lit aussi depuis les récits et les stratégies des États de la région.",
   "contexte": "Géographe. Cité trois fois par le programme, une fois avec Mohamed-Gaillard et Vacher.",

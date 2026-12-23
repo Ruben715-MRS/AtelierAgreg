@@ -1,7 +1,7 @@
 import { h, remplacer, lien, segments } from '../dom.mjs';
 import { contenu, fiches, trouver, nommer, question, TYPES } from '../contenu.mjs';
 import { reglages } from '../magasin.mjs';
-import { statut, sources, textes, barreEchelles } from '../morceaux.mjs';
+import { statut, sources, textes, explication, avertirExplications, barreEchelles } from '../morceaux.mjs';
 
 const memo = { type: 'notions', question: 'toutes', cherche: '' };
 const plat = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -29,6 +29,6 @@ export function fiche(id) {
     h('header', { class: 'titre' }, h('p', { class: 'discret' }, `${TYPES[x.famille]}, ${question(x.questionId).titre}`), h('h1', {}, nommer(x)), statut(x.statut)),
     x.echelles && barreEchelles(new Set(x.echelles)),
     x.statut !== 'verifie' && h('p', { class: 'note' }, "Aucune source consultée ne confirme cette fiche. Vérifiez-la avant de l'employer dans une copie."),
-    textes(x), h('h2', {}, 'À savoir redire'), h('ul', {}, x.attendus.map(a => h('li', {}, a))),
+    textes(x), h('h2', {}, 'À savoir redire'), h('ul', { class: 'points' }, x.attendus.map((a, n) => h('li', {}, h('strong', {}, a), explication(x, n)))), avertirExplications(x),
     h('h2', {}, 'Sources'), sources(x.sources));
 }

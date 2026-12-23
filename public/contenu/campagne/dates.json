@@ -10,6 +10,20 @@
    "Mauvaises récoltes en 1816-1817",
    "Prix multipliés par deux ou trois, disette"
   ],
+  "explications": [
+   {
+    "texte": "Le volcan est en Indonésie. Ses cendres voilent le soleil pendant des mois.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il fait froid et il pleut. Le grain pourrit ou ne mûrit pas.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le pain est la base des repas. Quand son prix double, on a faim.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Un choc naturel rencontre une société fragile. La date politique se double d'une date vécue.",
   "statut": "verifie",
   "sources": [
@@ -34,6 +48,20 @@
    "Contre le Code forestier et les gardes",
    "Déguisement venu du carnaval"
   ],
+  "explications": [
+   {
+    "texte": "Bois pour se chauffer, herbe pour les bêtes : la forêt fait vivre les familles.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La loi de 1827 interdit ce que la coutume permettait. Les gardes la font appliquer.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "On cache son visage, mais on rappelle aussi une tradition. La fête sert la révolte.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Une révolte qui parle le langage de la coutume, face à l'État et aux propriétaires.",
   "statut": "verifie",
   "sources": [
@@ -53,6 +81,20 @@
    "1833 : loi Guizot, davantage d'instituteurs",
    "1881-1882 : lois Ferry",
    "L'instituteur devient une figure du village"
+  ],
+  "explications": [
+   {
+    "texte": "Elle oblige les communes à entretenir une école de garçons.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Elles rendent l'école gratuite, obligatoire et laïque. On ne part pas de zéro : beaucoup savent déjà lire.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Il est souvent aussi secrétaire de mairie. Il représente l'État au village.",
+    "statut": "a-verifier"
+   }
   ],
   "portee": "L'école prépare une acculturation nationale, mais elle s'installe sur un demi-siècle.",
   "statut": "verifie",
@@ -74,6 +116,20 @@
    "75,6 % de ruraux",
    "26,4 millions d'habitants",
    "Première définition statistique de l'urbain"
+  ],
+  "explications": [
+   {
+    "texte": "Trois habitants sur quatre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Jamais la campagne française n'a été plus peuplée. Elle le paie : il y a trop de monde pour la terre.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est là qu'on fixe le seuil des 2 000 habitants. On commence à compter au moment du sommet.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Un maximum démographique, à la veille d'une crise. Il sert de point de départ à l'exode rural.",
   "statut": "verifie",
@@ -98,6 +154,20 @@
    "Des ruraux défendent la République",
    "Argument d'Agulhon"
   ],
+  "explications": [
+   {
+    "texte": "Louis-Napoléon Bonaparte prend le pouvoir par la force le 2 décembre.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ils risquent la prison ou la déportation. Ce ne sont pas des paysans indifférents.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "S'ils se battent en 1851, c'est qu'ils étaient politisés avant l'école de Jules Ferry.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Des villageois prennent les armes pour la République : la politisation a commencé avant 1870.",
   "statut": "verifie",
   "sources": [
@@ -118,6 +188,20 @@
    "Vignoble détruit, puis greffé",
    "Des familles partent"
   ],
+  "explications": [
+   {
+    "texte": "C'est là, près du Rhône, qu'on voit les premières vignes malades.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut arracher puis replanter. Cela prend des années.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Sans récolte, on ne peut plus payer. La maladie devient un départ.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Une crise venue d'un insecte importé montre l'ouverture des campagnes au monde.",
   "statut": "verifie",
   "sources": [
@@ -137,6 +221,20 @@
    "Syndicats agricoles",
    "Réponse à la baisse des prix",
    "Défendre les prix et moderniser les exploitations"
+  ],
+  "explications": [
+   {
+    "texte": "La loi vaut pour tous les métiers. Les agriculteurs s'en emparent à leur tour.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le blé d'Amérique et de Russie arrive et fait baisser les prix.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ensemble, on achète des engrais moins cher et on se fait entendre de l'État.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Le jury y voit un repère de l'organisation des agriculteurs. C'est un argument pour une césure dans les années 1880.",
   "statut": "verifie",
@@ -159,6 +257,20 @@
    "9 juin : plus de 500 000 manifestants à Montpellier",
    "442 municipalités démissionnaires, morts à Narbonne"
   ],
+  "explications": [
+   {
+    "texte": "C'est un petit viticulteur de l'Aude, devenu en quelques semaines un chef de foule.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Un chiffre énorme pour l'époque : c'est toute une région qui descend dans la rue.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les maires rendent leur écharpe pour protester. L'armée tire, et la révolte devient un drame.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Une mobilisation de masse, née de la mévente du vin et de la fraude. Le bilan de Narbonne varie de cinq à sept morts selon les auteurs.",
   "statut": "verifie",
   "sources": [
@@ -178,6 +290,20 @@
    "Près de 2 millions d'agriculteurs mobilisés sur 5",
    "Environ 850 000 femmes à la tête d'exploitations",
    "Pas d'émancipation durable à exagérer"
+  ],
+  "explications": [
+   {
+    "texte": "Deux agriculteurs sur cinq partent. La mobilisation a lieu en août, pendant les moissons.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Elles dirigent déjà beaucoup de travaux. Elles doivent maintenant tout décider.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Au retour des hommes, l'ordre ancien se rétablit en grande partie.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La guerre prive les fermes de bras et de chevaux. Les rôles changent, la reconnaissance suit peu.",
   "statut": "verifie",
@@ -200,6 +326,20 @@
    "Former de jeunes ruraux",
    "Accompagner la modernisation"
   ],
+  "explications": [
+   {
+    "texte": "C'est un mouvement d'Église pour les jeunes de la campagne.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On y apprend un métier, mais aussi à parler en public et à diriger.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des jeunes formés à l'effort collectif acceptent plus facilement le tracteur et la coopérative.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Un mouvement d'Église prépare des cadres de la modernisation. Le lien direct avec les dirigeants d'après-guerre est à vérifier dans un ouvrage.",
   "statut": "verifie",
   "sources": [
@@ -221,6 +361,20 @@
    "Bascule entre deux recensements",
    "La définition compte"
   ],
+  "explications": [
+   {
+    "texte": "Un peu plus d'un Français sur deux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On ne compte la population que tous les cinq ans, ou plus. On sait que cela a changé entre-temps, pas quel jour.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Si le seuil était de 5 000 habitants, la date changerait. Dites quelle définition vous employez.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "La France devient urbaine tard. Une date unique donnerait une fausse précision.",
   "statut": "verifie",
   "sources": [
@@ -240,6 +394,20 @@
    "CGA 1945, FNSEA 1946",
    "INRA 1946",
    "Statut du fermage 1946"
+  ],
+  "explications": [
+   {
+    "texte": "CGA : Confédération générale de l'agriculture. FNSEA : le grand syndicat des exploitants.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Institut national de la recherche agronomique. La science entre dans la ferme, payée par l'État.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le fermier ne peut plus être renvoyé facilement. Il ose donc investir.",
+    "statut": "verifie"
+   }
   ],
   "portee": "L'État, la recherche et les syndicats s'accordent pour produire. La production est à 65 % de son niveau de 1938. Pour le jury, la césure de 1945 paraît inévitable sur « travailler ».",
   "statut": "verifie",
@@ -270,6 +438,20 @@
    "SAFER, GAEC",
    "Agrandir, regrouper, moderniser"
   ],
+  "explications": [
+   {
+    "texte": "Michel Debré est Premier ministre, Edgard Pisani ministre de l'agriculture.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "SAFER : pour répartir les terres. GAEC : pour travailler à plusieurs.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La loi vise une ferme pour deux travailleurs, équipée et rentable. Les plus petites n'y ont pas leur place.",
+    "statut": "a-verifier"
+   }
+  ],
   "portee": "La loi choisit un modèle d'exploitation. Au même moment, en 1962, les agriculteurs deviennent minoritaires dans les campagnes.",
   "statut": "verifie",
   "sources": [
@@ -290,6 +472,20 @@
    "Décret du 1er mars 1967",
    "Livre de Mendras",
    "Un monde s'efface, un autre regard naît"
+  ],
+  "explications": [
+   {
+    "texte": "Il crée les parcs naturels régionaux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La Fin des paysans : le livre annonce la disparition d'un monde.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On protège la campagne au moment où ses paysans s'en vont. Le lien n'est pas un hasard.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La même année, un sociologue annonce la fin d'une civilisation et l'État crée un outil de protection des espaces ruraux.",
   "statut": "verifie",
@@ -313,6 +509,20 @@
    "28 octobre 1971 : annonce de l'extension du camp",
    "Dix ans de lutte",
    "1981 : abandon"
+  ],
+  "explications": [
+   {
+    "texte": "L'armée veut agrandir un camp d'entraînement. Il faut pour cela prendre des fermes.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Marches, occupations, achats de terres : les méthodes sont non violentes.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "François Mitterrand, élu président, renonce au projet.",
+    "statut": "a-verifier"
+   }
   ],
   "portee": "Des paysans deviennent les acteurs d'une cause nationale. La lutte dépasse la borne : dites pourquoi vous l'arrêtez là.",
   "statut": "verifie",

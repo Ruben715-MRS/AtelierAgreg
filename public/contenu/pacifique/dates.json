@@ -8,6 +8,16 @@
    "Traité de Waitangi, 1840",
    "Jusqu'à la Première Guerre mondiale"
   ],
+  "explications": [
+   {
+    "texte": "Traité entre la Couronne britannique et des chefs maoris. Il ouvre la colonisation de la Nouvelle-Zélande.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Entre ces deux moments, presque toutes les îles passent sous le contrôle d'une puissance.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Le programme en fait le début de la principale période d'appropriation coloniale du Pacifique insulaire, après l'Australie en 1788.",
   "statut": "verifie",
   "sources": [
@@ -26,6 +36,16 @@
   "attendus": [
    "Annexion des Philippines",
    "Guam devient territoire des États-Unis"
+  ],
+  "explications": [
+   {
+    "texte": "Ils les prennent à l'Espagne, après une courte guerre.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "L'île devient une base entre Hawaï et l'Asie, et elle l'est toujours.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Les États-Unis deviennent une puissance du Pacifique occidental. Guam reste aujourd'hui un point d'appui militaire.",
   "statut": "verifie",
@@ -54,6 +74,20 @@
    "Accord de Canberra",
    "Aujourd'hui, Communauté du Pacifique"
   ],
+  "explications": [
+   {
+    "texte": "Ce sont les pays qui gouvernent alors les îles, dont la France. Les habitants ne sont pas à la table.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Canberra est la capitale de l'Australie. Le lieu dit déjà qui mène le jeu.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "L'organisation a changé de nom et de membres : les îles y siègent désormais.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Le régionalisme commence comme une affaire de puissances coloniales, avant d'être repris par les États insulaires.",
   "statut": "verifie",
   "sources": [
@@ -71,6 +105,16 @@
   "attendus": [
    "Samoa, 1962",
    "Membre de plein droit de la CPS en 1965"
+  ],
+  "explications": [
+   {
+    "texte": "Le pays était administré par la Nouvelle-Zélande. Il ouvre la voie aux autres.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "De plein droit : avec les mêmes droits que les puissances fondatrices. Le rapport de force commence à changer.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Début d'une vague d'indépendances que le programme situe des années 1960 aux années 1990.",
   "statut": "verifie",
@@ -94,6 +138,16 @@
    "10 décembre 1982",
    "16 novembre 1994"
   ],
+  "explications": [
+   {
+    "texte": "C'est le jour de la signature du texte.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut douze ans pour qu'assez d'États l'approuvent. Donnez les deux dates sans les confondre.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Elle fait de la mer une ressource pour de petits États insulaires et recompose la carte politique du Pacifique.",
   "statut": "verifie",
   "sources": [
@@ -113,6 +167,20 @@
    "Haut débit rétabli après plus de cinq semaines",
    "Dépendance aux réseaux"
   ],
+  "explications": [
+   {
+    "texte": "Un seul câble au fond de la mer portait l'essentiel des communications.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Un navire spécialisé doit venir de loin et réparer. L'éloignement se compte en semaines.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La catastrophe n'est pas seulement naturelle : elle tient aussi à un équipement unique.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Le risque naturel devient une crise de connexion.",
   "statut": "verifie",
   "sources": [
@@ -131,6 +199,20 @@
    "26 sièges indépendantistes, 24 pour la liste loyaliste",
    "54 sièges, majorité à 28",
    "Aucune majorité seule"
+  ],
+  "explications": [
+   {
+    "texte": "Les deux camps sont presque à égalité.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut 28 sièges pour décider seul. Aucun camp ne les a.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il faut donc négocier : l'avenir du territoire reste ouvert.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Après les violences de 2024 et le rejet à l'Assemblée nationale, en avril 2026, du texte issu de Bougival, l'avenir institutionnel reste ouvert.",
   "statut": "verifie",
@@ -153,6 +235,20 @@
    "81 voix contre 25",
    "Référendum de 2019 : 97,7 % pour l'indépendance",
    "Ratification exigée aux trois quarts"
+  ],
+  "explications": [
+   {
+    "texte": "Le refus vient des députés de tout le pays, et non des habitants de Bougainville.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Presque tous les votants veulent l'indépendance. Mais le référendum était consultatif.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Ratifier : approuver officiellement. L'État-parent garde ainsi le dernier mot.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Un vote massif ne suffit pas à faire un État. Le rapport 2026 disait cette indépendance « actée pour 2027 » : l'actualité l'a démenti.",
   "statut": "verifie",

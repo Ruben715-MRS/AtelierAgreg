@@ -143,7 +143,8 @@
           "required": [
             "intitule",
             "page",
-            "attendus"
+            "attendus",
+            "explications"
           ],
           "additionalProperties": false,
           "properties": {
@@ -161,6 +162,31 @@
                 "minLength": 1
               },
               "minItems": 2
+            },
+            "explications": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "texte",
+                  "statut"
+                ],
+                "properties": {
+                  "texte": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "verifie",
+                      "a-verifier"
+                    ]
+                  }
+                }
+              }
             }
           }
         },
@@ -173,6 +199,7 @@
           "documents",
           "intitule",
           "attendus",
+          "explications",
           "pistes"
         ],
         "additionalProperties": false,
@@ -199,6 +226,31 @@
               "minLength": 1
             },
             "minItems": 2
+          },
+          "explications": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "texte",
+                "statut"
+              ],
+              "properties": {
+                "texte": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statut": {
+                  "type": "string",
+                  "enum": [
+                    "verifie",
+                    "a-verifier"
+                  ]
+                }
+              }
+            }
           },
           "pistes": {
             "type": "array",

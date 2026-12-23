@@ -9,6 +9,20 @@
    "Décret du 14 février 1963",
    "Rééquilibrer Paris et la province"
   ],
+  "explications": [
+   {
+    "texte": "Délégation à l'aménagement du territoire et à l'action régionale. Rattachée au chef du gouvernement, elle a du poids.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est l'époque des grands plans : l'État décide depuis Paris.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "On veut des usines et des grandes villes hors de la région parisienne.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "L'État central conduit l'aménagement : c'est le temps des métropoles d'équilibre, avant la décentralisation.",
   "statut": "verifie",
   "sources": [
@@ -27,6 +41,20 @@
    "1975",
    "Acheter pour préserver",
    "Ouvrir au public"
+  ],
+  "explications": [
+   {
+    "texte": "La côte vient de connaître de grands aménagements touristiques.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La méthode est simple : un terrain public ne sera plus bâti.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Il ne s'agit pas de fermer la nature, mais d'y laisser entrer tout le monde.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Après les grands aménagements touristiques, la protection devient un but de l'action publique sur les côtes.",
   "statut": "verifie",
@@ -47,6 +75,20 @@
    "Loi du 16 décembre 2010",
    "Collectivités territoriales",
    "Première des réformes citées par le programme"
+  ],
+  "explications": [
+   {
+    "texte": "C'est la date exacte. Elle précède celles de 2014 et 2015.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Communes, départements, régions : les échelons gérés par des élus.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Retenez la série 2010, 2014, 2015, 2022. Elle montre une réforme presque permanente.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Elle ouvre la série de réformes que le programme demande de connaître : 2010, 2014, 2015, 2022.",
   "statut": "verifie",
@@ -71,6 +113,20 @@
    "Agropastoralisme méditerranéen",
    "Le rapport 2020 écrit 2020 : erreur"
   ],
+  "explications": [
+   {
+    "texte": "L'année exacte vient de l'Unesco. C'est elle qu'il faut écrire.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Agropastoralisme : cultiver et élever des troupeaux qui pâturent. C'est cette pratique qui est reconnue.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Un rapport du jury peut se tromper : quand deux sources se contredisent, prenez la plus proche du fait.",
+    "statut": "a-verifier"
+   }
+  ],
   "portee": "Une activité agricole devient un paysage protégé. Attention : le rapport 2020 du jury donne la date de 2020, l'Unesco celle de 2011.",
   "statut": "a-verifier",
   "sources": [
@@ -91,6 +147,16 @@
   "attendus": [
    "Modernisation de l'action publique territoriale",
    "Affirmation des métropoles"
+  ],
+  "explications": [
+   {
+    "texte": "L'action publique territoriale, c'est ce que font l'État et les collectivités sur place.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "La grande ville devient une catégorie de la loi, avec plus de pouvoirs que les autres groupements.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La loi reconnaît le fait métropolitain dans les institutions.",
   "statut": "verifie",
@@ -115,6 +181,20 @@
    "De 22 à 13",
    "Appliquée en 2016"
   ],
+  "explications": [
+   {
+    "texte": "Ne l'attribuez pas à la loi NOTRe, qui vient six mois plus tard.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Des régions fusionnent. Le total baisse, les distances augmentent.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Votée en janvier 2015, elle vaut au 1er janvier 2016.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Le découpage change d'échelle sans que les identités régionales suivent : l'Alsace en est le débat le plus vif.",
   "statut": "verifie",
   "sources": [
@@ -133,6 +213,20 @@
    "Renforce les régions",
    "Seuil intercommunal porté à 15 000 habitants",
    "Fin de la clause de compétence générale"
+  ],
+  "explications": [
+   {
+    "texte": "Développement économique, transports, déchets : la région gagne des pouvoirs.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Une communauté de communes doit en principe réunir 15 000 habitants, contre 5 000 avant.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Régions et départements ne peuvent plus agir que dans les domaines prévus par la loi.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Elle pousse à des intercommunalités plus vastes, parfois éloignées des bassins de vie.",
   "statut": "verifie",
@@ -153,6 +247,20 @@
    "Après la consultation de 2016",
    "Projet né dans les années 1960"
   ],
+  "explications": [
+   {
+    "texte": "L'État renonce lui-même à un projet qu'il avait autorisé.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le vote local était favorable. L'abandon contredit donc le résultat : c'est là que se trouve le débat.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Cinquante ans séparent l'idée de l'abandon. Le pays avait changé entre-temps.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "Un grand projet d'État cède devant un conflit d'aménagement devenu national.",
   "statut": "verifie",
   "sources": [
@@ -170,6 +278,16 @@
   "attendus": [
    "Zéro artificialisation nette en 2050",
    "Moitié moins d'espaces consommés d'ici 2031"
+  ],
+  "explications": [
+   {
+    "texte": "On pourra encore bâtir, mais il faudra compenser.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le délai est court. Il oblige les communes à choisir dès maintenant.",
+    "statut": "verifie"
+   }
   ],
   "portee": "Le sol devient une ressource à partager entre communes, donc un objet de conflit.",
   "statut": "verifie",
@@ -191,6 +309,24 @@
    "Déconcentration",
    "Et simplification"
   ],
+  "explications": [
+   {
+    "texte": "Adapter la règle ou la compétence au territoire.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Confier un domaine à des élus locaux.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Donner plus de poids aux services de l'État sur place, comme les préfets.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est le S : alléger les démarches. La loi porte donc quatre objectifs.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "La règle peut varier selon les territoires, sans nouvelle grande décentralisation.",
   "statut": "verifie",
   "sources": [
@@ -209,6 +345,20 @@
    "Décembre 2024",
    "Habitat de tôle détruit",
    "Recensement exhaustif ensuite"
+  ],
+  "explications": [
+   {
+    "texte": "Le cyclone frappe l'archipel, dans l'océan Indien, au milieu du mois.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Les maisons les plus fragiles sont celles des plus pauvres. Le vent ne détruit pas tout également.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Exhaustif : on compte tout le monde, sans sondage. Il fallait savoir combien de gens vivaient là.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La catastrophe révèle une vulnérabilité sociale autant que climatique.",
   "statut": "verifie",
@@ -232,6 +382,20 @@
    "−6 000",
    "Première fois depuis la fin de la Seconde Guerre mondiale"
   ],
+  "explications": [
+   {
+    "texte": "C'est la définition d'un solde naturel négatif.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "Le nombre est petit, mais le symbole est fort.",
+    "statut": "verifie"
+   },
+   {
+    "texte": "C'est un tournant après des décennies de croissance naturelle.",
+    "statut": "verifie"
+   }
+  ],
   "portee": "La croissance ne tient plus que par les migrations.",
   "statut": "verifie",
   "sources": [
@@ -249,6 +413,16 @@
   "attendus": [
    "Votée par l'Assemblée le 23 juin 2026 (271 contre 202)",
    "Rejetée par le Sénat, séance du 26 octobre (134 contre 181)"
+  ],
+  "explications": [
+   {
+    "texte": "Le texte reconnaissait à l'île un pouvoir d'adapter la loi. Les députés l'acceptent.",
+    "statut": "a-verifier"
+   },
+   {
+    "texte": "Une révision de la Constitution demande l'accord des deux chambres. Un seul refus suffit à bloquer.",
+    "statut": "verifie"
+   }
   ],
   "portee": "La différenciation bute sur la Constitution et sur l'unité de la République.",
   "statut": "verifie",
