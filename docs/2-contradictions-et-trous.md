@@ -1,0 +1,105 @@
+# (b) Contradictions, erreurs et trous
+
+Niveaux : 1 officiel, 2 jury, 3 scientifique ou statistique, 4 notes personnelles, Anki, HistoriAxe et ThesAgreg.
+**Vérifié** = source ouverte et lue. **Extrait** = résumé d'un moteur de recherche lu, document non ouvert : à traiter comme « à vérifier ».
+**À vérifier** = doute fondé, source non consultée.
+
+## 1. Méthode : ce qu'il faut abandonner dans les notes
+
+| Les notes disent | La source dit | Statut |
+|---|---|---|
+| Épreuve sur dossier sans question graphique à part | Une question sur quatre lui est consacrée dès 2027 (R26 p. 26) | Vérifié |
+| L'épreuve sur dossier demande projets ou séquences, et la connaissance des programmes scolaires | C'est une posture de CAPES. L'écrit porte sur les concepts et méthodes de la géographie | Vérifié |
+| Plan monde / national / local : « classique mais efficace » | Déconseillé (R24 p. 26-27), sauf combinaison habile | Vérifié |
+| Croquis de synthèse en annexe | Pas de planche d'annexes (R26 p. 17) | Vérifié |
+| Titres « formellement proscrits » | Titres apparents admis s'ils montrent la logique (R26 p. 16) | Vérifié |
+| Culture populaire proscrite | Littérature, cinéma et arts valorisés en géographie ; séries télévisées écartées en histoire (R24 p. 56) | Vérifié |
+| Histoire à « coefficient très lourd » | Coefficient 1, comme les autres écrits | Vérifié |
+| Leçon orale « sans documents » | Bibliographie et ressources sont disponibles | Vérifié |
+| Compositions blanches en février-mars 2027 | Les écrits s'ouvrent le 17 février | Vérifié |
+| Questions du dossier notées sur 5 points ; introduction = 80 % de la note ; 40 % du temps à la conception | Absent des rapports 2024-2026 | Sans source, écarté |
+
+**Le jury se contredit parfois lui-même** : plan thématique en histoire admis en 2024, déconseillé en 2025 et 2026 ; « dans quelle mesure » critiqué en 2024
+(p. 26), mais une bonne copie citée la même année l'emploie (p. 21). Règle retenue : le rapport le plus récent prime, et c'est le sujet qui décide.
+
+## 2. Santé (question de l'étape 1)
+
+| Contenu | Constat | Statut |
+|---|---|---|
+| « Fermeture de la maternité de Guéret en 2023 », avec article du *Monde* | **Contredit** : l'agence régionale de santé la compte parmi les maternités autorisées en juin 2023 et l'évoque en activité en juillet 2023. Exemple de remplacement : **Guingamp**, accouchements suspendus depuis avril 2023, fermeture définitive officialisée par l'agence régionale de santé en novembre 2026 (France 3 Bretagne, 11 novembre 2026) | Guéret : extrait. Guingamp : vérifié |
+| Stratégie nationale de santé 2023-2033, « décret n° 2023-1405 » | Projet et consultation retrouvés, **aucun décret d'adoption trouvé**. « En liant constitutionnellement » est de toute façon impropre : un décret n'est pas la Constitution | Extrait, à ne pas citer |
+| 13 ans d'écart d'espérance de vie, « Insee 2023 » | Chiffre exact, **référence fausse** : Insee Première n° 1687, février 2018. Mise à jour : n° 2085, décembre 2025 (13 ans pour les hommes, 9 ans pour les femmes, 2020-2024) | Vérifié |
+| « 12 % de la population », DREES n° 1261 | Non retrouvé. La DREES donnait 5,7 % en 2018 (n° 1144). Les seuils varient d'une étude à l'autre : toujours donner le seuil | Extrait |
+| Chasles, « La télémédecine… », *Hérodote* n° 183 | Ce numéro porte sur le Covid-19 ; article non retrouvé. Ses travaux attestés : injustices environnementales de santé, accès aux soins, tourisme médical | Sujet du numéro et travaux vérifiés ; article à ne pas citer |
+| Sorre, complexe pathogène, « 1943 » | Article fondateur en **1933** (*Annales de géographie*, n° 235), notion reprise en 1943. HistoriAxe a raison sur ce point. La phrase citée entre guillemets dans les notes n'est pas retrouvée | Dates vérifiées, citation à vérifier |
+| Gesler, *Therapeutic Landscapes* (1992), présenté comme un ouvrage | C'est un **article** : *Social Science & Medicine*, 34 (7), p. 735-746 | Vérifié |
+| Salem, *Atlas mondial de la santé* (2020) | Exact, avec Florence Fournet (Autrement) | Vérifié |
+| « Corinne Hoyez » | **Anne-Cécile** Hoyez | Vérifié |
+| « Gasquez-Blanchard » (graphie du programme officiel) | Clélia **Gasquet-Blanchard** : elle signe ainsi | Vérifié |
+| « 18 agences en métropole + 5 outre-mer » | **18 au total**, dont 5 outre-mer | Extrait (vie-publique.fr) |
+| Mecklembourg, asthme et A7 à Lyon, *badanti* de Milan, H5N1 au Vietnam, Châtel-Guyon, vaccination en Vendée | Plausibles, mais **aucune source** dans les notes | À vérifier un par un |
+
+## 3. Autres questions
+
+| Contenu | Constat | Statut |
+|---|---|---|
+| Bornes de la question Amériques | Programme officiel de géographie : **années 1550**. Une page de la bibliothèque de Paris 1 indique 1560 : ne pas la suivre | Vérifié |
+| Nassau gouverne le Brésil hollandais de 1630 à 1654 | Il gouverne de 1637 à 1644 ; 1630-1654 est la durée de la présence hollandaise | À vérifier |
+| Weber « corrigé » par Agulhon | Impossible dans ce sens : Agulhon publie en 1970, Weber en 1976 | Dates concordantes dans les notes |
+| Hau'ofa en accroche | À garder comme auteur, à éviter comme ouverture | Vérifié (R26 p. 15) |
+| L'Indopacifique comme cadre du sujet | Le programme l'exclut | Vérifié |
+| Maryland, Nouvelle-Amsterdam, RCEP, Wallis-et-Futuna, Raffestin, Bonnemaison, alliés de Taïwan | Dates ou définitions approximatives | À vérifier au lot concerné |
+| Noms mal écrits dans le programme : « Limmonier », « Staszack » | Limonier, Staszak | À vérifier |
+
+## 4. Les deux dépôts
+
+### ThesAgreg (45 auteurs, 122 mots, 7 duels)
+
+- **Utile** : le duel, la structure des fiches d'auteur, l'export et l'import.
+- **À corriger** : le duel impose une bonne réponse unique. Dans trois cas sur sept (santé, France, Pacifique), il réunit des auteurs complémentaires, non opposés. Œuvres vagues (« Articles… », « Travaux… »).
+- **Très déséquilibré** : 13 auteurs pour le Pacifique, 3 pour la France.
+- **Doublons** : la plupart des auteurs figurent aussi dans les notes et dans Anki.
+
+### HistoriAxe
+
+- **Très utile** : un dictionnaire de 805 termes en 240 fiches, avec critère de distinction et piège. Pour les six questions : État 71, Amériques 50, Santé 49, Pacifique 49, Campagne 45, France 13, soit 277 termes. S'y ajoutent cartographie (34), aménagement (28) et épistémologie (25).
+- **Fiabilité** : son propre fichier de sources indique que les définitions s'appuient au mieux sur l'introduction d'articles Wikipédia. Les ouvrages cités n'ont pas été consultés. Aucune page lue pour Campagne, une seule pour Amériques. **Tout entre donc en « à vérifier ».**
+- **Code réutilisable** : `js/srs.js`, répétition espacée courte, sans dépendance et déjà testée.
+- **Cartes réutilisables** : contours Natural Earth (domaine public) et IGN/INSEE (Licence Ouverte). `places.json` vient de GeoNames (CC BY 4.0) : attribution obligatoire.
+- **Écarté** : leçons de collège et de lycée (niveau insuffisant), jeux, récits, dictionnaires hébreu et araméen, tout ce qui touche aux comptes et aux classes.
+
+### Anki (233 cartes)
+
+Pacifique 43, Amériques 51, Campagne 43, Santé 36, État 35, France 24, plus une carte rangée hors paquet. Import direct possible. Mendras et Duvat y figurent deux fois.
+
+## 5. Trous
+
+1. **France** : la question la plus pauvre partout. C'est une question nouvelle, donc un risque.
+2. **Amériques** : aucune lettre de cadrage dans le programme officiel, qui ne donne que l'intitulé. Repli : bibliographie d'été de Paris 1 (lue).
+3. **Santé hors de France** : exemples rares et sans source.
+4. **Croquis** : aucun modèle dans les notes, alors que c'est décisif.
+5. **Campagne** : auteurs cités par le jury et absents des notes (Hubscher, Marache, Knittel, Brelot, Mendels), ainsi que les témoins (Nadaud, Émilie Carles, Grenadou, Hélias).
+
+## 6. Sources non lues
+
+- **Géoconfluences** refuse la lecture automatique (erreur 403). Pages à ouvrir à la main et à enregistrer en PDF dans `sources/` : « Ressources concours », les bibliographies des quatre questions, le glossaire santé.
+- **Date exacte des écrits de géographie** : non trouvée. La fenêtre du concours externe, 17 février - 5 mars 2027, est lue sur digiSchool ; la page officielle ne s'est pas ouverte. En 2024 et 2025, les quatre écrits se sont suivis sur quatre jours. La convocation tranchera.
+- **Manuels** : aucun consulté. *Géographies de la santé* (R. Woessner, Atlande) est annoncé pour octobre 2026.
+
+## Liens
+
+- Programme 2027 : https://www.devenirenseignant.gouv.fr/media/20180/download
+- Épreuves : https://www.devenirenseignant.gouv.fr/les-epreuves-de-l-agregation-externe-section-geographie-874
+- Rapports 2023, 2022, 2020, 2019 : https://devenirenseignant.gouv.fr/media/11232/download · https://devenirenseignant.gouv.fr/media/6692/download · https://devenirenseignant.gouv.fr/media/6926/download · https://devenirenseignant.gouv.fr/media/8843/download
+- Dossiers officiels 2024 (sujets) : https://devenirenseignant.gouv.fr/media/12417/download
+- Calendrier : https://www.digischool.fr/articles/digischool/concours-agregation-2027/
+- Insee 2018 et 2025 : https://www.insee.fr/fr/statistiques/3319895 · https://insee.fr/fr/statistiques/8679561
+- DREES 2020 : https://drees.solidarites-sante.gouv.fr/sites/default/files/er1144.pdf
+- Guingamp : https://france3-regions.franceinfo.fr/bretagne/cotes-d-armor/guingamp/il-ne-sera-plus-possible-de-naitre-a-guingamp-l-ars-officialise-la-fermeture-definitive-de-la-maternite-malgre-le-regret-des-habitants-et-des-elus-3447801.html
+- Sorre 1933, texte intégral : https://seer.ufu.br/index.php/hygeia/article/download/16854/9280
+- Salem et Fournet : https://www.livres-medicaux.com/medecine-legale/21795-atlas-mondial-de-la-sante.html
+- *Hérodote* n° 183, éditorial : https://www.herodote.org/IMG/pdf/giblin183.pdf
+- Guéret (agence régionale de santé) : https://www.nouvelle-aquitaine.ars.sante.fr/media/112208/download
+- Agences régionales de santé : https://www.vie-publique.fr/fiches/37936-les-agences-regionales-de-sante-ars
+- Gesler : https://econpapers.repec.org/RePEc:eee:socmed:v:34:y:1992:i:7:p:735-746
+- Bibliographie Amériques, Paris 1 : https://cours.univ-paris1.fr/pluginfile.php/2585484/mod_label/intro/Bibliographie%20d%C3%A9t%C3%A9%20Paris%201%20Histoire%20moderne.pdf
